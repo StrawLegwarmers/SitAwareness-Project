@@ -805,22 +805,22 @@
   {
    "articles": 423,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 3,
+   "calls": 4,
+   "candidates": 4,
    "continuing": 1,
    "corroborated": 0,
    "date": "2026-11-28",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 392,
-   "in_stories": 5,
-   "kept": 5,
+   "in_stories": 7,
+   "kept": 7,
    "merged": 0,
-   "new": 2,
+   "new": 3,
    "rejected": 0,
    "reported_by_2": 2,
-   "runs": 5,
-   "sent": 3,
+   "runs": 6,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
    "updated": 1,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-28T13:47:43+00:00"
+  "all": "2026-11-28T16:32:23+00:00"
  },
  "narratives": [
   {
@@ -9831,9 +9831,79 @@
    "status": "new",
    "title": "China import logistics",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-28",
+     "id": "835119936a978ab5",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-11-28T14:07:00+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Argentina loses bid to halt Falklands oil drilling",
+     "type": "international",
+     "url": "https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-11-28",
+     "id": "62672f1632b2cbcd",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-11-28T13:00:20+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Argentina’s bid to stop UK oil activity near Falklands rejected by international court",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-28",
+   "group": "all",
+   "id": "argentina-falklands-oil-drilling-dispute",
+   "label": "Argentina Falklands oil drilling dispute",
+   "last_reported": "2026-11-28",
+   "last_updated": "2026-11-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "835119936a978ab5"
+     ],
+     "date": "2026-11-28",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-11-28T14:07:00+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/b9308f74-c823-4144-83ce-7229836bbe59?syn-25a6b1a6=1) reported that a UN-backed court rejected Javier Milei’s attempt to stymie the islands’ nascent offshore oil industry."
+    },
+    {
+     "articles": [
+      "62672f1632b2cbcd"
+     ],
+     "date": "2026-11-28",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-11-28T13:00:20+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/international-court-rejects-argentinas-request-to-stop-uk-oil-activity-near-falklands-5054314) reported that Argentina's bid to stop UK oil activity near the Falklands was rejected by an international court."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Argentina Falklands oil drilling dispute",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-28T13:47:43+00:00"
+ "updated": "2026-11-28T16:32:40+00:00"
 }
