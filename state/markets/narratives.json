@@ -805,22 +805,22 @@
   {
    "articles": 423,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 4,
+   "calls": 5,
+   "candidates": 5,
    "continuing": 1,
    "corroborated": 0,
    "date": "2026-11-28",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 392,
-   "in_stories": 7,
-   "kept": 7,
+   "in_stories": 9,
+   "kept": 9,
    "merged": 0,
-   "new": 3,
+   "new": 4,
    "rejected": 0,
    "reported_by_2": 2,
-   "runs": 7,
-   "sent": 4,
+   "runs": 8,
+   "sent": 5,
    "skipped": 0,
    "split_calls": 0,
    "updated": 1,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-28T19:36:37+00:00"
+  "all": "2026-11-28T22:28:53+00:00"
  },
  "narratives": [
   {
@@ -9901,9 +9901,81 @@
    "status": "new",
    "title": "Argentina Falklands oil drilling dispute",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-28",
+     "id": "0c68ab3d764b7827",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-28T21:25:53+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html"
+    },
+    {
+     "added": "2026-11-28",
+     "id": "d2b52c8080c4e363",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-11-28T16:48:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump-backed World Liberty crypto token falls around 50% overnight",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-28",
+   "group": "all",
+   "id": "world-liberty-financial-crypto-token-decline",
+   "label": "World Liberty Financial crypto token decline",
+   "last_reported": "2026-11-28",
+   "last_updated": "2026-11-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0c68ab3d764b7827",
+      "d2b52c8080c4e363"
+     ],
+     "date": "2026-11-28",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-11-28T16:48:22+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html), [Investing.com](https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356) reported that a cryptocurrency tied to the Trump-backed World Liberty Financial fell in value by more than 50% overnight."
+    },
+    {
+     "articles": [
+      "0c68ab3d764b7827"
+     ],
+     "date": "2026-11-28",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-11-28T21:25:53+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html) reported that World Liberty Financial blamed Binance for the decline."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "World Liberty Financial crypto token decline",
+   "topic": "markets"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-28T19:36:37+00:00"
+ "updated": "2026-11-28T22:29:09+00:00"
 }
