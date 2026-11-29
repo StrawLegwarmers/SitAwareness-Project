@@ -805,22 +805,22 @@
   {
    "articles": 123,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 2,
+   "calls": 3,
+   "candidates": 3,
    "continuing": 0,
    "corroborated": 0,
    "date": "2026-11-29",
    "dropped": 1,
    "failed_calls": 0,
    "groups": 114,
-   "in_stories": 2,
+   "in_stories": 4,
    "kept": 1,
    "merged": 0,
-   "new": 1,
-   "rejected": 0,
+   "new": 2,
+   "rejected": 1,
    "reported_by_2": 2,
-   "runs": 3,
-   "sent": 2,
+   "runs": 4,
+   "sent": 3,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-29T07:56:03+00:00"
+  "all": "2026-11-29T10:37:52+00:00"
  },
  "narratives": [
   {
@@ -8439,9 +8439,53 @@
    "status": "new",
    "title": "South Korea stock rescue fund",
    "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-29",
+     "id": "d270119eafd1ca02",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-11-29T07:54:38+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Options show scepticism in world’s best stock market this month",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/options-show-scepticism-in-worlds-best-stock-market-this-month/articleshow/136262387.cms"
+    },
+    {
+     "added": "2026-11-29",
+     "id": "8cc6d253f4c93133",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-11-29T01:00:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-29",
+   "group": "all",
+   "id": "india-stock-market-options-activity",
+   "label": "India stock market options activity",
+   "last_updated": "2026-11-29",
+   "outlets_today": 2,
+   "reports": [],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "India stock market options activity",
+   "topic": "markets"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-29T07:56:24+00:00"
+ "updated": "2026-11-29T10:38:15+00:00"
 }

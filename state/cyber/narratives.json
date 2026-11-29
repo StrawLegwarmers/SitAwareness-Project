@@ -757,25 +757,25 @@
   {
    "articles": 60,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
-   "continuing": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-11-29",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 58,
-   "in_stories": 0,
+   "in_stories": 1,
    "kept": 0,
    "merged": 0,
    "new": 0,
    "rejected": 0,
    "reported_by_2": 0,
-   "runs": 3,
-   "sent": 0,
+   "runs": 4,
+   "sent": 1,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1100,7 +1100,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-29T07:53:25+00:00"
+  "all": "2026-11-29T10:33:16+00:00"
  },
  "narratives": [
   {
@@ -1674,8 +1674,21 @@
    }
   },
   {
-   "article_count": 26,
+   "article_count": 27,
    "articles": [
+    {
+     "added": "2026-11-29",
+     "id": "557153a39d7c2073",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-11-29T09:00:10+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Week in review: Exploited Microsoft Entra Connect Health flaw, GL.iNet cloud compromised",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/"
+    },
     {
      "added": "2026-11-25",
      "id": "6c155de55a703f4a",
@@ -2021,14 +2034,14 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-11-25",
-   "last_updated": "2026-11-25",
-   "outlets_today": 0,
+   "last_updated": "2026-11-29",
+   "outlets_today": 1,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required"
    ],
@@ -2260,9 +2273,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
    "title_from": {
     "backing": 2,
@@ -5353,5 +5366,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-11-29T07:53:25+00:00"
+ "updated": "2026-11-29T10:33:33+00:00"
 }
