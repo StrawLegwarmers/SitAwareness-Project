@@ -805,22 +805,22 @@
   {
    "articles": 133,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 5,
+   "calls": 6,
+   "candidates": 6,
    "continuing": 1,
    "corroborated": 0,
    "date": "2026-11-29",
    "dropped": 1,
    "failed_calls": 0,
    "groups": 121,
-   "in_stories": 7,
-   "kept": 2,
+   "in_stories": 11,
+   "kept": 4,
    "merged": 0,
-   "new": 3,
+   "new": 4,
    "rejected": 2,
    "reported_by_2": 2,
-   "runs": 6,
-   "sent": 5,
+   "runs": 7,
+   "sent": 6,
    "skipped": 0,
    "split_calls": 0,
    "updated": 1,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-29T16:30:49+00:00"
+  "all": "2026-11-29T19:38:59+00:00"
  },
  "narratives": [
   {
@@ -8554,9 +8554,108 @@
    "status": "new",
    "title": "US Democrats tax loophole proposal",
    "topic": "economy"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-11-29",
+     "id": "dc7259225eab3005",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-29T18:46:46+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+    },
+    {
+     "added": "2026-11-29",
+     "id": "f6ebebece5078b5f",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-11-29T00:58:28+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Iran used SpaceX’s Starlink in attacks on U.S. forces - Washington Post",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/iran-used-spacexs-starlink-in-attacks-on-us-forces--washington-post-5054463"
+    },
+    {
+     "added": "2026-11-29",
+     "id": "8745dd026425ef9d",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-11-29T00:36:17+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432"
+    },
+    {
+     "added": "2026-11-29",
+     "id": "262f009f60cefbcd",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-28T23:25:57+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-11-29",
+   "group": "all",
+   "id": "iran-used-elon-musk-s-starlink",
+   "label": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+   "last_reported": "2026-11-29",
+   "last_updated": "2026-11-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "262f009f60cefbcd",
+      "8745dd026425ef9d",
+      "f6ebebece5078b5f"
+     ],
+     "date": "2026-11-29",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-11-28T23:25:57+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html), [Investing.com](https://www.investing.com/news/stock-market-news/iran-used-starlink-in-attacks-on-us-forces-washington-post-reports-5054432) reported that the Washington Post stated Iran used Elon Musk's Starlink in attacks on U.S. forces."
+    },
+    {
+     "articles": [
+      "dc7259225eab3005"
+     ],
+     "date": "2026-11-29",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-11-29T18:46:46+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html) reported that SpaceX is demanding a Washington Post retraction over the report that Iran used Starlink against U.S. forces."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+   "topic": "business-strategic"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-29T16:31:05+00:00"
+ "updated": "2026-11-29T19:39:15+00:00"
 }
