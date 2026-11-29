@@ -805,22 +805,22 @@
   {
    "articles": 123,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
+   "calls": 2,
+   "candidates": 2,
    "continuing": 0,
    "corroborated": 0,
    "date": "2026-11-29",
    "dropped": 1,
    "failed_calls": 0,
    "groups": 114,
-   "in_stories": 0,
-   "kept": 0,
+   "in_stories": 2,
+   "kept": 1,
    "merged": 0,
-   "new": 0,
+   "new": 1,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 2,
-   "sent": 1,
+   "reported_by_2": 2,
+   "runs": 3,
+   "sent": 2,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-29T04:45:11+00:00"
+  "all": "2026-11-29T07:56:03+00:00"
  },
  "narratives": [
   {
@@ -8379,9 +8379,69 @@
    "status": "unchanged",
    "title": "World Liberty Financial crypto token decline",
    "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-29",
+     "id": "52e73102f2294271",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-11-29T07:31:36+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "South Korea may double stock rescue fund to $15 billion amid market rout",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492"
+    },
+    {
+     "added": "2026-11-29",
+     "id": "9a6ce257f217adba",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-11-29T06:41:13+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "South Korea Stock Rescue Fund May Double as Talks Said to Begin",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-29",
+   "group": "all",
+   "id": "south-korea-stock-rescue-fund",
+   "label": "South Korea stock rescue fund",
+   "last_reported": "2026-11-29",
+   "last_updated": "2026-11-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "52e73102f2294271",
+      "9a6ce257f217adba"
+     ],
+     "date": "2026-11-29",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-11-29T06:41:13+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-29/south-korea-stock-rescue-fund-may-double-as-talks-said-to-begin), [Investing.com](https://www.investing.com/news/stock-market-news/south-korea-may-double-stock-rescue-fund-to-15-billion-amid-market-rout-5054492) reported that South Korea may double its stock rescue fund to 20 trillion won ($15 billion)."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "South Korea stock rescue fund",
+   "topic": "markets"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-29T04:45:11+00:00"
+ "updated": "2026-11-29T07:56:24+00:00"
 }
