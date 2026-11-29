@@ -805,25 +805,25 @@
   {
    "articles": 133,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 4,
-   "continuing": 0,
+   "calls": 5,
+   "candidates": 5,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-11-29",
    "dropped": 1,
    "failed_calls": 0,
    "groups": 121,
-   "in_stories": 6,
+   "in_stories": 7,
    "kept": 2,
    "merged": 0,
    "new": 3,
    "rejected": 2,
    "reported_by_2": 2,
-   "runs": 5,
-   "sent": 4,
+   "runs": 6,
+   "sent": 5,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-29T13:49:10+00:00"
+  "all": "2026-11-29T16:30:49+00:00"
  },
  "narratives": [
   {
@@ -8095,8 +8095,21 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-11-29",
+     "id": "31ba9389e54ba659",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-11-29T14:00:18+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Volatile stock market confronts jobs data, rate view as next tests",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests-5054510"
+    },
     {
      "added": "2026-11-28",
      "id": "d3d162f01414cf5b",
@@ -8124,14 +8137,14 @@
      "url": "https://www.investing.com/news/economy-news/sliding-stock-market-confronts-jobs-data-rate-view-as-next-tests-5053316"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-28",
    "group": "all",
    "id": "stock-market-jobs-data-and-rate",
    "label": "Stock market jobs data and rate view",
    "last_reported": "2026-11-28",
-   "last_updated": "2026-11-28",
-   "outlets_today": 0,
+   "last_updated": "2026-11-29",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -8160,9 +8173,9 @@
      "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-volatile-stock-market-confronts-jobs-data-rate-view-as-next-tests/articleshow/136237710.cms) said investor anxiety rises in response to ongoing fluctuations in AI stocks as the U.S. employment report draws near."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Stock market jobs data and rate view",
    "topic": "markets"
   },
@@ -8545,5 +8558,5 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-29T13:49:26+00:00"
+ "updated": "2026-11-29T16:31:05+00:00"
 }
