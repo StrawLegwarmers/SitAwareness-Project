@@ -803,24 +803,24 @@
  ],
  "coverage": [
   {
-   "articles": 123,
+   "articles": 133,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 3,
+   "calls": 4,
+   "candidates": 4,
    "continuing": 0,
    "corroborated": 0,
    "date": "2026-11-29",
    "dropped": 1,
    "failed_calls": 0,
-   "groups": 114,
-   "in_stories": 4,
-   "kept": 1,
+   "groups": 121,
+   "in_stories": 6,
+   "kept": 2,
    "merged": 0,
-   "new": 2,
-   "rejected": 1,
+   "new": 3,
+   "rejected": 2,
    "reported_by_2": 2,
-   "runs": 4,
-   "sent": 3,
+   "runs": 5,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-29T10:37:52+00:00"
+  "all": "2026-11-29T13:49:10+00:00"
  },
  "narratives": [
   {
@@ -8483,9 +8483,67 @@
    "status": "new",
    "title": "India stock market options activity",
    "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-29",
+     "id": "438a4136d8219792",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-11-29T12:52:19+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Democrats target ’GRATs’ tax loophole favored by US tech billionaires, FT reports",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/democrats-target-grats-tax-loophole-favored-by-us-tech-billionaires-ft-reports-5054505"
+    },
+    {
+     "added": "2026-11-29",
+     "id": "19b8d1e274afaa20",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-11-29T12:01:40+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Democrats to target tax loophole beloved by US tech billionaires",
+     "type": "international",
+     "url": "https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-29",
+   "group": "all",
+   "id": "us-democrats-tax-loophole-proposal",
+   "label": "US Democrats tax loophole proposal",
+   "last_reported": "2026-11-29",
+   "last_updated": "2026-11-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "19b8d1e274afaa20"
+     ],
+     "date": "2026-11-29",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-11-29T12:01:40+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/725ecfa0-e894-449c-816d-180cb0e1b408?syn-25a6b1a6=1) reported that Jensen Huang, Elon Musk, Satya Nadella, and Lisa Su have used grantor retained annuity trusts."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US Democrats tax loophole proposal",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-29T10:38:15+00:00"
+ "updated": "2026-11-29T13:49:26+00:00"
 }
