@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 462,
+   "articles": 493,
    "attached_by_code": 0,
-   "calls": 6,
-   "candidates": 33,
-   "continuing": 16,
+   "calls": 7,
+   "candidates": 35,
+   "continuing": 18,
    "corroborated": 0,
    "date": "2026-11-30",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 421,
-   "in_stories": 53,
-   "kept": 34,
+   "groups": 444,
+   "in_stories": 55,
+   "kept": 36,
    "merged": 0,
    "new": 16,
    "rejected": 1,
    "reported_by_2": 5,
-   "runs": 7,
-   "sent": 33,
+   "runs": 8,
+   "sent": 35,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 10,
+   "updated": 11,
    "waiting": 0
   },
   {
@@ -1153,12 +1153,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-30T19:50:29+00:00"
+  "all": "2026-11-30T22:52:16+00:00"
  },
  "narratives": [
   {
-   "article_count": 36,
+   "article_count": 37,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "f89239e7992f21f8",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-11-30T21:12:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Settles Mixed as Traders Assess OPEC+ Decision, Supply Outlook",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-11-30",
      "id": "55a7e1eafd9ca587",
@@ -1628,7 +1641,7 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Second-Weekly-Loss-Despite-Fresh-Middle-East-Attacks.html"
     }
    ],
-   "articles_today": 6,
+   "articles_today": 7,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
@@ -1638,9 +1651,22 @@
    "outlets_today": 5,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
-    "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting"
+    "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
+    "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting"
    ],
    "reports": [
+    {
+     "articles": [
+      "f89239e7992f21f8"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-11-30T21:12:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c?mod=pls_whats_news_us_business_f) reported that oil futures settled mixed as traders assessed OPEC+’s decision to defer key production discussions until next year amid growing expectations for a global supply."
+    },
     {
      "articles": [
       "a0391d0a2a67896d"
@@ -1997,13 +2023,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+   "title": "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms",
    "title_from": {
-    "backing": 2,
+    "backing": 3,
     "date": "2026-11-30",
-    "of": 3,
-    "outlet": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+    "of": 4,
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795"
    },
    "topic": "energy"
   },
@@ -8256,8 +8282,21 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "7f918714e332594e",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-11-30T18:51:35+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Louis Vuitton picks new chief after struggle to boost sales",
+     "type": "international",
+     "url": "https://www.ft.com/content/a5c0cc66-5367-4ec4-8026-a728a9271d7d?syn-25a6b1a6=1"
+    },
     {
      "added": "2026-11-30",
      "id": "15ed9b87c0f521be",
@@ -8285,15 +8324,27 @@
      "url": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "lvmh-appoints-deputy-damien-bertrand-as",
    "label": "LVMH Appoints Deputy Damien Bertrand as Louis Vuitton’s CEO",
    "last_reported": "2026-11-30",
    "last_updated": "2026-11-30",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "7f918714e332594e"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-11-30T18:51:35+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/a5c0cc66-5367-4ec4-8026-a728a9271d7d?syn-25a6b1a6=1) reported that Pietro Beccari will make way for Damien Bertrand, the former boss of cashmere specialist Loro Piana."
+    },
     {
      "articles": [
       "15ed9b87c0f521be",
@@ -8312,11 +8363,18 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "LVMH Appoints Deputy Damien Bertrand as Louis Vuitton’s CEO",
+   "title": "Louis Vuitton Gets a New Boss as Parent LVMH Aims to Beat Fashion Sales Slump",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-11-30",
+    "of": 2,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/business/retail/lvmh-names-new-ceo-for-louis-vuitton-amid-fashion-sales-slump-02a26392?mod=pls_whats_news_us_business_f"
+   },
    "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-30T19:50:46+00:00"
+ "updated": "2026-11-30T22:52:33+00:00"
 }

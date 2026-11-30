@@ -795,27 +795,27 @@
  ],
  "coverage": [
   {
-   "articles": 136,
+   "articles": 154,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 12,
-   "continuing": 1,
+   "calls": 5,
+   "candidates": 14,
+   "continuing": 2,
    "corroborated": 0,
    "date": "2026-11-30",
    "dropped": 1,
    "failed_calls": 0,
-   "groups": 124,
-   "in_stories": 12,
-   "kept": 12,
+   "groups": 141,
+   "in_stories": 14,
+   "kept": 13,
    "merged": 0,
-   "new": 6,
+   "new": 7,
    "rejected": 0,
    "reported_by_2": 5,
-   "runs": 7,
-   "sent": 12,
+   "runs": 8,
+   "sent": 14,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-30T19:45:29+00:00"
+  "all": "2026-11-30T22:46:29+00:00"
  },
  "narratives": [
   {
-   "article_count": 29,
+   "article_count": 30,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "d4efbc792f4b6b96",
+     "lang": "en",
+     "outlet": "CISA Alerts",
+     "published": "2026-11-30T12:00:00+00:00",
+     "publisher": "CISA",
+     "region": null,
+     "section": "intel",
+     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+     "type": null,
+     "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+    },
     {
      "added": "2026-11-28",
      "id": "89bbefb854de892a",
@@ -1523,17 +1536,17 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
    "last_reported": "2026-11-26",
-   "last_updated": "2026-11-28",
+   "last_updated": "2026-11-30",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog"
@@ -1701,9 +1714,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
    "title_from": {
     "backing": 4,
@@ -5496,9 +5509,54 @@
    "status": "new",
    "title": "RubyGems vulnerability",
    "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "3a15485add04ac2c",
+     "lang": "en",
+     "outlet": "Unit 42 (Palo Alto)",
+     "published": "2026-11-30T22:00:04+00:00",
+     "publisher": "Unit 42 (Palo Alto)",
+     "region": null,
+     "section": "intel",
+     "title": "The Evolution of CyberAv3ngers Water and Wastewater Systems Targeting",
+     "type": null,
+     "url": "https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "cyberav3ngers-water-and-wastewater-systems-targeti",
+   "label": "CyberAv3ngers water and wastewater systems targeting",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "3a15485add04ac2c"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Unit 42 (Palo Alto)"
+     ],
+     "published": "2026-11-30T22:00:04+00:00",
+     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/cyberav3ngers-ics-attacks/) reported that Unit 42 identified and analyzed a campaign by the CyberAv3ngers threat actor group targeting internet-exposed industrial control systems."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "CyberAv3ngers water and wastewater systems targeting",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-11-30T19:45:46+00:00"
+ "updated": "2026-11-30T22:46:46+00:00"
 }
