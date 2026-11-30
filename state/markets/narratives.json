@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 305,
+   "articles": 384,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 14,
-   "continuing": 7,
+   "calls": 4,
+   "candidates": 22,
+   "continuing": 10,
    "corroborated": 0,
    "date": "2026-11-30",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 283,
-   "in_stories": 22,
-   "kept": 14,
+   "groups": 354,
+   "in_stories": 36,
+   "kept": 24,
    "merged": 0,
-   "new": 6,
+   "new": 11,
    "rejected": 1,
-   "reported_by_2": 3,
-   "runs": 4,
-   "sent": 14,
+   "reported_by_2": 5,
+   "runs": 5,
+   "sent": 22,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 6,
+   "updated": 8,
    "waiting": 0
   },
   {
@@ -1153,11 +1153,11 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-30T10:55:47+00:00"
+  "all": "2026-11-30T14:05:54+00:00"
  },
  "narratives": [
   {
-   "article_count": 35,
+   "article_count": 36,
    "articles": [
     {
      "added": "2026-11-30",
@@ -1197,6 +1197,19 @@
      "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
      "type": "specialist",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "a0391d0a2a67896d",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-11-30T05:52:32+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Palm Oil Price Heads for Worst Monthly Drop Since April 2025",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/palm-oil-price-heads-for-worst-monthly-drop-since-april-2025"
     },
     {
      "added": "2026-11-30",
@@ -1615,19 +1628,31 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Second-Weekly-Loss-Despite-Fresh-Middle-East-Attacks.html"
     }
    ],
-   "articles_today": 5,
+   "articles_today": 6,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-11-30",
    "last_updated": "2026-11-30",
-   "outlets_today": 4,
+   "outlets_today": 5,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting"
    ],
    "reports": [
+    {
+     "articles": [
+      "a0391d0a2a67896d"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-11-30T05:52:32+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/palm-oil-price-heads-for-worst-monthly-drop-since-april-2025) reported that palm oil prices are heading for their worst monthly drop since April 2025, pressured by rising stockpiles in Malaysia and weak demand."
+    },
     {
      "articles": [
       "55a7e1eafd9ca587"
@@ -2430,8 +2455,21 @@
    "topic": "business"
   },
   {
-   "article_count": 26,
+   "article_count": 27,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "c03e4b1bed5bc35c",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-11-30T04:26:54+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold, silver rise up to 1% on MCX. Check key levels, estimates: Gold Silver Rates Live Updates",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-30th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise-title/liveblog/136281557.cms"
+    },
     {
      "added": "2026-11-27",
      "id": "603b067a6e3a448b",
@@ -2771,17 +2809,17 @@
      "url": "https://www.investing.com/news/commodities-news/gold-clings-below-4000-as-inflation-fears-fuel-bets-on-bigger-fed-hikes-5020139"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
    "label": "US dollar and gold markets",
    "last_reported": "2026-11-26",
-   "last_updated": "2026-11-27",
+   "last_updated": "2026-11-30",
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -2899,9 +2937,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-13/dollar-poised-for-best-week-in-over-a-month-on-fed-hike-bets) reported that the dollar wrapped its best week in over a month and extended a rally fueled by expectations that the Federal Reserve will increase interest rates."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes",
    "title_from": {
     "backing": 2,
@@ -7117,8 +7155,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "d3b66d7252dcf3b1",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-11-30T11:51:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Microchip Technology to Spin Off Data Center Solutions Business; Raises 3Q Revenue Guidance",
+     "type": "international",
+     "url": "https://www.wsj.com/business/retail/microchip-technology-to-spin-off-data-center-solutions-business-raises-3q-revenue-guidance-1bd46fe2?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-11-30",
      "id": "71b6bcc7ecf063b7",
@@ -7159,15 +7210,27 @@
      "url": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "microchip-technology-business-unit-spin-off",
    "label": "Microchip Technology business unit spin-off",
    "last_reported": "2026-11-30",
    "last_updated": "2026-11-30",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "d3b66d7252dcf3b1"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-11-30T11:51:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/retail/microchip-technology-to-spin-off-data-center-solutions-business-raises-3q-revenue-guidance-1bd46fe2?mod=pls_whats_news_us_business_f) reported that Microchip Technology raised its third-quarter revenue guidance alongside its plans to spin off its data center solutions business."
+    },
     {
      "articles": [
       "8f441c8a2e3e3ca1",
@@ -7186,7 +7249,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Microchip Technology business unit spin-off",
+   "title": "Microchip Technology to Spin Off Data Center Solutions Business; Raises 3Q Revenue Guidance",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-11-30",
+    "of": 2,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/business/retail/microchip-technology-to-spin-off-data-center-solutions-business-raises-3q-revenue-guidance-1bd46fe2?mod=pls_whats_news_us_business_f"
+   },
    "topic": "business"
   },
   {
@@ -7432,9 +7502,354 @@
    "status": "new",
    "title": "Dangote Refinery IPO",
    "topic": "markets"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "97b711ffa4a1212f",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-11-30T11:00:58+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+     "type": "international",
+     "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "2b62b7e5aa1afcc4",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-11-30T11:00:04+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia’s Huang heads to Washington facing tough questions",
+     "type": "international",
+     "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "1f9e16c22123a181",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-11-30T06:02:15+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "three-questions-facing-nvidia-s-jensen",
+   "label": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "1f9e16c22123a181"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-11-30T06:02:15+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss) reported that Nvidia's reinstated boss Jensen Huang will appear before US lawmakers behind closed doors."
+    },
+    {
+     "articles": [
+      "2b62b7e5aa1afcc4"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-11-30T11:00:04+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1) reported that Nvidia chief executive Jensen Huang will be questioned by Congress about an alleged affair with a Chinese spy and China obtaining the company's advanced AI chips."
+    },
+    {
+     "articles": [
+      "97b711ffa4a1212f"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-11-30T11:00:58+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels) reported that Nvidia CEO Jensen Huang will answer questions from three House panels regarding chip smuggling to China."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+   "topic": "business-strategic"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "0605a833df1773c8",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-11-30T06:00:01+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Smallcap mutual funds score big with old-economy stock bets",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-score-big-with-old-economy-stock-bets/articleshow/136283811.cms"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "b34928d35394e19e",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-11-30T01:45:20+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "India’s Little-Known Funds Score Big With Old Economy Stock Bets",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/small-mutual-funds-outshine-in-india-with-winning-niche-bets"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "india-mutual-funds-performance",
+   "label": "India mutual funds performance",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0605a833df1773c8",
+      "b34928d35394e19e"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "ET Markets"
+     ],
+     "published": "2026-11-30T01:45:20+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/small-mutual-funds-outshine-in-india-with-winning-niche-bets), [ET Markets](https://economictimes.indiatimes.com/markets/stocks/news/smallcap-mutual-funds-score-big-with-old-economy-stock-bets/articleshow/136283811.cms) reported that smaller mutual funds in India are outperforming larger rivals this year through stock selection and bets on old-economy stocks, manufacturing, capital goods, and healthcare."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "India mutual funds performance",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "4798bd356cd93663",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-11-30T11:51:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "The next phase of the bull market is about to begin. Here’s what to buy, according to Morgan Stanley’s Mike Wilson.",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "3337253c9679e122",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-11-30T09:46:25+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Morgan Stanley’s Wilson Says Buy Stocks Before Fed Risks Clear",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "morgan-stanley-stock-market-outlook",
+   "label": "Morgan Stanley stock market outlook",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "3337253c9679e122"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-11-30T09:46:25+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear) reported that Morgan Stanley strategists advise investors to buy US stocks now because the Federal Reserve is not likely to raise interest rates."
+    },
+    {
+     "articles": [
+      "4798bd356cd93663"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-11-30T11:51:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories) reported that a team at Morgan Stanley recommends increasing exposure to quality cyclical stocks and selectively buying artificial-intelligence capital beneficiaries."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Morgan Stanley stock market outlook",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "06501dd61972d0e9",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-30T13:48:33+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Targa to buy Kinetik in $13.3 billion deal to expand Permian gas footprint",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/30/targa-to-buy-kinetik.html"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "b84f40e7bcea6834",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-11-30T11:37:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "targa-resources-acquisition-of-kinetik-holdings",
+   "label": "Targa Resources acquisition of Kinetik Holdings",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "06501dd61972d0e9",
+      "b84f40e7bcea6834"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal",
+      "CNBC"
+     ],
+     "published": "2026-11-30T11:37:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f), [CNBC](https://www.cnbc.com/2026/11/30/targa-to-buy-kinetik.html) reported that Targa Resources agreed to acquire Kinetik Holdings in a cash-and-stock deal valued at $13.3 billion, which includes about $4.1 billion in debt."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Targa Resources acquisition of Kinetik Holdings",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "e5176eb0928e6b97",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-11-30T13:06:27+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Australian housing market suffers its worst downturn in four decades",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/australian-housing-market-suffers-its-worst-downturn-in-four-decades-5055702"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "2d648b84c9adb552",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-11-30T13:01:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Australia Suffering Worst Housing Market Downturn Since 1980s",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/australia-suffering-worst-housing-market-downturn-since-1980s"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "australia-housing-market-downturn",
+   "label": "Australia housing market downturn",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "2d648b84c9adb552",
+      "e5176eb0928e6b97"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-11-30T13:01:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/australia-suffering-worst-housing-market-downturn-since-1980s), [Investing.com](https://www.investing.com/news/economy-news/australian-housing-market-suffers-its-worst-downturn-in-four-decades-5055702) reported that Australia's housing market is experiencing its deepest downturn in at least 40 years."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Australia housing market downturn",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-30T10:56:04+00:00"
+ "updated": "2026-11-30T14:06:13+00:00"
 }
