@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 420,
+   "articles": 462,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 26,
-   "continuing": 12,
+   "calls": 6,
+   "candidates": 33,
+   "continuing": 16,
    "corroborated": 0,
    "date": "2026-11-30",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 383,
-   "in_stories": 42,
-   "kept": 27,
+   "groups": 421,
+   "in_stories": 53,
+   "kept": 34,
    "merged": 0,
-   "new": 13,
+   "new": 16,
    "rejected": 1,
    "reported_by_2": 5,
-   "runs": 6,
-   "sent": 26,
+   "runs": 7,
+   "sent": 33,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 8,
+   "updated": 10,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-30T16:41:58+00:00"
+  "all": "2026-11-30T19:50:29+00:00"
  },
  "narratives": [
   {
@@ -6233,8 +6233,21 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "8ac07372bc4f9b82",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-30T16:50:21+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html"
+    },
     {
      "added": "2026-11-27",
      "id": "e935ab38e4f34dbf",
@@ -6262,15 +6275,27 @@
      "url": "https://www.investing.com/news/commodities-news/exclusiveus-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say-5052970"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-27",
    "group": "all",
    "id": "exclusive-us-pushed-venezuela-iraq-to",
    "label": "Exclusive-US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
-   "last_reported": "2026-11-27",
-   "last_updated": "2026-11-27",
-   "outlets_today": 0,
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "8ac07372bc4f9b82"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-11-30T16:50:21+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html) reported that Saudi Energy Minister stated OPEC is not breaking up after reports that Iraq is considering leaving."
+    },
     {
      "articles": [
       "e935ab38e4f34dbf",
@@ -6286,15 +6311,41 @@
      "text": "[Investing.com](https://www.investing.com/news/commodities-news/exclusiveus-pushed-venezuela-iraq-to-consider-leaving-opec-sources-say-5052970), [Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/US-Pushed-Iraq-and-Venezuela-to-Consider-Quitting-OPEC-Sources-Say.html) reported that the US administration encouraged Iraq and Venezuela to consider leaving OPEC."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Exclusive-US pushed Venezuela, Iraq to consider leaving OPEC, sources say",
    "topic": "energy"
   },
   {
-   "article_count": 3,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "3634dfb4720b8b61",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-11-30T18:00:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+     "type": "specialist",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "2d617c8b6ca8b6f3",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-11-30T12:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Iraq Seeks 5.9 Million Bpd Oil Production Capacity in OPEC Deals",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html"
+    },
     {
      "added": "2026-11-30",
      "id": "43dbf54b3aaec0ef",
@@ -6335,7 +6386,7 @@
      "url": "https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-11-27",
    "group": "all",
    "id": "iraq-opec-quota-talks",
@@ -6344,6 +6395,30 @@
    "last_updated": "2026-11-30",
    "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "2d617c8b6ca8b6f3"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-11-30T12:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Seeks-59-Million-Bpd-Oil-Production-Capacity-in-OPEC-Deals.html) reported that Iraq is in talks with OPEC to have its oil production capacity raised to 5.9 million barrels per day."
+    },
+    {
+     "articles": [
+      "3634dfb4720b8b61"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-11-30T18:00:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html) reported that Iraq is considering suspending its OPEC membership or mulling an exit from the group following a dispute over oil production quotas."
+    },
     {
      "articles": [
       "43dbf54b3aaec0ef"
@@ -7763,7 +7838,7 @@
    "topic": "markets"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
     {
      "added": "2026-11-30",
@@ -7803,16 +7878,29 @@
      "title": "Targa Resources to Acquire Kinetik Holdings for $13.3 Billion",
      "type": "international",
      "url": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "3c3b70fe21a38d90",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-11-30T11:10:23+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Targa Seals $13.3 Billion Deal for Pipeline Operator Kinetik",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "targa-resources-acquisition-of-kinetik-holdings",
    "label": "Targa Resources acquisition of Kinetik Holdings",
    "last_reported": "2026-11-30",
    "last_updated": "2026-11-30",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "reports": [
     {
      "articles": [
@@ -7963,8 +8051,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "d94395148d1f7557",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-30T15:32:44+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic delays next AI model pretraining until January, Amodei says in new safety post",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+    },
     {
      "added": "2026-11-30",
      "id": "d4af03801e9276db",
@@ -7992,15 +8093,27 @@
      "url": "https://www.investing.com/news/stock-market-news/anthropic-delays-nextgeneration-ai-model-training-by-six-weeks-citing-safety-5056105"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "anthropic-ai-model-launch-delay",
    "label": "Anthropic AI model launch delay",
    "last_reported": "2026-11-30",
    "last_updated": "2026-11-30",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "d94395148d1f7557"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-11-30T15:32:44+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html) reported that Anthropic CEO Dario Amodei published an essay outlining five principles that could serve as a basis for potential AI legislation."
+    },
     {
      "articles": [
       "18e9240068adbb44",
@@ -8021,9 +8134,189 @@
    "status": "new",
    "title": "Anthropic AI model launch delay",
    "topic": "technology"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "4469e98502ec7b18",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-11-30T17:30:27+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "ECB’s Lagarde urges governments to pick female central bankers",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/ecbs-lagarde-urges-governments-to-pick-female-central-bankers-5056495"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "b067fbed77a43ee6",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-11-30T15:40:31+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Lagarde Urges Governments to Appoint Female Central-Bank Chiefs",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/lagarde-urges-governments-to-appoint-female-central-bank-chiefs"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "lagarde-urges-female-central-bankers",
+   "label": "Lagarde urges female central bankers",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "4469e98502ec7b18",
+      "b067fbed77a43ee6"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-11-30T15:40:31+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/lagarde-urges-governments-to-appoint-female-central-bank-chiefs), [Investing.com](https://www.investing.com/news/economy-news/ecbs-lagarde-urges-governments-to-pick-female-central-bankers-5056495) reported that outgoing European Central Bank President Christine Lagarde urged governments to appoint more women to top monetary-policy roles."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Lagarde urges female central bankers",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "c037407d76515a96",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-11-30T18:22:36+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "California Targets Private Equity as Youth Sports Costs Soar",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/california-targets-private-equity-as-youth-sports-costs-soar"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "8f4f9a79531f0888",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-11-30T16:00:01+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "California opens inquiry into private equity’s multibillion-dollar investment in youth sports",
+     "type": "international",
+     "url": "https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "california-private-equity-youth-sports-inquiry",
+   "label": "California private equity youth sports inquiry",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8f4f9a79531f0888",
+      "c037407d76515a96"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "The Guardian",
+      "Bloomberg"
+     ],
+     "published": "2026-11-30T16:00:01+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/us-news/2026/nov/30/california-private-equity-youth-sports-investigation), [Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/california-targets-private-equity-as-youth-sports-costs-soar) reported that California's new consumer agency opened an investigation into private equity investments in youth sports to examine whether firms increased costs to families."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "California private equity youth sports inquiry",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "15ed9b87c0f521be",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-11-30T18:05:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Louis Vuitton Gets a New Boss as Parent LVMH Aims to Beat Fashion Sales Slump",
+     "type": "international",
+     "url": "https://www.wsj.com/business/retail/lvmh-names-new-ceo-for-louis-vuitton-amid-fashion-sales-slump-02a26392?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "685e1263b9daec24",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-11-30T17:56:04+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "LVMH Appoints Deputy Damien Bertrand as Louis Vuitton’s CEO",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "lvmh-appoints-deputy-damien-bertrand-as",
+   "label": "LVMH Appoints Deputy Damien Bertrand as Louis Vuitton’s CEO",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "15ed9b87c0f521be",
+      "685e1263b9daec24"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Wall Street Journal"
+     ],
+     "published": "2026-11-30T17:56:04+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo), [Wall Street Journal](https://www.wsj.com/business/retail/lvmh-names-new-ceo-for-louis-vuitton-amid-fashion-sales-slump-02a26392?mod=pls_whats_news_us_business_f) reported that LVMH Moët Hennessy Louis Vuitton SE appointed Damien Bertrand as chief executive officer of Louis Vuitton."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "LVMH Appoints Deputy Damien Bertrand as Louis Vuitton’s CEO",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-30T16:42:15+00:00"
+ "updated": "2026-11-30T19:50:46+00:00"
 }

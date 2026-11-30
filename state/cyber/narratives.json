@@ -795,24 +795,24 @@
  ],
  "coverage": [
   {
-   "articles": 119,
+   "articles": 136,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 11,
+   "calls": 4,
+   "candidates": 12,
    "continuing": 1,
    "corroborated": 0,
    "date": "2026-11-30",
    "dropped": 1,
    "failed_calls": 0,
-   "groups": 112,
-   "in_stories": 10,
-   "kept": 10,
+   "groups": 124,
+   "in_stories": 12,
+   "kept": 12,
    "merged": 0,
-   "new": 5,
+   "new": 6,
    "rejected": 0,
    "reported_by_2": 5,
-   "runs": 6,
-   "sent": 11,
+   "runs": 7,
+   "sent": 12,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-30T16:37:10+00:00"
+  "all": "2026-11-30T19:45:29+00:00"
  },
  "narratives": [
   {
@@ -5426,9 +5426,79 @@
    "status": "new",
    "title": "Russian Post cyberattack court case",
    "topic": "justice"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "9b53cd96486fb79f",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-11-30T10:43:14+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+     "type": null,
+     "url": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "652661c181ca6d7e",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-11-30T08:57:03+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Critical RubyGems Vulnerability Could Let Attackers Execute Code on Package Registry Servers",
+     "type": null,
+     "url": "https://cybersecuritynews.com/critical-rubygems-vulnerability/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "rubygems-vulnerability",
+   "label": "RubyGems vulnerability",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "652661c181ca6d7e"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-11-30T08:57:03+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/critical-rubygems-vulnerability/) reported that RubyGems.org disclosed a critical package upload flaw that could let authenticated attackers execute code on registry servers."
+    },
+    {
+     "articles": [
+      "9b53cd96486fb79f"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-11-30T10:43:14+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html) reported that RubyGems.org fixed a critical flaw that let any account with a push-capable API key feed an attacker-crafted gem metadata file."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "RubyGems vulnerability",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-11-30T16:37:27+00:00"
+ "updated": "2026-11-30T19:45:46+00:00"
 }
