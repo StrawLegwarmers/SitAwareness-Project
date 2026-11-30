@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 249,
+   "articles": 305,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 9,
-   "continuing": 5,
+   "calls": 3,
+   "candidates": 14,
+   "continuing": 7,
    "corroborated": 0,
    "date": "2026-11-30",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 233,
-   "in_stories": 14,
-   "kept": 10,
+   "groups": 283,
+   "in_stories": 22,
+   "kept": 14,
    "merged": 0,
-   "new": 4,
-   "rejected": 0,
+   "new": 6,
+   "rejected": 1,
    "reported_by_2": 3,
-   "runs": 3,
-   "sent": 9,
+   "runs": 4,
+   "sent": 14,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1153,12 +1153,38 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-30T08:22:34+00:00"
+  "all": "2026-11-30T10:55:47+00:00"
  },
  "narratives": [
   {
-   "article_count": 32,
+   "article_count": 35,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "55a7e1eafd9ca587",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-30T10:12:49+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "70aa4e4bd9ee0aaa",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-11-30T08:41:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c?mod=rss_markets_main"
+    },
     {
      "added": "2026-11-30",
      "id": "571c9778e50f278c",
@@ -1184,6 +1210,19 @@
      "title": "Oil heads for first monthly loss in five on Middle East exports",
      "type": "specialist",
      "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "8f1b3ed01a8463ee",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-11-30T01:17:47+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795"
     },
     {
      "added": "2026-11-27",
@@ -1576,18 +1615,43 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Second-Weekly-Loss-Despite-Fresh-Middle-East-Attacks.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 5,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-11-30",
    "last_updated": "2026-11-30",
-   "outlets_today": 2,
+   "outlets_today": 4,
    "previous_titles": [
-    "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears"
+    "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
+    "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting"
    ],
    "reports": [
+    {
+     "articles": [
+      "55a7e1eafd9ca587"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-11-30T10:12:49+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html) reported that Brent and WTI edged higher Monday but were on track to fall about 20% in November, ending a four-month run of monthly gains, as rifts emerged at an OPEC+ meeting."
+    },
+    {
+     "articles": [
+      "8f1b3ed01a8463ee"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-11-30T01:17:47+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795) reported that oil heads for its first monthly drop since June as Gulf exports recover and a surplus looms."
+    },
     {
      "articles": [
       "1c78735b9e1e7562",
@@ -1908,13 +1972,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
+   "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
    "title_from": {
     "backing": 2,
-    "date": "2026-11-26",
+    "date": "2026-11-30",
     "of": 3,
-    "outlet": "Wall Street Journal",
-    "url": "https://www.wsj.com/business/energy-oil/oil-prices-mixed-as-traders-weigh-middle-east-supply-risks-opec-meeting-c234598a?mod=pls_whats_news_us_business_f"
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
    },
    "topic": "energy"
   },
@@ -7053,8 +7117,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "71b6bcc7ecf063b7",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-11-30T10:32:18+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Microchip Technology to spin off data center unit into new company; shares rise",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/microchip-technology-to-spin-off-data-center-unit-into-new-company-shares-rise-93CH-5055284"
+    },
     {
      "added": "2026-11-30",
      "id": "8f441c8a2e3e3ca1",
@@ -7082,7 +7159,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "microchip-technology-business-unit-spin-off",
@@ -7241,9 +7318,123 @@
    "status": "new",
    "title": "Bank of Japan interest rates",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "d8247a28d8d3c37e",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-11-30T09:45:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "China Cuts LNG Imports as High Global Gas Prices Bite",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "f857c3359c11040e",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-11-30T04:54:42+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "China LNG Imports Set to Slide in November as High Prices Bite",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-11-30/china-lng-imports-set-to-slide-in-november-as-high-prices-bite"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "china-lng-imports",
+   "label": "China LNG imports",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "f857c3359c11040e"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-11-30T04:54:42+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/china-lng-imports-set-to-slide-in-november-as-high-prices-bite) reported that China's liquefied natural gas imports are poised to fall from a year earlier in November as expensive spot supplies and ample inventories curb buying."
+    },
+    {
+     "articles": [
+      "d8247a28d8d3c37e"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-11-30T09:45:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html) reported that China is on track to import lower volumes of liquefied natural gas in November as comfortably high gas inventories and high spot LNG prices have reduced purchases."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "China LNG imports",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "0aa0f12ad58ca1f1",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-11-30T08:37:46+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Dangote Refinery Scores Africa's Biggest IPO",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/dangote_refinery_scores_africas_biggest_ipo-30-nov-2026-185192-article/?rss=true"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "e426597fb3ab00e4",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-11-30T06:52:12+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-11-30/dangote-refinery-raises-2-04b-in-africa-s-biggest-ipo-video"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "dangote-refinery-ipo",
+   "label": "Dangote Refinery IPO",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Dangote Refinery IPO",
+   "topic": "markets"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-30T08:22:51+00:00"
+ "updated": "2026-11-30T10:56:04+00:00"
 }
