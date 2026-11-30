@@ -2,6 +2,46 @@
  "archived": [
   {
    "article_count": 1,
+   "first_seen": "2026-11-23",
+   "group": "all",
+   "id": "ghostscript-upload2shell-vulnerability",
+   "last_updated": "2026-11-23",
+   "title": "Ghostscript Upload2Shell vulnerability"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-11-23",
+   "group": "all",
+   "id": "gl-inet-cloud-compromise",
+   "last_updated": "2026-11-23",
+   "title": "GL.iNet cloud compromise"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-11-23",
+   "group": "all",
+   "id": "black-friday-cyber-threats",
+   "last_updated": "2026-11-23",
+   "title": "Black Friday cyber threats"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-11-23",
+   "group": "all",
+   "id": "gl-inet-cloud-remote-management-service",
+   "last_updated": "2026-11-23",
+   "title": "GL.iNet cloud remote management service vulnerabilities"
+  },
+  {
+   "article_count": 4,
+   "first_seen": "2026-11-23",
+   "group": "all",
+   "id": "cleverbridge-data-breach",
+   "last_updated": "2026-11-23",
+   "title": "Cleverbridge alerts customers that hackers stole their credit card and CVV numbers"
+  },
+  {
+   "article_count": 1,
    "first_seen": "2026-11-20",
    "group": "all",
    "id": "com-affiliate-vishing-and-data-theft",
@@ -755,6 +795,30 @@
  ],
  "coverage": [
   {
+   "articles": 53,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-11-30",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 51,
+   "in_stories": 2,
+   "kept": 2,
+   "merged": 0,
+   "new": 1,
+   "rejected": 0,
+   "reported_by_2": 1,
+   "runs": 1,
+   "sent": 1,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
+  {
    "articles": 60,
    "attached_by_code": 0,
    "calls": 1,
@@ -1073,34 +1137,10 @@
    "split_calls": 0,
    "updated": 4,
    "waiting": 0
-  },
-  {
-   "articles": 201,
-   "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 12,
-   "continuing": 5,
-   "corroborated": 0,
-   "date": "2026-11-16",
-   "dropped": 1,
-   "failed_calls": 0,
-   "groups": 184,
-   "in_stories": 13,
-   "kept": 10,
-   "merged": 0,
-   "new": 4,
-   "rejected": 0,
-   "reported_by_2": 2,
-   "runs": 7,
-   "sent": 12,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 3,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-11-29T22:27:44+00:00"
+  "all": "2026-11-30T02:01:41+00:00"
  },
  "narratives": [
   {
@@ -2034,14 +2074,14 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-11-25",
    "last_updated": "2026-11-29",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required"
    ],
@@ -2273,9 +2313,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
    "title_from": {
     "backing": 2,
@@ -2404,179 +2444,6 @@
    "state_media_only_today": false,
    "status": "unchanged",
    "title": "Cisco Expressway security flaw exploitation",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 4,
-   "articles": [
-    {
-     "added": "2026-11-23",
-     "id": "cfe94593cccaee95",
-     "lang": "en",
-     "outlet": "Help Net Security",
-     "published": "2026-11-23T13:00:14+00:00",
-     "publisher": "Help Net Security",
-     "region": null,
-     "section": "news",
-     "title": "Cleverbridge alerts customers that hackers stole their credit card and CVV numbers",
-     "type": null,
-     "url": "https://www.helpnetsecurity.com/2026/11/23/cleverbridge-data-breach-card-numbers-cvv/"
-    },
-    {
-     "added": "2026-11-23",
-     "id": "01ab4d02c950544e",
-     "lang": "en",
-     "outlet": "The Register Security",
-     "published": "2026-11-23T11:48:00+00:00",
-     "publisher": "The Register",
-     "region": null,
-     "section": "news",
-     "title": "Cleverbridge admits attackers stole customers' credit card and CVV numbers. Yep, you read that right",
-     "type": null,
-     "url": "https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573"
-    },
-    {
-     "added": "2026-11-23",
-     "id": "8508340e4416b39a",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-11-23T02:37:31+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Cleverbridge Confirms Hackers Stole Customer Card Numbers and CVV Codes in a Major Data Breach",
-     "type": null,
-     "url": "https://cybersecuritynews.com/cleverbridge-data-breach/"
-    },
-    {
-     "added": "2026-11-23",
-     "id": "54ad7c076eba10d4",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-11-22T15:43:04+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Cleverbridge warns hackers stole credit card numbers, CVVs in data breach",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-23",
-   "group": "all",
-   "id": "cleverbridge-data-breach",
-   "label": "Cleverbridge data breach",
-   "last_reported": "2026-11-23",
-   "last_updated": "2026-11-23",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "54ad7c076eba10d4"
-     ],
-     "date": "2026-11-23",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-11-22T15:43:04+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/) reported that e-commerce platform Cleverbridge warned that hackers breached its systems and stole customers' payment card information."
-    },
-    {
-     "articles": [
-      "8508340e4416b39a"
-     ],
-     "date": "2026-11-23",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-11-23T02:37:31+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/cleverbridge-data-breach/) reported that Cleverbridge confirmed that hackers copied payment card data, including card numbers, expiration dates, and CVV codes."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Cleverbridge alerts customers that hackers stole their credit card and CVV numbers",
-   "title_from": {
-    "backing": 2,
-    "date": "2026-11-23",
-    "of": 3,
-    "outlet": "Help Net Security",
-    "url": "https://www.helpnetsecurity.com/2026/11/23/cleverbridge-data-breach-card-numbers-cvv/"
-   },
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-11-23",
-     "id": "1ca4fb386dd26014",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-11-23T09:04:08+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-     "type": null,
-     "url": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
-    },
-    {
-     "added": "2026-11-23",
-     "id": "aec558d1e254ca50",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-11-22T18:45:37+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Hackers exploit GL.iNet cloud flaw to infect routers, KVM devices",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-23",
-   "group": "all",
-   "id": "gl-inet-cloud-remote-management-service",
-   "label": "GL.iNet cloud remote management service vulnerabilities",
-   "last_reported": "2026-11-23",
-   "last_updated": "2026-11-23",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "aec558d1e254ca50"
-     ],
-     "date": "2026-11-23",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-11-22T18:45:37+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-glinet-cloud-flaw-to-infect-routers-kvm-devices/) reported that hackers exploited a vulnerability in GL.iNet cloud remote management services to install custom malware on customers' routers and KVM devices."
-    },
-    {
-     "articles": [
-      "1ca4fb386dd26014"
-     ],
-     "date": "2026-11-23",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-11-23T09:04:08+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html) reported that GL.iNet confirmed hackers exploited a vulnerability in its GoodCloud remote management service to install malware on some customer routers and KVM devices."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "GL.iNet cloud remote management service vulnerabilities",
    "topic": "cyber"
   },
   {
@@ -2725,50 +2592,6 @@
    "state_media_only_today": false,
    "status": "unchanged",
    "title": "Idunno.AntiCsrf library vulnerability",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-11-23",
-     "id": "44daa20b757b4042",
-     "lang": "en",
-     "outlet": "Kaspersky Securelist",
-     "published": "2026-11-23T10:00:43+00:00",
-     "publisher": "Kaspersky",
-     "region": null,
-     "section": "intel",
-     "title": "Black Friday, red flags: too-good-to-be-true deals hiding real threats",
-     "type": null,
-     "url": "https://securelist.com/black-friday-threat-report-2026/122061/"
-    },
-    {
-     "added": "2026-11-23",
-     "id": "cabfdc8a03507602",
-     "lang": "en",
-     "outlet": "Help Net Security",
-     "published": "2026-11-23T06:00:16+00:00",
-     "publisher": "Help Net Security",
-     "region": null,
-     "section": "news",
-     "title": "Black Friday scams started earlier this year without the usual red flags",
-     "type": null,
-     "url": "https://www.helpnetsecurity.com/2026/11/23/black-friday-scams-doppel-report/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-23",
-   "group": "all",
-   "id": "black-friday-cyber-threats",
-   "label": "Black Friday cyber threats",
-   "last_updated": "2026-11-23",
-   "outlets_today": 0,
-   "reports": [],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Black Friday cyber threats",
    "topic": "cyber"
   },
   {
@@ -3018,121 +2841,6 @@
    "state_media_only_today": false,
    "status": "unchanged",
    "title": "N-able Mail Assure vulnerability",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-11-23",
-     "id": "965d66820b0f9891",
-     "lang": "en",
-     "outlet": "Help Net Security",
-     "published": "2026-11-23T15:05:50+00:00",
-     "publisher": "Help Net Security",
-     "region": null,
-     "section": "news",
-     "title": "GL.iNet cloud compromise hits routers and KVMs, older backdoors also found",
-     "type": null,
-     "url": "https://www.helpnetsecurity.com/2026/11/23/gl-inet-cloud-compromise-malware-backdoors/"
-    },
-    {
-     "added": "2026-11-23",
-     "id": "244cb103ba632437",
-     "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-11-23T13:26:22+00:00",
-     "publisher": "SecurityWeek",
-     "region": null,
-     "section": "news",
-     "title": "GL.iNet Routers, KVMs Compromised via Remote Management Service Flaw",
-     "type": null,
-     "url": "https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-23",
-   "group": "all",
-   "id": "gl-inet-cloud-compromise",
-   "label": "GL.iNet cloud compromise",
-   "last_reported": "2026-11-23",
-   "last_updated": "2026-11-23",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "244cb103ba632437"
-     ],
-     "date": "2026-11-23",
-     "group": "all",
-     "outlets": [
-      "SecurityWeek"
-     ],
-     "published": "2026-11-23T13:26:22+00:00",
-     "text": "[SecurityWeek](https://www.securityweek.com/gl-inet-routers-kvms-compromised-via-remote-management-service-flaw/) reported that attackers abused a flaw in the GoodCloud remote management service to push malware to devices, requiring new firmware for cleaning."
-    },
-    {
-     "articles": [
-      "965d66820b0f9891"
-     ],
-     "date": "2026-11-23",
-     "group": "all",
-     "outlets": [
-      "Help Net Security"
-     ],
-     "published": "2026-11-23T15:05:50+00:00",
-     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/11/23/gl-inet-cloud-compromise-malware-backdoors/) reported that attackers compromised GoodCloud and used it to install malware on routers and KVM devices, alongside older backdoors."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "GL.iNet cloud compromise",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-11-23",
-     "id": "b86c1dd24011cb19",
-     "lang": "en",
-     "outlet": "Sophos X-Ops",
-     "published": "2026-11-23T00:00:00+00:00",
-     "publisher": "Sophos X-Ops",
-     "region": null,
-     "section": "intel",
-     "title": "Proof-of-concept exploit code available for Ghostscript ‘Upload2Shell’ vulnerability (CVE-2026-125396)",
-     "type": null,
-     "url": "https://www.sophos.com/en-us/blog/proof-of-concept-available-for-ghostscript-upload2shell"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-23",
-   "group": "all",
-   "id": "ghostscript-upload2shell-vulnerability",
-   "label": "Ghostscript Upload2Shell vulnerability",
-   "last_reported": "2026-11-23",
-   "last_updated": "2026-11-23",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "b86c1dd24011cb19"
-     ],
-     "date": "2026-11-23",
-     "group": "all",
-     "outlets": [
-      "Sophos X-Ops"
-     ],
-     "published": "2026-11-23T00:00:00+00:00",
-     "text": "[Sophos X-Ops](https://www.sophos.com/en-us/blog/proof-of-concept-available-for-ghostscript-upload2shell) reported that proof-of-concept exploit code is available for the Ghostscript Upload2Shell vulnerability, CVE-2026-125396."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Ghostscript Upload2Shell vulnerability",
    "topic": "cyber"
   },
   {
@@ -5362,9 +5070,82 @@
    "status": "unchanged",
    "title": "DWP cyber incident",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "dates": [
+      "2026-11-26"
+     ],
+     "id": "064ee48bb93eadf6",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-11-29T16:47:04+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "New Balance Japan Data Breach Exposes 3.74 Million Customer Records After KARTE Cyberattack",
+     "type": null,
+     "url": "https://cybersecuritynews.com/new-balance-japan-data-breach/"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "89b7753fdd55693d",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-11-29T15:16:42+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "new-balance-japan-data-breach",
+   "label": "New Balance Japan data breach",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "89b7753fdd55693d"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-11-29T15:16:42+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/) reported that New Balance Japan suffered a third-party data breach exposing 3.74 million customer records from its online store."
+    },
+    {
+     "articles": [
+      "064ee48bb93eadf6"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-11-29T16:47:04+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/new-balance-japan-data-breach/) reported that up to 3.74 million customer records were exposed after an attacker gained unauthorized access to KARTE."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "New Balance Japan data breach",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-11-29T22:27:44+00:00"
+ "updated": "2026-11-30T02:01:57+00:00"
 }
