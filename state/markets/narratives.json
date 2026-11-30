@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 205,
+   "articles": 249,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 5,
-   "continuing": 2,
+   "calls": 2,
+   "candidates": 9,
+   "continuing": 5,
    "corroborated": 0,
    "date": "2026-11-30",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 188,
-   "in_stories": 8,
-   "kept": 5,
+   "groups": 233,
+   "in_stories": 14,
+   "kept": 10,
    "merged": 0,
-   "new": 3,
+   "new": 4,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 2,
-   "sent": 5,
+   "runs": 3,
+   "sent": 9,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1153,12 +1153,38 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-30T04:52:48+00:00"
+  "all": "2026-11-30T08:22:34+00:00"
  },
  "narratives": [
   {
-   "article_count": 30,
+   "article_count": 32,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "571c9778e50f278c",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-11-30T06:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "1c78735b9e1e7562",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-11-30T01:49:08+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil heads for first monthly loss in five on Middle East exports",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808"
+    },
     {
      "added": "2026-11-27",
      "id": "371a6238061bd934",
@@ -1550,18 +1576,32 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Second-Weekly-Loss-Despite-Fresh-Middle-East-Attacks.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
-   "last_reported": "2026-11-27",
-   "last_updated": "2026-11-27",
-   "outlets_today": 0,
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears"
    ],
    "reports": [
+    {
+     "articles": [
+      "1c78735b9e1e7562",
+      "571c9778e50f278c"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Investing.com",
+      "Oilprice.com"
+     ],
+     "published": "2026-11-30T01:49:08+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808), [Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html) reported that oil prices headed for a monthly loss."
+    },
     {
      "articles": [
       "371a6238061bd934"
@@ -1867,7 +1907,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
    "title_from": {
     "backing": 2,
@@ -6151,8 +6191,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "43dbf54b3aaec0ef",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-11-30T06:35:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
+     "type": "specialist",
+     "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html"
+    },
     {
      "added": "2026-11-27",
      "id": "e348a101634cd234",
@@ -6180,15 +6233,27 @@
      "url": "https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-27",
    "group": "all",
    "id": "iraq-opec-quota-talks",
    "label": "Iraq OPEC quota talks",
-   "last_reported": "2026-11-27",
-   "last_updated": "2026-11-27",
-   "outlets_today": 0,
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "43dbf54b3aaec0ef"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-11-30T06:35:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html) reported that OPEC+ on Sunday decided to keep its oil production target for the first quarter of next year unchanged but failed to agree on further targets based on the review."
+    },
     {
      "articles": [
       "0b3ef9cb098a86a8",
@@ -6216,9 +6281,9 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html) reported that Oil Minister Basim Mohammed Khudair stated the country needs a higher production quota ahead of the OPEC+ meeting."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Iraq OPEC quota talks",
    "topic": "energy"
   },
@@ -6522,8 +6587,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "45e4beff856fdc2c",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-30T07:27:33+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
+    },
     {
      "added": "2026-11-30",
      "id": "e29c6f3fe0470302",
@@ -6564,15 +6642,27 @@
      "url": "https://www.investing.com/news/economy-news/trumpbacked-world-liberty-crypto-token-falls-around-50-overnight-5054356"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-28",
    "group": "all",
    "id": "world-liberty-financial-crypto-token-decline",
    "label": "World Liberty Financial crypto token decline",
    "last_reported": "2026-11-30",
    "last_updated": "2026-11-30",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "45e4beff856fdc2c"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-11-30T07:27:33+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html) reported that lenders had less than $10 available to withdraw from a $105 million USD1 pool after World Liberty Financial's WLFI token tumbled more than 50%."
+    },
     {
      "articles": [
       "e29c6f3fe0470302"
@@ -6612,7 +6702,7 @@
      "text": "[CNBC](https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html) reported that World Liberty Financial blamed Binance for the decline."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "World Liberty Financial crypto token decline",
@@ -7081,9 +7171,79 @@
    "status": "new",
    "title": "Asian market shares rally",
    "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "fe5d9bd5005522a3",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-11-30T02:35:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "BOJ Governor Signals Possible December Rate Hike",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "146220b88789306e",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-11-30T02:04:10+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Japan's 10-year bond yield jumps as BOJ chief signals December rate hike",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "bank-of-japan-interest-rates",
+   "label": "Bank of Japan interest rates",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "fe5d9bd5005522a3"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-11-30T02:35:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/central-banking/boj-governor-signals-possible-december-rate-hike-1879923d?mod=rss_socialeconomyfeed) reported that Bank of Japan Gov. Kazuo Ueda reiterated that the central bank stands ready to raise interest rates further."
+    },
+    {
+     "articles": [
+      "146220b88789306e"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-11-30T02:04:10+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms) reported that Japan's 10-year government bond yield rose by 5 basis points, hitting 2.69% on Monday."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Bank of Japan interest rates",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-30T04:52:48+00:00"
+ "updated": "2026-11-30T08:22:51+00:00"
 }
