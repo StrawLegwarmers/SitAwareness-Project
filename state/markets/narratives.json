@@ -803,24 +803,24 @@
  ],
  "coverage": [
   {
-   "articles": 384,
+   "articles": 420,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 22,
-   "continuing": 10,
+   "calls": 5,
+   "candidates": 26,
+   "continuing": 12,
    "corroborated": 0,
    "date": "2026-11-30",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 354,
-   "in_stories": 36,
-   "kept": 24,
+   "groups": 383,
+   "in_stories": 42,
+   "kept": 27,
    "merged": 0,
-   "new": 11,
+   "new": 13,
    "rejected": 1,
    "reported_by_2": 5,
-   "runs": 5,
-   "sent": 22,
+   "runs": 6,
+   "sent": 26,
    "skipped": 0,
    "split_calls": 0,
    "updated": 8,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-30T14:05:54+00:00"
+  "all": "2026-11-30T16:41:58+00:00"
  },
  "narratives": [
   {
@@ -7460,8 +7460,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "189e30c2ac10eabb",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-11-30T14:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Dangote Refinery IPO Raises $2 Billion Amid Strong Interest",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html"
+    },
     {
      "added": "2026-11-30",
      "id": "0aa0f12ad58ca1f1",
@@ -7489,18 +7502,39 @@
      "url": "https://www.bloomberg.com/news/videos/2026-11-30/dangote-refinery-raises-2-04b-in-africa-s-biggest-ipo-video"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "dangote-refinery-ipo",
    "label": "Dangote Refinery IPO",
+   "last_reported": "2026-11-30",
    "last_updated": "2026-11-30",
-   "outlets_today": 2,
-   "reports": [],
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "189e30c2ac10eabb"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-11-30T14:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html) reported that Dangote Petroleum Refinery and Petrochemicals raised $2 billion in Africa's biggest IPO and will start trading on the Nigeria stock exchange on Tuesday."
+    }
+   ],
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Dangote Refinery IPO",
+   "title": "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-11-30",
+    "of": 2,
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-11-30/dangote-refinery-raises-2-04b-in-africa-s-biggest-ipo-video"
+   },
    "topic": "markets"
   },
   {
@@ -7729,8 +7763,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "fa2621fab579cf35",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-11-30T15:43:03+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Targa strikes $13.3 billion deal for Kinetik, boosting Permian gas processing",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/targa-to-buy-kinetik-in-133-billion-deal-to-expand-permian-gas-footprint-5055440"
+    },
     {
      "added": "2026-11-30",
      "id": "06501dd61972d0e9",
@@ -7758,14 +7805,14 @@
      "url": "https://www.wsj.com/business/energy-oil/targa-resources-to-acquire-kinetik-holdings-for-13-3-billion-37734015?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "targa-resources-acquisition-of-kinetik-holdings",
    "label": "Targa Resources acquisition of Kinetik Holdings",
    "last_reported": "2026-11-30",
    "last_updated": "2026-11-30",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -7785,7 +7832,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Targa Resources acquisition of Kinetik Holdings",
+   "title": "Targa to buy Kinetik in $13.3 billion deal to expand Permian gas footprint",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-11-30",
+    "of": 2,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/30/targa-to-buy-kinetik.html"
+   },
    "topic": "business"
   },
   {
@@ -7847,9 +7901,129 @@
    "status": "new",
    "title": "Australia housing market downturn",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "20473aac59324fb5",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-11-30T15:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Iraq Weighs Freezing OPEC Membership After Saudi Snub",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "90dffaefa9c8b732",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-30T12:17:42+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "iraq-opec-membership-suspension",
+   "label": "Iraq OPEC membership suspension",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "20473aac59324fb5",
+      "90dffaefa9c8b732"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Oilprice.com"
+     ],
+     "published": "2026-11-30T12:17:42+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/30/iraq-reportedly-considers-suspending-opec-membership-amid-capacity-clash.html), [Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Weighs-Freezing-OPEC-Membership-After-Saudi-Snub.html) reported that Iraq is considering suspending its OPEC membership or exiting the group following a clash with Saudi Arabia."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Iraq OPEC membership suspension",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "d4af03801e9276db",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-11-30T15:02:53+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic delays next model launch to improve safety",
+     "type": "international",
+     "url": "https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "18e9240068adbb44",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-11-30T13:45:16+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic delays next-generation AI model training by six weeks, citing safety",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/anthropic-delays-nextgeneration-ai-model-training-by-six-weeks-citing-safety-5056105"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "anthropic-ai-model-launch-delay",
+   "label": "Anthropic AI model launch delay",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "18e9240068adbb44",
+      "d4af03801e9276db"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "Investing.com"
+     ],
+     "published": "2026-11-30T13:45:16+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/834ac613-74c9-411c-b8a8-5c7ad8e27c73?syn-25a6b1a6=1), [Investing.com](https://www.investing.com/news/stock-market-news/anthropic-delays-nextgeneration-ai-model-training-by-six-weeks-citing-safety-5056105) reported that Anthropic delayed its next-generation AI model launch by at least six weeks to improve safety."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Anthropic AI model launch delay",
+   "topic": "technology"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-11-30T14:06:13+00:00"
+ "updated": "2026-11-30T16:42:15+00:00"
 }

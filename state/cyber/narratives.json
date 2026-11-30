@@ -795,24 +795,24 @@
  ],
  "coverage": [
   {
-   "articles": 96,
+   "articles": 119,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 3,
-   "continuing": 0,
+   "calls": 3,
+   "candidates": 11,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-11-30",
-   "dropped": 0,
+   "dropped": 1,
    "failed_calls": 0,
-   "groups": 92,
-   "in_stories": 2,
-   "kept": 2,
+   "groups": 112,
+   "in_stories": 10,
+   "kept": 10,
    "merged": 0,
-   "new": 1,
+   "new": 5,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 5,
-   "sent": 3,
+   "reported_by_2": 5,
+   "runs": 6,
+   "sent": 11,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-11-30T14:00:23+00:00"
+  "all": "2026-11-30T16:37:10+00:00"
  },
  "narratives": [
   {
@@ -5143,9 +5143,292 @@
    "status": "new",
    "title": "New Balance Japan data breach",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "fa7b807f7c853e17",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-11-30T16:20:14+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "ca839291d59aa916",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-11-30T08:50:23+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit WP Rocket Flaw to Run Malicious Code on WordPress Sites Without Logging In",
+     "type": null,
+     "url": "https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "wp-rocket-plugin-vulnerability",
+   "label": "WP Rocket plugin vulnerability",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ca839291d59aa916"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-11-30T08:50:23+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-exploit-wp-rocket-flaw/) reported that a critical WP Rocket flaw, CVE-2026-125812, allows unauthenticated attackers to write and execute malicious PHP code on vulnerable WordPress websites."
+    },
+    {
+     "articles": [
+      "fa7b807f7c853e17"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-11-30T16:20:14+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/) reported that hackers are actively exploiting a critical flaw in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "WP Rocket plugin vulnerability",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "9fb90e523bcbaec6",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-11-30T16:02:56+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+     "type": null,
+     "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "fd0e256a15ec5b47",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-11-30T08:53:56+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "easyDNS data breach exposes customer personal info, AWS keys",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "easydns-data-breach",
+   "label": "easyDNS data breach",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "fd0e256a15ec5b47"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-11-30T08:53:56+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/) reported that easyDNS suffered a data breach after attackers breached its AWS account last week and stole customer personal information and AWS keys."
+    },
+    {
+     "articles": [
+      "9fb90e523bcbaec6"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-11-30T16:02:56+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html) reported that an easyDNS breach exposed customer contact data, password hashes, and AWS keys stored with the Canadian domain registrar."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "easyDNS data breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "dates": [
+      "2026-11-27"
+     ],
+     "id": "f32bf04569e8b7d7",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-11-30T15:58:38+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Could Exploit Critical RabbitMQ Flaw to Gain Admin Access, Then Read or Modify Messages",
+     "type": null,
+     "url": "https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "6504c0b79ad0274d",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-11-30T12:23:02+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
+     "type": null,
+     "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "rabbitmq-vulnerability",
+   "label": "RabbitMQ vulnerability",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "6504c0b79ad0274d"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-11-30T12:23:02+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html) reported that a critical vulnerability in the RabbitMQ message broker allows anyone reaching the management port to mint privileged access tokens without credentials."
+    },
+    {
+     "articles": [
+      "f32bf04569e8b7d7"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-11-30T15:58:38+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-exploit-critical-rabbitmq-flaw/) reported that a critical RabbitMQ vulnerability could let attackers gain administrator access without signing in and read, forge, or delete messages."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "RabbitMQ vulnerability",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-11-30",
+     "id": "f78ebb07eddf3b8d",
+     "lang": "en",
+     "outlet": "The Register Security",
+     "published": "2026-11-30T16:15:00+00:00",
+     "publisher": "The Register",
+     "region": null,
+     "section": "news",
+     "title": "Russian Post hacking defendant ordered to undergo psychiatric treatment",
+     "type": null,
+     "url": "https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391"
+    },
+    {
+     "added": "2026-11-30",
+     "id": "0b43fda93fde2166",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-11-30T15:00:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "Moscow court orders psychiatric treatment for programmer behind Russian Post hack",
+     "type": null,
+     "url": "https://therecord.media/russia-post-cyberattack-sentencing"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-11-30",
+   "group": "all",
+   "id": "russian-post-cyberattack-court-case",
+   "label": "Russian Post cyberattack court case",
+   "last_reported": "2026-11-30",
+   "last_updated": "2026-11-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0b43fda93fde2166"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-11-30T15:00:00+00:00",
+     "text": "[The Record](https://therecord.media/russia-post-cyberattack-sentencing) reported that a Moscow court ordered a computer programmer to undergo mandatory psychiatric treatment for a 2021 cyberattack on the Russian Post."
+    },
+    {
+     "articles": [
+      "f78ebb07eddf3b8d"
+     ],
+     "date": "2026-11-30",
+     "group": "all",
+     "outlets": [
+      "The Register"
+     ],
+     "published": "2026-11-30T16:15:00+00:00",
+     "text": "[The Register](https://www.theregister.com/security/2026/11/30/russian-post-hacking-defendant-ordered-to-undergo-psychiatric-treatment/5313391) reported that a Moscow court exempted the programmer from criminal responsibility after finding he could not understand or control his actions."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Russian Post cyberattack court case",
+   "topic": "justice"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-11-30T14:00:39+00:00"
+ "updated": "2026-11-30T16:37:27+00:00"
 }
