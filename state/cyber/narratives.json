@@ -805,22 +805,22 @@
   {
    "articles": 204,
    "attached_by_code": 0,
-   "calls": 6,
-   "candidates": 23,
-   "continuing": 6,
+   "calls": 7,
+   "candidates": 28,
+   "continuing": 7,
    "corroborated": 0,
    "date": "2026-12-01",
    "dropped": 2,
    "failed_calls": 0,
    "groups": 174,
-   "in_stories": 34,
-   "kept": 32,
+   "in_stories": 39,
+   "kept": 35,
    "merged": 0,
-   "new": 15,
-   "rejected": 1,
+   "new": 19,
+   "rejected": 2,
    "reported_by_2": 8,
-   "runs": 7,
-   "sent": 23,
+   "runs": 8,
+   "sent": 28,
    "skipped": 0,
    "split_calls": 0,
    "updated": 5,
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T20:45:27+00:00"
+  "all": "2026-12-01T23:20:18+00:00"
  },
  "narratives": [
   {
@@ -5273,8 +5273,21 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "d81b0ce7d4d46cf5",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-01T21:59:05+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/"
+    },
     {
      "added": "2026-12-01",
      "id": "034ba1818cde59e2",
@@ -5302,14 +5315,14 @@
      "url": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "docker-sandboxes-api-keys-vulnerability",
    "label": "Docker Sandboxes API keys vulnerability",
    "last_reported": "2026-12-01",
    "last_updated": "2026-12-01",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -5327,7 +5340,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Docker Sandboxes API keys vulnerability",
+   "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-01",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+   },
    "topic": "security"
   },
   {
@@ -5489,9 +5509,175 @@
    "status": "new",
    "title": "CrowdStrike Agents of Chaos Challenge",
    "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "9f9780f34265eb59",
+     "lang": "en",
+     "outlet": "Unit 42 (Palo Alto)",
+     "published": "2026-12-01T21:45:59+00:00",
+     "publisher": "Unit 42 (Palo Alto)",
+     "region": null,
+     "section": "intel",
+     "title": "Black October and This Moment in Cybersecurity",
+     "type": null,
+     "url": "https://unit42.paloaltonetworks.com/black-october/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "unit-42-ai-cyberattacks-report",
+   "label": "Unit 42 AI cyberattacks report",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "9f9780f34265eb59"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Unit 42 (Palo Alto)"
+     ],
+     "published": "2026-12-01T21:45:59+00:00",
+     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/black-october/) reported that Unit 42 addressed how artificial intelligence is increasing the speed and volume of cyberattacks, urging organizations to adopt artificial intelligence-powered defenses and autonomous containment."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Unit 42 AI cyberattacks report",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "cb667400359de898",
+     "lang": "en",
+     "outlet": "Microsoft Threat Intelligence",
+     "published": "2026-12-01T22:34:57+00:00",
+     "publisher": "Microsoft",
+     "region": null,
+     "section": "intel",
+     "title": "Threat actors use AI-assisted framework to target Linux systems",
+     "type": null,
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "microsoft-linux-intrusions-threat-intelligence",
+   "label": "Microsoft Linux intrusions threat intelligence",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
+   "reports": [],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Microsoft Linux intrusions threat intelligence",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "27cf86e21b3fd098",
+     "lang": "en",
+     "outlet": "Unit 42 (Palo Alto)",
+     "published": "2026-12-01T23:00:43+00:00",
+     "publisher": "Unit 42 (Palo Alto)",
+     "region": null,
+     "section": "intel",
+     "title": "Pushing the Boundaries of PPL: EDR Tampering via PPLhost",
+     "type": null,
+     "url": "https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "unit-42-edr-tampering-research",
+   "label": "Unit 42 EDR tampering research",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "27cf86e21b3fd098"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Unit 42 (Palo Alto)"
+     ],
+     "published": "2026-12-01T23:00:43+00:00",
+     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/bypassing-windows-ppl-pplhost/) reported that Unit 42 made PPLhost as a proof of concept for bring your own vulnerable signed driver and custom service routine, allowing bypass of Windows Protected Process Light after admin compromise."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Unit 42 EDR tampering research",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "5c6f25c0dc970ba8",
+     "lang": "en",
+     "outlet": "CrowdStrike Blog",
+     "published": "2026-12-01T23:19:24+00:00",
+     "publisher": "CrowdStrike Blog",
+     "region": null,
+     "section": "intel",
+     "title": "How Session Token Theft Works and How CrowdStrike Stops It",
+     "type": null,
+     "url": "https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "crowdstrike-session-token-theft-research",
+   "label": "CrowdStrike session token theft research",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "5c6f25c0dc970ba8"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "CrowdStrike Blog"
+     ],
+     "published": "2026-12-01T23:19:24+00:00",
+     "text": "[CrowdStrike Blog](https://www.crowdstrike.com/en-us/blog/how-session-token-theft-works-how-crowdstrike-stops-it/) reported on how session token theft works and how CrowdStrike stops it."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "CrowdStrike session token theft research",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-01T20:46:00+00:00"
+ "updated": "2026-12-01T23:20:35+00:00"
 }
