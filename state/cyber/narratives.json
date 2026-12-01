@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 170,
+   "articles": 176,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 0,
+   "calls": 2,
+   "candidates": 3,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-01",
-   "dropped": 0,
+   "dropped": 1,
    "failed_calls": 0,
-   "groups": 153,
-   "in_stories": 2,
-   "kept": 2,
+   "groups": 157,
+   "in_stories": 3,
+   "kept": 3,
    "merged": 0,
    "new": 1,
    "rejected": 0,
    "reported_by_2": 2,
-   "runs": 2,
-   "sent": 1,
+   "runs": 3,
+   "sent": 3,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1148,12 +1148,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T05:48:07+00:00"
+  "all": "2026-12-01T09:10:28+00:00"
  },
  "narratives": [
   {
-   "article_count": 30,
+   "article_count": 31,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "d9b87ab8ada14fc8",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-01T06:20:22+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
     {
      "added": "2026-11-30",
      "id": "d4efbc792f4b6b96",
@@ -1544,22 +1557,34 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
-   "last_reported": "2026-11-26",
-   "last_updated": "2026-11-30",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog"
    ],
    "reports": [
+    {
+     "articles": [
+      "d9b87ab8ada14fc8"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-01T06:20:22+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html) reported that threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress allowing unauthenticated remote code execution."
+    },
     {
      "articles": [
       "cf0cf9851124d6e1"
@@ -1722,9 +1747,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
    "title_from": {
     "backing": 4,
@@ -4414,5 +4439,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-01T05:48:23+00:00"
+ "updated": "2026-12-01T09:10:44+00:00"
 }

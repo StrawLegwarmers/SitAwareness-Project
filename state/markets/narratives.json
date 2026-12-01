@@ -805,25 +805,25 @@
   {
    "articles": 540,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 3,
-   "continuing": 1,
-   "corroborated": 0,
+   "calls": 3,
+   "candidates": 16,
+   "continuing": 7,
+   "corroborated": 1,
    "date": "2026-12-01",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 487,
-   "in_stories": 5,
-   "kept": 4,
+   "in_stories": 27,
+   "kept": 15,
    "merged": 0,
-   "new": 2,
-   "rejected": 0,
-   "reported_by_2": 2,
-   "runs": 2,
-   "sent": 3,
+   "new": 6,
+   "rejected": 3,
+   "reported_by_2": 8,
+   "runs": 3,
+   "sent": 16,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1150,12 +1150,51 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T05:51:04+00:00"
+  "all": "2026-12-01T09:14:48+00:00"
  },
  "narratives": [
   {
-   "article_count": 38,
+   "article_count": 41,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "f204c5f4c8f57817",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-01T08:00:27+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil gains more than $1 as Mideast disruptions counter supply glut concern",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern-5057254"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "d3fd7883d0c8076a",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-01T07:05:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "af2dafcb44621a6e",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-01T02:08:52+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms"
+    },
     {
      "added": "2026-12-01",
      "id": "1f2d11ec8f82694a",
@@ -1636,35 +1675,35 @@
      "title": "Oil set for second weekly loss amid easing fears of fresh U.S.-Iran fighting",
      "type": "specialist",
      "url": "https://www.investing.com/news/commodities-news/oil-prices-hold-gains-as-trump-sidelines-vance-from-iran-diplomacy-5023781"
-    },
-    {
-     "added": "2026-11-13",
-     "id": "82346f4bdfef9905",
-     "lang": "en",
-     "outlet": "Oilprice.com",
-     "published": "2026-11-13T05:45:00+00:00",
-     "publisher": "Oilprice.com",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Head for Second Weekly Loss Despite Fresh Middle East Attacks",
-     "type": "specialist",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Second-Weekly-Loss-Despite-Fresh-Middle-East-Attacks.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 4,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
-   "last_reported": "2026-11-30",
+   "last_reported": "2026-12-01",
    "last_updated": "2026-12-01",
-   "outlets_today": 1,
+   "outlets_today": 4,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
-    "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting"
+    "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms"
    ],
    "reports": [
+    {
+     "articles": [
+      "d3fd7883d0c8076a"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-01T07:05:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main) reported that oil prices rose as traders weighed fresh attacks on Saudi energy infrastructure and shipping threats in the Strait of Hormuz."
+    },
     {
      "articles": [
       "f89239e7992f21f8"
@@ -2030,16 +2069,16 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Second-Weekly-Loss-Despite-Fresh-Middle-East-Attacks.html) reported that crude oil prices were on course to book their second week of losses after two consecutive days of gains on news from the Middle East."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
-   "title": "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms",
+   "status": "updated",
+   "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
    "title_from": {
-    "backing": 3,
-    "date": "2026-11-30",
-    "of": 4,
-    "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795"
+    "backing": 2,
+    "date": "2026-12-01",
+    "of": 3,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"
    },
    "topic": "energy"
   },
@@ -3614,8 +3653,21 @@
    "topic": "business"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "46e7f3026348f2a0",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-01T08:54:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Norwegian Budget Airline Norse Atlantic Files For Bankruptcy",
+     "type": "international",
+     "url": "https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-11-27",
      "id": "6dea8f13981dda01",
@@ -3695,18 +3747,30 @@
      "url": "https://www.cnbc.com/2026/11/26/norse-airline-finance-business.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-26",
    "group": "all",
    "id": "norse-atlantic-flight-suspension",
    "label": "Norse Atlantic flight suspension",
-   "last_reported": "2026-11-27",
-   "last_updated": "2026-11-27",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
    "merged": [
     "norse-atlantic-bankruptcy"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "46e7f3026348f2a0"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-01T08:54:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/airlines/norwegian-budget-airline-norse-atlantic-files-for-bankruptcy-400335ef?mod=pls_whats_news_us_business_f) reported that long-haul budget carrier Norse Atlantic filed for bankruptcy after warning of a critical financial situation and a need for urgent funding."
+    },
     {
      "articles": [
       "0e6ff9dc197f24c4"
@@ -3756,9 +3820,9 @@
      "text": "[Investing.com](https://www.investing.com/news/stock-market-news/norse-atlantic-shares-fall-18-as-flight-halt-raises-bankruptcy-risk-5052227) reported that Norse Atlantic shares rebounded 23% following its flight halt and bankruptcy warning."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Norse Atlantic suspends all flights as it faces potential collapse",
    "title_from": {
     "backing": 2,
@@ -4700,8 +4764,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "8e4ac1e198707b70",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-01T07:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Iraq Rules Out OPEC Exit Despite Dispute Over Oil Production Quotas",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Rules-Out-OPEC-Exit-Despite-Dispute-Over-Oil-Production-Quotas.html"
+    },
     {
      "added": "2026-11-30",
      "id": "3634dfb4720b8b61",
@@ -4768,14 +4845,14 @@
      "url": "https://www.investing.com/news/commodities-news/iraq-in-talks-with-opec-for-higher-oil-quota-minister-says-before-opec-meeting-5053712"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-27",
    "group": "all",
    "id": "iraq-opec-quota-talks",
    "label": "Iraq OPEC quota talks",
    "last_reported": "2026-11-30",
-   "last_updated": "2026-11-30",
-   "outlets_today": 0,
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -4840,9 +4917,9 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/OPEC-Faces-Growing-Pressure-As-Iraq-Pushes-for-Higher-Quota.html) reported that Oil Minister Basim Mohammed Khudair stated the country needs a higher production quota ahead of the OPEC+ meeting."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Iraq OPEC quota talks",
    "topic": "energy"
   },
@@ -5995,8 +6072,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "9a1f4b8ba00af699",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-01T07:59:30+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+    },
     {
      "added": "2026-11-30",
      "id": "97b711ffa4a1212f",
@@ -6037,14 +6127,14 @@
      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
    "label": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
    "last_reported": "2026-11-30",
-   "last_updated": "2026-11-30",
-   "outlets_today": 0,
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -6059,6 +6149,14 @@
      "text": "[BBC](https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss) reported that Nvidia's reinstated boss Jensen Huang will appear before US lawmakers behind closed doors."
     },
     {
+     "also": [
+      {
+       "date": "2026-12-01",
+       "outlet": "BBC",
+       "published": "2026-12-01T07:59:30+00:00",
+       "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
      "articles": [
       "2b62b7e5aa1afcc4"
      ],
@@ -6083,9 +6181,9 @@
      "text": "[The Guardian](https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels) reported that Nvidia CEO Jensen Huang will answer questions from three House panels regarding chip smuggling to China."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
    "topic": "business-strategic"
   },
@@ -6730,8 +6828,34 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "02b21b4769868909",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-01T08:09:22+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Currency Comeback! Rupee strengthens past 92 against USD after best monthly gain in eight years",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/slideshow/136320570.cms"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "06a0346cc145338c",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-01T05:58:03+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms"
+    },
     {
      "added": "2026-12-01",
      "id": "32639a9ad499ffd5",
@@ -6747,6 +6871,19 @@
     },
     {
      "added": "2026-12-01",
+     "id": "45d1c5778ffbdf4b",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-01T02:31:47+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Rupee Bulls Bet on More Gains as RBI Looks Set to Hike Rates",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-01/rupee-bulls-bet-on-more-gains-as-rbi-looks-set-to-hike-rates"
+    },
+    {
+     "added": "2026-12-01",
      "id": "baab92ba1b6f72a2",
      "lang": "en",
      "outlet": "ET Markets",
@@ -6759,7 +6896,7 @@
      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 5,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "indian-rupee-gains",
@@ -6768,6 +6905,30 @@
    "last_updated": "2026-12-01",
    "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "06a0346cc145338c"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-01T05:58:03+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/bonds/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike/articleshow/136315690.cms) reported that a stronger rupee aided Indian bonds amid fears of a larger Reserve Bank of India rate hike."
+    },
+    {
+     "articles": [
+      "02b21b4769868909"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-01T08:09:22+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/slideshow/136320570.cms) reported that the rupee strengthened past 92 against the US dollar following its best monthly gain in eight years."
+    },
     {
      "articles": [
       "32639a9ad499ffd5"
@@ -6800,8 +6961,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "77d504358c5bb4d0",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-01T08:27:32+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "South Korea exports more than double in November as chip shipments surge 265%",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+    },
     {
      "added": "2026-12-01",
      "id": "f91f2d9884f3a628",
@@ -6817,6 +6991,19 @@
     },
     {
      "added": "2026-12-01",
+     "id": "33b53770841a7d3e",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-01T01:36:39+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "South Korea November exports double to record on chip boom",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202"
+    },
+    {
+     "added": "2026-12-01",
      "id": "97f6670ee3819da4",
      "lang": "en",
      "outlet": "WSJ Economy",
@@ -6829,15 +7016,29 @@
      "url": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "south-korea-exports-milestone",
    "label": "South Korea exports milestone",
    "last_reported": "2026-12-01",
    "last_updated": "2026-12-01",
-   "outlets_today": 2,
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "33b53770841a7d3e",
+      "77d504358c5bb4d0"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-01T01:36:39+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html), [Investing.com](https://www.investing.com/news/economy-news/south-korea-november-exports-double-to-record-on-chip-boom-5057202) reported that South Korea's November exports more than doubled year on year to a record, driven by a 265% surge in semiconductor shipments."
+    },
     {
      "articles": [
       "97f6670ee3819da4"
@@ -6866,11 +7067,327 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "South Korea exports milestone",
+   "title": "South Korea exports more than double in November as chip shipments surge 265%",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-01",
+    "of": 3,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+   },
    "topic": "economy"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "2f0599858a0e8b09",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-01T08:33:20+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "8ba4e9ad46722e4f",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-11-30T21:21:53+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "FirstFT: Tata board backs IPO plan for India’s largest conglomerate",
+     "type": "international",
+     "url": "https://www.ft.com/content/6294f840-f46d-4653-9f9e-c549f841022d?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "a6bd2cf4546cedcb",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-11-30T16:42:59+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Tata board backs IPO plan for India’s biggest conglomerate",
+     "type": "international",
+     "url": "https://www.ft.com/content/4059e1af-711a-4a9d-9519-3de250921f4e?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "tata-group-ipo-plan",
+   "label": "Tata Group IPO plan",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "2f0599858a0e8b09",
+      "8ba4e9ad46722e4f",
+      "a6bd2cf4546cedcb"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "CNBC"
+     ],
+     "published": "2026-11-30T16:42:59+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/4059e1af-711a-4a9d-9519-3de250921f4e?syn-25a6b1a6=1), [CNBC](https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html) reported that the board of Tata Sons backed an initial public offering plan for India’s largest conglomerate."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Tata Group IPO plan",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "42541487a88b7db2",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2026-12-01T06:00:11+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "Dual listings power Hong Kong’s US$52 billion IPO haul in bid for global No 2 spot",
+     "type": "regional",
+     "url": "https://www.scmp.com/business/markets/article/3376384/dual-listings-power-hong-kongs-us52-billion-ipo-haul-bid-global-no-2-spot"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "5bacb55896c3fe42",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-11-30T15:41:05+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "India leads global IPO market with 46 listings, raises USD 4.9 billion in October: SEBI",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "global-initial-public-offerings",
+   "label": "Global initial public offerings",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "5bacb55896c3fe42"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-11-30T15:41:05+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/ipos/fpos/india-leads-global-ipo-market-with-46-listings-raises-usd-4-9-billion-in-october-sebi/articleshow/136301151.cms) reported that India led the global initial public offering market in October with 46 listings raising USD 4.9 billion, according to SEBI."
+    },
+    {
+     "articles": [
+      "42541487a88b7db2"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "South China Morning Post"
+     ],
+     "published": "2026-12-01T06:00:11+00:00",
+     "text": "[South China Morning Post](https://www.scmp.com/business/markets/article/3376384/dual-listings-power-hong-kongs-us52-billion-ipo-haul-bid-global-no-2-spot) reported that Hong Kong initial public offering funds surged more than 56.6 per cent year on year to reach a US$52 billion haul driven by dual listings."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Global initial public offerings",
+   "topic": "markets"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "35b0dfe2a0b09fb6",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-01T08:31:24+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Thames Water's lenders submit last ditch rescue plan",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "9beeb3374177a8d8",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-01T07:55:51+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Thames Water creditors offer government ‘golden share’ in rescue plan",
+     "type": "international",
+     "url": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "0569181dfb3e8d62",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-01T07:25:31+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Thames Water Lenders Submit New Plan With 40% Debt Writedown",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "6f8892c60862f62a",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-01T01:56:20+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Thames Water creditors to raise rescue offer to £1.4 bln- Sky News",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/thames-water-creditors-to-raise-rescue-offer-to-14-bln-sky-news-93CH-5057263"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "thames-water-rescue-plans",
+   "label": "Thames Water rescue plans",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 4,
+   "reports": [
+    {
+     "articles": [
+      "9beeb3374177a8d8"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-01T07:55:51+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1) reported that Thames Water creditors offered the government a golden share in a rescue plan."
+    },
+    {
+     "articles": [
+      "0569181dfb3e8d62",
+      "35b0dfe2a0b09fb6"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "BBC"
+     ],
+     "published": "2026-12-01T07:25:31+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown), [BBC](https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss) reported that senior creditors of Thames Water submitted a revised rescue proposal offering to write off 40% of their debt and inject new funding."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Thames Water creditors offer government ‘golden share’ in rescue plan",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-01",
+    "of": 3,
+    "outlet": "Financial Times",
+    "url": "https://www.ft.com/content/a42ed141-9fc3-44f7-872e-3c4b523540f5?syn-25a6b1a6=1"
+   },
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "59525f99e6c929fe",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-01T06:24:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Dollar wobbles near 20-month high before US labour data",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "eb069591507e5023",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-01T02:06:57+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Dollar hovers near 20-month high ahead of US labour data",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "us-dollar-exchange-rate",
+   "label": "US dollar exchange rate",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "59525f99e6c929fe",
+      "eb069591507e5023"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "ET Markets",
+      "Investing.com"
+     ],
+     "published": "2026-12-01T02:06:57+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-hovers-near-20-month-high-ahead-of-us-labour-data/articleshow/136311305.cms), [Investing.com](https://www.investing.com/news/economy-news/dollar-hovers-near-20month-high-ahead-of-us-labour-data-5057229) reported that the US dollar hovered near a 20-month high ahead of US labor data."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US dollar exchange rate",
+   "topic": "markets"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-01T05:51:20+00:00"
+ "updated": "2026-12-01T09:15:06+00:00"
 }
