@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 189,
+   "articles": 196,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 11,
-   "continuing": 2,
+   "calls": 4,
+   "candidates": 12,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-01",
    "dropped": 1,
    "failed_calls": 0,
    "groups": 168,
-   "in_stories": 17,
+   "in_stories": 18,
    "kept": 17,
    "merged": 0,
    "new": 8,
    "rejected": 0,
    "reported_by_2": 8,
-   "runs": 4,
-   "sent": 11,
+   "runs": 5,
+   "sent": 12,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1148,12 +1148,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T11:51:56+00:00"
+  "all": "2026-12-01T14:47:09+00:00"
  },
  "narratives": [
   {
-   "article_count": 31,
+   "article_count": 32,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "a923a3c448f85ce9",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-01T14:38:37+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/204439/security/u-s-cisa-adds-rejetto-http-file-server-and-typo3-cms-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
     {
      "added": "2026-12-01",
      "id": "d9b87ab8ada14fc8",
@@ -1557,7 +1570,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1567,7 +1580,7 @@
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog"
@@ -1747,7 +1760,7 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
@@ -4935,5 +4948,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-01T11:52:15+00:00"
+ "updated": "2026-12-01T14:47:25+00:00"
 }
