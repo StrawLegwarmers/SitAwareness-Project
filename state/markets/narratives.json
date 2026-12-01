@@ -803,24 +803,24 @@
  ],
  "coverage": [
   {
-   "articles": 513,
+   "articles": 540,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
+   "calls": 2,
+   "candidates": 3,
    "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-01",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 462,
-   "in_stories": 1,
-   "kept": 0,
+   "groups": 487,
+   "in_stories": 5,
+   "kept": 4,
    "merged": 0,
-   "new": 0,
+   "new": 2,
    "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 1,
-   "sent": 1,
+   "reported_by_2": 2,
+   "runs": 2,
+   "sent": 3,
    "skipped": 0,
    "split_calls": 0,
    "updated": 1,
@@ -1150,7 +1150,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T02:51:32+00:00"
+  "all": "2026-12-01T05:51:04+00:00"
  },
  "narratives": [
   {
@@ -6728,9 +6728,149 @@
     "url": "https://www.wsj.com/business/retail/lvmh-names-new-ceo-for-louis-vuitton-amid-fashion-sales-slump-02a26392?mod=pls_whats_news_us_business_f"
    },
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "32639a9ad499ffd5",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-01T04:54:23+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Rupee Starts December With Gains After Best Month in Eight Years",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "baab92ba1b6f72a2",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-11-30T10:37:37+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "indian-rupee-gains",
+   "label": "Indian rupee gains",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "32639a9ad499ffd5"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-01T04:54:23+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/rupee-starts-december-with-gains-after-best-month-in-eight-years) reported that the Indian rupee breached the 92-per-dollar mark after faster-than-expected economic growth and foreign inflows."
+    },
+    {
+     "articles": [
+      "baab92ba1b6f72a2"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-11-30T10:37:37+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms) reported that the Indian rupee achieved its best monthly performance in eight years in November due to foreign investments, lower oil, and Reserve Bank of India restraint."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Indian rupee gains",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "f91f2d9884f3a628",
+     "lang": "en",
+     "outlet": "FT Global Economy",
+     "published": "2026-12-01T03:42:20+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "AI boom boosts South Korea’s annual exports to $1tn for first time",
+     "type": "international",
+     "url": "https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "97f6670ee3819da4",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-01T01:14:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "south-korea-exports-milestone",
+   "label": "South Korea exports milestone",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "97f6670ee3819da4"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-01T01:14:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/trade/south-koreas-exports-top-1-trillion-for-first-time-as-chip-shipments-surge-2edebc46?mod=rss_socialeconomyfeed) reported that South Korea’s exports surpassed $1 trillion for the first time this year, propelled by strong demand for artificial intelligence chips."
+    },
+    {
+     "articles": [
+      "f91f2d9884f3a628"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-01T03:42:20+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8) reported that soaring demand for chips from Samsung and SK Hynix helped South Korea join the ranks of the US, China, and Germany."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "South Korea exports milestone",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-01T02:51:49+00:00"
+ "updated": "2026-12-01T05:51:20+00:00"
 }

@@ -803,24 +803,24 @@
  ],
  "coverage": [
   {
-   "articles": 164,
+   "articles": 170,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
+   "calls": 1,
+   "candidates": 1,
    "continuing": 0,
    "corroborated": 0,
    "date": "2026-12-01",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 149,
-   "in_stories": 0,
-   "kept": 0,
+   "groups": 153,
+   "in_stories": 2,
+   "kept": 2,
    "merged": 0,
-   "new": 0,
+   "new": 1,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 1,
-   "sent": 0,
+   "reported_by_2": 2,
+   "runs": 2,
+   "sent": 1,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T02:46:50+00:00"
+  "all": "2026-12-01T05:48:07+00:00"
  },
  "narratives": [
   {
@@ -4337,9 +4337,82 @@
    "status": "unchanged",
    "title": "CyberAv3ngers water and wastewater systems targeting",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "dates": [
+      "2026-11-30"
+     ],
+     "id": "a1a9951d3cbd445d",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T04:23:27+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Google Authenticator Update Crashes on iPhones, Then Locks Users Out of Accounts",
+     "type": null,
+     "url": "https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch/"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "28a88769e67648f6",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-11-30T23:16:29+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "google-authenticator-ios-update-issues",
+   "label": "Google Authenticator iOS update issues",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "28a88769e67648f6"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-11-30T23:16:29+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/) reported that a new Google Authenticator update released today causes the app to crash immediately upon launch on iPhones running iOS 27 and prevents users from accessing accounts."
+    },
+    {
+     "articles": [
+      "a1a9951d3cbd445d"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T04:23:27+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/google-authenticator-5-2-2-crashes-at-launch/) reported that a Google Authenticator update released on November 30, 2026, crashes on iPhones running iOS 27 and leaves users unable to sign in to accounts requiring authentication."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Google Authenticator iOS update issues",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-01T02:46:50+00:00"
+ "updated": "2026-12-01T05:48:23+00:00"
 }
