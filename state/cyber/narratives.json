@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 202,
+   "articles": 204,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 19,
-   "continuing": 5,
+   "calls": 6,
+   "candidates": 23,
+   "continuing": 6,
    "corroborated": 0,
    "date": "2026-12-01",
    "dropped": 2,
    "failed_calls": 0,
    "groups": 174,
-   "in_stories": 29,
-   "kept": 27,
+   "in_stories": 34,
+   "kept": 32,
    "merged": 0,
-   "new": 12,
+   "new": 15,
    "rejected": 1,
    "reported_by_2": 8,
-   "runs": 6,
-   "sent": 19,
+   "runs": 7,
+   "sent": 23,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T17:27:06+00:00"
+  "all": "2026-12-01T20:45:27+00:00"
  },
  "narratives": [
   {
@@ -1824,8 +1824,24 @@
    }
   },
   {
-   "article_count": 27,
+   "article_count": 28,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "dates": [
+      "2026-11-23"
+     ],
+     "id": "5cad0a5679918157",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T10:50:12+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit Turnitin Flaws, Access Systems for 54 Days, Putting User Names and Emails at Risk",
+     "type": null,
+     "url": "https://cybersecuritynews.com/hackers-exploit-turnitin-flaws/"
+    },
     {
      "added": "2026-11-29",
      "id": "557153a39d7c2073",
@@ -2184,18 +2200,30 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
-   "last_reported": "2026-11-25",
-   "last_updated": "2026-11-29",
-   "outlets_today": 0,
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required"
    ],
    "reports": [
+    {
+     "articles": [
+      "5cad0a5679918157"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T10:50:12+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-exploit-turnitin-flaws/) reported that Turnitin stated hackers exploited flaws in its software to gain unauthorized access to systems supporting four of its academic integrity products for 54 days."
+    },
     {
      "articles": [
       "6c155de55a703f4a"
@@ -2423,9 +2451,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
    "title_from": {
     "backing": 2,
@@ -5301,9 +5329,169 @@
    "status": "new",
    "title": "Docker Sandboxes API keys vulnerability",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "16fbc8680e46f869",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-01T15:23:43+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic Claude Discovers New Weaknesses in Lattice Cryptography",
+     "type": null,
+     "url": "https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "130a3fb725e034e9",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T04:03:42+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic’s Claude Discovers Theoretical Attack on NIST Post-Quantum Cryptography Standards",
+     "type": null,
+     "url": "https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "anthropic-claude-quantum-cryptography-research",
+   "label": "Anthropic Claude quantum cryptography research",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "130a3fb725e034e9"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T04:03:42+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/claude-post-quantum-cryptography-attack/) reported that Anthropic published research from an unreleased Claude model identifying a theoretical quantum attack on the mathematics behind two NIST post-quantum cryptography standards."
+    },
+    {
+     "articles": [
+      "16fbc8680e46f869"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-01T15:23:43+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204448/ai/anthropic-claude-discovers-new-weaknesses-in-lattice-cryptography.html) reported that Anthropic stated current post-quantum encryption remains safe despite the AI finding theoretical weaknesses in lattice cryptography."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Anthropic Claude quantum cryptography research",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "00f9c9843a4dc149",
+     "lang": "en",
+     "outlet": "Recorded Future Research",
+     "published": "2026-12-01T00:00:00+00:00",
+     "publisher": "Recorded Future Research",
+     "region": null,
+     "section": "intel",
+     "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
+     "type": null,
+     "url": "https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "tracking-the-evolving-infrastructure-behind-ai",
+   "label": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "00f9c9843a4dc149"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Recorded Future Research"
+     ],
+     "published": "2026-12-01T00:00:00+00:00",
+     "text": "[Recorded Future Research](https://www.recordedfuture.com/blog/ai-assisted-attack-infrastructure) reported on Insikt Group research tracking rapidly rotating hosting networks for ARTEX AI and CyberStrikeAI."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Tracking the Evolving Infrastructure Behind AI-Assisted Attacks",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "d75d8dc6168e9669",
+     "lang": "en",
+     "outlet": "CrowdStrike Blog",
+     "published": "2026-12-01T20:44:04+00:00",
+     "publisher": "CrowdStrike Blog",
+     "region": null,
+     "section": "intel",
+     "title": "Inside the Agents of Chaos Challenge: Winners, Insights, and Lessons Learned",
+     "type": null,
+     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "crowdstrike-agents-of-chaos-challenge",
+   "label": "CrowdStrike Agents of Chaos Challenge",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "d75d8dc6168e9669"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "CrowdStrike Blog"
+     ],
+     "published": "2026-12-01T20:44:04+00:00",
+     "text": "[CrowdStrike Blog](https://www.crowdstrike.com/en-us/blog/crowdstrike-agents-of-chaos-challenge-winners-and-findings/) published research and lessons learned regarding the Agents of Chaos Challenge."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "CrowdStrike Agents of Chaos Challenge",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-01T17:27:24+00:00"
+ "updated": "2026-12-01T20:46:00+00:00"
 }

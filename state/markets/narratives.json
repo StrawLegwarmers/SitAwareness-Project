@@ -805,25 +805,25 @@
   {
    "articles": 566,
    "attached_by_code": 0,
-   "calls": 6,
-   "candidates": 41,
-   "continuing": 16,
+   "calls": 7,
+   "candidates": 49,
+   "continuing": 19,
    "corroborated": 1,
    "date": "2026-12-01",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 490,
-   "in_stories": 71,
-   "kept": 39,
-   "merged": 2,
-   "new": 18,
+   "in_stories": 81,
+   "kept": 48,
+   "merged": 3,
+   "new": 21,
    "rejected": 5,
    "reported_by_2": 11,
-   "runs": 6,
-   "sent": 41,
-   "skipped": 1,
+   "runs": 7,
+   "sent": 49,
+   "skipped": 2,
    "split_calls": 0,
-   "updated": 11,
+   "updated": 13,
    "waiting": 0
   },
   {
@@ -1150,7 +1150,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T17:32:36+00:00"
+  "all": "2026-12-01T20:51:48+00:00"
  },
  "narratives": [
   {
@@ -2530,8 +2530,34 @@
    "topic": "business"
   },
   {
-   "article_count": 27,
+   "article_count": 29,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "cc0498c0a2614eed",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-01T18:00:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Gold Posts a Third Straight Monthly Loss as a December Fed Hike Looms",
+     "type": "specialist",
+     "url": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "aca0e25a8a9d8ba5",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-01T02:13:42+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html"
+    },
     {
      "added": "2026-11-30",
      "id": "c03e4b1bed5bc35c",
@@ -2884,18 +2910,42 @@
      "url": "https://www.investing.com/news/commodities-news/gold-clings-below-4000-as-inflation-fears-fuel-bets-on-bigger-fed-hikes-5020139"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
    "label": "US dollar and gold markets",
-   "last_reported": "2026-11-26",
-   "last_updated": "2026-11-30",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 0,
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "aca0e25a8a9d8ba5"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-01T02:13:42+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html) reported that stock futures rose after the S&P 500 posted its third straight monthly loss."
+    },
+    {
+     "articles": [
+      "cc0498c0a2614eed"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-01T18:00:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html) reported that gold ended November with its third straight monthly loss, down 6.4% for the month."
+    },
     {
      "articles": [
       "06831d71ad300ea8",
@@ -3014,7 +3064,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes",
    "title_from": {
     "backing": 2,
@@ -5954,8 +6004,34 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "57fa7520c3a27d15",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-01T14:54:01+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "9b6d24edc7f915a8",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-01T07:17:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "U.S. Treasury Yields Rise Amid Wall Street Optimism, Fed Rate Hike Expectations",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main"
+    },
     {
      "added": "2026-11-30",
      "id": "fe5d9bd5005522a3",
@@ -5983,15 +6059,39 @@
      "url": "https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "bank-of-japan-interest-rates",
    "label": "Bank of Japan interest rates",
-   "last_reported": "2026-11-30",
-   "last_updated": "2026-11-30",
-   "outlets_today": 0,
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "9b6d24edc7f915a8"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-01T07:17:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-wall-street-optimism-fed-rate-hike-expectations-78a22b93?mod=rss_markets_main) reported that U.S. Treasury yields rose across the board on Tuesday."
+    },
+    {
+     "articles": [
+      "57fa7520c3a27d15"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-01T14:54:01+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains) reported that the US 10-year yield topped 5% as wagers on Federal Reserve rate hikes mounted."
+    },
     {
      "articles": [
       "fe5d9bd5005522a3"
@@ -6019,7 +6119,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Bank of Japan interest rates",
    "topic": "economy"
   },
@@ -8496,9 +8596,207 @@
    "status": "new",
    "title": "Air India capital injection",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "095dff18075229c3",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-01T19:57:38+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "c8510e7eb59265a2",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-01T11:00:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Trump’s Immigration Crackdown Poised to Shrink US Population for the First Time",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "trump-s-immigration-crackdown-poised-to",
+   "label": "Trump’s Immigration Crackdown Poised to Shrink US Population for the First Time",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "c8510e7eb59265a2"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-01T11:00:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/trump-s-immigration-crackdown-poised-to-shrink-us-population-for-the-first-time) reported that the U.S. population is poised to shrink this year for the first time in history."
+    },
+    {
+     "articles": [
+      "095dff18075229c3"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-01T19:57:38+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html) reported that U.S. GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come and more leave."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Trump’s Immigration Crackdown Poised to Shrink US Population for the First Time",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "85ea2a18e6ddb1c0",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-01T20:01:03+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Natural gas futures rally: weather shift or short squeeze?",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/natural-gas-futures-rally-weather-shift-or-short-squeeze-93CH-5059469"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "a81bd0845c729dd5",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-01T16:08:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "U.S. Natural Gas Futures Rebound With Help From Weather",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "u-s-natural-gas-futures-rebound",
+   "label": "U.S. natural gas futures rebound",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a81bd0845c729dd5"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-01T16:08:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main) reported that U.S. natural gas futures were higher as near-term weather forecasts added some cold."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "U.S. natural gas futures rebound",
+   "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "714321b3144383ef",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-01T17:57:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Lula’s Finance Chief Seeks Business Truce, Vows Fiscal Rigor",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/lula-s-finance-chief-woos-markets-with-fiscal-discipline-pledge"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "c30eb470d724b9ad",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-01T17:13:23+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Brazil’s incoming finance minister vows fiscal discipline to support lower rates",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/brazils-incoming-finance-minister-vows-fiscal-discipline-to-support-lower-rates-5059298"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "brazil-incoming-finance-minister-fiscal-discipline",
+   "label": "Brazil incoming finance minister fiscal discipline",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "714321b3144383ef"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-01T17:57:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/lula-s-finance-chief-woos-markets-with-fiscal-discipline-pledge) reported that President Luiz Inácio Lula da Silva's incoming finance chief pledged to rein in spending and stabilize public debt."
+    },
+    {
+     "articles": [
+      "c30eb470d724b9ad"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-01T17:13:23+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/brazils-incoming-finance-minister-vows-fiscal-discipline-to-support-lower-rates-5059298) reported that Brazil's incoming finance minister vowed fiscal discipline to support lower rates."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Brazil incoming finance minister fiscal discipline",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-01T17:32:54+00:00"
+ "updated": "2026-12-01T20:52:06+00:00"
 }
