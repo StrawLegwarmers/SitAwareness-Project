@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 540,
+   "articles": 551,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 16,
-   "continuing": 7,
+   "calls": 4,
+   "candidates": 22,
+   "continuing": 9,
    "corroborated": 1,
    "date": "2026-12-01",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 487,
-   "in_stories": 27,
-   "kept": 15,
+   "groups": 489,
+   "in_stories": 37,
+   "kept": 19,
    "merged": 0,
-   "new": 6,
-   "rejected": 3,
+   "new": 10,
+   "rejected": 4,
    "reported_by_2": 8,
-   "runs": 3,
-   "sent": 16,
+   "runs": 4,
+   "sent": 22,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 7,
    "waiting": 0
   },
   {
@@ -1150,11 +1150,11 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T09:14:48+00:00"
+  "all": "2026-12-01T11:57:22+00:00"
  },
  "narratives": [
   {
-   "article_count": 41,
+   "article_count": 42,
    "articles": [
     {
      "added": "2026-12-01",
@@ -1194,6 +1194,19 @@
      "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
      "type": "regional",
      "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "83595a08b6b4a15d",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-01T01:21:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Gains Amid Supply Disruption Concerns",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-gains-amid-supply-disruption-concerns-b534b71e?mod=rss_markets_main"
     },
     {
      "added": "2026-12-01",
@@ -1662,22 +1675,9 @@
      "title": "Oil Prices Rise as Fresh Attacks Renew Middle East Supply Concerns",
      "type": "international",
      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-fresh-attacks-renew-middle-east-supply-concerns-bee22d97?mod=rss_markets_main"
-    },
-    {
-     "added": "2026-11-13",
-     "id": "67ab0cbbb14eddf6",
-     "lang": "en",
-     "outlet": "Investing.com Commodities",
-     "published": "2026-11-13T11:09:31+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Oil set for second weekly loss amid easing fears of fresh U.S.-Iran fighting",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/commodities-news/oil-prices-hold-gains-as-trump-sidelines-vance-from-iran-diplomacy-5023781"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 5,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
@@ -5994,8 +5994,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "ad91d1884a984ea0",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-01T09:57:48+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Dangote Refinery to Pay $1.5 Billion in Special Dividends on IPO",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo"
+    },
     {
      "added": "2026-11-30",
      "id": "189e30c2ac10eabb",
@@ -6036,15 +6049,27 @@
      "url": "https://www.bloomberg.com/news/videos/2026-11-30/dangote-refinery-raises-2-04b-in-africa-s-biggest-ipo-video"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "dangote-refinery-ipo",
    "label": "Dangote Refinery IPO",
-   "last_reported": "2026-11-30",
-   "last_updated": "2026-11-30",
-   "outlets_today": 0,
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "ad91d1884a984ea0"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-01T09:57:48+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo) reported that Dangote Refinery will pay $1.5 billion in special dividends on its IPO."
+    },
     {
      "articles": [
       "189e30c2ac10eabb"
@@ -6058,9 +6083,9 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html) reported that Dangote Petroleum Refinery and Petrochemicals raised $2 billion in Africa's biggest IPO and will start trading on the Nigeria stock exchange on Tuesday."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO",
    "title_from": {
     "backing": 2,
@@ -7385,9 +7410,233 @@
    "status": "new",
    "title": "US dollar exchange rate",
    "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "dbb2a54a1edf467d",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-11-30T20:27:23+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/11/30/tesla-spacex-merger-investors.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "870e996a5d77c682",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-11-30T19:24:45+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Tesla-SpaceX merger: Key synergies, opportunities and risks for investors",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/teslaspacex-merger-key-synergies-opportunities-and-risks-for-investors-5056575"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "tesla-and-spacex-merger-talks",
+   "label": "Tesla and SpaceX merger talks",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Tesla and SpaceX merger talks",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "ebefa508d62f9a5d",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-01T11:15:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "India’s Central Bank Rolls Back Special Dollar Support for Oil Refiners",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Central-Bank-Rolls-Back-Special-Dollar-Support-for-Oil-Refiners.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "8d97dd37aa6e7b02",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-01T07:53:38+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "India Scales Back Emergency Dollar Window for State Oil Refiners",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "india-currency-restrictions-for-oil-refiners",
+   "label": "India currency restrictions for oil refiners",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8d97dd37aa6e7b02",
+      "ebefa508d62f9a5d"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Oilprice.com"
+     ],
+     "published": "2026-12-01T07:53:38+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/india-scales-back-emergency-dollar-window-for-state-oil-refiners), [Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Indias-Central-Bank-Rolls-Back-Special-Dollar-Support-for-Oil-Refiners.html) reported that India scaled back special dollar support for state-owned oil refiners."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "India currency restrictions for oil refiners",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "51e36f6d7a97eace",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-01T11:23:18+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "f6a64e26142339a1",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-01T10:12:24+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Euro zone inflation eases but December rate hike still likely",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/euro-zone-inflation-eases-but-december-rate-hike-still-likely-5057846"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "euro-zone-inflation-data",
+   "label": "Euro zone inflation data",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "51e36f6d7a97eace",
+      "f6a64e26142339a1"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-01T10:12:24+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html), [Investing.com](https://www.investing.com/news/economy-news/euro-zone-inflation-eases-but-december-rate-hike-still-likely-5057846) reported that euro zone inflation eased from a three-year high."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Euro zone inflation data",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "b2870cf31b52c796",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-01T10:50:01+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "ECB’s Lagarde set to be named World Economic Forum chair - Bloomberg",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/ecbs-lagarde-set-to-be-named-world-economic-forum-chair--bloomberg-5057897"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "20c1548c747e68ce",
+     "lang": "en",
+     "outlet": "FT Global Economy",
+     "published": "2026-12-01T10:35:30+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Lagarde set to be named World Economic Forum chair",
+     "type": "international",
+     "url": "https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "world-economic-forum-leadership",
+   "label": "World Economic Forum leadership",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "20c1548c747e68ce",
+      "b2870cf31b52c796"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "Investing.com"
+     ],
+     "published": "2026-12-01T10:35:30+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/2a4f40ea-c83c-4d00-88de-cb623a999c71?syn-25a6b1a6=1), [Investing.com](https://www.investing.com/news/economy-news/ecbs-lagarde-set-to-be-named-world-economic-forum-chair--bloomberg-5057897) reported that European Central Bank President Lagarde is set to be named World Economic Forum chair."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "World Economic Forum leadership",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-01T09:15:06+00:00"
+ "updated": "2026-12-01T11:57:39+00:00"
 }

@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 176,
+   "articles": 189,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 3,
-   "continuing": 1,
+   "calls": 3,
+   "candidates": 11,
+   "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-01",
    "dropped": 1,
    "failed_calls": 0,
-   "groups": 157,
-   "in_stories": 3,
-   "kept": 3,
+   "groups": 168,
+   "in_stories": 17,
+   "kept": 17,
    "merged": 0,
-   "new": 1,
+   "new": 8,
    "rejected": 0,
-   "reported_by_2": 2,
-   "runs": 3,
-   "sent": 3,
+   "reported_by_2": 8,
+   "runs": 4,
+   "sent": 11,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 2,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T09:10:28+00:00"
+  "all": "2026-12-01T11:51:56+00:00"
  },
  "narratives": [
   {
@@ -4036,8 +4036,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "029f5448d3f08529",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T09:23:44+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "easyDNS Data Breach Exposes Customer AWS Keys and Password Hashes for 28,941 Mailboxes",
+     "type": null,
+     "url": "https://cybersecuritynews.com/easydns-data-breach/"
+    },
     {
      "added": "2026-11-30",
      "id": "9fb90e523bcbaec6",
@@ -4065,15 +4078,27 @@
      "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "easydns-data-breach",
    "label": "easyDNS data breach",
-   "last_reported": "2026-11-30",
-   "last_updated": "2026-11-30",
-   "outlets_today": 0,
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "029f5448d3f08529"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T09:23:44+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/easydns-data-breach/) reported that Canadian domain registrar easyDNS disclosed a data breach that exposed customer Amazon Web Services access keys, contact information, and password hashes for 28,941 mailboxes."
+    },
     {
      "articles": [
       "fd0e256a15ec5b47"
@@ -4099,9 +4124,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html) reported that an easyDNS breach exposed customer contact data, password hashes, and AWS keys stored with the Canadian domain registrar."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "easyDNS data breach",
    "topic": "cyber"
   },
@@ -4435,9 +4460,480 @@
    "status": "new",
    "title": "Google Authenticator iOS update issues",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "d8cd9910e929141f",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-01T11:22:16+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+     "type": null,
+     "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "9ba3172fa05c006b",
+     "lang": "en",
+     "outlet": "Dark Reading",
+     "published": "2026-11-30T19:36:32+00:00",
+     "publisher": "Dark Reading",
+     "region": null,
+     "section": "news",
+     "title": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
+     "type": null,
+     "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "react2keys-credential-theft-campaign",
+   "label": "React2Keys credential theft campaign",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "9ba3172fa05c006b"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Dark Reading"
+     ],
+     "published": "2026-11-30T19:36:32+00:00",
+     "text": "[Dark Reading](https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell) reported that an attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems."
+    },
+    {
+     "articles": [
+      "d8cd9910e929141f"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-01T11:22:16+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/) reported that the threat actor hit over 400 organizations, stealing, validating, and stockpiling high-value credentials."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "React2Keys credential theft campaign",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "34480b71af811f63",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-01T10:22:49+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "UltraMob: Italian Spyware That Got Onto Apple’s App Store",
+     "type": null,
+     "url": "https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "131fb359809e60fd",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T03:22:31+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Spyware in Apple’s App Store for Six Months Could Steal WhatsApp Chats and Record Conversations",
+     "type": null,
+     "url": "https://cybersecuritynews.com/spyware-hid-in-apples-app-store/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "apple-app-store-spyware-incidents",
+   "label": "Apple App Store spyware incidents",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "131fb359809e60fd"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T03:22:31+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/spyware-hid-in-apples-app-store/) reported that an iPhone app that claimed to check mobile signal and call quality spent about six months on Apple's App Store before researchers exposed it as spyware."
+    },
+    {
+     "articles": [
+      "34480b71af811f63"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-01T10:22:49+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html) reported that an Italian firm put UltraMob spyware on Apple's App Store that could record audio, track users, and read WhatsApp on some iPhones."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Apple App Store spyware incidents",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "c83567ee7d8ddc80",
+     "lang": "en",
+     "outlet": "AeroTime",
+     "published": "2026-12-01T10:05:31+00:00",
+     "publisher": "AeroTime",
+     "region": null,
+     "section": "aviation",
+     "title": "FAA restricts Airbus A220 takeoffs in freezing fog over engine stall risk",
+     "type": null,
+     "url": "https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "dea79fc8f2515ebb",
+     "lang": "en",
+     "outlet": "Simple Flying",
+     "published": "2026-12-01T06:49:55+00:00",
+     "publisher": "Simple Flying",
+     "region": null,
+     "section": "aviation",
+     "title": "FAA Fast-Tracks Ban On Airbus A220 Takeoffs In Freezing Fog Over Engine Stall Risk",
+     "type": null,
+     "url": "https://simpleflying.com/faa-airbus-a220-takeoff-ban-freezing-fog-engine-stall/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "airbus-a220-faa-takeoff-restrictions",
+   "label": "Airbus A220 FAA takeoff restrictions",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "dea79fc8f2515ebb"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Simple Flying"
+     ],
+     "published": "2026-12-01T06:49:55+00:00",
+     "text": "[Simple Flying](https://simpleflying.com/faa-airbus-a220-takeoff-ban-freezing-fog-engine-stall/) reported that the FAA fast-tracked a ban on Airbus A220 takeoffs in freezing fog over Pratt & Whitney engine stall risks, affecting major US operators."
+    },
+    {
+     "articles": [
+      "c83567ee7d8ddc80"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "AeroTime"
+     ],
+     "published": "2026-12-01T10:05:31+00:00",
+     "text": "[AeroTime](https://www.aerotime.aero/articles/faa-airbus-a220-freezing-fog-takeoff-restriction) reported that the US Federal Aviation Administration is extending cold-weather takeoff restrictions to the Airbus A220 over engine stall concerns."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Airbus A220 FAA takeoff restrictions",
+   "topic": "infrastructure"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "d8e5c8147121c310",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T09:22:06+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "New USB2shell Attack Lets Hackers Gain Root Access with a Malicious USB",
+     "type": null,
+     "url": "https://cybersecuritynews.com/new-usb2shell-attack/"
+    },
+    {
+     "added": "2026-12-01",
+     "dates": [
+      "2026-11-30"
+     ],
+     "id": "32188fb4e0db2c3d",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-01T07:38:25+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "usb2shell-linux-kernel-vulnerability",
+   "label": "USB2Shell Linux kernel vulnerability",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "32188fb4e0db2c3d"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-01T07:38:25+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html) reported that a crafted USB2Shell device can make an unpatched Linux machine run an attacker's command as root without logging in, mounting a drive, or clicking anything."
+    },
+    {
+     "articles": [
+      "d8e5c8147121c310"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T09:22:06+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/new-usb2shell-attack/) reported that the usb2shell flaw lets a malicious USB device make an unpatched Linux system run commands as root."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "USB2Shell Linux kernel vulnerability",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "2ebb629bc0b3fa48",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-01T11:00:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "Japanese Power Generation Giant JERA Reveals Breach",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "aa1dead7631df1dd",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-01T09:01:01+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+     "type": null,
+     "url": "https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "hackers-exfiltrate-data-from-japanese-power",
+   "label": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "aa1dead7631df1dd"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-01T09:01:01+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/hackers-exfiltrate-data-from-japanese-power-giant-jera/) reported that Japan's largest power producer confirms hackers stole 400 records, potentially including email addresses and business partner information."
+    },
+    {
+     "articles": [
+      "2ebb629bc0b3fa48"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-01T11:00:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/japanese-power-generation-giant/) reported that Japanese energy company JERA has reported a breach of internal data."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Hackers Exfiltrate Data From Japanese Power Giant JERA",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "4ac9c0774b4397e0",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-01T10:29:55+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Canada warns public websites could go offline after detecting AI-enabled cyberattack",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/"
+    },
+    {
+     "added": "2026-12-01",
+     "dates": [
+      "2026-11-30"
+     ],
+     "id": "9cff7504913b9376",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T09:04:26+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Canada Detects Hackers Inside Government Networks, Warns Public Websites Could Go Offline",
+     "type": null,
+     "url": "https://cybersecuritynews.com/canada-government-network-breach/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "government-of-canada-network-cyberattack",
+   "label": "Government of Canada network cyberattack",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "9cff7504913b9376"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T09:04:26+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/canada-government-network-breach/) reported that Canada detected unauthorized activity inside federal government networks over several weeks and may temporarily take some public websites and online services offline."
+    },
+    {
+     "articles": [
+      "4ac9c0774b4397e0"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-01T10:29:55+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/) reported that officials believe threat actors using AI-enabled techniques carried out the unauthorized activity detected inside Government of Canada networks."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Government of Canada network cyberattack",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "1b2776075da10ab2",
+     "lang": "en",
+     "outlet": "Kaspersky Securelist",
+     "published": "2026-12-01T10:00:35+00:00",
+     "publisher": "Kaspersky",
+     "region": null,
+     "section": "intel",
+     "title": "Exploits and vulnerabilities in Q3 2026",
+     "type": null,
+     "url": "https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "exploits-and-vulnerabilities-in-q3-2026",
+   "label": "Exploits and vulnerabilities in Q3 2026",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "1b2776075da10ab2"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Kaspersky"
+     ],
+     "published": "2026-12-01T10:00:35+00:00",
+     "text": "[Kaspersky](https://securelist.com/vulnerabilities-and-exploits-in-q3-2026/122124/) reported statistics on vulnerabilities, exploits, and C2 frameworks in Q3 2026."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Exploits and vulnerabilities in Q3 2026",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-01T09:10:44+00:00"
+ "updated": "2026-12-01T11:52:15+00:00"
 }
