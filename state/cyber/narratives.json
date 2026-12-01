@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 196,
+   "articles": 202,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 12,
-   "continuing": 3,
+   "calls": 5,
+   "candidates": 19,
+   "continuing": 5,
    "corroborated": 0,
    "date": "2026-12-01",
-   "dropped": 1,
+   "dropped": 2,
    "failed_calls": 0,
-   "groups": 168,
-   "in_stories": 18,
-   "kept": 17,
+   "groups": 174,
+   "in_stories": 29,
+   "kept": 27,
    "merged": 0,
-   "new": 8,
-   "rejected": 0,
+   "new": 12,
+   "rejected": 1,
    "reported_by_2": 8,
-   "runs": 5,
-   "sent": 12,
+   "runs": 6,
+   "sent": 19,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 3,
+   "updated": 4,
    "waiting": 0
   },
   {
@@ -1148,11 +1148,11 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-01T14:47:09+00:00"
+  "all": "2026-12-01T17:27:06+00:00"
  },
  "narratives": [
   {
-   "article_count": 32,
+   "article_count": 34,
    "articles": [
     {
      "added": "2026-12-01",
@@ -1169,6 +1169,19 @@
     },
     {
      "added": "2026-12-01",
+     "id": "1b0ade29decf86bc",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-01T13:08:08+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "CISA orders federal agencies to patch HFS servers by Thursday",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
+    },
+    {
+     "added": "2026-12-01",
      "id": "d9b87ab8ada14fc8",
      "lang": "en",
      "outlet": "The Hacker News",
@@ -1179,6 +1192,19 @@
      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
      "type": null,
      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "33a2af7c90edbfb3",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-01T05:10:24+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
     },
     {
      "added": "2026-11-30",
@@ -1570,7 +1596,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1580,12 +1606,37 @@
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 2,
+   "outlets_today": 3,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
-    "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog"
+    "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
+    "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog"
    ],
    "reports": [
+    {
+     "articles": [
+      "33a2af7c90edbfb3"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-01T05:10:24+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html) reported that hackers are exploiting Rejetto HFS to target Check Point servers while CISA added Rejetto HTTP File Server and TYPO3 flaws to its catalog."
+    },
+    {
+     "articles": [
+      "1b0ade29decf86bc"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-01T13:08:08+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/) reported that CISA ordered federal agencies to patch a critical Rejetto HFS flaw by Thursday."
+    },
     {
      "articles": [
       "d9b87ab8ada14fc8"
@@ -1763,13 +1814,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
+   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "title_from": {
-    "backing": 4,
-    "date": "2026-11-26",
-    "of": 4,
-    "outlet": "Cybersecurity News",
-    "url": "https://cybersecuritynews.com/cisa-adds-10-flaws-to-kev/"
+    "backing": 2,
+    "date": "2026-12-01",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
    }
   },
   {
@@ -4475,7 +4526,7 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
     {
      "added": "2026-12-01",
@@ -4492,6 +4543,19 @@
     },
     {
      "added": "2026-12-01",
+     "id": "f51bb2dbb962150b",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T09:14:29+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "React2Keys Hackers Exploit React2Shell to Steal 50,000 Credentials From Over 19,000 Servers",
+     "type": null,
+     "url": "https://cybersecuritynews.com/react2keys-hackers-exploit-react2shell/"
+    },
+    {
+     "added": "2026-12-01",
      "id": "9ba3172fa05c006b",
      "lang": "en",
      "outlet": "Dark Reading",
@@ -4504,15 +4568,27 @@
      "url": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "react2keys-credential-theft-campaign",
    "label": "React2Keys credential theft campaign",
    "last_reported": "2026-12-01",
    "last_updated": "2026-12-01",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "f51bb2dbb962150b"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T09:14:29+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/react2keys-hackers-exploit-react2shell/) reported that the React2Keys credential theft campaign exploited the React2Shell vulnerability to steal more than 50,000 credentials across more than 19,000 repositories and servers."
+    },
     {
      "articles": [
       "9ba3172fa05c006b"
@@ -4541,7 +4617,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "React2Keys credential theft campaign",
+   "title": "React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-01",
+    "of": 2,
+    "outlet": "SecurityWeek",
+    "url": "https://www.securityweek.com/react2keys-campaign-steals-50000-credentials-via-react2shell-exploitation/"
+   },
    "topic": "cyber"
   },
   {
@@ -4944,9 +5027,283 @@
    "status": "new",
    "title": "Exploits and vulnerabilities in Q3 2026",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "06c1bf485f6f4bfd",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-01T10:47:28+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "CISA warns of hackers using AI tools to target federal agencies",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/"
+    },
+    {
+     "added": "2026-12-01",
+     "dates": [
+      "2026-11-30"
+     ],
+     "id": "8ecb91aec892e371",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T07:44:38+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Says Hackers Used AI Tools Like ARTEX, PentAGI, HexStrike Targeting Federal Agencies",
+     "type": null,
+     "url": "https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "cisa-ai-tools-advisory",
+   "label": "CISA AI tools advisory",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8ecb91aec892e371"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T07:44:38+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/cisa-says-hackers-used-ai-tools/) reported that CISA stated hackers used AI tools such as ARTEX, PentAGI, and HexStrike to run cyberattacks faster targeting federal agencies."
+    },
+    {
+     "articles": [
+      "06c1bf485f6f4bfd"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-01T10:47:28+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/) reported that CISA warned attackers are using AI tools to target federal agencies networks."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "CISA AI tools advisory",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "3233779b9776ac5b",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-01T16:15:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/"
+    },
+    {
+     "added": "2026-12-01",
+     "dates": [
+      "2026-11-30"
+     ],
+     "id": "546cb52d15600fc5",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T08:54:52+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "FBI Launches 90-Day Countershift Campaign to Combat AI-Driven Cyberattacks and Credential Theft",
+     "type": null,
+     "url": "https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "fbi-countershift-campaign",
+   "label": "FBI Countershift campaign",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "546cb52d15600fc5"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T08:54:52+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/fbi-launches-90-day-countershift-campaign/) reported that the FBI launched Countershift on November 30, 2026, a 90-day national cyber defense campaign to help businesses, utilities, and local governments respond to faster cyberattacks."
+    },
+    {
+     "articles": [
+      "3233779b9776ac5b"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-01T16:15:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/) reported that for 90 days the FBI will provide security actions organizations can take to defend against advanced AI-driven cyber-attacks."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "FBI Countershift campaign",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "c5f73b5e5a0d1821",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-01T14:05:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "New TZRat Android Malware Abuses Debugging to Stream Screens",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "7068805bc98af083",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T11:20:41+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "New Android Malware Secretly Stream Victim’s Screen to Hackers Without any Notifications",
+     "type": null,
+     "url": "https://cybersecuritynews.com/new-android-malware-3/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "tzrat-android-malware",
+   "label": "TZRat Android malware",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "7068805bc98af083"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T11:20:41+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/new-android-malware-3/) reported that a new Android malware family called TZRat can stream a victim's screen to remote operators without showing the usual screen-sharing prompt or cast icon."
+    },
+    {
+     "articles": [
+      "c5f73b5e5a0d1821"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-01T14:05:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/) reported that the new TZRat Android RAT abuses wireless debugging to stream victims' screens without consent."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "TZRat Android malware",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-01",
+     "id": "034ba1818cde59e2",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-01T15:40:23+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+    },
+    {
+     "added": "2026-12-01",
+     "id": "8c59176b03888c83",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-01T12:09:13+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Docker Sandboxes Flaw Could Let Malicious AI Agents Steal OpenAI, Claude, and GitHub Keys",
+     "type": null,
+     "url": "https://cybersecuritynews.com/docker-sandboxes-vulnerability/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "docker-sandboxes-api-keys-vulnerability",
+   "label": "Docker Sandboxes API keys vulnerability",
+   "last_reported": "2026-12-01",
+   "last_updated": "2026-12-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8c59176b03888c83"
+     ],
+     "date": "2026-12-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-01T12:09:13+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/docker-sandboxes-vulnerability/) reported that Docker fixed a flaw in Docker Sandboxes that could let a malicious third-party AI agent kit steal developer API keys for Claude, OpenAI, and GitHub."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Docker Sandboxes API keys vulnerability",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-01T14:47:25+00:00"
+ "updated": "2026-12-01T17:27:24+00:00"
 }
