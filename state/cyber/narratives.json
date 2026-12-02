@@ -805,25 +805,25 @@
   {
    "articles": 201,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
-   "continuing": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-02",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 162,
-   "in_stories": 0,
+   "in_stories": 1,
    "kept": 0,
    "merged": 0,
    "new": 0,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 2,
-   "sent": 0,
+   "runs": 3,
+   "sent": 1,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1148,12 +1148,28 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T05:47:42+00:00"
+  "all": "2026-12-02T09:10:24+00:00"
  },
  "narratives": [
   {
-   "article_count": 34,
+   "article_count": 35,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "dates": [
+      "2026-11-30"
+     ],
+     "id": "a3ef4e623ec07b0d",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-02T07:14:24+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Flags Rejetto HFS Flaw Used by Hackers Targeting Check Point Servers",
+     "type": null,
+     "url": "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw/"
+    },
     {
      "added": "2026-12-01",
      "id": "a923a3c448f85ce9",
@@ -1596,17 +1612,17 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
    "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
+   "last_updated": "2026-12-02",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1811,9 +1827,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "title_from": {
     "backing": 2,
@@ -4954,5 +4970,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-02T05:47:43+00:00"
+ "updated": "2026-12-02T09:10:40+00:00"
 }

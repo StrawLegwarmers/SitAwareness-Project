@@ -805,25 +805,25 @@
   {
    "articles": 569,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 16,
-   "continuing": 11,
-   "corroborated": 0,
+   "calls": 3,
+   "candidates": 22,
+   "continuing": 13,
+   "corroborated": 1,
    "date": "2026-12-02",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 485,
-   "in_stories": 20,
-   "kept": 8,
-   "merged": 0,
-   "new": 2,
-   "rejected": 2,
+   "in_stories": 32,
+   "kept": 10,
+   "merged": 1,
+   "new": 6,
+   "rejected": 5,
    "reported_by_2": 7,
-   "runs": 2,
-   "sent": 16,
+   "runs": 3,
+   "sent": 22,
    "skipped": 4,
    "split_calls": 0,
-   "updated": 9,
+   "updated": 11,
    "waiting": 0
   },
   {
@@ -1150,12 +1150,38 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T05:50:26+00:00"
+  "all": "2026-12-02T09:15:00+00:00"
  },
  "narratives": [
   {
-   "article_count": 42,
+   "article_count": 44,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "2b1bbdb9ff39e254",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-02T07:22:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Rise as Attacks on Shipping Renew Supply Concerns",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-attacks-on-shipping-renew-supply-concerns-72f9a67f?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "4d2def718b07f77b",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-02T02:24:25+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+    },
     {
      "added": "2026-12-01",
      "id": "f204c5f4c8f57817",
@@ -1649,42 +1675,16 @@
      "title": "Oil Prices Pressured by Surplus Expectations, Bearish U.S. Inventory Data Report",
      "type": "international",
      "url": "https://www.wsj.com/finance/commodities-futures/oil-edges-lower-as-supply-surplus-prospects-offset-mideast-tensions-cc9879f2?mod=rss_markets_main"
-    },
-    {
-     "added": "2026-11-18",
-     "id": "4006a05d4580eb67",
-     "lang": "en",
-     "outlet": "WSJ Markets",
-     "published": "2026-11-18T08:55:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Fall Amid Supply Surplus Expectations, Middle East Tensions",
-     "type": "international",
-     "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-amid-supply-surplus-expectations-middle-east-tensions-99aeabd5?mod=rss_markets_main"
-    },
-    {
-     "added": "2026-11-16",
-     "id": "56b51166aaecb094",
-     "lang": "en",
-     "outlet": "WSJ Markets",
-     "published": "2026-11-16T08:57:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Rise as Fresh Attacks Renew Middle East Supply Concerns",
-     "type": "international",
-     "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-fresh-attacks-renew-middle-east-supply-concerns-bee22d97?mod=rss_markets_main"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1693,6 +1693,14 @@
    ],
    "reports": [
     {
+     "also": [
+      {
+       "date": "2026-12-02",
+       "outlet": "Investing.com",
+       "published": "2026-12-02T02:24:25+00:00",
+       "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+      }
+     ],
      "articles": [
       "d3fd7883d0c8076a"
      ],
@@ -2071,7 +2079,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
    "title_from": {
     "backing": 2,
@@ -4296,8 +4304,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "4b45efb739b9753e",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-02T07:30:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b?mod=rss_markets_main"
+    },
     {
      "added": "2026-12-01",
      "id": "57fa7520c3a27d15",
@@ -4351,14 +4372,14 @@
      "url": "https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "bank-of-japan-interest-rates",
    "label": "Bank of Japan interest rates",
    "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_updated": "2026-12-02",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -4409,9 +4430,9 @@
      "text": "[ET Markets](https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms) reported that Japan's 10-year government bond yield rose by 5 basis points, hitting 2.69% on Monday."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Bank of Japan interest rates",
    "topic": "economy"
   },
@@ -7243,8 +7264,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 10,
+   "article_count": 12,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "ea4416eaddb8d7af",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-02T06:36:14+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Wall Street mourns the demise of Warren Buffett: Bill Gates, Tim Cook & others pay tribute",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-mourns-the-demise-of-warren-buffett-bill-gates-tim-cook-amp-others-pay-tribute/slideshow/136363211.cms"
+    },
     {
      "added": "2026-12-02",
      "id": "37a1d2a5d53531e7",
@@ -7270,6 +7304,19 @@
      "title": "Tributes pour in for Warren Buffett after legendary investor dies",
      "type": "specialist",
      "url": "https://www.investing.com/news/stock-market-news/berkshire-hathaway-says-warren-buffett-has-passed-away-5059969"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "96a6879c07a0f423",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-02T02:17:14+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Industry titans from Jamie Dimon to Bill Gates remember Warren Buffett",
+     "type": "international",
+     "url": "https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1"
     },
     {
      "added": "2026-12-02",
@@ -7376,18 +7423,35 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
     }
    ],
-   "articles_today": 7,
+   "articles_today": 9,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "warren-buffett-death",
    "label": "Warren Buffett death",
    "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
+   "merged": [
+    "warren-buffett-death-tributes"
+   ],
    "outlets_today": 7,
    "previous_titles": [
     "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96"
    ],
    "reports": [
+    {
+     "articles": [
+      "96a6879c07a0f423",
+      "ea4416eaddb8d7af"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "ET Markets"
+     ],
+     "published": "2026-12-02T02:17:14+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/0dd0b440-8d52-49b8-842c-cf9014ac2e93?syn-25a6b1a6=1), [ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/wall-street-mourns-the-demise-of-warren-buffett-bill-gates-tim-cook-amp-others-pay-tribute/slideshow/136363211.cms) reported that global business leaders including Jamie Dimon, Bill Gates, and Tim Cook paid tribute following the death of Warren Buffett at 96."
+    },
     {
      "articles": [
       "f26355597386595d"
@@ -7571,9 +7635,170 @@
    "status": "new",
    "title": "Australia economic growth",
    "topic": "economy"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "67478fbd6147d17a",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2026-12-02T08:50:06+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to domestic chips after US curbs: sources",
+     "type": "regional",
+     "url": "https://www.scmp.com/tech/big-tech/article/3376564/tencent-alibaba-bytedance-shift-nvidia-budgets-domestic-chips-after-us-curbs-sources"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "299d0289a936ffcc",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-02T04:54:23+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Exclusive-Tencent, Alibaba, and ByteDance shift Nvidia budgets to domestic chips after US curbs, sources say",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/exclusivetencent-alibaba-and-bytedance-shift-nvidia-budgets-to-domestic-chips-after-us-curbs-sources-say-5060309"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "ed2c1d9a65d0ba9b",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-02T04:54:02+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Tencent, Alibaba, ByteDance shift Nvidia budgets to Chinese chips, Reuters report",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/tencent-alibaba-bytedance-shift-nvidia-budgets-to-chinese-chips-reuters-report-5060340"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "chinese-tech-firms-shift-to-domestic",
+   "label": "Chinese tech firms shift to domestic chips",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Chinese tech firms shift to domestic chips",
+   "topic": "technology-policy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "cbdd7e0f9d5b08bb",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2026-12-02T07:08:26+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "Why Japan may wait before stepping in as yen weakens beyond key level",
+     "type": "regional",
+     "url": "https://www.scmp.com/economy/global-economy/article/3376550/why-japan-may-wait-stepping-yen-weakens-beyond-key-level"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "9bc98f3624afa7e0",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-02T02:01:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Yen Weakens Past Another Key Level as Dollar Strength Persists",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/currencies/japan-may-opt-to-save-firepower-despite-yen-slide-eff1467d?mod=rss_markets_main"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "yen-weakens-past-another-key-level",
+   "label": "Yen Weakens Past Another Key Level as Dollar Strength Persists",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Yen Weakens Past Another Key Level as Dollar Strength Persists",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "fc3c53ab3aaf4d84",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-02T08:15:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Gold Fields Raises Cash Component in Bid for Northern Star Resources",
+     "type": "international",
+     "url": "https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "837c05c6cab23d32",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-02T06:36:32+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Gold Fields (GFI) Raises Cash Part of Bid For Miner Northern Star",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "gold-fields-bid-for-northern-star",
+   "label": "Gold Fields bid for Northern Star Resources",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "837c05c6cab23d32",
+      "fc3c53ab3aaf4d84"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-02T06:36:32+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star), [Wall Street Journal](https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f) reported that Gold Fields increased the cash component of its takeover bid for Northern Star Resources, valuing the Australian miner at $25.23 billion."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Gold Fields bid for Northern Star Resources",
+   "topic": "business-strategic"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-02T05:50:43+00:00"
+ "updated": "2026-12-02T09:15:18+00:00"
 }
