@@ -805,25 +805,25 @@
   {
    "articles": 569,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 22,
-   "continuing": 13,
+   "calls": 4,
+   "candidates": 28,
+   "continuing": 18,
    "corroborated": 1,
    "date": "2026-12-02",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 485,
-   "in_stories": 32,
-   "kept": 10,
-   "merged": 1,
+   "in_stories": 41,
+   "kept": 16,
+   "merged": 2,
    "new": 6,
    "rejected": 5,
    "reported_by_2": 7,
-   "runs": 3,
-   "sent": 22,
+   "runs": 4,
+   "sent": 28,
    "skipped": 4,
    "split_calls": 0,
-   "updated": 11,
+   "updated": 14,
    "waiting": 0
   },
   {
@@ -1150,7 +1150,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T09:15:00+00:00"
+  "all": "2026-12-02T12:00:17+00:00"
  },
  "narratives": [
   {
@@ -4507,8 +4507,34 @@
    "topic": "markets"
   },
   {
-   "article_count": 7,
+   "article_count": 9,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "1932b2f61e3512f4",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-02T11:45:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Dangote Oil Refinery Would Mull International Listing After Nigeria IPO Raises $2 Billion",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/dangote-oil-refinery-would-mull-international-listing-after-nigeria-ipo-raises-2-billion-5b9b1a11?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "59639d0063e926cf",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-02T10:29:04+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Dangote Refinery Falls After Africa’s Biggest Trading Debut",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut"
+    },
     {
      "added": "2026-12-01",
      "id": "9bfffc1d3d709847",
@@ -4601,18 +4627,42 @@
      "url": "https://www.bloomberg.com/news/videos/2026-11-30/dangote-refinery-raises-2-04b-in-africa-s-biggest-ipo-video"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "dangote-refinery-ipo",
    "label": "Dangote Refinery IPO",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
    "previous_titles": [
     "Dangote Refinery Raises $2.04 Billion in Africa’s Biggest IPO"
    ],
    "reports": [
+    {
+     "articles": [
+      "59639d0063e926cf"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-02T10:29:04+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-02/dangote-refinery-falls-after-africa-s-biggest-trading-debut) reported that Dangote Petroleum Refinery and Petrochemicals FZE fell on its second day of trading following its debut rally."
+    },
+    {
+     "articles": [
+      "1932b2f61e3512f4"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-02T11:45:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/dangote-oil-refinery-would-mull-international-listing-after-nigeria-ipo-raises-2-billion-5b9b1a11?mod=pls_whats_news_us_business_f) reported that the company would consider an international listing, but no plans are currently underway according to its CEO."
+    },
     {
      "articles": [
       "9bfffc1d3d709847"
@@ -4676,7 +4726,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Africa’s richest man Dangote raises $2bn for refinery in bumper Nigeria IPO",
    "title_from": {
     "backing": 2,
@@ -6505,8 +6555,34 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "44ec157cdaf3c473",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-02T09:18:21+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "3c13d57d1377f3b2",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-02T08:54:10+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Kim Jong Un Says China Ties Are Top Foreign Policy Priority",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/kim-jong-un-says-china-ties-are-top-policy-priority-video"
+    },
     {
      "added": "2026-12-01",
      "id": "f1d5d2d595353528",
@@ -6534,15 +6610,39 @@
      "url": "https://www.bloomberg.com/news/videos/2026-12-01/kim-jong-un-heads-to-china-for-state-visit-video"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "kim-jong-un-state-visit-to",
    "label": "Kim Jong Un state visit to China",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "3c13d57d1377f3b2"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-02T08:54:10+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-02/kim-jong-un-says-china-ties-are-top-policy-priority-video) reported that North Korean leader Kim Jong Un stated that strengthening ties with China is his top foreign policy priority during a meeting with President Xi Jinping in Beijing."
+    },
+    {
+     "articles": [
+      "44ec157cdaf3c473"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-02T09:18:21+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html) reported that North Korean and Chinese leaders called for stronger collaboration and closer ties."
+    },
     {
      "articles": [
       "f3d1a206cc5fe77b"
@@ -6570,7 +6670,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Kim Jong Un state visit to China",
    "topic": "diplomacy"
   },
@@ -7264,8 +7364,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 12,
+   "article_count": 13,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "1a1f5bb8336ba9cb",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-02T11:38:17+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Warren Buffett, ‘Oracle’ of Omaha, Dies at 96",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-video"
+    },
     {
      "added": "2026-12-02",
      "id": "ea4416eaddb8d7af",
@@ -7423,7 +7536,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
     }
    ],
-   "articles_today": 9,
+   "articles_today": 10,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "warren-buffett-death",
@@ -7507,8 +7620,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "ab5a2c005c81d74f",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-02T10:20:17+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "U.S. House Passes Landmark Energy Permitting Reform Bill",
+     "type": "specialist",
+     "url": "https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html"
+    },
     {
      "added": "2026-12-02",
      "id": "a2569497b1a81a1b",
@@ -7534,17 +7660,55 @@
      "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
      "type": "international",
      "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "85d21482a7b3c053",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-01T19:25:40+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US House advances sweeping energy permitting bill",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/us-house-advances-sweeping-energy-permitting-bill-5059432"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "488f9b94157bac9d",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-01T17:13:42+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US House to vote on sweeping energy and infrastructure permitting bill",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/us-house-to-vote-on-sweeping-energy-and-infrastructure-permitting-bill-5059260"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 5,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "us-energy-and-technology-permitting-bill",
    "label": "US energy and technology permitting bill",
    "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "ab5a2c005c81d74f"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-02T10:20:17+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Energy/Energy-General/US-House-Passes-Landmark-Energy-Permitting-Reform-Bill.html) reported that the U.S. House of Representatives passed the energy permitting bill to go to President Donald Trump to sign into law."
+    },
     {
      "articles": [
       "a2569497b1a81a1b",
@@ -7563,7 +7727,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "US energy and technology permitting bill",
+   "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-02",
+    "of": 2,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+   },
    "topic": "economy"
   },
   {
@@ -7738,8 +7909,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "0dfb505cbc23094d",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-02T09:42:35+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Northern Star Said to Mull Rejecting $28 Billion Gold Fields Bid",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-is-said-to-mull-rejecting-gold-fields-new-offer"
+    },
     {
      "added": "2026-12-02",
      "id": "fc3c53ab3aaf4d84",
@@ -7767,7 +7951,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "gold-fields-bid-for-northern-star",
@@ -7776,6 +7960,18 @@
    "last_updated": "2026-12-02",
    "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "0dfb505cbc23094d"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-02T09:42:35+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-02/northern-star-is-said-to-mull-rejecting-gold-fields-new-offer) reported that Northern Star Resources Ltd. is considering rejecting a sweetened takeover offer from Gold Fields Ltd."
+    },
     {
      "articles": [
       "837c05c6cab23d32",
@@ -7800,5 +7996,5 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-02T09:15:18+00:00"
+ "updated": "2026-12-02T12:00:35+00:00"
 }

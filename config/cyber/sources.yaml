@@ -69,7 +69,7 @@ sources:
   - {name: Help Net Security, feed: "https://www.helpnetsecurity.com/feed/", section: news, lang: en}
   - {name: Security Magazine, feed: "https://www.securitymagazine.com/rss/topic/2788-cyber-security", section: news, lang: en}
   - {name: ComputerWeekly Security, feed: "https://www.computerweekly.com/rss/IT-security.xml", section: news, lang: en}
-  - {name: IT Security Guru, feed: "https://www.itsecurityguru.org/feed/", section: news, lang: en}
+  - {name: "IT Security Guru", feed: "https://www.itsecurityguru.org/feed/", section: "news", lang: "en", enabled: false, note: "Auto-disabled 2026-12-02: failing since 2026-11-25 (56 runs, HTTP 403). Re-enable when it works again."}
   - {name: WIRED Security, feed: "https://www.wired.com/feed/category/security/latest/rss", section: news, lang: en}
   - {name: The Guardian Data and computer security, feed: "https://www.theguardian.com/technology/data-computer-security/rss", section: news, lang: en}
   - {name: ZDNet Security, feed: "https://www.zdnet.com/topic/security/rss.xml", section: news, lang: en}

@@ -805,25 +805,25 @@
   {
    "articles": 201,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 1,
+   "calls": 2,
+   "candidates": 4,
+   "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-02",
-   "dropped": 0,
+   "dropped": 2,
    "failed_calls": 0,
-   "groups": 162,
-   "in_stories": 1,
+   "groups": 167,
+   "in_stories": 2,
    "kept": 0,
    "merged": 0,
    "new": 0,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 3,
-   "sent": 1,
+   "reported_by_2": 2,
+   "runs": 4,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 2,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T09:10:24+00:00"
+  "all": "2026-12-02T11:54:57+00:00"
  },
  "narratives": [
   {
@@ -4494,8 +4494,21 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "6d60c943089c80dd",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-02T09:26:17+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
+    },
     {
      "added": "2026-12-01",
      "id": "c5f73b5e5a0d1821",
@@ -4523,14 +4536,14 @@
      "url": "https://cybersecuritynews.com/new-android-malware-3/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "tzrat-android-malware",
    "label": "TZRat Android malware",
    "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_updated": "2026-12-02",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -4557,9 +4570,9 @@
      "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/) reported that the new TZRat Android RAT abuses wireless debugging to stream victims' screens without consent."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "TZRat Android malware",
    "topic": "security"
   },
@@ -4970,5 +4983,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-02T09:10:40+00:00"
+ "updated": "2026-12-02T11:55:13+00:00"
 }
