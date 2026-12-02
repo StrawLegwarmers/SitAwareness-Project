@@ -805,25 +805,25 @@
   {
    "articles": 569,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 12,
-   "continuing": 7,
+   "calls": 2,
+   "candidates": 16,
+   "continuing": 11,
    "corroborated": 0,
    "date": "2026-12-02",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 485,
-   "in_stories": 15,
-   "kept": 5,
+   "in_stories": 20,
+   "kept": 8,
    "merged": 0,
    "new": 2,
    "rejected": 2,
    "reported_by_2": 7,
-   "runs": 1,
-   "sent": 12,
+   "runs": 2,
+   "sent": 16,
    "skipped": 4,
    "split_calls": 0,
-   "updated": 6,
+   "updated": 9,
    "waiting": 0
   },
   {
@@ -1150,7 +1150,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T03:02:08+00:00"
+  "all": "2026-12-02T05:50:26+00:00"
  },
  "narratives": [
   {
@@ -2083,8 +2083,34 @@
    "topic": "energy"
   },
   {
-   "article_count": 31,
+   "article_count": 33,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "2c05adba8e26bfa6",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-02T03:34:37+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold, silver slip as dollar strengthens, Fed rate hike bets rise: Gold Silver Rates Live Updates",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-2nd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136356890.cms"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "b67880bf40f38366",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-02T02:50:45+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Gold extends losses as strong U.S. jobs data bolsters Fed rate-hike expectations",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/gold-extends-losses-as-strong-us-jobs-data-bolsters-fed-ratehike-expectations-5060228"
+    },
     {
      "added": "2026-12-02",
      "id": "562404f9149fa89e",
@@ -2489,7 +2515,7 @@
      "url": "https://www.investing.com/news/commodities-news/gold-clings-below-4000-as-inflation-fears-fuel-bets-on-bigger-fed-hikes-5020139"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
@@ -2499,7 +2525,10 @@
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 2,
+   "outlets_today": 3,
+   "previous_titles": [
+    "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
+   ],
    "reports": [
     {
      "articles": [
@@ -2656,13 +2685,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes",
+   "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
    "title_from": {
     "backing": 2,
-    "date": "2026-11-26",
+    "date": "2026-12-02",
     "of": 2,
     "outlet": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-26/gold-edges-lower-as-us-inflation-data-fuels-bets-for-rate-hikes"
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-holds-drop-as-strong-us-jobs-data-keeps-rate-hike-bets-high"
    },
    "topic": "markets"
   },
@@ -5718,8 +5747,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "1b0a8a6ef7c736cf",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-02T02:13:34+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "South Korea to Boost Record Budget, Cut Bond Sales on Chip Boom",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/south-korea-to-boost-record-budget-cut-bond-sales-on-chip-boom"
+    },
     {
      "added": "2026-12-01",
      "id": "77d504358c5bb4d0",
@@ -5786,18 +5828,30 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-01/south-korea-exports-extend-robust-growth-despite-ai-market-rout"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "south-korea-exports-milestone",
    "label": "South Korea exports milestone",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 1,
    "previous_titles": [
     "South Korea exports more than double in November as chip shipments surge 265%"
    ],
    "reports": [
+    {
+     "articles": [
+      "1b0a8a6ef7c736cf"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-02T02:13:34+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-02/south-korea-to-boost-record-budget-cut-bond-sales-on-chip-boom) reported that South Korea will expand its record budget for next year and cut bond sales, directing spending toward semiconductors, energy, and defense."
+    },
     {
      "articles": [
       "33b53770841a7d3e",
@@ -5837,9 +5891,9 @@
      "text": "[Financial Times](https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8) reported that soaring demand for chips from Samsung and SK Hynix helped South Korea join the ranks of the US, China, and Germany."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge",
    "title_from": {
     "backing": 4,
@@ -7189,8 +7243,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 8,
+   "article_count": 10,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "37a1d2a5d53531e7",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-02T05:27:16+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Legendary Investor Warren Buffett Dies at 96",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Legendary-Investor-Warren-Buffett-Dies-at-96.html"
+    },
     {
      "added": "2026-12-02",
      "id": "7ee54ffce44f1614",
@@ -7229,6 +7296,19 @@
      "title": "Buffett’s Oracle Calls, Big Wins and Rare Flops Built His Legacy",
      "type": "international",
      "url": "https://www.bloomberg.com/news/articles/2026-12-02/buffett-s-oracle-calls-big-wins-and-rare-flops-built-his-legacy"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "f26355597386595d",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-02T00:06:02+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
     },
     {
      "added": "2026-12-02",
@@ -7296,15 +7376,42 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
     }
    ],
-   "articles_today": 5,
+   "articles_today": 7,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "warren-buffett-death",
    "label": "Warren Buffett death",
-   "last_reported": "2026-12-01",
+   "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
-   "outlets_today": 5,
+   "outlets_today": 7,
+   "previous_titles": [
+    "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96"
+   ],
    "reports": [
+    {
+     "articles": [
+      "f26355597386595d"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-02T00:06:02+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies) reported that Warren Buffett died peacefully at 96, according to his son Howard."
+    },
+    {
+     "articles": [
+      "37a1d2a5d53531e7"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-02T05:27:16+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Legendary-Investor-Warren-Buffett-Dies-at-96.html) reported that billionaire investor and philanthropist Warren Buffett died Tuesday aged 96."
+    },
     {
      "articles": [
       "650a35ab3b3d6d49",
@@ -7324,14 +7431,14 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
-   "title": "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96",
+   "status": "updated",
+   "title": "Legendary Investor Warren Buffett Dies at 96",
    "title_from": {
-    "backing": 2,
-    "date": "2026-12-01",
-    "of": 2,
-    "outlet": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
+    "backing": 4,
+    "date": "2026-12-02",
+    "of": 6,
+    "outlet": "Oilprice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Legendary-Investor-Warren-Buffett-Dies-at-96.html"
    },
    "topic": "markets"
   },
@@ -7468,5 +7575,5 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-02T03:02:26+00:00"
+ "updated": "2026-12-02T05:50:43+00:00"
 }
