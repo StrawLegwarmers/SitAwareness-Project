@@ -805,22 +805,22 @@
   {
    "articles": 569,
    "attached_by_code": 0,
-   "calls": 7,
-   "candidates": 46,
-   "continuing": 26,
+   "calls": 8,
+   "candidates": 50,
+   "continuing": 29,
    "corroborated": 3,
    "date": "2026-12-02",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 485,
-   "in_stories": 69,
-   "kept": 33,
+   "in_stories": 73,
+   "kept": 37,
    "merged": 5,
-   "new": 13,
+   "new": 14,
    "rejected": 5,
    "reported_by_2": 7,
-   "runs": 7,
-   "sent": 46,
+   "runs": 8,
+   "sent": 50,
    "skipped": 5,
    "split_calls": 0,
    "updated": 19,
@@ -1150,7 +1150,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T20:47:24+00:00"
+  "all": "2026-12-02T23:35:07+00:00"
  },
  "narratives": [
   {
@@ -8143,8 +8143,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "a528cb471d6ea5a1",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-02T21:58:03+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Northern Star Assessing New Takeover Bid From Gold Fields",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/northern-star-says-hasn-t-formed-view-on-latest-gold-fields-bid"
+    },
     {
      "added": "2026-12-02",
      "id": "4c454336dec23b7b",
@@ -8198,7 +8211,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 5,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "gold-fields-bid-for-northern-star",
@@ -8207,6 +8220,18 @@
    "last_updated": "2026-12-02",
    "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "a528cb471d6ea5a1"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-02T21:58:03+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-02/northern-star-says-hasn-t-formed-view-on-latest-gold-fields-bid) reported that Northern Star Resources Ltd. stated the bidder had not recently approached its board for discussions."
+    },
     {
      "articles": [
       "4c454336dec23b7b"
@@ -8466,8 +8491,21 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "ad4a33e1a340e2a2",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-02T21:35:09+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Ford recalls more than 700,000 cars due to potential carbon monoxide leaks",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss"
+    },
     {
      "added": "2026-12-02",
      "id": "1319e35683dd0796",
@@ -8495,15 +8533,27 @@
      "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "ford-vehicle-recall",
    "label": "Ford vehicle recall",
    "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "ad4a33e1a340e2a2"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-02T21:35:09+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cq98x906k86go?at_medium=RSS&at_campaign=rss) reported that Ford said owners can continue to drive their vehicles while urging people to stay alert for issues including the smell of exhaust fumes."
+    },
     {
      "articles": [
       "c71cd58f2f173ffb"
@@ -8532,7 +8582,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Ford vehicle recall",
+   "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-02",
+    "of": 2,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f"
+   },
    "topic": "business"
   },
   {
@@ -8717,9 +8774,81 @@
    "status": "new",
    "title": "Zip business demerger and Nasdaq listing",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "501fcd70c4f85e00",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-02T23:04:46+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Paraguay charges ex-first lady with laundering money through summer house",
+     "type": "international",
+     "url": "https://www.ft.com/content/abe76523-8a84-4652-8d5f-d68d7e0849bf?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "7f17a03434b8f61c",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-02T16:37:19+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Paraguay ex-first lady charged with illicit enrichment, money laundering",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/paraguay-exfirst-lady-charged-with-illicit-enrichment-money-laundering-5062100"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "paraguay-money-laundering-charges",
+   "label": "Paraguay money laundering charges",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "501fcd70c4f85e00",
+      "7f17a03434b8f61c"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "Investing.com"
+     ],
+     "published": "2026-12-02T16:37:19+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/abe76523-8a84-4652-8d5f-d68d7e0849bf?syn-25a6b1a6=1), [Investing.com](https://www.investing.com/news/economy-news/paraguay-exfirst-lady-charged-with-illicit-enrichment-money-laundering-5062100) reported that prosecutors in Paraguay charged the former first lady with money laundering and illicit enrichment."
+    },
+    {
+     "articles": [
+      "501fcd70c4f85e00"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-02T23:04:46+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/abe76523-8a84-4652-8d5f-d68d7e0849bf?syn-25a6b1a6=1) reported that prosecutors widened the probe to include former president Santiago Peña's wife after a bank collapse."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Paraguay money laundering charges",
+   "topic": "justice"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-02T20:47:42+00:00"
+ "updated": "2026-12-02T23:35:25+00:00"
 }

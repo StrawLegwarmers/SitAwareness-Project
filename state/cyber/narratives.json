@@ -805,25 +805,25 @@
   {
    "articles": 216,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 10,
-   "continuing": 2,
+   "calls": 6,
+   "candidates": 13,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-02",
    "dropped": 2,
    "failed_calls": 0,
    "groups": 197,
-   "in_stories": 7,
-   "kept": 5,
+   "in_stories": 10,
+   "kept": 7,
    "merged": 0,
-   "new": 4,
+   "new": 5,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 7,
-   "sent": 10,
+   "runs": 8,
+   "sent": 13,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T20:42:31+00:00"
+  "all": "2026-12-02T23:29:53+00:00"
  },
  "narratives": [
   {
@@ -4494,8 +4494,21 @@
    "topic": "security"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "d8076ddd7ce8aa11",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-02T20:57:23+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "New TZRat Android malware silently livestreams victims’ screens",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
+    },
     {
      "added": "2026-12-02",
      "id": "6d60c943089c80dd",
@@ -4536,14 +4549,14 @@
      "url": "https://cybersecuritynews.com/new-android-malware-3/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "tzrat-android-malware",
    "label": "TZRat Android malware",
    "last_reported": "2026-12-01",
    "last_updated": "2026-12-02",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "reports": [
     {
      "articles": [
@@ -4570,7 +4583,7 @@
      "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/) reported that the new TZRat Android RAT abuses wireless debugging to stream victims' screens without consent."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "covered",
    "title": "TZRat Android malware",
@@ -5184,9 +5197,82 @@
    "status": "new",
    "title": "Neural Override RAT deployment",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "dates": [
+      "2026-12-01"
+     ],
+     "id": "e219a42d22c5371b",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-02T17:40:26+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "NSA Urges Immediate Shift to Post-Quantum Cryptography to Protect National Security Systems",
+     "type": null,
+     "url": "https://cybersecuritynews.com/nsa-post-quantum-cryptography/"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "895ad7fbbcf455cf",
+     "lang": "en",
+     "outlet": "Security Magazine",
+     "published": "2026-12-02T17:30:00+00:00",
+     "publisher": "Security Magazine",
+     "region": null,
+     "section": "news",
+     "title": "NSA Urges “Immediate Transition” to Post-Quantum Cryptography",
+     "type": null,
+     "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "nsa-post-quantum-cryptography-transition",
+   "label": "NSA Post-Quantum Cryptography Transition",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "895ad7fbbcf455cf"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Security Magazine"
+     ],
+     "published": "2026-12-02T17:30:00+00:00",
+     "text": "[Security Magazine](https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography) reported that the NSA urged an immediate transition to post-quantum cryptography to prevent data exposure, increased costs, and disruption to critical mission systems."
+    },
+    {
+     "articles": [
+      "e219a42d22c5371b"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-02T17:40:26+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/nsa-post-quantum-cryptography/) reported that the U.S. National Security Agency urged owners, operators, and vendors of National Security Systems to accelerate their move to post-quantum cryptography."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "NSA Post-Quantum Cryptography Transition",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-02T20:42:47+00:00"
+ "updated": "2026-12-02T23:30:10+00:00"
 }
