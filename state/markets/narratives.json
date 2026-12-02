@@ -805,25 +805,25 @@
   {
    "articles": 569,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 36,
-   "continuing": 21,
+   "calls": 6,
+   "candidates": 41,
+   "continuing": 23,
    "corroborated": 2,
    "date": "2026-12-02",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 485,
-   "in_stories": 55,
-   "kept": 24,
+   "in_stories": 63,
+   "kept": 30,
    "merged": 5,
-   "new": 9,
+   "new": 12,
    "rejected": 5,
    "reported_by_2": 7,
-   "runs": 5,
-   "sent": 36,
+   "runs": 6,
+   "sent": 41,
    "skipped": 4,
    "split_calls": 0,
-   "updated": 18,
+   "updated": 19,
    "waiting": 0
   },
   {
@@ -1150,7 +1150,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T15:05:16+00:00"
+  "all": "2026-12-02T17:41:35+00:00"
  },
  "narratives": [
   {
@@ -7470,8 +7470,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 15,
+   "article_count": 16,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "4b93f48d7c4b8dbc",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-02T15:13:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "The Lessons Jamie Dimon and Other Business Titans Took From Warren Buffett",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/the-lessons-jamie-dimon-and-other-business-titans-took-from-warren-buffett-a80a673a?mod=rss_markets_main"
+    },
     {
      "added": "2026-12-02",
      "id": "58a1fe3f556e05a8",
@@ -7668,7 +7681,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
     }
    ],
-   "articles_today": 12,
+   "articles_today": 13,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "warren-buffett-death",
@@ -7678,7 +7691,7 @@
    "merged": [
     "warren-buffett-death-tributes"
    ],
-   "outlets_today": 8,
+   "outlets_today": 9,
    "previous_titles": [
     "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96"
    ],
@@ -7778,8 +7791,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "b8030f38b0fa26b5",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-02T16:43:10+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump to sign energy permitting bill on Thursday, White House official says",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/trump-to-sign-energy-permitting-bill-on-thursday-white-house-official-says-5062011"
+    },
     {
      "added": "2026-12-02",
      "id": "7789c66fdbe2c009",
@@ -7859,7 +7885,7 @@
      "url": "https://www.investing.com/news/commodities-news/us-house-to-vote-on-sweeping-energy-and-infrastructure-permitting-bill-5059260"
     }
    ],
-   "articles_today": 6,
+   "articles_today": 7,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "us-energy-and-technology-permitting-bill",
@@ -7868,6 +7894,18 @@
    "last_updated": "2026-12-02",
    "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "b8030f38b0fa26b5"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-02T16:43:10+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/trump-to-sign-energy-permitting-bill-on-thursday-white-house-official-says-5062011) reported that a White House official said President Donald Trump will sign the energy permitting bill on Thursday."
+    },
     {
      "articles": [
       "7789c66fdbe2c009"
@@ -8321,9 +8359,211 @@
    "status": "new",
    "title": "Brazil Economy Contracts for First Time Since 2021",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "56042fccb2f26340",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-02T15:58:19+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft Explores Mexico for Energy to Power Data Centers",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/microsoft_explores_mexico_for_energy_to_power_data_centers-02-dec-2026-185223-article/?rss=true"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "83fcb2d3c5c73d57",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-01T20:23:19+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft eyes Mexico energy investments for data center growth",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/microsoft-eyes-mexico-energy-investments-for-data-center-growth-93CH-5059500"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "microsoft-mexico-energy-investments",
+   "label": "Microsoft Mexico energy investments",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "56042fccb2f26340",
+      "83fcb2d3c5c73d57"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Investing.com",
+      "Rigzone"
+     ],
+     "published": "2026-12-01T20:23:19+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/microsoft-eyes-mexico-energy-investments-for-data-center-growth-93CH-5059500), [Rigzone](https://www.rigzone.com/news/wire/microsoft_explores_mexico_for_energy_to_power_data_centers-02-dec-2026-185223-article/?rss=true) reported that Microsoft is evaluating opportunities for investment in Mexico for data center growth and energy potential."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Microsoft Mexico energy investments",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "1319e35683dd0796",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-02T17:24:28+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/02/ford-recalls-704000-us-suvs-for-carbon-monoxide-leaks.html"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "c71cd58f2f173ffb",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-02T14:31:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Ford Recalls Over 700,000 Cars After Two Deaths From Carbon Monoxide Poisoning",
+     "type": "international",
+     "url": "https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "ford-vehicle-recall",
+   "label": "Ford vehicle recall",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "c71cd58f2f173ffb"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-02T14:31:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/autos/ford-recall-carbon-monoxide-poisoning-6ae4f2b8?mod=pls_whats_news_us_business_f) reported that Ford is recalling over 700,000 cars following two deaths from carbon monoxide poisoning."
+    },
+    {
+     "articles": [
+      "1319e35683dd0796"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-02T17:24:28+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/02/ford-recalls-704000-us-suvs-for-carbon-monoxide-leaks.html) reported that the recall for a cracked catalyst inlet cone covers some 2021-2024 model year Bronco Sport models and 2020-2022 Escape models equipped with 1.5L engines."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Ford vehicle recall",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "a965fe59bb9064db",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-02T17:28:57+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Huang Makes Surprise Appearance at Nvidia GTC",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-video"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "cd3bdd9a057bbdfd",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-02T17:21:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Jensen Huang Makes Surprise Appearance at Nvidia Conference",
+     "type": "international",
+     "url": "https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "nvidia-washington-conference",
+   "label": "Nvidia Washington conference",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a965fe59bb9064db",
+      "cd3bdd9a057bbdfd"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal",
+      "Bloomberg"
+     ],
+     "published": "2026-12-02T17:21:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-video) reported that Nvidia CEO Jensen Huang made a surprise appearance at the company's GTC expo in Washington."
+    },
+    {
+     "articles": [
+      "cd3bdd9a057bbdfd"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-02T17:21:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/politics/national-security/nvidias-general-counsel-briefs-lawmakers-on-chip-smuggling-allegations-67f9f272?mod=pls_whats_news_us_business_f) reported that Nvidia's general counsel gave House members a closed-door briefing on Capitol Hill to address security concerns."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Nvidia Washington conference",
+   "topic": "business-strategic"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-02T15:05:36+00:00"
+ "updated": "2026-12-02T17:41:54+00:00"
 }

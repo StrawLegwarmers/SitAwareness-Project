@@ -805,22 +805,22 @@
   {
    "articles": 202,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 7,
+   "calls": 4,
+   "candidates": 8,
    "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-02",
    "dropped": 2,
    "failed_calls": 0,
    "groups": 183,
-   "in_stories": 6,
-   "kept": 4,
+   "in_stories": 7,
+   "kept": 5,
    "merged": 0,
-   "new": 3,
+   "new": 4,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 5,
-   "sent": 7,
+   "runs": 6,
+   "sent": 8,
    "skipped": 0,
    "split_calls": 0,
    "updated": 2,
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T14:59:08+00:00"
+  "all": "2026-12-02T17:35:01+00:00"
  },
  "narratives": [
   {
@@ -5139,9 +5139,54 @@
    "status": "new",
    "title": "Export controls and AI compute research",
    "topic": "technology-policy"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "2b45b7e4b9c2c5f1",
+     "lang": "en",
+     "outlet": "Unit 42 (Palo Alto)",
+     "published": "2026-12-02T15:00:42+00:00",
+     "publisher": "Unit 42 (Palo Alto)",
+     "region": null,
+     "section": "intel",
+     "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
+     "type": null,
+     "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "neural-override-rat-deployment",
+   "label": "Neural Override RAT deployment",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "2b45b7e4b9c2c5f1"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Unit 42 (Palo Alto)"
+     ],
+     "published": "2026-12-02T15:00:42+00:00",
+     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/) reported that Neural Override is an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft, and SCADA commands."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Neural Override RAT deployment",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-02T14:59:25+00:00"
+ "updated": "2026-12-02T17:35:18+00:00"
 }
