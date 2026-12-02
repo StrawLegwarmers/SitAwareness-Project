@@ -805,25 +805,25 @@
   {
    "articles": 569,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 28,
-   "continuing": 18,
-   "corroborated": 1,
+   "calls": 5,
+   "candidates": 36,
+   "continuing": 21,
+   "corroborated": 2,
    "date": "2026-12-02",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 485,
-   "in_stories": 41,
-   "kept": 16,
-   "merged": 2,
-   "new": 6,
+   "in_stories": 55,
+   "kept": 24,
+   "merged": 5,
+   "new": 9,
    "rejected": 5,
    "reported_by_2": 7,
-   "runs": 4,
-   "sent": 28,
+   "runs": 5,
+   "sent": 36,
    "skipped": 4,
    "split_calls": 0,
-   "updated": 14,
+   "updated": 18,
    "waiting": 0
   },
   {
@@ -1150,11 +1150,11 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T12:00:17+00:00"
+  "all": "2026-12-02T15:05:16+00:00"
  },
  "narratives": [
   {
-   "article_count": 44,
+   "article_count": 45,
    "articles": [
     {
      "added": "2026-12-02",
@@ -1181,6 +1181,19 @@
      "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
      "type": "specialist",
      "url": "https://www.investing.com/news/commodities-news/oil-prices-extend-gains-on-shipping-attacks-in-strait-of-hormuz-5060200"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "73901341564efb31",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-02T01:28:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Rises Amid Ongoing Middle East Tensions",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-18e41610?mod=rss_markets_main"
     },
     {
      "added": "2026-12-01",
@@ -1662,22 +1675,9 @@
      "title": "Oil Falls 3% Despite Middle East Attacks",
      "type": "specialist",
      "url": "https://www.rigzone.com/news/wire/oil_falls_3_despite_middle_east_attacks-18-nov-2026-185118-article/?rss=true"
-    },
-    {
-     "added": "2026-11-18",
-     "id": "d0869e41bfaa3534",
-     "lang": "en",
-     "outlet": "WSJ Markets",
-     "published": "2026-11-18T09:07:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Pressured by Surplus Expectations, Bearish U.S. Inventory Data Report",
-     "type": "international",
-     "url": "https://www.wsj.com/finance/commodities-futures/oil-edges-lower-as-supply-surplus-prospects-offset-mideast-tensions-cc9879f2?mod=rss_markets_main"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
@@ -2091,8 +2091,34 @@
    "topic": "energy"
   },
   {
-   "article_count": 33,
+   "article_count": 35,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "777964db16839e0f",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-02T14:36:28+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "S&P 500, Nasdaq open lower as AI rebound fizzles, Fed in focus",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-lower-as-ai-rebound-fizzles-fed-in-focus-5061878"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "6dd8cc648fce0d6a",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-02T13:31:48+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "S&P 500, Nasdaq open lower as AI rally stalls; Fed in focus: US Stock Market Live Updates",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-stocks-amd-nvidia-anthropic-marvell-micron-warren-buffett-berkshire-hathaway-brent-crude-inflation-fed-rate-hike-treasury-yield-news-2nd-december-2026/liveblog/136377553.cms"
+    },
     {
      "added": "2026-12-02",
      "id": "2c05adba8e26bfa6",
@@ -2523,7 +2549,7 @@
      "url": "https://www.investing.com/news/commodities-news/gold-clings-below-4000-as-inflation-fears-fuel-bets-on-bigger-fed-hikes-5020139"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 6,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
@@ -2538,6 +2564,20 @@
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
    ],
    "reports": [
+    {
+     "articles": [
+      "6dd8cc648fce0d6a",
+      "777964db16839e0f"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "ET Markets",
+      "Investing.com"
+     ],
+     "published": "2026-12-02T13:31:48+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-ai-stocks-amd-nvidia-anthropic-marvell-micron-warren-buffett-berkshire-hathaway-brent-crude-inflation-fed-rate-hike-treasury-yield-news-2nd-december-2026/liveblog/136377553.cms), [Investing.com](https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-lower-as-ai-rebound-fizzles-fed-in-focus-5061878) reported that the S&P 500 and Nasdaq opened lower as the artificial intelligence rally stalled."
+    },
     {
      "articles": [
       "022fbec00a5a7080"
@@ -4738,8 +4778,34 @@
    "topic": "markets"
   },
   {
-   "article_count": 14,
+   "article_count": 16,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "fb8f375213b844dd",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-02T14:39:48+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "721fcaf0eedb1e2a",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-02T11:17:40+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Tim Teter: Nvidia’s Washington ‘fixer’ under fire on Capitol Hill",
+     "type": "international",
+     "url": "https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1"
+    },
     {
      "added": "2026-12-01",
      "id": "2c3496837938b250",
@@ -4923,18 +4989,45 @@
      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
    "label": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "last_reported": "2026-12-01",
+   "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
    "merged": [
-    "jensen-huang-tells-lawmakers-nvidia-didn"
+    "jensen-huang-tells-lawmakers-nvidia-didn",
+    "nvidia-congressional-investigation"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "721fcaf0eedb1e2a",
+      "fb8f375213b844dd"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "CNBC"
+     ],
+     "published": "2026-12-02T11:17:40+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1), [CNBC](https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html) reported that Nvidia general counsel Tim Teter faced questions from lawmakers on Capitol Hill."
+    },
+    {
+     "articles": [
+      "721fcaf0eedb1e2a"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-02T11:17:40+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/3b61c0c4-b3b6-4826-bbbb-1874c034e900?syn-25a6b1a6=1) reported that the chip group's general counsel faces questions over Jensen Huang's affairs and suspected chip smuggling by Nvidia customers."
+    },
     {
      "articles": [
       "ad4568ad9416514e"
@@ -5031,9 +5124,9 @@
      "text": "[The Guardian](https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels) reported that Nvidia CEO Jensen Huang will answer questions from three House panels regarding chip smuggling to China."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
    "title_from": {
     "backing": 3,
@@ -5105,8 +5198,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "615c19f5fda76aee",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-02T12:43:12+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Buffett Legacy Will Last 'Hundreds of Years': Mike Wilson of Morgan Stanley",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/buffett-legacy-will-last-hundreds-of-years-mike-wilson-video"
+    },
     {
      "added": "2026-11-30",
      "id": "4798bd356cd93663",
@@ -5134,14 +5240,14 @@
      "url": "https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "morgan-stanley-stock-market-outlook",
    "label": "Morgan Stanley stock market outlook",
    "last_reported": "2026-11-30",
-   "last_updated": "2026-11-30",
-   "outlets_today": 0,
+   "last_updated": "2026-12-02",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -5168,9 +5274,9 @@
      "text": "[MarketWatch](https://www.marketwatch.com/story/the-next-phase-of-the-bull-market-is-about-to-begin-heres-what-to-buy-according-to-morgan-stanleys-mike-wilson-59e032ac?mod=mw_rss_topstories) reported that a team at Morgan Stanley recommends increasing exposure to quality cyclical stocks and selectively buying artificial-intelligence capital beneficiaries."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Morgan Stanley stock market outlook",
    "topic": "markets"
   },
@@ -7364,8 +7470,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 13,
+   "article_count": 15,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "58a1fe3f556e05a8",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-02T14:49:52+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Tributes pour in for famed investor Warren Buffett, the ‘Oracle of Omaha’ who dies aged 96 – business live",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates"
+    },
     {
      "added": "2026-12-02",
      "id": "1a1f5bb8336ba9cb",
@@ -7378,6 +7497,19 @@
      "title": "Warren Buffett, ‘Oracle’ of Omaha, Dies at 96",
      "type": "international",
      "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-video"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "12294ade38118efa",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-02T09:37:40+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
     },
     {
      "added": "2026-12-02",
@@ -7536,7 +7668,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-01/warren-buffett-oracle-to-generations-of-investors-dies-at-96"
     }
    ],
-   "articles_today": 10,
+   "articles_today": 12,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "warren-buffett-death",
@@ -7546,11 +7678,23 @@
    "merged": [
     "warren-buffett-death-tributes"
    ],
-   "outlets_today": 7,
+   "outlets_today": 8,
    "previous_titles": [
     "Warren Buffett, ‘Oracle’ to Generations of Investors, Dies at 96"
    ],
    "reports": [
+    {
+     "articles": [
+      "12294ade38118efa"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-02T09:37:40+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss) reported that Buffett was the world's seventh-richest man according to Forbes."
+    },
     {
      "articles": [
       "96a6879c07a0f423",
@@ -7578,6 +7722,20 @@
      "text": "[The Guardian](https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies) reported that Warren Buffett died peacefully at 96, according to his son Howard."
     },
     {
+     "also": [
+      {
+       "date": "2026-12-02",
+       "outlet": "BBC",
+       "published": "2026-12-02T09:37:40+00:00",
+       "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "date": "2026-12-02",
+       "outlet": "The Guardian",
+       "published": "2026-12-02T14:49:52+00:00",
+       "url": "https://www.theguardian.com/business/live/2026/dec/02/tributes-warren-buffett-death-oil-prices-climb-berkeley-housebuilders-live-updates"
+      }
+     ],
      "articles": [
       "37a1d2a5d53531e7"
      ],
@@ -7620,8 +7778,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "7789c66fdbe2c009",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-02T13:17:15+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "BAAJA Permitting Bill Passes House",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/baaja_permitting_bill_passes_house-02-dec-2026-185218-article/?rss=true"
+    },
     {
      "added": "2026-12-02",
      "id": "ab5a2c005c81d74f",
@@ -7688,15 +7859,27 @@
      "url": "https://www.investing.com/news/commodities-news/us-house-to-vote-on-sweeping-energy-and-infrastructure-permitting-bill-5059260"
     }
    ],
-   "articles_today": 5,
+   "articles_today": 6,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "us-energy-and-technology-permitting-bill",
    "label": "US energy and technology permitting bill",
    "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "7789c66fdbe2c009"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Rigzone"
+     ],
+     "published": "2026-12-02T13:17:15+00:00",
+     "text": "[Rigzone](https://www.rigzone.com/news/baaja_permitting_bill_passes_house-02-dec-2026-185218-article/?rss=true) reported that U.S. President Donald Trump said permitting reform is a big deal."
+    },
     {
      "articles": [
       "ab5a2c005c81d74f"
@@ -7992,9 +8175,155 @@
    "status": "new",
    "title": "Gold Fields bid for Northern Star Resources",
    "topic": "business-strategic"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "5af216ca3931db23",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-02T13:53:43+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Private companies added 76,000 jobs in November, close to expectations",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "d51f350610e666d1",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-02T13:37:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Companies Added 76,000 Jobs in November: ADP",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-02/us-companies-added-76-000-jobs-in-november-adp-video"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "9cdddb643b3c5742",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-02T13:16:03+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Companies Added 76,000 Jobs in November, ADP Data Show",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/us-companies-added-76-000-jobs-in-november-adp-data-show"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "us-november-employment-data",
+   "label": "US November employment data",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "5af216ca3931db23",
+      "9cdddb643b3c5742",
+      "d51f350610e666d1"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "CNBC"
+     ],
+     "published": "2026-12-02T13:16:03+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-02/us-companies-added-76-000-jobs-in-november-adp-data-show), [CNBC](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) reported that US private-sector companies added 76,000 jobs in November."
+    },
+    {
+     "articles": [
+      "d51f350610e666d1"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-02T13:37:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-02/us-companies-added-76-000-jobs-in-november-adp-video) reported that October payrolls were revised to a 67,000 increase."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US November employment data",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "8a5997c0d1f5720c",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-02T14:36:38+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Brazil economy contracts for first time since 2021 as high rates bite",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/brazil-economy-contracts-for-first-time-since-2021-as-high-rates-hit-demand-5061351"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "0f0fa286e8020bfa",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-02T12:12:40+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Brazil Economy Contracts for First Time Since 2021",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-economy-contracts-under-ultra-tight-monetary-policy"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "brazil-economy-contracts-for-first-time",
+   "label": "Brazil Economy Contracts for First Time Since 2021",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0f0fa286e8020bfa",
+      "8a5997c0d1f5720c"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-12-02T12:12:40+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-02/brazil-s-economy-contracts-under-ultra-tight-monetary-policy), [Investing.com](https://www.investing.com/news/economy-news/brazil-economy-contracts-for-first-time-since-2021-as-high-rates-hit-demand-5061351) reported that Brazil's economy contracted for the first time since 2021 in the third quarter."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Brazil Economy Contracts for First Time Since 2021",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-02T12:00:35+00:00"
+ "updated": "2026-12-02T15:05:36+00:00"
 }

@@ -803,24 +803,24 @@
  ],
  "coverage": [
   {
-   "articles": 201,
+   "articles": 202,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 4,
+   "calls": 3,
+   "candidates": 7,
    "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-02",
    "dropped": 2,
    "failed_calls": 0,
-   "groups": 167,
-   "in_stories": 2,
-   "kept": 0,
+   "groups": 183,
+   "in_stories": 6,
+   "kept": 4,
    "merged": 0,
-   "new": 0,
+   "new": 3,
    "rejected": 0,
-   "reported_by_2": 2,
-   "runs": 4,
-   "sent": 4,
+   "reported_by_2": 3,
+   "runs": 5,
+   "sent": 7,
    "skipped": 0,
    "split_calls": 0,
    "updated": 2,
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-02T11:54:57+00:00"
+  "all": "2026-12-02T14:59:08+00:00"
  },
  "narratives": [
   {
@@ -4979,9 +4979,169 @@
    "status": "unchanged",
    "title": "CrowdStrike session token theft research",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "50982f503d9d98bc",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-02T13:15:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/"
+    },
+    {
+     "added": "2026-12-02",
+     "id": "901de14968c85a11",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-02T07:03:20+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft Warns CyberStrikeAI Is Being Used to Attack Linux Servers and Access Customer Data",
+     "type": null,
+     "url": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "cyberstrikeai-isp-attacks",
+   "label": "CyberStrikeAI ISP attacks",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "901de14968c85a11"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-02T07:03:20+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/) reported that Microsoft linked an intrusion at an internet service provider to CyberStrikeAI, an AI-assisted security testing framework used to attack Linux servers and access customer data."
+    },
+    {
+     "articles": [
+      "50982f503d9d98bc"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-02T13:15:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/) reported that Microsoft assessed that CyberStrikeAI sped up an operation and allowed attackers to adapt quickly during an attack on an internet service provider."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "CyberStrikeAI ISP attacks",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "8c37b71c00582dab",
+     "lang": "en",
+     "outlet": "Sophos X-Ops",
+     "published": "2026-12-02T00:00:00+00:00",
+     "publisher": "Sophos X-Ops",
+     "region": null,
+     "section": "intel",
+     "title": "Access granted: Backstage at an ARTEX financial campaign",
+     "type": null,
+     "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "artex-financial-campaign",
+   "label": "ARTEX financial campaign",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "8c37b71c00582dab"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "Sophos X-Ops"
+     ],
+     "published": "2026-12-02T00:00:00+00:00",
+     "text": "[Sophos X-Ops](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) reported that an agentic offensive framework was used to compromise more than 100 targeted organizations within approximately one month."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "ARTEX financial campaign",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-02",
+     "id": "63459833401f5f17",
+     "lang": "en",
+     "outlet": "SentinelLabs",
+     "published": "2026-12-02T14:00:03+00:00",
+     "publisher": "SentinelLabs",
+     "region": null,
+     "section": "intel",
+     "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
+     "type": null,
+     "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "export-controls-and-ai-compute-research",
+   "label": "Export controls and AI compute research",
+   "last_reported": "2026-12-02",
+   "last_updated": "2026-12-02",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "63459833401f5f17"
+     ],
+     "date": "2026-12-02",
+     "group": "all",
+     "outlets": [
+      "SentinelLabs"
+     ],
+     "published": "2026-12-02T14:00:03+00:00",
+     "text": "[SentinelLabs](https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/) reported that Melissa Griffith examined when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the flow of AI compute into China."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Export controls and AI compute research",
+   "topic": "technology-policy"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-02T11:55:13+00:00"
+ "updated": "2026-12-02T14:59:25+00:00"
 }
