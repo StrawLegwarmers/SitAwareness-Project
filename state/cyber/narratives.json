@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 204,
+   "articles": 216,
    "attached_by_code": 0,
-   "calls": 7,
-   "candidates": 26,
-   "continuing": 11,
+   "calls": 8,
+   "candidates": 33,
+   "continuing": 14,
    "corroborated": 1,
    "date": "2026-12-03",
-   "dropped": 2,
+   "dropped": 3,
    "failed_calls": 0,
-   "groups": 176,
-   "in_stories": 29,
-   "kept": 24,
-   "merged": 0,
-   "new": 10,
-   "rejected": 0,
+   "groups": 179,
+   "in_stories": 36,
+   "kept": 28,
+   "merged": 1,
+   "new": 13,
+   "rejected": 1,
    "reported_by_2": 4,
-   "runs": 7,
-   "sent": 26,
+   "runs": 8,
+   "sent": 33,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 8,
+   "updated": 11,
    "waiting": 0
   },
   {
@@ -1148,11 +1148,11 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T20:42:41+00:00"
+  "all": "2026-12-03T23:21:24+00:00"
  },
  "narratives": [
   {
-   "article_count": 37,
+   "article_count": 38,
    "articles": [
     {
      "added": "2026-12-03",
@@ -1166,6 +1166,19 @@
      "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
      "type": null,
      "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "89a6ea27db13745c",
+     "lang": "en",
+     "outlet": "CISA Alerts",
+     "published": "2026-12-03T12:00:00+00:00",
+     "publisher": "CISA",
+     "region": null,
+     "section": "intel",
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "type": null,
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
     },
     {
      "added": "2026-12-03",
@@ -1641,7 +1654,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1651,7 +1664,7 @@
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 2,
+   "outlets_today": 3,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -2571,8 +2584,21 @@
    }
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "ebc439c5dedc0b5a",
+     "lang": "en",
+     "outlet": "Dark Reading",
+     "published": "2026-12-03T20:50:06+00:00",
+     "publisher": "Dark Reading",
+     "region": null,
+     "section": "news",
+     "title": "What We Missed: 1Password Breached Via GitHub Account",
+     "type": null,
+     "url": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account"
+    },
     {
      "added": "2026-11-27",
      "id": "e3ee0f1f5da9b351",
@@ -2652,14 +2678,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-26",
    "group": "all",
    "id": "1password-data-breach",
    "label": "1Password data breach",
    "last_reported": "2026-11-27",
-   "last_updated": "2026-11-27",
-   "outlets_today": 0,
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
    "previous_titles": [
     "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
     "1Password breached through hijacked employee GitHub account, customer names and emails stolen"
@@ -2726,9 +2752,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html) reported that customer data and source code were stolen during the security incident involving backend systems."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
    "title_from": {
     "backing": 3,
@@ -3994,7 +4020,7 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
     {
      "added": "2026-12-03",
@@ -4008,6 +4034,19 @@
      "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
      "type": null,
      "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "86c4ea55e4036f7f",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-03T18:23:43+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
     },
     {
      "added": "2026-12-03",
@@ -4068,7 +4107,7 @@
      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "usb2shell-linux-kernel-vulnerability",
@@ -4077,6 +4116,18 @@
    "last_updated": "2026-12-03",
    "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "86c4ea55e4036f7f"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-03T18:23:43+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html) reported that a critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules."
+    },
     {
      "articles": [
       "f0ae2972b20bbbbf"
@@ -5191,8 +5242,34 @@
    "topic": "cyber"
   },
   {
-   "article_count": 6,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "46357a9eb4462536",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-03T13:51:00+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
+     "type": null,
+     "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "e481819b09f0e91b",
+     "lang": "en",
+     "outlet": "Malwarebytes Labs",
+     "published": "2026-12-03T13:26:08+00:00",
+     "publisher": "Malwarebytes Labs",
+     "region": null,
+     "section": "intel",
+     "title": "Tech giants and the NSA urge faster encryption upgrades",
+     "type": null,
+     "url": "https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades"
+    },
     {
      "added": "2026-12-03",
      "id": "3eac6c93fede5743",
@@ -5278,15 +5355,47 @@
      "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 6,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "nsa-post-quantum-cryptography-transition",
    "label": "NSA Post-Quantum Cryptography Transition",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 4,
+   "merged": [
+    "post-quantum-cryptography-transition-guidance"
+   ],
+   "outlets_today": 6,
+   "previous_titles": [
+    "NSA Urges “Immediate Transition” Post-Quantum Cryptography"
+   ],
    "reports": [
+    {
+     "articles": [
+      "46357a9eb4462536",
+      "e481819b09f0e91b"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Malwarebytes Labs",
+      "SecurityWeek"
+     ],
+     "published": "2026-12-03T13:26:08+00:00",
+     "text": "[Malwarebytes Labs](https://www.malwarebytes.com/blog/ai/2026/12/tech-giants-and-the-nsa-urge-faster-encryption-upgrades), [SecurityWeek](https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/) reported that technology companies and the NSA are urging a faster transition to post-quantum encryption."
+    },
+    {
+     "articles": [
+      "46357a9eb4462536"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-03T13:51:00+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/) reported that the NSA stated AI developers privately disclosed discoveries affecting current cryptography."
+    },
     {
      "articles": [
       "3eac6c93fede5743"
@@ -5347,13 +5456,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "NSA Urges “Immediate Transition” Post-Quantum Cryptography",
+   "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
    "title_from": {
-    "backing": 3,
+    "backing": 5,
     "date": "2026-12-03",
-    "of": 3,
-    "outlet": "Security Magazine",
-    "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-post-quantum-cryptography"
+    "of": 5,
+    "outlet": "SecurityWeek",
+    "url": "https://www.securityweek.com/governments-tech-giants-urge-faster-transition-to-post-quantum-cryptography/"
    },
    "topic": "security"
   },
@@ -6001,9 +6110,85 @@
    "status": "new",
    "title": "Lunex Stealer European Hospitality Campaign",
    "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "e6436751a485dbe2",
+     "lang": "en",
+     "outlet": "Unit 42 (Palo Alto)",
+     "published": "2026-12-03T23:00:13+00:00",
+     "publisher": "Unit 42 (Palo Alto)",
+     "region": null,
+     "section": "intel",
+     "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+     "type": null,
+     "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "the-risk-of-consumer-to-corporate",
+   "label": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "e6436751a485dbe2"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Unit 42 (Palo Alto)"
+     ],
+     "published": "2026-12-03T23:00:13+00:00",
+     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/) reported that automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "49eaaa99eee745e3",
+     "lang": "en",
+     "outlet": "CrowdStrike Blog",
+     "published": "2026-12-03T23:19:47+00:00",
+     "publisher": "CrowdStrike Blog",
+     "region": null,
+     "section": "intel",
+     "title": "Beyond the Container: Securing Kubernetes from Audit Logs to Runtime",
+     "type": null,
+     "url": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "kubernetes-container-security",
+   "label": "Kubernetes container security",
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
+   "reports": [],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Kubernetes container security",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-03T20:42:58+00:00"
+ "updated": "2026-12-03T23:21:43+00:00"
 }
