@@ -2,6 +2,30 @@
  "archived": [
   {
    "article_count": 2,
+   "first_seen": "2026-11-26",
+   "group": "all",
+   "id": "fedex-md-11-miami-runway-overruns",
+   "last_updated": "2026-11-26",
+   "title": "FedEx MD-11 Miami runway overruns"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-11-26",
+   "group": "all",
+   "id": "securing-employees-ai-use-requires-a",
+   "last_updated": "2026-11-26",
+   "title": "Securing Employees’ AI Use Requires a Unified Architecture"
+  },
+  {
+   "article_count": 3,
+   "first_seen": "2026-11-25",
+   "group": "all",
+   "id": "us-treasury-department-fincen-cyber-incident",
+   "last_updated": "2026-11-26",
+   "title": "US Treasury Department FinCEN cyber incident"
+  },
+  {
+   "article_count": 2,
    "first_seen": "2026-11-25",
    "group": "all",
    "id": "iranian-hackers-target-cyprus-infrastructure",
@@ -775,33 +799,33 @@
    "id": "us-cryptocurrency-and-infrastructure-seizure",
    "last_updated": "2026-11-13",
    "title": "FBI Says US Seized $1.2 Billion Worth of Cryptocurrency Stolen From Binance"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-11-13",
-   "group": "all",
-   "id": "lego-bricklink-marketplace-offline",
-   "last_updated": "2026-11-13",
-   "title": "Lego Takes BrickLink Marketplace Offline After Detecting Unusual Activity"
-  },
-  {
-   "article_count": 4,
-   "first_seen": "2026-11-12",
-   "group": "all",
-   "id": "antifox-ai-penetration-testing-platform-attacks",
-   "last_updated": "2026-11-13",
-   "title": "AntiFox AI penetration testing platform attacks"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-11-12",
-   "group": "all",
-   "id": "maersk-and-baker-tilly-data-breaches",
-   "last_updated": "2026-11-12",
-   "title": "Maersk and Baker Tilly data breaches"
   }
  ],
  "coverage": [
+  {
+   "articles": 180,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 2,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-03",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 165,
+   "in_stories": 2,
+   "kept": 2,
+   "merged": 0,
+   "new": 2,
+   "rejected": 0,
+   "reported_by_2": 1,
+   "runs": 1,
+   "sent": 2,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
   {
    "articles": 216,
    "attached_by_code": 0,
@@ -1121,34 +1145,10 @@
    "split_calls": 0,
    "updated": 10,
    "waiting": 0
-  },
-  {
-   "articles": 239,
-   "attached_by_code": 0,
-   "calls": 8,
-   "candidates": 29,
-   "continuing": 8,
-   "corroborated": 0,
-   "date": "2026-11-19",
-   "dropped": 1,
-   "failed_calls": 0,
-   "groups": 207,
-   "in_stories": 42,
-   "kept": 28,
-   "merged": 1,
-   "new": 14,
-   "rejected": 1,
-   "reported_by_2": 4,
-   "runs": 8,
-   "sent": 29,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 3,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-02T23:29:53+00:00"
+  "all": "2026-12-03T03:12:56+00:00"
  },
  "narratives": [
   {
@@ -1612,7 +1612,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1622,7 +1622,7 @@
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1827,9 +1827,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "title_from": {
     "backing": 2,
@@ -2480,120 +2480,6 @@
    }
   },
   {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-11-26",
-     "id": "79fac2fa690ed27e",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-11-25T17:01:30+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "U.S. Treasury’s FinCEN Confirms Cyberattack, Takes Systems Offline After Unauthorized Access",
-     "type": null,
-     "url": "https://cybersecuritynews.com/fincen-confirms-cyberattack/"
-    },
-    {
-     "added": "2026-11-25",
-     "id": "bf08074be63ce364",
-     "lang": "en",
-     "outlet": "CyberScoop",
-     "published": "2026-11-25T13:03:24+00:00",
-     "publisher": "CyberScoop",
-     "region": null,
-     "section": "news",
-     "title": "FinCEN investigates cybersecurity incident, takes systems offline",
-     "type": null,
-     "url": "https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/"
-    },
-    {
-     "added": "2026-11-25",
-     "id": "a36252851cc7054a",
-     "lang": "en",
-     "outlet": "The Record",
-     "published": "2026-11-25T00:00:00+00:00",
-     "publisher": "The Record",
-     "region": null,
-     "section": "news",
-     "title": "Treasury's FinCEN takes systems offline after cybersecurity incident",
-     "type": null,
-     "url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-25",
-   "group": "all",
-   "id": "us-treasury-department-fincen-cyber-incident",
-   "label": "US Treasury Department FinCEN cyber incident",
-   "last_reported": "2026-11-25",
-   "last_updated": "2026-11-26",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "a36252851cc7054a"
-     ],
-     "date": "2026-11-25",
-     "group": "all",
-     "outlets": [
-      "The Record"
-     ],
-     "published": "2026-11-25T00:00:00+00:00",
-     "text": "[The Record](https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident) reported that the Treasury Department took some systems offline after a cybersecurity incident that resulted in unauthorized access to a limited set of systems."
-    },
-    {
-     "articles": [
-      "bf08074be63ce364"
-     ],
-     "date": "2026-11-25",
-     "group": "all",
-     "outlets": [
-      "CyberScoop"
-     ],
-     "published": "2026-11-25T13:03:24+00:00",
-     "text": "[CyberScoop](https://cyberscoop.com/fincen-investigates-cybersecurity-incident-systems-offline/) reported that the filing portal remains operational and deadlines for affected filers have been extended."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "US Treasury Department FinCEN cyber incident",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-11-26",
-     "id": "c54ce71f164d9c17",
-     "lang": "en",
-     "outlet": "CrowdStrike Blog",
-     "published": "2026-11-26T04:42:05+00:00",
-     "publisher": "CrowdStrike Blog",
-     "region": null,
-     "section": "intel",
-     "title": "Securing Employees’ AI Use Requires a Unified Architecture",
-     "type": null,
-     "url": "https://www.crowdstrike.com/en-us/blog/securing-employees-ai-use-requires-unified-architecture/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-26",
-   "group": "all",
-   "id": "securing-employees-ai-use-requires-a",
-   "label": "Securing Employees’ AI Use Requires a Unified Architecture",
-   "last_updated": "2026-11-26",
-   "outlets_today": 0,
-   "reports": [],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Securing Employees’ AI Use Requires a Unified Architecture",
-   "topic": "cyber"
-  },
-  {
    "article_count": 6,
    "articles": [
     {
@@ -2761,76 +2647,6 @@
     "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
    },
    "topic": "security"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-11-26",
-     "id": "029eb0c3d4bc27ae",
-     "lang": "en",
-     "outlet": "AeroTime",
-     "published": "2026-11-26T11:54:35+00:00",
-     "publisher": "AeroTime",
-     "region": null,
-     "section": "aviation",
-     "title": "FedEx MD-11 overruns runway at Miami airport, triggering ground stop",
-     "type": null,
-     "url": "https://www.aerotime.aero/articles/fedex-md-11-runway-overrun-miami-airport"
-    },
-    {
-     "added": "2026-11-26",
-     "id": "8caab8fc6687bb59",
-     "lang": "en",
-     "outlet": "Simple Flying",
-     "published": "2026-11-26T02:52:52+00:00",
-     "publisher": "Simple Flying",
-     "region": null,
-     "section": "aviation",
-     "title": "34-Year-Old FedEx McDonnell Douglas MD-11 Overshoots Runway In Miami, Triggers Ground Stop",
-     "type": null,
-     "url": "https://simpleflying.com/fedex-mcdonnell-douglas-md-11-overshoots-runway-miami-triggers-ground-stop/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-26",
-   "group": "all",
-   "id": "fedex-md-11-miami-runway-overruns",
-   "label": "FedEx MD-11 Miami runway overruns",
-   "last_reported": "2026-11-26",
-   "last_updated": "2026-11-26",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "8caab8fc6687bb59"
-     ],
-     "date": "2026-11-26",
-     "group": "all",
-     "outlets": [
-      "Simple Flying"
-     ],
-     "published": "2026-11-26T02:52:52+00:00",
-     "text": "[Simple Flying](https://simpleflying.com/fedex-mcdonnell-douglas-md-11-overshoots-runway-miami-triggers-ground-stop/) reported that a 34-year-old FedEx McDonnell Douglas MD-11 overshot the runway in Miami and triggered a ground stop with no injuries reported."
-    },
-    {
-     "articles": [
-      "029eb0c3d4bc27ae"
-     ],
-     "date": "2026-11-26",
-     "group": "all",
-     "outlets": [
-      "AeroTime"
-     ],
-     "published": "2026-11-26T11:54:35+00:00",
-     "text": "[AeroTime](https://www.aerotime.aero/articles/fedex-md-11-runway-overrun-miami-airport) reported that a FedEx Express McDonnell Douglas MD-11 freighter overran a runway while landing at Miami International Airport."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "FedEx MD-11 Miami runway overruns",
-   "topic": "infrastructure"
   },
   {
    "article_count": 3,
@@ -4549,14 +4365,14 @@
      "url": "https://cybersecuritynews.com/new-android-malware-3/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "tzrat-android-malware",
    "label": "TZRat Android malware",
    "last_reported": "2026-12-01",
    "last_updated": "2026-12-02",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -4585,7 +4401,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "TZRat Android malware",
    "topic": "security"
   },
@@ -5023,14 +4839,14 @@
      "url": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "cyberstrikeai-isp-attacks",
    "label": "CyberStrikeAI ISP attacks",
    "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5059,7 +4875,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "CyberStrikeAI ISP attacks",
    "topic": "cyber"
   },
@@ -5080,14 +4896,14 @@
      "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "artex-financial-campaign",
    "label": "ARTEX financial campaign",
    "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5102,9 +4918,9 @@
      "text": "[Sophos X-Ops](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) reported that an agentic offensive framework was used to compromise more than 100 targeted organizations within approximately one month."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "ARTEX financial campaign",
    "topic": "cyber"
   },
@@ -5125,14 +4941,14 @@
      "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "export-controls-and-ai-compute-research",
    "label": "Export controls and AI compute research",
    "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5147,9 +4963,9 @@
      "text": "[SentinelLabs](https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/) reported that Melissa Griffith examined when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the flow of AI compute into China."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Export controls and AI compute research",
    "topic": "technology-policy"
   },
@@ -5170,14 +4986,14 @@
      "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "neural-override-rat-deployment",
    "label": "Neural Override RAT deployment",
    "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5192,9 +5008,9 @@
      "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/) reported that Neural Override is an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft, and SCADA commands."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Neural Override RAT deployment",
    "topic": "cyber"
   },
@@ -5231,14 +5047,14 @@
      "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "nsa-post-quantum-cryptography-transition",
    "label": "NSA Post-Quantum Cryptography Transition",
    "last_reported": "2026-12-02",
    "last_updated": "2026-12-02",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5267,12 +5083,102 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "NSA Post-Quantum Cryptography Transition",
    "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "204fa7b7490e5f2f",
+     "lang": "en",
+     "outlet": "Microsoft Threat Intelligence",
+     "published": "2026-12-03T02:34:26+00:00",
+     "publisher": "Microsoft",
+     "region": null,
+     "section": "intel",
+     "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
+     "type": null,
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "softwareok-malware-attack-chain",
+   "label": "SoftwareOK malware attack chain",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "204fa7b7490e5f2f"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Microsoft"
+     ],
+     "published": "2026-12-03T02:34:26+00:00",
+     "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/) reported that Microsoft investigated tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "SoftwareOK malware attack chain",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "8ab148870f124f2a",
+     "lang": "en",
+     "outlet": "OpenSourceMalware",
+     "published": "2026-12-03T03:11:37+00:00",
+     "publisher": "OpenSourceMalware",
+     "region": null,
+     "section": "intel",
+     "title": "PolinRider Improves Redundancy with Fake ESLint Task and Fake API Key",
+     "type": null,
+     "url": "https://opensourcemalware.com/blog/polinrider-redundancy-eslint-gitlab"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "polinrider-malware-campaign",
+   "label": "PolinRider malware campaign",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "8ab148870f124f2a"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "OpenSourceMalware"
+     ],
+     "published": "2026-12-03T03:11:37+00:00",
+     "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/polinrider-redundancy-eslint-gitlab) reported that North Korea continues to experiment with several different places to hide malware in a single GitHub repo to make detection more challenging."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "PolinRider malware campaign",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-02T23:30:10+00:00"
+ "updated": "2026-12-03T03:13:13+00:00"
 }
