@@ -805,22 +805,22 @@
   {
    "articles": 545,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 36,
+   "calls": 6,
+   "candidates": 39,
    "continuing": 20,
    "corroborated": 2,
    "date": "2026-12-03",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 480,
-   "in_stories": 57,
-   "kept": 37,
+   "in_stories": 63,
+   "kept": 43,
    "merged": 4,
-   "new": 13,
+   "new": 16,
    "rejected": 2,
    "reported_by_2": 5,
-   "runs": 5,
-   "sent": 36,
+   "runs": 6,
+   "sent": 39,
    "skipped": 1,
    "split_calls": 0,
    "updated": 12,
@@ -1150,7 +1150,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T15:10:04+00:00"
+  "all": "2026-12-03T17:47:51+00:00"
  },
  "narratives": [
   {
@@ -1691,7 +1691,8 @@
     "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
     "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms",
     "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
-    "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount"
+    "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
+    "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks"
    ],
    "reports": [
     {
@@ -2154,13 +2155,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
+   "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
    "title_from": {
-    "backing": 3,
+    "backing": 2,
     "date": "2026-12-03",
     "of": 3,
-    "outlet": "Oilprice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html"
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-5063010"
    },
    "topic": "energy"
   },
@@ -5152,7 +5153,8 @@
    "outlets_today": 8,
    "previous_titles": [
     "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
-    "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say"
+    "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
+    "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday"
    ],
    "reports": [
     {
@@ -5435,13 +5437,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday",
+   "title": "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
    "title_from": {
-    "backing": 7,
+    "backing": 6,
     "date": "2026-12-03",
     "of": 7,
-    "outlet": "MarketWatch",
-    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=7bcccfbc-4f67-42a4-977b-fb3fa1aa9c54&mod=mw_rss_bulletins"
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-pulse-12-3-2026-video"
    },
    "topic": "business-strategic"
   },
@@ -9981,9 +9983,219 @@
    "status": "new",
    "title": "French government bonds rally",
    "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "c085c77f3c66688b",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-03T15:12:59+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "American Eagle falls as concerns around women's denim business linger",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "05fc054320f2e89b",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-02T22:51:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "American Eagle Shares Fall After Third-Quarter Results Miss Expectations",
+     "type": "international",
+     "url": "https://www.wsj.com/business/earnings/american-eagle-shares-fall-after-third-quarter-results-miss-expectations-de87ff20?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "american-eagle-third-quarter-results",
+   "label": "American Eagle third-quarter results",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "05fc054320f2e89b"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-02T22:51:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/earnings/american-eagle-shares-fall-after-third-quarter-results-miss-expectations-de87ff20?mod=pls_whats_news_us_business_f) reported that American Eagle posted third-quarter results below expectations due to sluggish performance at its namesake stores."
+    },
+    {
+     "articles": [
+      "c085c77f3c66688b"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-03T15:12:59+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/american-eagle-falls-as-concerns-around-womens-denim-business-linger/articleshow/136424640.cms) reported that shares of American Eagle Outfitters plunged 10% in premarket trading on Thursday as concerns around the women's denim business lingered."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "American Eagle third-quarter results",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "d437116b162391e4",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-03T16:03:07+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Victoria’s Secret to wind down operations of Adore Me brand",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "e5611c4e8eeed658",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-03T13:55:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Victoria’s Secret Shutting Down Adore Me Business to Focus on Core Brands",
+     "type": "international",
+     "url": "https://www.wsj.com/business/retail/victorias-secret-to-sunset-adore-me-brand-lifts-outlook-as-loss-narrows-35e0b8da?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "victoria-s-secret-adore-me-closure",
+   "label": "Victoria's Secret Adore Me closure",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "e5611c4e8eeed658"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-03T13:55:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/retail/victorias-secret-to-sunset-adore-me-brand-lifts-outlook-as-loss-narrows-35e0b8da?mod=pls_whats_news_us_business_f) reported that Victoria's Secret expects full-year sales between $7.2 billion and $7.24 billion, up from its previous guidance."
+    },
+    {
+     "articles": [
+      "d437116b162391e4"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-03T16:03:07+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html) reported that Victoria's Secret announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Victoria's Secret Adore Me closure",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "3b4aa1c0de866d8b",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-03T16:43:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Treasury’s Bessent, Japan Finance Minister Katayama Discuss Yen Outlook",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/central-banking/treasurys-bessent-japan-finance-minister-katayama-discuss-yen-outlook-b9ab6d36?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "ccb7c350d0665115",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-03T15:12:13+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Bessent, Katayama Discuss Markets in Call After Yen Decline",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "us-japan-currency-discussions",
+   "label": "US Japan currency discussions",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ccb7c350d0665115"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-03T15:12:13+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop) reported that Treasury Secretary Scott Bessent and Japanese Finance Minister Satsuki Katayama discussed foreign-exchange developments on Thursday."
+    },
+    {
+     "articles": [
+      "3b4aa1c0de866d8b"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-03T16:43:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/central-banking/treasurys-bessent-japan-finance-minister-katayama-discuss-yen-outlook-b9ab6d36?mod=rss_socialeconomyfeed) reported that the yen is trading at a weak level of 160.6 a dollar."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US Japan currency discussions",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-03T15:10:22+00:00"
+ "updated": "2026-12-03T17:48:09+00:00"
 }

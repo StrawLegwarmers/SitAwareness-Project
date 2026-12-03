@@ -805,25 +805,25 @@
   {
    "articles": 204,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 18,
-   "continuing": 7,
+   "calls": 6,
+   "candidates": 20,
+   "continuing": 8,
    "corroborated": 1,
    "date": "2026-12-03",
    "dropped": 2,
    "failed_calls": 0,
    "groups": 176,
-   "in_stories": 23,
-   "kept": 19,
+   "in_stories": 26,
+   "kept": 22,
    "merged": 0,
-   "new": 9,
+   "new": 10,
    "rejected": 0,
    "reported_by_2": 4,
-   "runs": 5,
-   "sent": 18,
+   "runs": 6,
+   "sent": 20,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 6,
+   "updated": 7,
    "waiting": 0
   },
   {
@@ -1148,12 +1148,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T15:01:36+00:00"
+  "all": "2026-12-03T17:40:23+00:00"
  },
  "narratives": [
   {
-   "article_count": 36,
+   "article_count": 37,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "ad211d682f278b22",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-03T14:46:13+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
+     "type": null,
+     "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html"
+    },
     {
      "added": "2026-12-03",
      "dates": [
@@ -1628,23 +1641,35 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
-   "last_reported": "2026-12-01",
+   "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
     "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog"
    ],
    "reports": [
+    {
+     "articles": [
+      "ad211d682f278b22"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-03T14:46:13+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html) reported that a public exploit targets a critical vBulletin flaw, allowing unauthenticated attackers to execute commands and access sensitive forum data."
+    },
     {
      "articles": [
       "33a2af7c90edbfb3"
@@ -1843,9 +1868,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "title_from": {
     "backing": 2,
@@ -5829,9 +5854,79 @@
    "status": "new",
    "title": "UK ransomware payment ban",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "ace9b42d1be058f8",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-03T17:00:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "Lunex Stealer Targets European Hospitality With New Script Chain",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "892f261111fba880",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-03T14:13:09+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "lunex-stealer-european-hospitality-campaign",
+   "label": "Lunex Stealer European Hospitality Campaign",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "892f261111fba880"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-03T14:13:09+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html) reported that cybersecurity researchers disclosed a new delivery chain using a fake Google Translate extension to deliver the Lunex Stealer to European hospitality firms."
+    },
+    {
+     "articles": [
+      "ace9b42d1be058f8"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-03T17:00:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/) stated that ThreatDown discovered the Lunex Stealer swapping MSI installers for a five-stage script chain to target European hospitality."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Lunex Stealer European Hospitality Campaign",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-03T15:01:59+00:00"
+ "updated": "2026-12-03T17:40:48+00:00"
 }
