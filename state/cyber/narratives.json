@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 195,
+   "articles": 204,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 8,
-   "continuing": 3,
+   "calls": 4,
+   "candidates": 16,
+   "continuing": 6,
    "corroborated": 1,
    "date": "2026-12-03",
-   "dropped": 0,
+   "dropped": 2,
    "failed_calls": 0,
-   "groups": 173,
-   "in_stories": 12,
-   "kept": 10,
+   "groups": 176,
+   "in_stories": 20,
+   "kept": 17,
    "merged": 0,
-   "new": 5,
+   "new": 8,
    "rejected": 0,
-   "reported_by_2": 3,
-   "runs": 3,
-   "sent": 8,
+   "reported_by_2": 4,
+   "runs": 4,
+   "sent": 16,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 3,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1148,12 +1148,28 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T09:20:10+00:00"
+  "all": "2026-12-03T12:00:48+00:00"
  },
  "narratives": [
   {
-   "article_count": 35,
+   "article_count": 36,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "dates": [
+      "2026-11-19"
+     ],
+     "id": "9cbbe69d2b0fc788",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-03T09:33:45+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
+    },
     {
      "added": "2026-12-02",
      "dates": [
@@ -1612,17 +1628,17 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
    "last_reported": "2026-12-01",
-   "last_updated": "2026-12-02",
+   "last_updated": "2026-12-03",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1827,9 +1843,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "title_from": {
     "backing": 2,
@@ -5068,8 +5084,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "3eac6c93fede5743",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-03T10:33:22+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "NSA Urges Immediate Move to Post-Quantum Cryptography",
+     "type": null,
+     "url": "https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html"
+    },
     {
      "added": "2026-12-03",
      "id": "d446d865cf8cd800",
@@ -5142,15 +5171,27 @@
      "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "nsa-post-quantum-cryptography-transition",
    "label": "NSA Post-Quantum Cryptography Transition",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "3eac6c93fede5743"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-03T10:33:22+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204594/security/nsa-urges-immediate-move-to-post-quantum-cryptography.html) reported that the NSA urged national security systems to adopt post-quantum cryptography and warned that delays could expose sensitive data."
+    },
     {
      "articles": [
       "d446d865cf8cd800"
@@ -5199,7 +5240,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "NSA Post-Quantum Cryptography Transition",
+   "title": "NSA Urges “Immediate Transition” Post-Quantum Cryptography",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-03",
+    "of": 3,
+    "outlet": "Security Magazine",
+    "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-post-quantum-cryptography"
+   },
    "topic": "security"
   },
   {
@@ -5363,7 +5411,7 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
     {
      "added": "2026-12-03",
@@ -5390,17 +5438,42 @@
      "title": "US Army delays restart of helicopter training flights near Reagan National",
      "type": null,
      "url": "https://www.aerotime.aero/articles/us-army-helicopter-flights-reagan-national-delay"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "a2e1fe63e23b0bcb",
+     "lang": "en",
+     "outlet": "FlightGlobal",
+     "published": "2026-12-02T18:23:55+00:00",
+     "publisher": "FlightGlobal",
+     "region": null,
+     "section": "aviation",
+     "title": "No plans to resume military helicopter flights near Reagan National airport, says US transportation secretary",
+     "type": null,
+     "url": "https://www.flightglobal.com/defence/2026/12/no-plans-to-resume-military-helicopter-flights-near-reagan-national-airport-says-us-transportation-secretary/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "us-army-helicopter-training-flights-delay",
    "label": "US Army helicopter training flights delay",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "a2e1fe63e23b0bcb"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "FlightGlobal"
+     ],
+     "published": "2026-12-02T18:23:55+00:00",
+     "text": "[FlightGlobal](https://www.flightglobal.com/defence/2026/12/no-plans-to-resume-military-helicopter-flights-near-reagan-national-airport-says-us-transportation-secretary/) reported that the US transportation secretary stated there are no plans to resume military helicopter flights near Reagan National airport."
+    },
     {
      "articles": [
       "bcb07f18be29ab8f"
@@ -5429,7 +5502,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "US Army helicopter training flights delay",
+   "title": "US Army delays restart of helicopter training flights near Reagan National",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-03",
+    "of": 2,
+    "outlet": "AeroTime",
+    "url": "https://www.aerotime.aero/articles/us-army-helicopter-flights-reagan-national-delay"
+   },
    "topic": "security"
   },
   {
@@ -5476,9 +5556,197 @@
    "status": "new",
    "title": "PhantomNet and HelloNet cyber attacks in Russia",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "e666e7f32b00da1a",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-03T09:50:15+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Android 17 Update Fixes RCE Flaws That Require No User Interaction",
+     "type": null,
+     "url": "https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html"
+    },
+    {
+     "added": "2026-12-03",
+     "dates": [
+      "2026-12-01"
+     ],
+     "id": "21573e4062b6a257",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-02T15:30:43+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "android-security-updates",
+   "label": "Android security updates",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "21573e4062b6a257"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-02T15:30:43+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html) reported that Google fixed three security flaws in Android 17 QPR2 that could allow remote code execution without user interaction."
+    },
+    {
+     "articles": [
+      "e666e7f32b00da1a"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-03T09:50:15+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html) reported that Google patched Android flaws enabling remote code execution through video decoding and mobile network components."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Android security updates",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "b19df7fb1e67bfa6",
+     "lang": "en",
+     "outlet": "The Guardian Data and computer security",
+     "published": "2026-12-03T09:59:37+00:00",
+     "publisher": "The Guardian Data and computer security",
+     "region": null,
+     "section": "news",
+     "title": "‘No longer a drill’: OpenAI, Anthropic and Microsoft call for urgent switch to advanced encryption",
+     "type": null,
+     "url": "https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "a218a214a50eeea7",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-03T08:00:21+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Google, Microsoft, OpenAI and Anthropic Back CISA Call for Post-Quantum Encryption",
+     "type": null,
+     "url": "https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "tech-companies-post-quantum-encryption-adoption",
+   "label": "Tech companies post-quantum encryption adoption",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a218a214a50eeea7"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-03T08:00:21+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/) reported that Google, Microsoft, OpenAI, Anthropic, Amazon, Apple, Cloudflare, and Oracle backed a U.S. government push for post-quantum cryptography."
+    },
+    {
+     "articles": [
+      "b19df7fb1e67bfa6"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "The Guardian Data and computer security"
+     ],
+     "published": "2026-12-03T09:59:37+00:00",
+     "text": "[The Guardian Data and computer security](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption) reported that OpenAI, Anthropic, and Microsoft issued a statement urging the adoption of post-quantum cryptography."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Tech companies post-quantum encryption adoption",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "3b10af027433b2a3",
+     "lang": "en",
+     "outlet": "Cisco Talos",
+     "published": "2026-12-03T11:00:00+00:00",
+     "publisher": "Cisco",
+     "region": null,
+     "section": "intel",
+     "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+     "type": null,
+     "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "countering-ai-with-ai-reconstructing-uat",
+   "label": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "3b10af027433b2a3"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Cisco"
+     ],
+     "published": "2026-12-03T11:00:00+00:00",
+     "text": "[Cisco](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/) reported that Cisco Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing reconnaissance, credential attacks, and exploit attempts."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-03T09:20:27+00:00"
+ "updated": "2026-12-03T12:01:05+00:00"
 }
