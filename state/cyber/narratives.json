@@ -805,25 +805,25 @@
   {
    "articles": 204,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 16,
-   "continuing": 6,
+   "calls": 5,
+   "candidates": 18,
+   "continuing": 7,
    "corroborated": 1,
    "date": "2026-12-03",
    "dropped": 2,
    "failed_calls": 0,
    "groups": 176,
-   "in_stories": 20,
-   "kept": 17,
+   "in_stories": 23,
+   "kept": 19,
    "merged": 0,
-   "new": 8,
+   "new": 9,
    "rejected": 0,
    "reported_by_2": 4,
-   "runs": 4,
-   "sent": 16,
+   "runs": 5,
+   "sent": 18,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T12:00:48+00:00"
+  "all": "2026-12-03T15:01:36+00:00"
  },
  "narratives": [
   {
@@ -1856,8 +1856,21 @@
    }
   },
   {
-   "article_count": 29,
+   "article_count": 30,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "b0da1208775aebc3",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-03T14:44:24+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/"
+    },
     {
      "added": "2026-12-03",
      "id": "b8db6cb9f132f5a3",
@@ -2245,18 +2258,30 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required"
    ],
    "reports": [
+    {
+     "articles": [
+      "b0da1208775aebc3"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-03T14:44:24+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/) reported that JetBrains fixed a critical authentication bypass vulnerability in TeamCity On-Premises tracked as CVE-2026-136858 that allows unauthenticated attackers to impersonate build agents and grab secrets."
+    },
     {
      "articles": [
       "b8db6cb9f132f5a3"
@@ -2508,7 +2533,7 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
@@ -5744,9 +5769,69 @@
    "status": "new",
    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "6fea2ab10e686223",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-03T13:15:06+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "UK to ban ransomware payments for public sector, critical infrastructure orgs",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "56e562394a086473",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-03T11:33:14+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "UK announces ransomware payment ban for public sector orgs",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "uk-ransomware-payment-ban",
+   "label": "UK ransomware payment ban",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "56e562394a086473",
+      "6fea2ab10e686223"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer",
+      "Help Net Security"
+     ],
+     "published": "2026-12-03T11:33:14+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/), [Help Net Security](https://www.helpnetsecurity.com/2026/12/03/uk-ransomware-payments-ban/) reported that the United Kingdom announced a ban on ransomware payments for public sector organizations and critical national infrastructure providers."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "UK ransomware payment ban",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-03T12:01:05+00:00"
+ "updated": "2026-12-03T15:01:59+00:00"
 }
