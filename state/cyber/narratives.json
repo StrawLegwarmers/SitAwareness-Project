@@ -805,25 +805,25 @@
   {
    "articles": 204,
    "attached_by_code": 0,
-   "calls": 6,
-   "candidates": 20,
-   "continuing": 8,
+   "calls": 7,
+   "candidates": 26,
+   "continuing": 11,
    "corroborated": 1,
    "date": "2026-12-03",
    "dropped": 2,
    "failed_calls": 0,
    "groups": 176,
-   "in_stories": 26,
-   "kept": 22,
+   "in_stories": 29,
+   "kept": 24,
    "merged": 0,
    "new": 10,
    "rejected": 0,
    "reported_by_2": 4,
-   "runs": 6,
-   "sent": 20,
+   "runs": 7,
+   "sent": 26,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 7,
+   "updated": 8,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T17:40:23+00:00"
+  "all": "2026-12-03T20:42:41+00:00"
  },
  "narratives": [
   {
@@ -3994,8 +3994,34 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 3,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "c8f6557fa5ccb95d",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-03T19:21:39+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "f0ae2972b20bbbbf",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-03T17:43:10+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+    },
     {
      "added": "2026-12-03",
      "dates": [
@@ -4042,15 +4068,39 @@
      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "usb2shell-linux-kernel-vulnerability",
    "label": "USB2Shell Linux kernel vulnerability",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 1,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "f0ae2972b20bbbbf"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-03T17:43:10+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html) reported that a critical flaw in CODESYS Control allows attackers to run code on industrial controllers without a password."
+    },
+    {
+     "articles": [
+      "c8f6557fa5ccb95d"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-03T19:21:39+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/) reported that a critical Linux kernel vulnerability dating back nearly 21 years allows remote attackers to bypass firewall rules using crafted IPv6 packets."
+    },
     {
      "articles": [
       "694384a89cdd5a8f"
@@ -4088,10 +4138,17 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/new-usb2shell-attack/) reported that the usb2shell flaw lets a malicious USB device make an unpatched Linux system run commands as root."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "USB2Shell Linux kernel vulnerability",
+   "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-03",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
+   },
    "topic": "cyber"
   },
   {
@@ -5608,8 +5665,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "2de2244adaae1379",
+     "lang": "en",
+     "outlet": "Malwarebytes Labs",
+     "published": "2026-12-03T17:51:48+00:00",
+     "publisher": "Malwarebytes Labs",
+     "region": null,
+     "section": "intel",
+     "title": "Android 17 update fixes flaws that require no user interaction",
+     "type": null,
+     "url": "https://www.malwarebytes.com/blog/bugs/2026/12/android-17-update-fixes-flaws-that-require-no-user-interaction"
+    },
     {
      "added": "2026-12-03",
      "id": "e666e7f32b00da1a",
@@ -5640,14 +5710,14 @@
      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "android-security-updates",
    "label": "Android security updates",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -5677,7 +5747,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Android security updates",
+   "title": "Android 17 Update Fixes RCE Flaws That Require No User Interaction",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-03",
+    "of": 2,
+    "outlet": "Security Affairs",
+    "url": "https://securityaffairs.com/204563/security/android-17-update-fixes-rce-flaws-that-require-no-user-interaction.html"
+   },
    "topic": "cyber"
   },
   {
@@ -5928,5 +6005,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-03T17:40:48+00:00"
+ "updated": "2026-12-03T20:42:58+00:00"
 }
