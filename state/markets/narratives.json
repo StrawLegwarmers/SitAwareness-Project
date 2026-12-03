@@ -805,25 +805,25 @@
   {
    "articles": 545,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 16,
-   "continuing": 9,
+   "calls": 3,
+   "candidates": 22,
+   "continuing": 13,
    "corroborated": 2,
    "date": "2026-12-03",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 480,
-   "in_stories": 27,
-   "kept": 16,
-   "merged": 0,
-   "new": 6,
+   "in_stories": 35,
+   "kept": 22,
+   "merged": 1,
+   "new": 7,
    "rejected": 0,
    "reported_by_2": 5,
-   "runs": 2,
-   "sent": 16,
+   "runs": 3,
+   "sent": 22,
    "skipped": 1,
    "split_calls": 0,
-   "updated": 6,
+   "updated": 9,
    "waiting": 0
   },
   {
@@ -1150,12 +1150,38 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T06:00:05+00:00"
+  "all": "2026-12-03T09:28:15+00:00"
  },
  "narratives": [
   {
-   "article_count": 48,
+   "article_count": 51,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "b5b082076b5386bb",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-03T08:42:35+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Oil Extends Rally as Fresh Hormuz Attacks Raise Supply Risks",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-03/horizons-middle-east-africa-12-3-2026-video"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "83c8f7e196f19f5a",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-03T08:08:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-as-rising-u-s-inventories-offset-middle-east-supply-fears-8a4355c8?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-03",
      "id": "c75d295ecd314a0c",
@@ -1181,6 +1207,19 @@
      "title": "Oil rises for a third day as Gulf shipping attacks increase supply worries",
      "type": "specialist",
      "url": "https://www.investing.com/news/commodities-news/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-5063084"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "e473eda33c49993e",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-03T01:10:27+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-5063010"
     },
     {
      "added": "2026-12-03",
@@ -1636,62 +1675,60 @@
      "title": "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
      "type": "specialist",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-as-Houthi-Attacks-Reignite-Middle-East-Supply-Fears.html"
-    },
-    {
-     "added": "2026-11-20",
-     "id": "990d0c7166b72d90",
-     "lang": "en",
-     "outlet": "Investing.com Commodities",
-     "published": "2026-11-20T04:12:34+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Oil prices gain as Houthi attacks on Riyadh raise supply concerns",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/commodities-news/oil-prices-edge-higher-as-houthi-attacks-on-riyadh-raise-supply-concerns-5040518"
-    },
-    {
-     "added": "2026-11-20",
-     "id": "204d4fe08b31e7d8",
-     "lang": "en",
-     "outlet": "ET Markets",
-     "published": "2026-11-20T02:19:44+00:00",
-     "publisher": "ET Markets",
-     "region": null,
-     "section": "news",
-     "title": "Oil prices edge higher as Houthi attacks on Riyadh raise supply concerns",
-     "type": "regional",
-     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-edge-higher-as-houthi-attacks-on-riyadh-raise-supply-concerns/articleshow/136010331.cms"
-    },
-    {
-     "added": "2026-11-20",
-     "id": "383f2ce6a27e3eb7",
-     "lang": "en",
-     "outlet": "WSJ Markets",
-     "published": "2026-11-20T00:42:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Oil Rises Amid Middle East Tensions",
-     "type": "international",
-     "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-middle-east-tensions-cdf9de83?mod=rss_markets_main"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 6,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
     "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-    "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms"
+    "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms",
+    "Oil Prices Rise as Middle East Supply Disruption Concerns Persist"
    ],
    "reports": [
+    {
+     "articles": [
+      "83c8f7e196f19f5a"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-03T08:08:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-prices-fall-as-rising-u-s-inventories-offset-middle-east-supply-fears-8a4355c8?mod=pls_whats_news_us_business_f) reported that oil prices fell as U.S. government data showed a fourth straight weekly increase in commercial crude inventories."
+    },
+    {
+     "articles": [
+      "b5b082076b5386bb"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-03T08:42:35+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-03/horizons-middle-east-africa-12-3-2026-video) reported that fresh Hormuz attacks raised supply risks and extended the oil rally."
+    },
+    {
+     "articles": [
+      "e473eda33c49993e"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-03T01:10:27+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-5063010) reported that oil extended a three-day rally as Hormuz clashes intensified and supply concerns mounted."
+    },
     {
      "articles": [
       "c75d295ecd314a0c"
@@ -2116,13 +2153,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
+   "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
    "title_from": {
     "backing": 2,
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "of": 3,
-    "outlet": "Wall Street Journal",
-    "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-5063010"
    },
    "topic": "energy"
   },
@@ -6083,8 +6120,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "6e93abd9d82c878b",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-03T07:39:11+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Thames Water profits slide as utility pushes new rescue plan",
+     "type": "international",
+     "url": "https://www.ft.com/content/ccfd6459-a670-4c48-9812-d415de38b01e?syn-25a6b1a6=1"
+    },
     {
      "added": "2026-12-01",
      "id": "35b0dfe2a0b09fb6",
@@ -6138,15 +6188,27 @@
      "url": "https://www.investing.com/news/stock-market-news/thames-water-creditors-to-raise-rescue-offer-to-14-bln-sky-news-93CH-5057263"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "thames-water-rescue-plans",
    "label": "Thames Water rescue plans",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "6e93abd9d82c878b"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-03T07:39:11+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/ccfd6459-a670-4c48-9812-d415de38b01e?syn-25a6b1a6=1) reported that Thames Water profits slid and debt rose as the utility pushed a new rescue plan, faced higher energy costs, and reported an increase in leaks."
+    },
     {
      "articles": [
       "9beeb3374177a8d8"
@@ -6174,9 +6236,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown), [BBC](https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss) reported that senior creditors of Thames Water submitted a revised rescue proposal offering to write off 40% of their debt and inject new funding."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Thames Water creditors offer government ‘golden share’ in rescue plan",
    "title_from": {
     "backing": 3,
@@ -6638,8 +6700,21 @@
    "topic": "diplomacy"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "c4253d27ff02d5b4",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-03T09:12:21+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Ford to end car production in Germany after nearly a century",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/ford-to-end-car-production-in-germany-after-nearly-a-century-5061935"
+    },
     {
      "added": "2026-12-01",
      "id": "409467dfb662e8a9",
@@ -6719,14 +6794,14 @@
      "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "ford-vehicle-production-end-in-germany",
    "label": "Ford vehicle production end in Germany",
    "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -6783,9 +6858,9 @@
      "text": "[Wall Street Journal](https://www.wsj.com/business/autos/ford-motor-to-end-vehicle-production-in-germany-f638d6eb?mod=pls_whats_news_us_business_f) reported that the U.S. automaker said the cost of production in the country and increased competition meant there was no viable path to profitable vehicle manufacturing."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Ford Motor to End Vehicle Production in Germany",
    "title_from": {
     "backing": 3,
@@ -8838,7 +8913,7 @@
    "topic": "business-strategic"
   },
   {
-   "article_count": 9,
+   "article_count": 10,
    "articles": [
     {
      "added": "2026-12-03",
@@ -8865,6 +8940,19 @@
      "title": "US Lawmakers Say Nvidia’s Top Lawyer Contradicted Jensen Huang",
      "type": "international",
      "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-asia-trade-12-3-2026-video"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "1226b76c599ca534",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-03T03:13:30+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "US lawmaker blasts Nvidia’s top lawyer for ‘alarming cluelessness’",
+     "type": "international",
+     "url": "https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1"
     },
     {
      "added": "2026-12-03",
@@ -8958,7 +9046,7 @@
      "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories"
     }
    ],
-   "articles_today": 9,
+   "articles_today": 10,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "nvidia-senate-hearing",
@@ -8967,6 +9055,18 @@
    "last_updated": "2026-12-03",
    "outlets_today": 5,
    "reports": [
+    {
+     "articles": [
+      "1226b76c599ca534"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-03T03:13:30+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/cb35c556-53fa-435b-84d5-47ec585088a0?syn-25a6b1a6=1) reported that US lawmaker John Moolenaar characterized Tim Teter’s testimony on Capitol Hill as part of a pattern of disregard for national security and blasted Nvidia’s top lawyer for alarming cluelessness."
+    },
     {
      "articles": [
       "c0e2879d3cdf9406"
@@ -9273,9 +9373,69 @@
    "status": "new",
    "title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit",
    "topic": "diplomacy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "8e2403c7a45aec72",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-03T08:37:38+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "643bc7bad19c586e",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-03T05:48:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Walmart’s Flipkart names former BlackRock exec as new CEO",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/walmart-names-rohit-bhagat-as-flipkart-ceo-bloomberg-news-reports-5063243"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "walmart-picks-former-blackrock-asia-head",
+   "label": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "643bc7bad19c586e",
+      "8e2403c7a45aec72"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-03T05:48:22+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/03/walmart-blackrock-india-ecommerce-flipkart.html), [Investing.com](https://www.investing.com/news/stock-market-news/walmart-names-rohit-bhagat-as-flipkart-ceo-bloomberg-news-reports-5063243) reported that Walmart picked a former BlackRock Asia head to lead its Indian e-commerce company Flipkart as new CEO."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-03T06:00:24+00:00"
+ "updated": "2026-12-03T09:28:48+00:00"
 }

@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 184,
+   "articles": 195,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 4,
-   "continuing": 1,
-   "corroborated": 0,
+   "calls": 3,
+   "candidates": 8,
+   "continuing": 3,
+   "corroborated": 1,
    "date": "2026-12-03",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 167,
-   "in_stories": 5,
-   "kept": 5,
+   "groups": 173,
+   "in_stories": 12,
+   "kept": 10,
    "merged": 0,
-   "new": 3,
+   "new": 5,
    "rejected": 0,
-   "reported_by_2": 2,
-   "runs": 2,
-   "sent": 4,
+   "reported_by_2": 3,
+   "runs": 3,
+   "sent": 8,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T05:56:47+00:00"
+  "all": "2026-12-03T09:20:10+00:00"
  },
  "narratives": [
   {
@@ -1840,8 +1840,21 @@
    }
   },
   {
-   "article_count": 28,
+   "article_count": 29,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "b8db6cb9f132f5a3",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-03T06:44:42+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
+    },
     {
      "added": "2026-12-01",
      "dates": [
@@ -2216,18 +2229,30 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required"
    ],
    "reports": [
+    {
+     "articles": [
+      "b8db6cb9f132f5a3"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-03T06:44:42+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html) reported that JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication."
+    },
     {
      "articles": [
       "5cad0a5679918157"
@@ -2467,9 +2492,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
    "title_from": {
     "backing": 2,
@@ -5043,8 +5068,37 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "d446d865cf8cd800",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-03T09:00:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/"
+    },
+    {
+     "added": "2026-12-03",
+     "dates": [
+      "2026-12-02"
+     ],
+     "id": "085727b541c85212",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-03T07:03:36+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+    },
     {
      "added": "2026-12-02",
      "dates": [
@@ -5062,6 +5116,19 @@
      "url": "https://cybersecuritynews.com/nsa-post-quantum-cryptography/"
     },
     {
+     "added": "2026-12-03",
+     "id": "decc57ca09e9dc73",
+     "lang": "en",
+     "outlet": "Security Magazine",
+     "published": "2026-12-02T17:30:00+00:00",
+     "publisher": "Security Magazine",
+     "region": null,
+     "section": "news",
+     "title": "NSA Urges “Immediate Transition” Post-Quantum Cryptography",
+     "type": null,
+     "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-post-quantum-cryptography"
+    },
+    {
      "added": "2026-12-02",
      "id": "895ad7fbbcf455cf",
      "lang": "en",
@@ -5075,15 +5142,27 @@
      "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 3,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "nsa-post-quantum-cryptography-transition",
    "label": "NSA Post-Quantum Cryptography Transition",
-   "last_reported": "2026-12-02",
-   "last_updated": "2026-12-02",
-   "outlets_today": 0,
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "d446d865cf8cd800"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-03T09:00:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/) reported that the NSA urges national security system providers to accelerate their PQC plans."
+    },
     {
      "articles": [
       "895ad7fbbcf455cf"
@@ -5097,6 +5176,14 @@
      "text": "[Security Magazine](https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography) reported that the NSA urged an immediate transition to post-quantum cryptography to prevent data exposure, increased costs, and disruption to critical mission systems."
     },
     {
+     "also": [
+      {
+       "date": "2026-12-03",
+       "outlet": "The Hacker News",
+       "published": "2026-12-03T07:03:36+00:00",
+       "url": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
+      }
+     ],
      "articles": [
       "e219a42d22c5371b"
      ],
@@ -5111,7 +5198,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "NSA Post-Quantum Cryptography Transition",
    "topic": "security"
   },
@@ -5274,9 +5361,124 @@
    "status": "new",
    "title": "Foxconn security breach",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "5dd917cecb04cf73",
+     "lang": "en",
+     "outlet": "Simple Flying",
+     "published": "2026-12-03T08:42:04+00:00",
+     "publisher": "Simple Flying",
+     "region": null,
+     "section": "aviation",
+     "title": "US Army Delays Return Of Helicopter Training Near Reagan National Where Midair Crash Killed 67",
+     "type": null,
+     "url": "https://simpleflying.com/us-army-delays-helicopter-training-reagan-national-midair-crash/"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "bcb07f18be29ab8f",
+     "lang": "en",
+     "outlet": "AeroTime",
+     "published": "2026-12-02T21:01:48+00:00",
+     "publisher": "AeroTime",
+     "region": null,
+     "section": "aviation",
+     "title": "US Army delays restart of helicopter training flights near Reagan National",
+     "type": null,
+     "url": "https://www.aerotime.aero/articles/us-army-helicopter-flights-reagan-national-delay"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "us-army-helicopter-training-flights-delay",
+   "label": "US Army helicopter training flights delay",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "bcb07f18be29ab8f"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "AeroTime"
+     ],
+     "published": "2026-12-02T21:01:48+00:00",
+     "text": "[AeroTime](https://www.aerotime.aero/articles/us-army-helicopter-flights-reagan-national-delay) reported that the US Army has postponed plans to resume helicopter training flights through airspace near Ronald Reagan Washington National."
+    },
+    {
+     "articles": [
+      "5dd917cecb04cf73"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Simple Flying"
+     ],
+     "published": "2026-12-03T08:42:04+00:00",
+     "text": "[Simple Flying](https://simpleflying.com/us-army-delays-helicopter-training-reagan-national-midair-crash/) reported that army helicopter training near Reagan National will not resume before 2027."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US Army helicopter training flights delay",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "b7b83cfa79538354",
+     "lang": "en",
+     "outlet": "Kaspersky Securelist",
+     "published": "2026-12-03T07:00:00+00:00",
+     "publisher": "Kaspersky",
+     "region": null,
+     "section": "intel",
+     "title": "From EAGERBEE to PhantomNet 2026: tracing the links between backdoors and the HelloNet campaign in attacks on Russia",
+     "type": null,
+     "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "phantomnet-and-hellonet-cyber-attacks-in",
+   "label": "PhantomNet and HelloNet cyber attacks in Russia",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "b7b83cfa79538354"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Kaspersky"
+     ],
+     "published": "2026-12-03T07:00:00+00:00",
+     "text": "[Kaspersky](https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/) reported on the connections between the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors and the HelloNet campaign in attacks on Russia."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "PhantomNet and HelloNet cyber attacks in Russia",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-03T05:57:04+00:00"
+ "updated": "2026-12-03T09:20:27+00:00"
 }
