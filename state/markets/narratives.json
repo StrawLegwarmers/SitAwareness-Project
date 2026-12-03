@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 541,
+   "articles": 545,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 9,
-   "continuing": 5,
-   "corroborated": 1,
+   "calls": 2,
+   "candidates": 16,
+   "continuing": 9,
+   "corroborated": 2,
    "date": "2026-12-03",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 480,
-   "in_stories": 14,
-   "kept": 10,
+   "in_stories": 27,
+   "kept": 16,
    "merged": 0,
-   "new": 4,
+   "new": 6,
    "rejected": 0,
    "reported_by_2": 5,
-   "runs": 1,
-   "sent": 9,
-   "skipped": 0,
+   "runs": 2,
+   "sent": 16,
+   "skipped": 1,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1150,12 +1150,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T03:15:32+00:00"
+  "all": "2026-12-03T06:00:05+00:00"
  },
  "narratives": [
   {
-   "article_count": 47,
+   "article_count": 48,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "c75d295ecd314a0c",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-03T05:50:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html"
+    },
     {
      "added": "2026-12-03",
      "id": "d0b36131d94ef435",
@@ -1662,29 +1675,16 @@
      "title": "Oil Rises Amid Middle East Tensions",
      "type": "international",
      "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-middle-east-tensions-cdf9de83?mod=rss_markets_main"
-    },
-    {
-     "added": "2026-11-19",
-     "id": "4c86b06adf4f815a",
-     "lang": "en",
-     "outlet": "Oilprice.com",
-     "published": "2026-11-19T09:00:00+00:00",
-     "publisher": "Oilprice.com",
-     "region": null,
-     "section": "news",
-     "title": "The Middle East War Has Wiped 2.8 Billion Barrels Off Global Oil Supply",
-     "type": "specialist",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/The-Middle-East-War-Has-Wiped-28-Billion-Barrels-Off-Global-Oil-Supply.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1692,6 +1692,18 @@
     "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms"
    ],
    "reports": [
+    {
+     "articles": [
+      "c75d295ecd314a0c"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-03T05:50:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Edge-Lower-Despite-Mounting-Middle-East-Supply-Risks.html) reported that oil prices edged lower despite mounting Middle East supply risks."
+    },
     {
      "articles": [
       "075c895b8ead30e9"
@@ -2115,8 +2127,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 35,
+   "article_count": 36,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "43027a6b20de847e",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-03T03:56:40+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold steadies, silver gains on MCX as US payrolls report nears: Gold Silver Rates Live Updates",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-3rd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136399953.cms"
+    },
     {
      "added": "2026-12-02",
      "id": "777964db16839e0f",
@@ -2573,21 +2598,33 @@
      "url": "https://www.investing.com/news/commodities-news/gold-clings-below-4000-as-inflation-fears-fuel-bets-on-bigger-fed-hikes-5020139"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
    "label": "US dollar and gold markets",
-   "last_reported": "2026-12-02",
-   "last_updated": "2026-12-02",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
    ],
    "reports": [
+    {
+     "articles": [
+      "43027a6b20de847e"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-03T03:56:40+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-3rd-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136399953.cms) reported that gold steadied and silver gained on MCX as the US payrolls report nears."
+    },
     {
      "articles": [
       "6dd8cc648fce0d6a",
@@ -2754,9 +2791,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-13/dollar-poised-for-best-week-in-over-a-month-on-fed-hike-bets) reported that the dollar wrapped its best week in over a month and extended a rally fueled by expectations that the Federal Reserve will increase interest rates."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
    "title_from": {
     "backing": 2,
@@ -8801,8 +8838,47 @@
    "topic": "business-strategic"
   },
   {
-   "article_count": 2,
+   "article_count": 9,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "c0e2879d3cdf9406",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-03T05:00:00+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
+     "type": "international",
+     "url": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "ff788c0b5ca7ee95",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-03T04:38:13+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Lawmakers Say Nvidia’s Top Lawyer Contradicted Jensen Huang",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-asia-trade-12-3-2026-video"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "21a3108e5694d7b8",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-03T02:33:15+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia lawyer testifies Alice Huang asked for a job, lawmaker says",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-lawyer-testifies-alice-huang-asked-for-a-job-lawmaker-says-5063101"
+    },
     {
      "added": "2026-12-03",
      "id": "6c63972f88ed96fe",
@@ -8818,6 +8894,32 @@
     },
     {
      "added": "2026-12-03",
+     "id": "a660c8ec361e1870",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-02T23:16:55+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=fd0c49e9-28e2-479c-ae5e-67715eb6c5f0&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "771450f7e31b83ef",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-02T20:39:29+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=7bcccfbc-4f67-42a4-977b-fb3fa1aa9c54&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-03",
      "id": "40d9f5f1725fd117",
      "lang": "en",
      "outlet": "MarketWatch Top Stories",
@@ -8828,17 +8930,76 @@
      "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
      "type": "international",
      "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "245d6a766777d5e5",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-02T16:51:32+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Frustrated over Huang’s evasiveness, lawmakers question Nvidia’s top lawyer",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=121380d7-3a63-4608-869e-fac4c49316fa&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "270ea43ad2331232",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-02T16:46:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Republican and Democratic lawmakers are frustrated with Jensen Huang’s evasiveness. Now they’re grilling Nvidia’s top lawyer.",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 9,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "nvidia-senate-hearing",
    "label": "Nvidia Senate hearing",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 2,
+   "outlets_today": 5,
    "reports": [
+    {
+     "articles": [
+      "c0e2879d3cdf9406"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-03T05:00:00+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1) reported that Nvidia CEO Jensen Huang will publicly testify about a spy scandal and face a US Senate grilling on his affair with an alleged Chinese spy."
+    },
+    {
+     "also": [
+      {
+       "date": "2026-12-03",
+       "outlet": "Bloomberg",
+       "published": "2026-12-03T04:38:13+00:00",
+       "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-asia-trade-12-3-2026-video"
+      }
+     ],
+     "articles": [
+      "245d6a766777d5e5",
+      "270ea43ad2331232"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-02T16:46:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories) reported that Republican and Democratic lawmakers expressed frustration with Jensen Huang’s evasiveness and questioned Nvidia’s top lawyer."
+    },
     {
      "articles": [
       "6c63972f88ed96fe"
@@ -8855,7 +9016,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Nvidia Senate hearing",
+   "title": "US Lawmakers Say Nvidia’s Top Lawyer Contradicted Jensen Huang",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-03",
+    "of": 4,
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-03/the-asia-trade-12-3-2026-video"
+   },
    "topic": "business-strategic"
   },
   {
@@ -8985,9 +9153,129 @@
    "status": "new",
    "title": "Cintas acquisition of UniFirst",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "70112a5dcede7f26",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-03T05:43:28+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "dbfd0c15d9367574",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-02T19:07:13+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Iran threatens to destroy regional energy infrastructure if its own facilities are attacked",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/iran-threatens-to-destroy-regional-energy-infrastructure-if-its-own-facilities-are-attacked-5062333"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "iran-threatens-to-retaliate-regionwide-if",
+   "label": "Iran threatens to retaliate regionwide if its energy sites are hit",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "70112a5dcede7f26",
+      "dbfd0c15d9367574"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-02T19:07:13+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/03/iran-war-trump-hormuz-oil-.html), [Investing.com](https://www.investing.com/news/commodities-news/iran-threatens-to-destroy-regional-energy-infrastructure-if-its-own-facilities-are-attacked-5062333) reported that Iran threatened to destroy energy infrastructure and facilities across the Middle East regionwide if Tehran's own facilities are targeted."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "d900b30b65909bbe",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-03T05:06:24+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US is not inviting IMF, World Bank heads to G20 summit, Bloomberg News reports",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/us-is-not-inviting-imf-world-bank-heads-to-g20-summit-bloomberg-news-reports-5063253"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "23dadd40de41027d",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-03T02:47:59+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-03/us-snubs-imf-world-bank-chiefs-from-trump-s-g20-leaders-summit"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "us-snubs-imf-world-bank-chiefs",
+   "label": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "23dadd40de41027d",
+      "d900b30b65909bbe"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-12-03T02:47:59+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-03/us-snubs-imf-world-bank-chiefs-from-trump-s-g20-leaders-summit), [Investing.com](https://www.investing.com/news/economy-news/us-is-not-inviting-imf-world-bank-heads-to-g20-summit-bloomberg-news-reports-5063253) reported that the Trump administration is leaving out the heads of the International Monetary Fund and World Bank from the upcoming Group of 20 summit in south Florida."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US Snubs IMF, World Bank Chiefs From Trump’s G20 Leaders Summit",
+   "topic": "diplomacy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-03T03:15:51+00:00"
+ "updated": "2026-12-03T06:00:24+00:00"
 }

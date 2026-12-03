@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 180,
+   "articles": 184,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 2,
-   "continuing": 0,
+   "calls": 2,
+   "candidates": 4,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-03",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 165,
-   "in_stories": 2,
-   "kept": 2,
+   "groups": 167,
+   "in_stories": 5,
+   "kept": 5,
    "merged": 0,
-   "new": 2,
+   "new": 3,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 1,
-   "sent": 2,
+   "reported_by_2": 2,
+   "runs": 2,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-03T03:12:56+00:00"
+  "all": "2026-12-03T05:56:47+00:00"
  },
  "narratives": [
   {
@@ -3903,8 +3903,24 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-03",
+     "dates": [
+      "2026-12-02"
+     ],
+     "id": "694384a89cdd5a8f",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-03T04:04:43+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Critical Telnet Flaw Lets Hackers Gain Root Access to Ubuntu and Kali Linux Without Passwords",
+     "type": null,
+     "url": "https://cybersecuritynews.com/netkit-telnet-vulnerability/"
+    },
     {
      "added": "2026-12-01",
      "id": "d8e5c8147121c310",
@@ -3935,15 +3951,27 @@
      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "usb2shell-linux-kernel-vulnerability",
    "label": "USB2Shell Linux kernel vulnerability",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "694384a89cdd5a8f"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-03T04:04:43+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/netkit-telnet-vulnerability/) reported that a critical flaw in the Netkit Telnet server can give remote attackers root access to vulnerable Ubuntu, Kali Linux, and Debian systems without a password."
+    },
     {
      "articles": [
       "32188fb4e0db2c3d"
@@ -3969,9 +3997,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/new-usb2shell-attack/) reported that the usb2shell flaw lets a malicious USB device make an unpatched Linux system run commands as root."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "USB2Shell Linux kernel vulnerability",
    "topic": "cyber"
   },
@@ -5176,9 +5204,79 @@
    "status": "new",
    "title": "PolinRider malware campaign",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-03",
+     "id": "5fc27d42e1db0c3b",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-03T04:26:35+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Foxconn Confirms Data Breach as Hackers Demand $15 Million and Threaten Data Leak",
+     "type": null,
+     "url": "https://cybersecuritynews.com/foxconn-confirms-data-breach/"
+    },
+    {
+     "added": "2026-12-03",
+     "id": "baf55aa51ce06921",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-02T19:28:48+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Foxconn confirms security breach after hackers demand $15 million",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-03",
+   "group": "all",
+   "id": "foxconn-security-breach",
+   "label": "Foxconn security breach",
+   "last_reported": "2026-12-03",
+   "last_updated": "2026-12-03",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "baf55aa51ce06921"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-02T19:28:48+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/) reported that electronics manufacturing giant Foxconn confirmed a security breach after a threat actor known as WhiteArmor claimed it stole 55 GB of data from the company."
+    },
+    {
+     "articles": [
+      "5fc27d42e1db0c3b"
+     ],
+     "date": "2026-12-03",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-03T04:26:35+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/foxconn-confirms-data-breach/) reported that Foxconn confirmed that hackers gained unauthorized access to some of its servers after a group calling itself WhiteArmor claimed it stole 30,120 files and demanded $15 million."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Foxconn security breach",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-03T03:13:13+00:00"
+ "updated": "2026-12-03T05:57:04+00:00"
 }
