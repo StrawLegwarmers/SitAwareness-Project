@@ -803,11 +803,11 @@
  ],
  "coverage": [
   {
-   "articles": 575,
+   "articles": 605,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 15,
-   "continuing": 6,
+   "calls": 5,
+   "candidates": 21,
+   "continuing": 7,
    "corroborated": 0,
    "date": "2026-12-04",
    "dropped": 0,
@@ -815,18 +815,18 @@
     "call 1: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
    ],
    "failed_calls": 1,
-   "groups": 518,
-   "in_stories": 21,
-   "kept": 14,
+   "groups": 556,
+   "in_stories": 32,
+   "kept": 21,
    "merged": 0,
-   "new": 6,
-   "rejected": 2,
-   "reported_by_2": 4,
-   "runs": 4,
-   "sent": 15,
+   "new": 9,
+   "rejected": 3,
+   "reported_by_2": 5,
+   "runs": 5,
+   "sent": 21,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-04T08:11:46+00:00"
+  "all": "2026-12-04T14:02:50+00:00"
  },
  "narratives": [
   {
@@ -4459,7 +4459,7 @@
    "topic": "markets"
   },
   {
-   "article_count": 43,
+   "article_count": 44,
    "articles": [
     {
      "added": "2026-12-04",
@@ -4486,6 +4486,19 @@
      "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
      "type": "regional",
      "url": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "35d07f091397761a",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-04T02:33:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "The Day Jensen Huang’s Master of the Universe Image Crumbled on Capitol Hill",
+     "type": "international",
+     "url": "https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f"
     },
     {
      "added": "2026-12-04",
@@ -4967,22 +4980,9 @@
      "title": "Nvidia’s Huang says he did not believe Alice Huang was a Chinese spy during interactions",
      "type": "specialist",
      "url": "https://www.investing.com/news/stock-market-news/nvidias-huang-says-he-did-not-believe-alice-huang-was-a-chinese-spy-during-interactions-5058830"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "9a1f4b8ba00af699",
-     "lang": "en",
-     "outlet": "BBC Business",
-     "published": "2026-12-01T07:59:30+00:00",
-     "publisher": "BBC",
-     "region": null,
-     "section": "news",
-     "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-     "type": "international",
-     "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
@@ -4996,13 +4996,25 @@
     "nvidia-china-chip-smuggling-inquiry",
     "nvidia-capitol-hill-hearings"
    ],
-   "outlets_today": 3,
+   "outlets_today": 4,
    "previous_titles": [
     "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
     "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
     "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday"
    ],
    "reports": [
+    {
+     "articles": [
+      "35d07f091397761a"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-04T02:33:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/the-day-jensen-huangs-master-of-the-universe-image-crumbled-on-capitol-hill-0b47b6c5?mod=pls_whats_news_us_business_f) reported that senators pressed the Nvidia CEO over conflicting realities between his management style and his testimony about compliance and security."
+    },
     {
      "articles": [
       "acb6a8fc913e0df9"
@@ -10604,9 +10616,275 @@
    "status": "new",
    "title": "Indonesia rare earth reserves",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "e12259f55d7e613c",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-03T23:08:47+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "e2aac71b267e8939",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-03T21:38:21+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "And the Oscar goes to: YouTube. For a lot less than Disney used to pay",
+     "type": "international",
+     "url": "https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "youtube-academy-awards-broadcast-deal",
+   "label": "YouTube Academy Awards broadcast deal",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "e2aac71b267e8939"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-03T21:38:21+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/df8c250a-769e-49da-8363-a0224258cfb8?syn-25a6b1a6=1) reported that YouTube will pay $83mn a year to show the Academy Awards."
+    },
+    {
+     "articles": [
+      "e12259f55d7e613c"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-03T23:08:47+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html) reported that YouTube reached a multiyear deal to air the Oscars for $415 million."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "YouTube Academy Awards broadcast deal",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "23af91dd5f01c97d",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-04T12:42:13+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Trump Claims Fed’s Warsh Called Him to Praise US Economy",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "524e73bb865de0e3",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-03T22:50:01+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "federal-reserve-policy-and-economy",
+   "label": "Federal Reserve policy and economy",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "524e73bb865de0e3"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-03T22:50:01+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html) reported that Trump said he received a phone call from Warsh ahead of a Fed meeting to discuss the economy and the labor market."
+    },
+    {
+     "articles": [
+      "23af91dd5f01c97d"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-04T12:42:13+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-04/trump-claims-fed-s-warsh-called-him-to-praise-us-economy-video) reported that President Donald Trump said Federal Reserve Chairman Kevin Warsh called him to praise the state of the US economy."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Federal Reserve policy and economy",
+   "topic": "economy"
+  },
+  {
+   "article_count": 6,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "47c7faff6db63ed7",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-04T13:26:12+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Nasdaq futures fall as OpenAI report revives AI concerns: Stock Market Live Updates",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "5066d94916325b46",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-04T12:42:59+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Nasdaq futures slide as OpenAI report rekindles AI concerns",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "00f6300ad7e2291f",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-04T10:35:14+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "3e10328cd2ca633a",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-04T10:12:10+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Global AI chip stocks fall on report OpenAI revenue missed internal target",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/global-ai-chip-stocks-fall-on-report-openai-revenue-missed-internal-target-5066719"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "d571e40a2117119c",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-04T09:42:34+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "3ccc7931268ccca2",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-04T02:19:13+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms"
+    }
+   ],
+   "articles_today": 6,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "neoclouds-chip-stocks-plunge-as-wsj",
+   "label": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "3ccc7931268ccca2",
+      "d571e40a2117119c"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "ET Markets",
+      "Investing.com"
+     ],
+     "published": "2026-12-04T02:19:13+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow/articleshow/136437930.cms), [Investing.com](https://www.investing.com/news/economy-news/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow-5065973) reported that the dollar is heading for its sixth weekly gain."
+    },
+    {
+     "articles": [
+      "47c7faff6db63ed7",
+      "5066d94916325b46"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Investing.com",
+      "ET Markets"
+     ],
+     "published": "2026-12-04T12:42:59+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/wall-st-futures-retreat-as-openai-report-rekindles-ai-concerns-5066825), [ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-fed-rate-hike-coreweave-nebius-nvidia-sentinelone-openai-spacex-anthropic-meta-tesla-treasury-yield-news-4th-december-2026/liveblog/136455914.cms) reported that Nasdaq futures slid and fell as the OpenAI report revived AI concerns."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "topic": "markets"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-04T10:47:51+00:00"
+ "updated": "2026-12-04T14:03:11+00:00"
 }

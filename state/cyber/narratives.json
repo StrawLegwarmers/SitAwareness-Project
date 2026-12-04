@@ -805,25 +805,25 @@
   {
    "articles": 211,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 4,
-   "continuing": 2,
+   "calls": 4,
+   "candidates": 10,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-04",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 174,
-   "in_stories": 6,
-   "kept": 5,
-   "merged": 0,
-   "new": 2,
+   "in_stories": 17,
+   "kept": 15,
+   "merged": 1,
+   "new": 6,
    "rejected": 0,
-   "reported_by_2": 2,
-   "runs": 4,
-   "sent": 4,
+   "reported_by_2": 6,
+   "runs": 5,
+   "sent": 10,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1148,12 +1148,38 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-04T10:38:10+00:00"
+  "all": "2026-12-04T13:54:22+00:00"
  },
  "narratives": [
   {
-   "article_count": 38,
+   "article_count": 40,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "39d6dcac051d4e6a",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-04T11:30:05+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Critical vBulletin2Shell Flaw Lets Hackers Execute Server Commands Without Login",
+     "type": null,
+     "url": "https://cybersecuritynews.com/critical-vbulletin2shell-flaw/"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "cba8558e4125f890",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-03T21:04:26+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Critical vBulletin flaw lets attackers run commands without logging in",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
+    },
     {
      "added": "2026-12-03",
      "id": "ad211d682f278b22",
@@ -1654,23 +1680,47 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
-   "last_reported": "2026-12-03",
-   "last_updated": "2026-12-03",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 0,
+   "outlets_today": 2,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
     "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog"
    ],
    "reports": [
+    {
+     "articles": [
+      "cba8558e4125f890"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-03T21:04:26+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/) reported that a critical remote code execution flaw in vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request."
+    },
+    {
+     "articles": [
+      "39d6dcac051d4e6a"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-04T11:30:05+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/critical-vbulletin2shell-flaw/) reported that the vBulletin2Shell flaw lets attackers run operating system commands on unpatched, self-hosted servers without signing in."
+    },
     {
      "articles": [
       "ad211d682f278b22"
@@ -1883,7 +1933,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "title_from": {
     "backing": 2,
@@ -5971,8 +6021,21 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "724608ac48f1c5ca",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-04T13:22:43+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Meta risks hefty EU fine over millions of scam ads on Facebook and Instagram",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/04/meta-scam-ads-facebook-instagram-eu-dsa/"
+    },
     {
      "added": "2026-12-04",
      "id": "3bccb17142164718",
@@ -6003,14 +6066,14 @@
      "url": "https://cybersecuritynews.com/facebook-instagram-scam-ads/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "meta-eu-scam-ads-investigation",
    "label": "Meta EU scam ads investigation",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -6040,11 +6103,298 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Meta EU scam ads investigation",
+   "title": "EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-04",
+    "of": 2,
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/facebook-instagram-scam-ads/"
+   },
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "6caae094163042fa",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-04T12:41:06+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "6d9694edb0308817",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-03T14:14:17+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "device-code-phishing-campaign",
+   "label": "Device code phishing campaign",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "6d9694edb0308817"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-03T14:14:17+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/) reported that hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations."
+    },
+    {
+     "articles": [
+      "6caae094163042fa"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-04T12:41:06+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/) reported that Huntress stated the campaign registered 468 attacker-controlled Windows devices in the Microsoft Entra ID tenants of 305 organizations."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Device code phishing campaign",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "9e5ce110d3b7747a",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-04T12:02:04+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "b51326bf88ad907b",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-03T16:04:12+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+     "type": null,
+     "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "chinese-espionage-gitdoor-and-graphdoor-campaign",
+   "label": "Chinese espionage GitDoor and GraphDoor campaign",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b51326bf88ad907b"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-03T16:04:12+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/) reported that a threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors."
+    },
+    {
+     "articles": [
+      "9e5ce110d3b7747a"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-04T12:02:04+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html) reported that a recently disclosed intrusion set using GitHub for command-and-control exposed a cyber espionage campaign that exposed 80,409 espionage commands from Chinese-speaking hackers."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Chinese espionage GitDoor and GraphDoor campaign",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "35e7a2f8bf2ddabd",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-04T10:56:23+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "93e5470abd9bd659",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-04T04:19:14+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "acronis-cpanel-backup-plugin-vulnerability-exploit",
+   "label": "Acronis cPanel backup plugin vulnerability exploitation",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "93e5470abd9bd659"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-04T04:19:14+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html) reported that CISA added a high-severity security flaw impacting the Acronis Backup plugin for cPanel to its catalog."
+    },
+    {
+     "articles": [
+      "35e7a2f8bf2ddabd"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-04T10:56:23+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/) reported that attackers have exploited an incorrect authorization vulnerability, CVE-2026-87887, in Acronis backup add-ons for cPanel, WebHost Manager, and Plesk."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Acronis cPanel backup plugin vulnerability exploitation",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "1186081f8d22b5de",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-04T11:31:43+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Zimbra Flaws Let Attackers Hijack Mailboxes and Bypass Password Resets",
+     "type": null,
+     "url": "https://securityaffairs.com/204630/hacking/zimbra-flaws-let-attackers-hijack-mailboxes-and-bypass-password-resets.html"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "443898d3a8f8eaf5",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-04T07:26:58+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "zimbra-collaboration-suite-mailbox-persistence-vul",
+   "label": "Zimbra collaboration suite mailbox persistence vulnerabilities",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "443898d3a8f8eaf5"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-04T07:26:58+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html) reported that an unpatched Zimbra flaw lets an attacker who takes over a mailbox in Zimbra Collaboration Suite quietly retain access after the owner changes passwords."
+    },
+    {
+     "articles": [
+      "1186081f8d22b5de"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-04T11:31:43+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204630/hacking/zimbra-flaws-let-attackers-hijack-mailboxes-and-bypass-password-resets.html) reported that five Zimbra vulnerabilities remain unpatched, allowing attackers to hijack mailboxes, manipulate calendars, and retain access after password resets."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Zimbra collaboration suite mailbox persistence vulnerabilities",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-04T10:38:31+00:00"
+ "updated": "2026-12-04T13:54:58+00:00"
 }
