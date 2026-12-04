@@ -805,10 +805,10 @@
   {
    "articles": 605,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 21,
-   "continuing": 7,
-   "corroborated": 0,
+   "calls": 6,
+   "candidates": 27,
+   "continuing": 10,
+   "corroborated": 1,
    "date": "2026-12-04",
    "dropped": 0,
    "errors": [
@@ -816,17 +816,17 @@
    ],
    "failed_calls": 1,
    "groups": 556,
-   "in_stories": 32,
-   "kept": 21,
+   "in_stories": 42,
+   "kept": 25,
    "merged": 0,
-   "new": 9,
-   "rejected": 3,
+   "new": 12,
+   "rejected": 6,
    "reported_by_2": 5,
-   "runs": 5,
-   "sent": 21,
+   "runs": 6,
+   "sent": 27,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 6,
+   "updated": 8,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-04T14:02:50+00:00"
+  "all": "2026-12-04T16:48:12+00:00"
  },
  "narratives": [
   {
@@ -2872,8 +2872,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "cac30e75521fc420",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-04T15:02:32+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "ECB may need to raise rates into restrictive territory, Nagel says",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/ecb-may-need-to-raise-rates-into-restrictive-territory-nagel-says-5067616"
+    },
     {
      "added": "2026-12-01",
      "id": "672f067dc050f6d8",
@@ -2953,14 +2966,14 @@
      "url": "https://www.bloomberg.com/news/articles/2026-11-20/ecb-needs-december-rate-hike-into-restrictive-zone-nagel-says"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-20",
    "group": "all",
    "id": "european-central-bank-interest-rates",
    "label": "European Central Bank interest rates",
    "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_updated": "2026-12-04",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -3023,9 +3036,9 @@
      "text": "[Investing.com](https://www.investing.com/news/economy-news/ecbs-nagel-will-likely-need-to-act-in-december-but-price-expectations-remain-anchored-5042238) reported that ECB's Nagel stated the bank will likely need to act in December while price expectations remain anchored."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "European Central Bank interest rates",
    "topic": "economy"
   },
@@ -7617,8 +7630,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "f7e10519137a1aba",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-04T15:44:33+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US natural gas futures fall on mild weather forecast",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/us-natural-gas-futures-fall-on-mild-weather-forecast-93CH-5067664"
+    },
     {
      "added": "2026-12-01",
      "id": "85ea2a18e6ddb1c0",
@@ -7646,16 +7672,24 @@
      "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "u-s-natural-gas-futures-rebound",
    "label": "U.S. natural gas futures rebound",
    "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_updated": "2026-12-04",
+   "outlets_today": 1,
    "reports": [
     {
+     "also": [
+      {
+       "date": "2026-12-04",
+       "outlet": "Investing.com",
+       "published": "2026-12-04T15:44:33+00:00",
+       "url": "https://www.investing.com/news/commodities-news/us-natural-gas-futures-fall-on-mild-weather-forecast-93CH-5067664"
+      }
+     ],
      "articles": [
       "a81bd0845c729dd5"
      ],
@@ -7668,9 +7702,9 @@
      "text": "[Wall Street Journal](https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-rebound-with-help-from-weather-8119d62e?mod=rss_markets_main) reported that U.S. natural gas futures were higher as near-term weather forecasts added some cold."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "U.S. natural gas futures rebound",
    "topic": "energy"
   },
@@ -10688,7 +10722,7 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
     {
      "added": "2026-12-04",
@@ -10715,16 +10749,42 @@
      "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
      "type": "international",
      "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "3e67d00219557074",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-03T21:42:30+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump says Fed chair Warsh called him ahead of rate decision",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/trump-says-fed-chair-warsh-called-him-ahead-of-rate-decision-5065577"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "dbefa01aaa57d34a",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-03T20:13:00+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump says US should lower interest rates, spoke with Fed Chair Warsh",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/trump-says-usshould-lower-interest-rates-spoke-with-fed-chairwarsh-5065314"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "federal-reserve-policy-and-economy",
    "label": "Federal Reserve policy and economy",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -10754,7 +10814,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Federal Reserve policy and economy",
+   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-04",
+    "of": 2,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+   },
    "topic": "economy"
   },
   {
@@ -10882,9 +10949,197 @@
    "status": "new",
    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
    "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "fbff2834a7f332e7",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-04T15:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "UK Mulls Changes to Wind Power Trade to Slash Grid Balancing Cost",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Mulls-Changes-to-Wind-Power-Trade-to-Slash-Grid-Balancing-Cost.html"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "54a1e4d390bbf9d5",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-04T07:38:12+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "UK Eyes Wind Power Trading Curbs to Tame Soaring Grid Costs",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "uk-wind-power-trading-rules",
+   "label": "UK wind power trading rules",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "54a1e4d390bbf9d5"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-04T07:38:12+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/uk-eyes-wind-power-trading-curbs-to-tame-soaring-grid-costs) reported that Britain’s energy regulator is considering new rules to prevent Scottish wind farms from selling power into the wholesale market when the grid is congested."
+    },
+    {
+     "articles": [
+      "fbff2834a7f332e7"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-04T15:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/UK-Mulls-Changes-to-Wind-Power-Trade-to-Slash-Grid-Balancing-Cost.html) reported that the UK’s energy regulator is in talks with the National Energy System Operator to change wind power trading rules."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "UK wind power trading rules",
+   "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "5049973c9053d74e",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-04T13:57:27+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "01180eb16950f77c",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-04T10:00:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Global Growth Resilient But AI Risks to Test Buffers, OECD Says",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/global-growth-resilient-but-ai-risks-to-test-buffers-oecd-says"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "oecd-global-growth-forecast",
+   "label": "OECD global growth forecast",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "5049973c9053d74e"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-04T13:57:27+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html) reported that the OECD raised its global growth forecast while warning that inflation, high debt, and financial market risks could test economic cushions."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "OECD global growth forecast",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "382ca1cef85a1735",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-04T13:53:11+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say: Reuters",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "145a63b1ba2e3b0b",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-04T13:30:39+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "sk-hynix-new-york-factory-plan",
+   "label": "SK Hynix New York factory plan",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "145a63b1ba2e3b0b",
+      "382ca1cef85a1735"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-04T13:30:39+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/04/sk-hynix-drops-45-billion-factory-plan-in-upstate-new-york.html), [Investing.com](https://www.investing.com/news/stock-market-news/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-5067332) reported that SK Hynix dropped a 45 billion dollar NAND factory plan in upstate New York according to sources."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "SK Hynix New York factory plan",
+   "topic": "business-strategic"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-04T14:03:11+00:00"
+ "updated": "2026-12-04T16:48:34+00:00"
 }

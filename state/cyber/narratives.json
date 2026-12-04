@@ -805,22 +805,22 @@
   {
    "articles": 211,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 10,
-   "continuing": 3,
+   "calls": 5,
+   "candidates": 12,
+   "continuing": 4,
    "corroborated": 0,
    "date": "2026-12-04",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 174,
-   "in_stories": 17,
-   "kept": 15,
+   "in_stories": 19,
+   "kept": 16,
    "merged": 1,
-   "new": 6,
+   "new": 7,
    "rejected": 0,
    "reported_by_2": 6,
-   "runs": 5,
-   "sent": 10,
+   "runs": 6,
+   "sent": 12,
    "skipped": 0,
    "split_calls": 0,
    "updated": 3,
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-04T13:54:22+00:00"
+  "all": "2026-12-04T16:37:26+00:00"
  },
  "narratives": [
   {
@@ -6184,8 +6184,24 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "dates": [
+      "2026-12-02"
+     ],
+     "id": "0050e13f102a391c",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-04T14:24:17+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "80,409 Espionage Commands by Chinese-Speaking Hackers Exposed on GitHub",
+     "type": null,
+     "url": "https://cybersecuritynews.com/chinese-espionage-commands-exposed/"
+    },
     {
      "added": "2026-12-04",
      "id": "9e5ce110d3b7747a",
@@ -6213,14 +6229,14 @@
      "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "chinese-espionage-gitdoor-and-graphdoor-campaign",
    "label": "Chinese espionage GitDoor and GraphDoor campaign",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -6250,7 +6266,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Chinese espionage GitDoor and GraphDoor campaign",
+   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-04",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html"
+   },
    "topic": "cyber"
   },
   {
@@ -6392,9 +6415,54 @@
    "status": "new",
    "title": "Zimbra collaboration suite mailbox persistence vulnerabilities",
    "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "404d38655368f107",
+     "lang": "en",
+     "outlet": "Check Point Research",
+     "published": "2026-12-04T14:00:48+00:00",
+     "publisher": "Check Point Research",
+     "region": null,
+     "section": "intel",
+     "title": "Hidden Infostealers in Browser Extensions: A YouTube Campaign Targeting Roblox Players",
+     "type": null,
+     "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "roblox-youtube-browser-extension-infostealer-campa",
+   "label": "Roblox YouTube browser extension infostealer campaign",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "404d38655368f107"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Check Point Research"
+     ],
+     "published": "2026-12-04T14:00:48+00:00",
+     "text": "[Check Point Research](https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/) reported that a YouTube campaign targeting Roblox players used hidden infostealers in browser extensions."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Roblox YouTube browser extension infostealer campaign",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-04T13:54:58+00:00"
+ "updated": "2026-12-04T16:37:43+00:00"
 }
