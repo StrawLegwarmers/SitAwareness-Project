@@ -805,9 +805,9 @@
   {
    "articles": 605,
    "attached_by_code": 0,
-   "calls": 6,
-   "candidates": 27,
-   "continuing": 10,
+   "calls": 7,
+   "candidates": 33,
+   "continuing": 12,
    "corroborated": 1,
    "date": "2026-12-04",
    "dropped": 0,
@@ -816,17 +816,17 @@
    ],
    "failed_calls": 1,
    "groups": 556,
-   "in_stories": 42,
-   "kept": 25,
-   "merged": 0,
-   "new": 12,
+   "in_stories": 56,
+   "kept": 33,
+   "merged": 1,
+   "new": 16,
    "rejected": 6,
    "reported_by_2": 5,
-   "runs": 6,
-   "sent": 27,
+   "runs": 7,
+   "sent": 33,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 8,
+   "updated": 10,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-04T16:48:12+00:00"
+  "all": "2026-12-04T19:55:39+00:00"
  },
  "narratives": [
   {
@@ -4472,8 +4472,34 @@
    "topic": "markets"
   },
   {
-   "article_count": 44,
+   "article_count": 46,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "d64dbab564dab699",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-04T17:37:31+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
+     "type": "international",
+     "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "c81755b6fb23fbf2",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-04T13:49:03+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html"
+    },
     {
      "added": "2026-12-04",
      "id": "84b9f24b6296e38d",
@@ -4967,35 +4993,9 @@
      "title": "Jensen Huang tells lawmakers Nvidia didn’t believe it was selling chips that would go to China — and he says the government didn’t warn him about potential spy",
      "type": "international",
      "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "4a2fd51e6d22f3df",
-     "lang": "en",
-     "outlet": "CNBC Top News",
-     "published": "2026-12-01T14:27:00+00:00",
-     "publisher": "CNBC",
-     "region": null,
-     "section": "news",
-     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-     "type": "international",
-     "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "3f6755e68c12b14b",
-     "lang": "en",
-     "outlet": "Investing.com Stock Markets",
-     "published": "2026-12-01T14:12:56+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Nvidia’s Huang says he did not believe Alice Huang was a Chinese spy during interactions",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/stock-market-news/nvidias-huang-says-he-did-not-believe-alice-huang-was-a-chinese-spy-during-interactions-5058830"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 6,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
@@ -5007,15 +5007,30 @@
     "nvidia-congressional-investigation",
     "nvidia-senate-hearing",
     "nvidia-china-chip-smuggling-inquiry",
-    "nvidia-capitol-hill-hearings"
+    "nvidia-capitol-hill-hearings",
+    "trump-says-he-saw-nothing-criminal"
    ],
-   "outlets_today": 4,
+   "outlets_today": 6,
    "previous_titles": [
     "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
     "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
     "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday"
    ],
    "reports": [
+    {
+     "articles": [
+      "c81755b6fb23fbf2",
+      "d64dbab564dab699"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Financial Times"
+     ],
+     "published": "2026-12-04T13:49:03+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html), [Financial Times](https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1) reported that US President Trump said he saw nothing criminal in Huang's testimony and wants Congress to wrap hearings."
+    },
     {
      "articles": [
       "35d07f091397761a"
@@ -5928,8 +5943,21 @@
    "topic": "business"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "7aa716346086c3b9",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-04T18:00:11+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton",
+     "type": "international",
+     "url": "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1"
+    },
     {
      "added": "2026-11-30",
      "id": "7f918714e332594e",
@@ -5970,14 +5998,14 @@
      "url": "https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "lvmh-appoints-deputy-damien-bertrand-as",
    "label": "LVMH Appoints Deputy Damien Bertrand as Louis Vuitton’s CEO",
    "last_reported": "2026-11-30",
-   "last_updated": "2026-11-30",
-   "outlets_today": 0,
+   "last_updated": "2026-12-04",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -6006,9 +6034,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-30/lvmh-appoints-deputy-damien-bertrand-as-louis-vuitton-s-ceo), [Wall Street Journal](https://www.wsj.com/business/retail/lvmh-names-new-ceo-for-louis-vuitton-amid-fashion-sales-slump-02a26392?mod=pls_whats_news_us_business_f) reported that LVMH Moët Hennessy Louis Vuitton SE appointed Damien Bertrand as chief executive officer of Louis Vuitton."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Louis Vuitton Gets a New Boss as Parent LVMH Aims to Beat Fashion Sales Slump",
    "title_from": {
     "backing": 2,
@@ -6830,8 +6858,34 @@
    "topic": "economy"
   },
   {
-   "article_count": 5,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "befe849bf6799d9e",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-04T19:12:43+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Christine Lagarde picked to head World Economic Forum, host of Davos summit",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/christine-lagarde-elected-as-next-world-economic-forum-chair-5067794"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "31d250dd983423d7",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-04T17:49:09+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "World Economic Forum Offers ECB’s Lagarde Role of Chair",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair"
+    },
     {
      "added": "2026-12-01",
      "id": "49598fb57951dafc",
@@ -6898,15 +6952,27 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "world-economic-forum-leadership",
    "label": "World Economic Forum leadership",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-02",
-   "outlets_today": 0,
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "31d250dd983423d7"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-04T17:49:09+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair) reported that the World Economic Forum offered the role of chairwoman to former European Central Bank President Christine Lagarde."
+    },
     {
      "articles": [
       "20c1548c747e68ce",
@@ -6924,7 +6990,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Christine Lagarde set to be named as chair of Davos organiser WEF",
    "title_from": {
     "backing": 3,
@@ -11137,9 +11203,268 @@
    "status": "new",
    "title": "SK Hynix New York factory plan",
    "topic": "business-strategic"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "045b684314ce0525",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-04T19:22:10+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Kazakh billionaire charged with $4bn fraud by SEC",
+     "type": "international",
+     "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "a5f07a1531d6f1ee",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-04T18:33:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Kazakh billionaire and international chess chief hit with SEC fraud charges",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3936f713-a85a-42e8-99d4-bb878251b570&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "032209c10e446f20",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-04T18:19:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "675aeb3b1a8b3751",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-04T14:07:06+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "freedom-holding-sec-fraud-charges",
+   "label": "Freedom Holding SEC fraud charges",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "675aeb3b1a8b3751"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-04T14:07:06+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/sec-accuses-billionaire-kazakh-brokerage-ceo-firm-of-fraud) reported that the SEC accused Kazakhstan-based brokerage Freedom Holding Corp. and its billionaire founder of running an extensive and ongoing fraud over the company's business and hiding $4 billion."
+    },
+    {
+     "articles": [
+      "032209c10e446f20"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-04T18:19:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories) reported that Freedom Holding Corp.'s stock fell by 30% and lost more than $3 billion in market cap."
+    },
+    {
+     "articles": [
+      "045b684314ce0525"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-04T19:22:10+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1) reported that Wall Street regulators alleged Timur Turlov's Freedom Holding failed to execute trades for millions of shares of US IPO securities."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Kazakh billionaire and international chess chief hit with SEC fraud charges",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-04",
+    "of": 2,
+    "outlet": "MarketWatch",
+    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3936f713-a85a-42e8-99d4-bb878251b570&mod=mw_rss_bulletins"
+   },
+   "topic": "business"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "e46026be019d42c8",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-04T19:24:35+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia shares slide as Semafor reports company expected to delay 10-Q filing",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "e541b48f1cf2b783",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-04T15:05:05+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia’s stock slides as report says the company may miss a key deadline",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=d6a596cb-abd6-4a84-95de-37aa156acbce&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "e4b0cc76c86c7e33",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-04T14:59:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "nvidia-filing-deadline-reports",
+   "label": "Nvidia filing deadline reports",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "e46026be019d42c8",
+      "e4b0cc76c86c7e33",
+      "e541b48f1cf2b783"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "MarketWatch",
+      "Investing.com"
+     ],
+     "published": "2026-12-04T14:59:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories), [Investing.com](https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502) reported that Nvidia's stock slid as a report said the company may miss its 10-Q filing deadline."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Nvidia filing deadline reports",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "8112fb6e0a396b39",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-04T18:48:53+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Carl Icahn’s firm hits record low after report bondholders hire advisers amid debt selloff",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-5067865"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "8057043df3081a59",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-04T14:07:21+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Icahn Bondholders Tap Advisers to Huddle Amid Debt Collapse",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/icahn-bondholders-tap-davis-polk-to-organize-amid-debt-collapse"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "icahn-enterprises-bondholder-advisers",
+   "label": "Icahn Enterprises bondholder advisers",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8057043df3081a59"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-04T14:07:21+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/icahn-bondholders-tap-davis-polk-to-organize-amid-debt-collapse) reported that holders of some Icahn Enterprises LP bonds banded together with Davis Polk & Wardwell to assess their options as the firm's debt slides deeper into distress."
+    },
+    {
+     "articles": [
+      "8112fb6e0a396b39"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-04T18:48:53+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/carl-icahns-firm-hits-record-low-after-report-bondholders-hire-advisers-amid-debt-selloff-5067865) reported that Carl Icahn's firm hit a record low after a report that bondholders hired advisers amid a debt selloff."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Icahn Enterprises bondholder advisers",
+   "topic": "markets"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-04T16:48:34+00:00"
+ "updated": "2026-12-04T19:56:03+00:00"
 }
