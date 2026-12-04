@@ -805,9 +805,9 @@
   {
    "articles": 605,
    "attached_by_code": 0,
-   "calls": 7,
-   "candidates": 33,
-   "continuing": 12,
+   "calls": 8,
+   "candidates": 38,
+   "continuing": 13,
    "corroborated": 1,
    "date": "2026-12-04",
    "dropped": 0,
@@ -816,17 +816,17 @@
    ],
    "failed_calls": 1,
    "groups": 556,
-   "in_stories": 56,
-   "kept": 33,
-   "merged": 1,
-   "new": 16,
+   "in_stories": 65,
+   "kept": 41,
+   "merged": 2,
+   "new": 18,
    "rejected": 6,
    "reported_by_2": 5,
-   "runs": 7,
-   "sent": 33,
+   "runs": 8,
+   "sent": 38,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 10,
+   "updated": 11,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-04T19:55:39+00:00"
+  "all": "2026-12-04T22:39:26+00:00"
  },
  "narratives": [
   {
@@ -4472,8 +4472,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 46,
+   "article_count": 48,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "8ee625e543b40007",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-04T21:13:36+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+    },
     {
      "added": "2026-12-04",
      "id": "d64dbab564dab699",
@@ -4486,6 +4499,19 @@
      "title": "Trump says he ‘saw nothing criminal’ in Huang testimony",
      "type": "international",
      "url": "https://www.ft.com/content/58765f40-01dc-4a5e-9534-5abab8f43306?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "8765943203e5413e",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-04T14:42:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Trump Defends Nvidia’s Jensen Huang After Rocky Senate Hearing",
+     "type": "international",
+     "url": "https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31?mod=pls_whats_news_us_business_f"
     },
     {
      "added": "2026-12-04",
@@ -4967,35 +4993,9 @@
      "title": "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
      "type": "international",
      "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=pls_whats_news_us_business_f"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "89990c2be3f4c84a",
-     "lang": "en",
-     "outlet": "MarketWatch Bulletins",
-     "published": "2026-12-01T14:38:12+00:00",
-     "publisher": "MarketWatch",
-     "region": null,
-     "section": "news",
-     "title": "Nvidia’s Huang says government didn’t warn him of Chinese spy suspicion",
-     "type": "international",
-     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=7df7b52f-0270-49ad-89c2-b6ee34fb6c8c&mod=mw_rss_bulletins"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "404dfb4d4044debf",
-     "lang": "en",
-     "outlet": "MarketWatch Top Stories",
-     "published": "2026-12-01T14:28:00+00:00",
-     "publisher": "MarketWatch",
-     "region": null,
-     "section": "news",
-     "title": "Jensen Huang tells lawmakers Nvidia didn’t believe it was selling chips that would go to China — and he says the government didn’t warn him about potential spy",
-     "type": "international",
-     "url": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories"
     }
    ],
-   "articles_today": 6,
+   "articles_today": 8,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
@@ -5017,6 +5017,30 @@
     "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday"
    ],
    "reports": [
+    {
+     "articles": [
+      "8765943203e5413e"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-04T14:42:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/politics/policy/trump-defends-nvidias-jensen-huang-after-rocky-senate-hearing-a44e4d31?mod=pls_whats_news_us_business_f) reported that the president defended Nvidia's CEO after a Senate hearing and saw nothing criminal from the chief executive."
+    },
+    {
+     "articles": [
+      "8ee625e543b40007"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-04T21:13:36+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss) reported that the US president called chips the most powerful weapon in the world and said the Nvidia chief executive must be protected."
+    },
     {
      "articles": [
       "c81755b6fb23fbf2",
@@ -11320,8 +11344,47 @@
    "topic": "business"
   },
   {
-   "article_count": 3,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "110c07a34c232b5c",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-04T22:27:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia Misses Key SEC Filing Deadline, Cites “Material Weakness” in Internal Controls",
+     "type": "international",
+     "url": "https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "0daba20c9331ca47",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-04T22:26:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "f056e1fa78603172",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-04T21:57:36+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "NVIDIA delays quarterly filing amid Huang probe and control failures",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/nvidia-delays-10q-filing-amid-huang-probe-and-control-failures-5068157"
+    },
     {
      "added": "2026-12-04",
      "id": "e46026be019d42c8",
@@ -11362,15 +11425,51 @@
      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 6,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "nvidia-filing-deadline-reports",
    "label": "Nvidia filing deadline reports",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "0daba20c9331ca47"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-04T22:26:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?mod=rss_markets_main) reported that the AI chip maker delayed its quarterly report due to material weaknesses in internal controls."
+    },
+    {
+     "articles": [
+      "f056e1fa78603172"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-04T21:57:36+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/nvidia-delays-10q-filing-amid-huang-probe-and-control-failures-5068157) reported that Nvidia delayed its quarterly filing amid a chief executive probe and control failures."
+    },
+    {
+     "articles": [
+      "110c07a34c232b5c"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-04T22:27:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/us-news/nvidia-delays-quarterly-report-whats-news-12-04-2026-f683ee58?mod=rss_markets_main) reported that Nvidia missed a key SEC filing deadline and cited material weakness in internal controls."
+    },
     {
      "articles": [
       "e46026be019d42c8",
@@ -11390,7 +11489,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Nvidia filing deadline reports",
+   "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-04",
+    "of": 2,
+    "outlet": "MarketWatch",
+    "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories"
+   },
    "topic": "markets"
   },
   {
@@ -11462,9 +11568,137 @@
    "status": "new",
    "title": "Icahn Enterprises bondholder advisers",
    "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "39761ee9c688f405",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-04T21:53:34+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Bitcoin Plunge Puts Trump Media’s $200 Million Loan in Focus",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "ee3998d908e01c2b",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-04T11:52:59+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "trump-media-200-million-loan",
+   "label": "Trump Media $200 million loan",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ee3998d908e01c2b"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-04T11:52:59+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html) reported that a bitcoin sell-off exposed a risk in Trump Media's newly refinanced debt where one of the lenders could liquidate the bitcoin backing a $200 million loan."
+    },
+    {
+     "articles": [
+      "39761ee9c688f405"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-04T21:53:34+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus) reported that bitcoin's plunge this week may have pushed a $200 million loan taken out by President Donald Trump's social media company past a threshold allowing its liquidation."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Trump Media $200 million loan",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "f6028e878807a8d3",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-04T21:45:04+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Hedge funds boost bullish Brent oil bets at fastest pace since August",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/hedge-funds-boost-bullish-brent-oil-bets-at-fastest-pace-since-august-5068120"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "539145c861eaffc5",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-04T21:36:32+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Hedge Funds Add Bullish Oil Bets at Fastest Pace in Four Months",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "hedge-funds-brent-oil-bets",
+   "label": "Hedge funds Brent oil bets",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "539145c861eaffc5"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-04T21:36:32+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months) reported that hedge funds added bullish oil bets at the fastest pace in four months as violence escalated in the Middle East."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Hedge funds Brent oil bets",
+   "topic": "markets"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-04T19:56:03+00:00"
+ "updated": "2026-12-04T22:39:45+00:00"
 }
