@@ -805,25 +805,25 @@
   {
    "articles": 200,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 0,
+   "calls": 2,
+   "candidates": 2,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-04",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 158,
-   "in_stories": 2,
+   "groups": 160,
+   "in_stories": 3,
    "kept": 2,
    "merged": 0,
    "new": 1,
    "rejected": 0,
    "reported_by_2": 2,
-   "runs": 1,
-   "sent": 1,
+   "runs": 2,
+   "sent": 2,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-04T02:55:24+00:00"
+  "all": "2026-12-04T04:54:39+00:00"
  },
  "narratives": [
   {
@@ -3692,8 +3692,21 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "6b4b01498cf6bae0",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-04T03:39:46+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "21-Year-Old Linux Kernel Flaw Lets Hackers Bypass Firewalls Without Login",
+     "type": null,
+     "url": "https://cybersecuritynews.com/21-year-old-linux-kernel-flaw/"
+    },
     {
      "added": "2026-12-03",
      "id": "c8f6557fa5ccb95d",
@@ -3779,14 +3792,14 @@
      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "usb2shell-linux-kernel-vulnerability",
    "label": "USB2Shell Linux kernel vulnerability",
    "last_reported": "2026-12-03",
-   "last_updated": "2026-12-03",
-   "outlets_today": 0,
+   "last_updated": "2026-12-04",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -3861,9 +3874,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/new-usb2shell-attack/) reported that the usb2shell flaw lets a malicious USB device make an unpatched Linux system run commands as root."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
    "title_from": {
     "backing": 2,
@@ -5935,5 +5948,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-04T02:55:41+00:00"
+ "updated": "2026-12-04T04:54:57+00:00"
 }
