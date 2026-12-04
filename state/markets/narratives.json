@@ -805,25 +805,25 @@
   {
    "articles": 575,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 8,
-   "continuing": 2,
+   "calls": 3,
+   "candidates": 13,
+   "continuing": 5,
    "corroborated": 0,
    "date": "2026-12-04",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 518,
-   "in_stories": 14,
-   "kept": 9,
+   "in_stories": 21,
+   "kept": 14,
    "merged": 0,
-   "new": 5,
-   "rejected": 1,
+   "new": 6,
+   "rejected": 2,
    "reported_by_2": 4,
-   "runs": 2,
-   "sent": 8,
+   "runs": 3,
+   "sent": 13,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1150,12 +1150,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-04T04:57:56+00:00"
+  "all": "2026-12-04T08:11:46+00:00"
  },
  "narratives": [
   {
-   "article_count": 52,
+   "article_count": 53,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "7514bace2300e7f5",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-04T07:48:24+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil extends decline as rising US supply offsets Middle East disruptions",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-5065931"
+    },
     {
      "added": "2026-12-04",
      "id": "83e26bd73c4f5c78",
@@ -1662,29 +1675,16 @@
      "title": "Oil Prices Retreat as Traders Assess Supply Outlook, Middle East Risks",
      "type": "international",
      "url": "https://www.wsj.com/business/energy-oil/oil-prices-edge-higher-as-traders-assess-middle-east-shipping-risks-supply-outlook-faf8f60a?mod=pls_whats_news_us_business_f"
-    },
-    {
-     "added": "2026-11-20",
-     "id": "b6b5dd7594bf4786",
-     "lang": "en",
-     "outlet": "Investing.com Commodities",
-     "published": "2026-11-20T08:52:01+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "European gas gains on fresh Middle East attacks, but Eyes weekly drop",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/commodities-news/european-gas-gains-on-fresh-middle-east-attacks-but-eyes-weekly-drop-5040776"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
-   "last_reported": "2026-12-03",
+   "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1695,6 +1695,18 @@
     "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks"
    ],
    "reports": [
+    {
+     "articles": [
+      "7514bace2300e7f5"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-04T07:48:24+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/oil-inches-up-after-more-than-2-drop-investors-eye-middle-east-disruptions-5065931) reported that oil extended its decline as rising US supply offset Middle East disruptions."
+    },
     {
      "articles": [
       "83c8f7e196f19f5a"
@@ -2152,9 +2164,9 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Second-Weekly-Loss-Despite-Fresh-Middle-East-Attacks.html) reported that crude oil prices were on course to book their second week of losses after two consecutive days of gains on news from the Middle East."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
    "title_from": {
     "backing": 2,
@@ -2166,8 +2178,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 36,
+   "article_count": 37,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "b4d510b4d5d235c8",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-04T02:56:47+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Silver tumbles nearly 6%, gold slides 2.5% on MCX as dollar strengthens ahead of US jobs data: Gold Silver Rates Live Updates",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-4th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136441481.cms"
+    },
     {
      "added": "2026-12-03",
      "id": "43027a6b20de847e",
@@ -2637,17 +2662,17 @@
      "url": "https://www.investing.com/news/commodities-news/gold-clings-below-4000-as-inflation-fears-fuel-bets-on-bigger-fed-hikes-5020139"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
    "label": "US dollar and gold markets",
    "last_reported": "2026-12-03",
-   "last_updated": "2026-12-03",
+   "last_updated": "2026-12-04",
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
    ],
@@ -2830,9 +2855,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-13/dollar-poised-for-best-week-in-over-a-month-on-fed-hike-bets) reported that the dollar wrapped its best week in over a month and extended a rally fueled by expectations that the Federal Reserve will increase interest rates."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
    "title_from": {
     "backing": 2,
@@ -4431,8 +4456,47 @@
    "topic": "markets"
   },
   {
-   "article_count": 40,
+   "article_count": 43,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "84b9f24b6296e38d",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-04T06:27:04+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia's Huang Faces Tough Questions From US Lawmakers Over China Risks",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-04/the-china-show-12-4-2026-video"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "b3f25e7273be3a63",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2026-12-04T04:49:47+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows",
+     "type": "regional",
+     "url": "https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "acb6a8fc913e0df9",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-03T23:02:31+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
     {
      "added": "2026-12-03",
      "id": "13607a99066d4fc3",
@@ -4913,54 +4977,15 @@
      "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
      "type": "international",
      "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "added": "2026-11-30",
-     "id": "97b711ffa4a1212f",
-     "lang": "en",
-     "outlet": "The Guardian Business",
-     "published": "2026-11-30T11:00:58+00:00",
-     "publisher": "The Guardian",
-     "region": null,
-     "section": "news",
-     "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
-     "type": "international",
-     "url": "https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels"
-    },
-    {
-     "added": "2026-11-30",
-     "id": "2b62b7e5aa1afcc4",
-     "lang": "en",
-     "outlet": "FT Companies",
-     "published": "2026-11-30T11:00:04+00:00",
-     "publisher": "Financial Times",
-     "region": null,
-     "section": "news",
-     "title": "Nvidia’s Huang heads to Washington facing tough questions",
-     "type": "international",
-     "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47?syn-25a6b1a6=1"
-    },
-    {
-     "added": "2026-11-30",
-     "id": "1f9e16c22123a181",
-     "lang": "en",
-     "outlet": "BBC Business",
-     "published": "2026-11-30T06:02:15+00:00",
-     "publisher": "BBC",
-     "region": null,
-     "section": "news",
-     "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-     "type": "international",
-     "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 3,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
    "label": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "last_reported": "2026-12-03",
-   "last_updated": "2026-12-03",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
    "merged": [
     "jensen-huang-tells-lawmakers-nvidia-didn",
     "nvidia-congressional-investigation",
@@ -4968,13 +4993,37 @@
     "nvidia-china-chip-smuggling-inquiry",
     "nvidia-capitol-hill-hearings"
    ],
-   "outlets_today": 0,
+   "outlets_today": 3,
    "previous_titles": [
     "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
     "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
     "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday"
    ],
    "reports": [
+    {
+     "articles": [
+      "acb6a8fc913e0df9"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-03T23:02:31+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss) reported that Nvidia boss Jensen Huang faced questioning from US lawmakers over AI chip smuggling, an affair with an alleged Chinese spy, and national security concerns."
+    },
+    {
+     "articles": [
+      "b3f25e7273be3a63"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "South China Morning Post"
+     ],
+     "published": "2026-12-04T04:49:47+00:00",
+     "text": "[South China Morning Post](https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows) reported that an earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang's prepared remarks."
+    },
     {
      "articles": [
       "15514d75fcd4d149"
@@ -5278,7 +5327,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
    "title_from": {
     "backing": 6,
@@ -10482,9 +10531,79 @@
    "status": "new",
    "title": "India interest rate hike",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "c05954e9923cef85",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-04T06:50:38+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html"
+    },
+    {
+     "added": "2026-12-04",
+     "id": "bb750f3fe5c52a73",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-03T16:09:49+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Indonesia Claims $200 Billion Rare Earth Discovery but Offers Few Details",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Indonesia-Claims-200-Billion-Rare-Earth-Discovery-but-Offers-Few-Details.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "indonesia-rare-earth-reserves",
+   "label": "Indonesia rare earth reserves",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "c05954e9923cef85"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-04T06:50:38+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html) reported that President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves."
+    },
+    {
+     "articles": [
+      "bb750f3fe5c52a73"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-03T16:09:49+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Indonesia-Claims-200-Billion-Rare-Earth-Discovery-but-Offers-Few-Details.html) reported that Indonesia has discovered new rare earth deposits valued at more than $200 billion."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Indonesia rare earth reserves",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-04T04:58:14+00:00"
+ "updated": "2026-12-04T08:12:03+00:00"
 }
