@@ -2,6 +2,38 @@
  "archived": [
   {
    "article_count": 2,
+   "first_seen": "2026-11-27",
+   "group": "all",
+   "id": "dwp-cyber-incident",
+   "last_updated": "2026-11-27",
+   "title": "DWP cyber incident"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-11-27",
+   "group": "all",
+   "id": "british-government-cyber-incident",
+   "last_updated": "2026-11-27",
+   "title": "British government cyber incident"
+  },
+  {
+   "article_count": 3,
+   "first_seen": "2026-11-27",
+   "group": "all",
+   "id": "remus-malware-gmail-extension",
+   "last_updated": "2026-11-27",
+   "title": "Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords"
+  },
+  {
+   "article_count": 3,
+   "first_seen": "2026-11-26",
+   "group": "all",
+   "id": "drupal-vulnerability-active-exploitation",
+   "last_updated": "2026-11-27",
+   "title": "Drupal vulnerability active exploitation"
+  },
+  {
+   "article_count": 2,
    "first_seen": "2026-11-26",
    "group": "all",
    "id": "fedex-md-11-miami-runway-overruns",
@@ -767,41 +799,33 @@
    "id": "ransomware-at-the-hypervisor-layer",
    "last_updated": "2026-11-13",
    "title": "Ransomware at the hypervisor layer"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-11-13",
-   "group": "all",
-   "id": "online-casino-malicious-python-sdk",
-   "last_updated": "2026-11-13",
-   "title": "Online Casino Malicious Python SDK"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-11-13",
-   "group": "all",
-   "id": "post-training-supply-chain-attacks-on",
-   "last_updated": "2026-11-13",
-   "title": "Post-training supply chain attacks on coding agents"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-11-13",
-   "group": "all",
-   "id": "autonomous-ai-attacks-on-semiconductor-and",
-   "last_updated": "2026-11-13",
-   "title": "Autonomous AI attacks on semiconductor and defense"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-11-13",
-   "group": "all",
-   "id": "us-cryptocurrency-and-infrastructure-seizure",
-   "last_updated": "2026-11-13",
-   "title": "FBI Says US Seized $1.2 Billion Worth of Cryptocurrency Stolen From Binance"
   }
  ],
  "coverage": [
+  {
+   "articles": 200,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-04",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 158,
+   "in_stories": 2,
+   "kept": 2,
+   "merged": 0,
+   "new": 1,
+   "rejected": 0,
+   "reported_by_2": 2,
+   "runs": 1,
+   "sent": 1,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
   {
    "articles": 216,
    "attached_by_code": 0,
@@ -1121,34 +1145,10 @@
    "split_calls": 0,
    "updated": 1,
    "waiting": 0
-  },
-  {
-   "articles": 220,
-   "attached_by_code": 0,
-   "calls": 8,
-   "candidates": 19,
-   "continuing": 10,
-   "corroborated": 0,
-   "date": "2026-11-20",
-   "dropped": 1,
-   "failed_calls": 0,
-   "groups": 180,
-   "in_stories": 23,
-   "kept": 17,
-   "merged": 1,
-   "new": 5,
-   "rejected": 0,
-   "reported_by_2": 3,
-   "runs": 8,
-   "sent": 19,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 10,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-03T23:21:24+00:00"
+  "all": "2026-12-04T02:55:24+00:00"
  },
  "narratives": [
   {
@@ -1654,7 +1654,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-new-ssl-vpn-mfa-bypass-flaw-exploited-in-attacks/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1664,7 +1664,7 @@
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 3,
+   "outlets_today": 0,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1883,7 +1883,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "title_from": {
     "backing": 2,
@@ -2296,14 +2296,14 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required"
    ],
@@ -2573,7 +2573,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
    "title_from": {
     "backing": 2,
@@ -2678,14 +2678,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-11-26",
    "group": "all",
    "id": "1password-data-breach",
    "label": "1Password data breach",
    "last_reported": "2026-11-27",
    "last_updated": "2026-12-03",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
     "1Password breached through hijacked employee GitHub account, customer names and emails stolen"
@@ -2752,9 +2752,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html) reported that customer data and source code were stolen during the security incident involving backend systems."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
    "title_from": {
     "backing": 3,
@@ -2763,104 +2763,6 @@
     "outlet": "The Hacker News",
     "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
    },
-   "topic": "security"
-  },
-  {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-11-27",
-     "id": "2ddf4b4e1a947987",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-11-27T10:10:15+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Drupal warns of new site takeover flaw exploited in attacks",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/"
-    },
-    {
-     "added": "2026-11-26",
-     "dates": [
-      "2026-11-25"
-     ],
-     "id": "697b96b644a76591",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-11-26T09:06:38+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Drupal Warns of Active Attacks Exploiting New Critical Website Takeover Vulnerability",
-     "type": null,
-     "url": "https://cybersecuritynews.com/drupal-website-takeover-flaw/"
-    },
-    {
-     "added": "2026-11-26",
-     "id": "3d096e7b634570ba",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-11-26T07:02:34+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation",
-     "type": null,
-     "url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-26",
-   "group": "all",
-   "id": "drupal-vulnerability-active-exploitation",
-   "label": "Drupal vulnerability active exploitation",
-   "last_reported": "2026-11-27",
-   "last_updated": "2026-11-27",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "2ddf4b4e1a947987"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-11-27T10:10:15+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/) reported that the Drupal security team says attackers are exploiting a second critical vulnerability that lets them breach and hijack unpatched websites."
-    },
-    {
-     "articles": [
-      "3d096e7b634570ba"
-     ],
-     "date": "2026-11-26",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-11-26T07:02:34+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html) reported that Drupal warned of a new highly critical security flaw impacting Drupal core that has been exploited in the wild under the tracking number CVE-."
-    },
-    {
-     "articles": [
-      "697b96b644a76591"
-     ],
-     "date": "2026-11-26",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-11-26T09:06:38+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/drupal-website-takeover-flaw/) reported that attackers are actively exploiting CVE-2026-136716, a highly critical access bypass that can let them take over vulnerable websites."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Drupal vulnerability active exploitation",
    "topic": "security"
   },
   {
@@ -2976,236 +2878,6 @@
     "outlet": "Security Affairs",
     "url": "https://securityaffairs.com/204049/data-breach/australias-flight-centre-data-breach-exposes-customer-records-and-passport-details.html"
    },
-   "topic": "cyber"
-  },
-  {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-11-27",
-     "id": "d7e72b040aa0b323",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-11-27T12:19:36+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords",
-     "type": null,
-     "url": "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/"
-    },
-    {
-     "added": "2026-11-27",
-     "id": "f40377b61b1d9bd1",
-     "lang": "en",
-     "outlet": "Malwarebytes Labs",
-     "published": "2026-11-27T12:09:14+00:00",
-     "publisher": "Malwarebytes Labs",
-     "region": null,
-     "section": "intel",
-     "title": "Malware steals Gmail messages using a fake Google Sheets extension",
-     "type": null,
-     "url": "https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension"
-    },
-    {
-     "added": "2026-11-27",
-     "id": "9a0bd3081141748f",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-11-26T15:23:28+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Remus malware steals Gmail messages via fake Google Sheets extension",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-27",
-   "group": "all",
-   "id": "remus-malware-gmail-extension",
-   "label": "Remus malware Gmail extension",
-   "last_reported": "2026-11-27",
-   "last_updated": "2026-11-27",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "9a0bd3081141748f"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-11-26T15:23:28+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/) reported that the Remus infostealer is stealing Gmail messages through a malicious Chrome extension marketed as a zero-day exploit."
-    },
-    {
-     "articles": [
-      "f40377b61b1d9bd1"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "Malwarebytes Labs"
-     ],
-     "published": "2026-11-27T12:09:14+00:00",
-     "text": "[Malwarebytes Labs](https://www.malwarebytes.com/blog/news/2026/11/malware-steals-gmail-messages-using-a-fake-google-sheets-extension) reported that the fake Chrome extension can read Gmail after a password change if the user signs back in on the infected browser."
-    },
-    {
-     "articles": [
-      "d7e72b040aa0b323"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-11-27T12:19:36+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/) reported that hackers using Remus Stealer can read unread Gmail messages without stealing the victim’s Google password."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Hackers Use Hidden Chrome Extension to Read Gmail Messages Without Stealing Passwords",
-   "title_from": {
-    "backing": 2,
-    "date": "2026-11-27",
-    "of": 2,
-    "outlet": "Cybersecurity News",
-    "url": "https://cybersecuritynews.com/hackers-use-hidden-chrome-extension/"
-   },
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-11-27",
-     "id": "3f96d715de8752bb",
-     "lang": "en",
-     "outlet": "The Register Security",
-     "published": "2026-11-27T10:01:00+00:00",
-     "publisher": "The Register",
-     "region": null,
-     "section": "news",
-     "title": "British social security system techies yank services offline following 'cyber incident'",
-     "type": null,
-     "url": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522"
-    },
-    {
-     "added": "2026-11-27",
-     "id": "c7149ded0c36e969",
-     "lang": "en",
-     "outlet": "The Record",
-     "published": "2026-11-27T00:00:00+00:00",
-     "publisher": "The Record",
-     "region": null,
-     "section": "news",
-     "title": "British government takes services offline following ‘cyber incident’",
-     "type": null,
-     "url": "https://therecord.media/uk-department-work-pensions-cyber-incident"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-27",
-   "group": "all",
-   "id": "british-government-cyber-incident",
-   "label": "British government cyber incident",
-   "last_reported": "2026-11-27",
-   "last_updated": "2026-11-27",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "c7149ded0c36e969"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "The Record"
-     ],
-     "published": "2026-11-27T00:00:00+00:00",
-     "text": "[The Record](https://therecord.media/uk-department-work-pensions-cyber-incident) reported that the Department for Work and Pensions experienced a cyber incident resulting in several services being taken down as a precaution."
-    },
-    {
-     "articles": [
-      "3f96d715de8752bb"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "The Register"
-     ],
-     "published": "2026-11-27T10:01:00+00:00",
-     "text": "[The Register](https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522) reported that pensioners were assured their funds will arrive as normal following the incident."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "British government cyber incident",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-11-27",
-     "id": "2f9c902403795146",
-     "lang": "en",
-     "outlet": "Infosecurity Magazine",
-     "published": "2026-11-27T11:15:00+00:00",
-     "publisher": "Infosecurity Magazine",
-     "region": null,
-     "section": "news",
-     "title": "UK Welfare and Pension Services Taken Offline Following Cyber Incident",
-     "type": null,
-     "url": "https://www.infosecurity-magazine.com/news/uk-welfare-services-offline/"
-    },
-    {
-     "added": "2026-11-27",
-     "id": "e5be07d38c720199",
-     "lang": "en",
-     "outlet": "ComputerWeekly Security",
-     "published": "2026-11-27T09:45:00+00:00",
-     "publisher": "ComputerWeekly Security",
-     "region": null,
-     "section": "news",
-     "title": "Investigation underway into DWP cyber incident as services taken offline",
-     "type": null,
-     "url": "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-27",
-   "group": "all",
-   "id": "dwp-cyber-incident",
-   "label": "DWP cyber incident",
-   "last_reported": "2026-11-27",
-   "last_updated": "2026-11-27",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "e5be07d38c720199"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "ComputerWeekly Security"
-     ],
-     "published": "2026-11-27T09:45:00+00:00",
-     "text": "[ComputerWeekly Security](https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline) reported that the UK’s largest government department, the Department for Work and Pensions, has taken services offline following a cyber incident."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "DWP cyber incident",
    "topic": "cyber"
   },
   {
@@ -4107,14 +3779,14 @@
      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "usb2shell-linux-kernel-vulnerability",
    "label": "USB2Shell Linux kernel vulnerability",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -4191,7 +3863,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
    "title_from": {
     "backing": 2,
@@ -5355,7 +5027,7 @@
      "url": "https://www.securitymagazine.com/articles/102759-nsa-urges-immediate-transition-to-post-quantum-cryptography"
     }
    ],
-   "articles_today": 6,
+   "articles_today": 0,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "nsa-post-quantum-cryptography-transition",
@@ -5365,7 +5037,7 @@
    "merged": [
     "post-quantum-cryptography-transition-guidance"
    ],
-   "outlets_today": 6,
+   "outlets_today": 0,
    "previous_titles": [
     "NSA Urges “Immediate Transition” Post-Quantum Cryptography"
    ],
@@ -5455,7 +5127,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography",
    "title_from": {
     "backing": 5,
@@ -5483,14 +5155,14 @@
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "softwareok-malware-attack-chain",
    "label": "SoftwareOK malware attack chain",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5505,9 +5177,9 @@
      "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/) reported that Microsoft investigated tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "SoftwareOK malware attack chain",
    "topic": "cyber"
   },
@@ -5528,14 +5200,14 @@
      "url": "https://opensourcemalware.com/blog/polinrider-redundancy-eslint-gitlab"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "polinrider-malware-campaign",
    "label": "PolinRider malware campaign",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5550,9 +5222,9 @@
      "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/polinrider-redundancy-eslint-gitlab) reported that North Korea continues to experiment with several different places to hide malware in a single GitHub repo to make detection more challenging."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "PolinRider malware campaign",
    "topic": "cyber"
   },
@@ -5586,14 +5258,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "foxconn-security-breach",
    "label": "Foxconn security breach",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5622,7 +5294,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Foxconn security breach",
    "topic": "cyber"
   },
@@ -5669,14 +5341,14 @@
      "url": "https://www.flightglobal.com/defence/2026/12/no-plans-to-resume-military-helicopter-flights-near-reagan-national-airport-says-us-transportation-secretary/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "us-army-helicopter-training-flights-delay",
    "label": "US Army helicopter training flights delay",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5717,7 +5389,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "US Army delays restart of helicopter training flights near Reagan National",
    "title_from": {
     "backing": 2,
@@ -5745,14 +5417,14 @@
      "url": "https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "phantomnet-and-hellonet-cyber-attacks-in",
    "label": "PhantomNet and HelloNet cyber attacks in Russia",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5767,9 +5439,9 @@
      "text": "[Kaspersky](https://securelist.com/eagerbee-phantomnet-2026-backdoors-hellonet/122145/) reported on the connections between the PhantomNet, EAGERBEE, and ShadowRelay modular backdoors and the HelloNet campaign in attacks on Russia."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "PhantomNet and HelloNet cyber attacks in Russia",
    "topic": "cyber"
   },
@@ -5819,14 +5491,14 @@
      "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "android-security-updates",
    "label": "Android security updates",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5855,7 +5527,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Android 17 Update Fixes RCE Flaws That Require No User Interaction",
    "title_from": {
     "backing": 2,
@@ -5896,14 +5568,14 @@
      "url": "https://cybersecuritynews.com/cisa-call-for-post-quantum-encryption/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "tech-companies-post-quantum-encryption-adoption",
    "label": "Tech companies post-quantum encryption adoption",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5932,7 +5604,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Tech companies post-quantum encryption adoption",
    "topic": "cyber"
   },
@@ -5953,14 +5625,14 @@
      "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "countering-ai-with-ai-reconstructing-uat",
    "label": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5975,9 +5647,9 @@
      "text": "[Cisco](https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/) reported that Cisco Talos reconstructed a UAT-10147 operation against a Vietnamese government server, tracing reconnaissance, credential attacks, and exploit attempts."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
    "topic": "security"
   },
@@ -6011,14 +5683,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "uk-ransomware-payment-ban",
    "label": "UK ransomware payment ban",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6037,7 +5709,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "UK ransomware payment ban",
    "topic": "cyber"
   },
@@ -6071,14 +5743,14 @@
      "url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "lunex-stealer-european-hospitality-campaign",
    "label": "Lunex Stealer European Hospitality Campaign",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6107,7 +5779,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Lunex Stealer European Hospitality Campaign",
    "topic": "cyber"
   },
@@ -6128,14 +5800,14 @@
      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "the-risk-of-consumer-to-corporate",
    "label": "The Risk of Consumer-to-Corporate Re-Sent Emails",
    "last_reported": "2026-12-03",
    "last_updated": "2026-12-03",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6150,9 +5822,9 @@
      "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/) reported that automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
    "topic": "cyber"
   },
@@ -6173,22 +5845,95 @@
      "url": "https://www.crowdstrike.com/en-us/blog/securing-kubernetes-falcon-runtime-protection/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-03",
    "group": "all",
    "id": "kubernetes-container-security",
    "label": "Kubernetes container security",
    "last_updated": "2026-12-03",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Kubernetes container security",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "8f6e01502916f2b3",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-03T23:30:28+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "EU Commission IT Outage Leaves Thousands Unable to Work",
+     "type": null,
+     "url": "https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html"
+    },
+    {
+     "added": "2026-12-04",
+     "dates": [
+      "2026-12-03"
+     ],
+     "id": "e5640386323ca31c",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-03T11:05:57+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "European Commission IT Outage Leaves Thousands of Employees Unable to Work",
+     "type": null,
+     "url": "https://cybersecuritynews.com/european-commission-it-outage/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "european-commission-it-outage",
+   "label": "European Commission IT outage",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "e5640386323ca31c"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-03T11:05:57+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/european-commission-it-outage/) reported that the European Commission's core internal IT systems went down on Thursday morning, December 3, leaving thousands of employees unable to work."
+    },
+    {
+     "articles": [
+      "8f6e01502916f2b3"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-03T23:30:28+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204621/security/eu-commission-it-outage-leaves-thousands-unable-to-work.html) reported that the EU Commission's internal systems were down for hours and cites network maintenance, while a cyberattack from October is still under investigation."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "European Commission IT outage",
+   "topic": "infrastructure"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-03T23:21:43+00:00"
+ "updated": "2026-12-04T02:55:41+00:00"
 }
