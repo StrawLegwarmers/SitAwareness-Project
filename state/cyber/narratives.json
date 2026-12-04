@@ -805,25 +805,25 @@
   {
    "articles": 211,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 2,
-   "continuing": 1,
+   "calls": 3,
+   "candidates": 4,
+   "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-04",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 173,
-   "in_stories": 3,
-   "kept": 2,
+   "groups": 174,
+   "in_stories": 6,
+   "kept": 5,
    "merged": 0,
-   "new": 1,
+   "new": 2,
    "rejected": 0,
    "reported_by_2": 2,
-   "runs": 3,
-   "sent": 2,
+   "runs": 4,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 2,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-04T08:05:34+00:00"
+  "all": "2026-12-04T10:38:10+00:00"
  },
  "narratives": [
   {
@@ -3692,8 +3692,21 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 7,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "b9aac48302454b97",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-04T09:20:21+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Critical PLC2Shell Flaw Could Let Hackers Take Over Industrial Controllers Without Login",
+     "type": null,
+     "url": "https://cybersecuritynews.com/critical-plc2shell-flaw/"
+    },
     {
      "added": "2026-12-04",
      "id": "6b4b01498cf6bae0",
@@ -3792,15 +3805,27 @@
      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "usb2shell-linux-kernel-vulnerability",
    "label": "USB2Shell Linux kernel vulnerability",
-   "last_reported": "2026-12-03",
+   "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
    "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "b9aac48302454b97"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-04T09:20:21+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/critical-plc2shell-flaw/) reported that a critical flaw in CODESYS Control could let an attacker run code on a vulnerable industrial controller over the network without logging in."
+    },
     {
      "articles": [
       "86c4ea55e4036f7f"
@@ -3876,7 +3901,7 @@
    ],
    "single_source_today": true,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
    "title_from": {
     "backing": 2,
@@ -5944,9 +5969,82 @@
    "status": "new",
    "title": "European Commission IT outage",
    "topic": "infrastructure"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-04",
+     "id": "3bccb17142164718",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-04T09:44:22+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Meta faces massive EU fine over Facebook, Instagram scam ads",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/"
+    },
+    {
+     "added": "2026-12-04",
+     "dates": [
+      "2026-12-03"
+     ],
+     "id": "4203b349de6d843f",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-03T15:16:08+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses",
+     "type": null,
+     "url": "https://cybersecuritynews.com/facebook-instagram-scam-ads/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-04",
+   "group": "all",
+   "id": "meta-eu-scam-ads-investigation",
+   "label": "Meta EU scam ads investigation",
+   "last_reported": "2026-12-04",
+   "last_updated": "2026-12-04",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "4203b349de6d843f"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-03T15:16:08+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/facebook-instagram-scam-ads/) reported that the European Commission said Meta may have breached the Digital Services Act by failing to protect Facebook and Instagram users from scam ads."
+    },
+    {
+     "articles": [
+      "3bccb17142164718"
+     ],
+     "date": "2026-12-04",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-04T09:44:22+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/) reported that the European Commission warned Meta that it could face a fine of up to 6% of its total worldwide annual turnover for failing to protect users from scam ads."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Meta EU scam ads investigation",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-04T08:05:34+00:00"
+ "updated": "2026-12-04T10:38:31+00:00"
 }

@@ -805,13 +805,16 @@
   {
    "articles": 575,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 13,
-   "continuing": 5,
+   "calls": 4,
+   "candidates": 15,
+   "continuing": 6,
    "corroborated": 0,
    "date": "2026-12-04",
    "dropped": 0,
-   "failed_calls": 0,
+   "errors": [
+    "call 1: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+   ],
+   "failed_calls": 1,
    "groups": 518,
    "in_stories": 21,
    "kept": 14,
@@ -819,8 +822,8 @@
    "new": 6,
    "rejected": 2,
    "reported_by_2": 4,
-   "runs": 3,
-   "sent": 13,
+   "runs": 4,
+   "sent": 15,
    "skipped": 0,
    "split_calls": 0,
    "updated": 5,
@@ -10605,5 +10608,5 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-04T08:12:03+00:00"
+ "updated": "2026-12-04T10:47:51+00:00"
 }
