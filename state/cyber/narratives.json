@@ -1,6 +1,14 @@
 {
  "archived": [
   {
+   "article_count": 4,
+   "first_seen": "2026-11-27",
+   "group": "all",
+   "id": "flight-centre-data-breach",
+   "last_updated": "2026-11-28",
+   "title": "Australia’s Flight Centre Data Breach Exposes Customer Records and Passport Details"
+  },
+  {
    "article_count": 2,
    "first_seen": "2026-11-27",
    "group": "all",
@@ -791,17 +799,33 @@
    "id": "maersk-cyber-security-incident",
    "last_updated": "2026-11-13",
    "title": "Maersk cyber security incident"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-11-13",
-   "group": "all",
-   "id": "ransomware-at-the-hypervisor-layer",
-   "last_updated": "2026-11-13",
-   "title": "Ransomware at the hypervisor layer"
   }
  ],
  "coverage": [
+  {
+   "articles": 166,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-05",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 145,
+   "in_stories": 2,
+   "kept": 2,
+   "merged": 0,
+   "new": 1,
+   "rejected": 0,
+   "reported_by_2": 1,
+   "runs": 1,
+   "sent": 1,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
   {
    "articles": 211,
    "attached_by_code": 0,
@@ -1121,34 +1145,10 @@
    "split_calls": 0,
    "updated": 1,
    "waiting": 0
-  },
-  {
-   "articles": 177,
-   "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 1,
-   "corroborated": 0,
-   "date": "2026-11-21",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 158,
-   "in_stories": 1,
-   "kept": 0,
-   "merged": 0,
-   "new": 0,
-   "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 8,
-   "sent": 1,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 1,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-04T22:33:36+00:00"
+  "all": "2026-12-05T02:08:00+00:00"
  },
  "narratives": [
   {
@@ -1688,7 +1688,7 @@
      "url": "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1698,7 +1698,7 @@
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 4,
+   "outlets_today": 0,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1941,7 +1941,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "title_from": {
     "backing": 2,
@@ -2367,14 +2367,14 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required"
    ],
@@ -2654,9 +2654,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
    "title_from": {
     "backing": 2,
@@ -2847,121 +2847,6 @@
     "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"
    },
    "topic": "security"
-  },
-  {
-   "article_count": 4,
-   "articles": [
-    {
-     "added": "2026-11-27",
-     "id": "0cdbccf289f2d551",
-     "lang": "en",
-     "outlet": "Help Net Security",
-     "published": "2026-11-27T09:31:44+00:00",
-     "publisher": "Help Net Security",
-     "region": null,
-     "section": "news",
-     "title": "Flight Centre Travel Group warns of customer data breach involving some passport details",
-     "type": null,
-     "url": "https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/"
-    },
-    {
-     "added": "2026-11-27",
-     "id": "1b70d4f287422ddd",
-     "lang": "en",
-     "outlet": "The Register Security",
-     "published": "2026-11-26T15:29:00+00:00",
-     "publisher": "The Register",
-     "region": null,
-     "section": "news",
-     "title": "'Significant number of customer records' pwned in Flight Centre Travel Group breach",
-     "type": null,
-     "url": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360"
-    },
-    {
-     "added": "2026-11-27",
-     "id": "9dc1cb3808f42660",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-26T11:51:11+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "Australia’s Flight Centre Data Breach Exposes Customer Records and Passport Details",
-     "type": null,
-     "url": "https://securityaffairs.com/204049/data-breach/australias-flight-centre-data-breach-exposes-customer-records-and-passport-details.html"
-    },
-    {
-     "added": "2026-11-28",
-     "id": "ec80eb771ddaec71",
-     "lang": "en",
-     "outlet": "The Australian",
-     "published": "2026-11-25T23:38:00+00:00",
-     "publisher": "The Australian",
-     "region": null,
-     "section": "aviation",
-     "title": "What Flight Centre customers must do now after cyber attack hits passport and personal data",
-     "type": null,
-     "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQejFrbkFlNXpDUzc1bVlsQ1NKdUtTY1dGMjc3Q1NldzNMRldUck1WQURKbDdYeHdHMHRramxuMWRfX1FvVzR0MWlJMHpuVU1DX0ZCLWtoODFUT3FQQVBBYWt1eUNVNDNNdVZZMmw3UUhka2tRdFNfMFluRllKeTlZRF9TRXFWSHctX29OQlZNYnNMNjR4R0VqSHM3QVgtV0ExNUFhYUZyMUtFSHdXSTR0NjZwZmdwMFE4UDFHUUlVYlNBM09TdkVTanpSejZKUU9BYk1WRlAtQ0dTMU9iT1FDUlR0QkR6TzBhTDZRYklqZjVPak9FUHVGakFFRDFVQVVpSjM3YWZQLWJDQQ?oc=5"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-11-27",
-   "group": "all",
-   "id": "flight-centre-data-breach",
-   "label": "Flight Centre data breach",
-   "last_reported": "2026-11-27",
-   "last_updated": "2026-11-28",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "1b70d4f287422ddd"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "The Register"
-     ],
-     "published": "2026-11-26T15:29:00+00:00",
-     "text": "[The Register](https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360) reported that a significant number of customer records were compromised in the Flight Centre Travel Group breach."
-    },
-    {
-     "articles": [
-      "9dc1cb3808f42660"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "Security Affairs"
-     ],
-     "published": "2026-11-26T11:51:11+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/204049/data-breach/australias-flight-centre-data-breach-exposes-customer-records-and-passport-details.html) reported that Australia's Flight Centre is investigating a third-party breach that exposed customer travel records and limited passport details."
-    },
-    {
-     "articles": [
-      "0cdbccf289f2d551"
-     ],
-     "date": "2026-11-27",
-     "group": "all",
-     "outlets": [
-      "Help Net Security"
-     ],
-     "published": "2026-11-27T09:31:44+00:00",
-     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/11/27/flight-centre-travel-group-data-breach-booking-system/) reported that travellers who booked accommodation through Flight Centre and several of its leisure brands may have had their names, and in rare cases passport and health details, involved in a data breach."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Australia’s Flight Centre Data Breach Exposes Customer Records and Passport Details",
-   "title_from": {
-    "backing": 2,
-    "date": "2026-11-27",
-    "of": 2,
-    "outlet": "Security Affairs",
-    "url": "https://securityaffairs.com/204049/data-breach/australias-flight-centre-data-breach-exposes-customer-records-and-passport-details.html"
-   },
-   "topic": "cyber"
   },
   {
    "article_count": 2,
@@ -3888,14 +3773,14 @@
      "url": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "usb2shell-linux-kernel-vulnerability",
    "label": "USB2Shell Linux kernel vulnerability",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -3982,9 +3867,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/new-usb2shell-attack/) reported that the usb2shell flaw lets a malicious USB device make an unpatched Linux system run commands as root."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
    "title_from": {
     "backing": 2,
@@ -6013,14 +5898,14 @@
      "url": "https://cybersecuritynews.com/european-commission-it-outage/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "european-commission-it-outage",
    "label": "European Commission IT outage",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6049,7 +5934,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "European Commission IT outage",
    "topic": "infrastructure"
   },
@@ -6099,14 +5984,14 @@
      "url": "https://cybersecuritynews.com/facebook-instagram-scam-ads/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "meta-eu-scam-ads-investigation",
    "label": "Meta EU scam ads investigation",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6135,7 +6020,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "EU Warns Millions of Facebook and Instagram Scam Ads Could Cause Financial Losses",
    "title_from": {
     "backing": 2,
@@ -6176,14 +6061,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "device-code-phishing-campaign",
    "label": "Device code phishing campaign",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6212,7 +6097,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Device code phishing campaign",
    "topic": "cyber"
   },
@@ -6262,14 +6147,14 @@
      "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "chinese-espionage-gitdoor-and-graphdoor-campaign",
    "label": "Chinese espionage GitDoor and GraphDoor campaign",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6298,7 +6183,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
    "title_from": {
     "backing": 2,
@@ -6339,14 +6224,14 @@
      "url": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "acronis-cpanel-backup-plugin-vulnerability-exploit",
    "label": "Acronis cPanel backup plugin vulnerability exploitation",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6375,7 +6260,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Acronis cPanel backup plugin vulnerability exploitation",
    "topic": "cyber"
   },
@@ -6409,14 +6294,14 @@
      "url": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "zimbra-collaboration-suite-mailbox-persistence-vul",
    "label": "Zimbra collaboration suite mailbox persistence vulnerabilities",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6445,7 +6330,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Zimbra collaboration suite mailbox persistence vulnerabilities",
    "topic": "cyber"
   },
@@ -6466,14 +6351,14 @@
      "url": "https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "roblox-youtube-browser-extension-infostealer-campa",
    "label": "Roblox YouTube browser extension infostealer campaign",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6488,9 +6373,9 @@
      "text": "[Check Point Research](https://research.checkpoint.com/2026/hidden-infostealers-in-browser-extensions-a-youtube-campaign-targeting-roblox-players/) reported that a YouTube campaign targeting Roblox players used hidden infostealers in browser extensions."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Roblox YouTube browser extension infostealer campaign",
    "topic": "cyber"
   },
@@ -6527,14 +6412,14 @@
      "url": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "google-chrome-p-256-ca-keys",
    "label": "Google Chrome P-256 CA keys deprecation",
    "last_reported": "2026-12-04",
    "last_updated": "2026-12-04",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6553,12 +6438,82 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Google Chrome P-256 CA keys deprecation",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "23267aa7e0fe52c1",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-04T22:34:20+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
+     "type": null,
+     "url": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "3ea2aa9d4c47f1fe",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-04T16:16:11+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "hivemind-backdoor-espionage-campaign",
+   "label": "HiveMind backdoor espionage campaign",
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "3ea2aa9d4c47f1fe"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-04T16:16:11+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html) reported that cybersecurity researchers discovered a previously undocumented plugin associated with a backdoor called EAGERBEE used in attacks targeting Russia and Belarus."
+    },
+    {
+     "articles": [
+      "23267aa7e0fe52c1"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-04T22:34:20+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html) reported that Kaspersky uncovered the HiveMind backdoor and linked three backdoors to an espionage campaign targeting organizations in Russia and Belarus."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "HiveMind backdoor espionage campaign",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-04T22:33:55+00:00"
+ "updated": "2026-12-05T02:08:19+00:00"
 }
