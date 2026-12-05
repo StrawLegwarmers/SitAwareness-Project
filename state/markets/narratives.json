@@ -805,22 +805,22 @@
   {
    "articles": 564,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 7,
+   "calls": 4,
+   "candidates": 9,
    "continuing": 4,
    "corroborated": 0,
    "date": "2026-12-05",
    "dropped": 1,
    "failed_calls": 0,
    "groups": 500,
-   "in_stories": 11,
-   "kept": 9,
+   "in_stories": 15,
+   "kept": 11,
    "merged": 1,
-   "new": 1,
+   "new": 3,
    "rejected": 0,
-   "reported_by_2": 2,
-   "runs": 3,
-   "sent": 7,
+   "reported_by_2": 3,
+   "runs": 4,
+   "sent": 9,
    "skipped": 0,
    "split_calls": 0,
    "updated": 4,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-05T07:57:33+00:00"
+  "all": "2026-12-05T10:39:21+00:00"
  },
  "narratives": [
   {
@@ -10965,9 +10965,129 @@
    "status": "new",
    "title": "Federal Reserve interest rate outlook",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "824d0155e88eb78b",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-05T06:23:33+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump names Michael Waltz as White House press secretary",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "5ed00fb0694f5867",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-05T05:30:48+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump appoints UN ambassador Mike Waltz as White House press secretary",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "donald-trump-appointments",
+   "label": "Donald Trump appointments",
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "5ed00fb0694f5867",
+      "824d0155e88eb78b"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-05T05:30:48+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html), [Investing.com](https://www.investing.com/news/economy-news/trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary-5068610) reported that President Donald Trump appointed Michael Waltz as the next White House press secretary."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Donald Trump appointments",
+   "topic": "politics"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "89638b32a41cfec8",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-05T09:24:31+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs-5068742"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "94c6bac8465c7f61",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-05T08:22:43+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "saudi-arabia-oil-prices",
+   "label": "Saudi Arabia oil prices",
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "89638b32a41cfec8",
+      "94c6bac8465c7f61"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-12-05T08:22:43+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027), [Investing.com](https://www.investing.com/news/economy-news/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs-5068742) reported that Saudi Arabia will cut all crude prices for buyers in Asia for January."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Saudi Arabia oil prices",
+   "topic": "energy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-05T07:58:38+00:00"
+ "updated": "2026-12-05T10:39:38+00:00"
 }
