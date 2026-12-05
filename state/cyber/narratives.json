@@ -805,22 +805,22 @@
   {
    "articles": 166,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 7,
+   "calls": 6,
+   "candidates": 8,
    "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-05",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 145,
-   "in_stories": 11,
-   "kept": 10,
+   "in_stories": 13,
+   "kept": 12,
    "merged": 2,
-   "new": 3,
+   "new": 4,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 6,
-   "sent": 7,
+   "runs": 7,
+   "sent": 8,
    "skipped": 0,
    "split_calls": 0,
    "updated": 4,
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-05T16:28:27+00:00"
+  "all": "2026-12-05T19:36:54+00:00"
  },
  "narratives": [
   {
@@ -6727,9 +6727,81 @@
    "status": "new",
    "title": "G.SKILL website malware distribution",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "ffc1248066d2d7d6",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-05T18:25:15+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
+     "type": null,
+     "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "82268a7e13009750",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-05T18:12:30+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "openai-and-anthropic-cryptography-weaknesses",
+   "label": "OpenAI and Anthropic cryptography weaknesses",
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "82268a7e13009750",
+      "ffc1248066d2d7d6"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "The Hacker News",
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-05T18:12:30+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html), [Cybersecurity News](https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/) reported that researchers at OpenAI and Anthropic independently discovered cryptography weaknesses that protect the internet during AI model testing."
+    },
+    {
+     "articles": [
+      "82268a7e13009750"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-05T18:12:30+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html) reported that the two companies said the findings are behind this week's U.S. government warning."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "OpenAI and Anthropic cryptography weaknesses",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-05T16:28:44+00:00"
+ "updated": "2026-12-05T19:37:10+00:00"
 }

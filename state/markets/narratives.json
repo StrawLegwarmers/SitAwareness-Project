@@ -805,25 +805,25 @@
   {
    "articles": 564,
    "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 10,
-   "continuing": 4,
+   "calls": 6,
+   "candidates": 11,
+   "continuing": 5,
    "corroborated": 0,
    "date": "2026-12-05",
    "dropped": 1,
    "failed_calls": 0,
    "groups": 500,
-   "in_stories": 17,
+   "in_stories": 18,
    "kept": 13,
    "merged": 1,
    "new": 4,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 6,
-   "sent": 10,
+   "runs": 7,
+   "sent": 11,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-05T16:33:54+00:00"
+  "all": "2026-12-05T19:40:51+00:00"
  },
  "narratives": [
   {
@@ -3581,8 +3581,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "20e8c89808a0779e",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-05T19:19:17+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=9a82947e-6602-49a3-88a4-2354e4f8d739&mod=mw_rss_bulletins"
+    },
     {
      "added": "2026-12-02",
      "id": "4b45efb739b9753e",
@@ -3649,14 +3662,14 @@
      "url": "https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "bank-of-japan-interest-rates",
    "label": "Bank of Japan interest rates",
    "last_reported": "2026-12-01",
-   "last_updated": "2026-12-02",
-   "outlets_today": 0,
+   "last_updated": "2026-12-05",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -3707,9 +3720,9 @@
      "text": "[ET Markets](https://economictimes.indiatimes.com/markets/bonds/japans-10-year-bond-yield-jumps-as-boj-chief-signals-december-rate-hike/articleshow/136279207.cms) reported that Japan's 10-year government bond yield rose by 5 basis points, hitting 2.69% on Monday."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Bank of Japan interest rates",
    "topic": "economy"
   },
@@ -11161,5 +11174,5 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-05T16:33:54+00:00"
+ "updated": "2026-12-05T19:41:08+00:00"
 }
