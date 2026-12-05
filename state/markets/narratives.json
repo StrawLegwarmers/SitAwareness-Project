@@ -805,22 +805,22 @@
   {
    "articles": 564,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 9,
+   "calls": 5,
+   "candidates": 10,
    "continuing": 4,
    "corroborated": 0,
    "date": "2026-12-05",
    "dropped": 1,
    "failed_calls": 0,
    "groups": 500,
-   "in_stories": 15,
-   "kept": 11,
+   "in_stories": 17,
+   "kept": 13,
    "merged": 1,
-   "new": 3,
+   "new": 4,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 4,
-   "sent": 9,
+   "runs": 5,
+   "sent": 10,
    "skipped": 0,
    "split_calls": 0,
    "updated": 4,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-05T10:39:21+00:00"
+  "all": "2026-12-05T13:52:26+00:00"
  },
  "narratives": [
   {
@@ -11085,9 +11085,81 @@
    "status": "new",
    "title": "Saudi Arabia oil prices",
    "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "a571c4de8e93b773",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-05T12:42:45+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "At least 5 killed in separatist attack on Pakistan copper mine",
+     "type": "international",
+     "url": "https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "7665839f6b53d615",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-05T01:48:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "pakistan-copper-and-gold-mine-attack",
+   "label": "Pakistan copper and gold mine attack",
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a571c4de8e93b773"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-05T12:42:45+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1) reported that at least five people were killed in a separatist attack on the Reko Diq copper mine part-owned by Canada's Barrick."
+    },
+    {
+     "articles": [
+      "7665839f6b53d615",
+      "a571c4de8e93b773"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "Investing.com"
+     ],
+     "published": "2026-12-05T01:48:22+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98?syn-25a6b1a6=1), [Investing.com](https://www.investing.com/news/stock-market-news/militants-take-hostages-at-barrick-mining-project-in-pakistan-5068269) reported that foreign hostages were held following the assault on the mine."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Pakistan copper and gold mine attack",
+   "topic": "business-strategic"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-05T10:39:38+00:00"
+ "updated": "2026-12-05T13:52:42+00:00"
 }

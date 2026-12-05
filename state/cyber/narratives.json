@@ -805,25 +805,25 @@
   {
    "articles": 166,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 4,
-   "continuing": 1,
+   "calls": 4,
+   "candidates": 6,
+   "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-05",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 145,
-   "in_stories": 7,
-   "kept": 7,
-   "merged": 0,
+   "in_stories": 10,
+   "kept": 10,
+   "merged": 1,
    "new": 3,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 4,
-   "sent": 4,
+   "runs": 5,
+   "sent": 6,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1148,12 +1148,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-05T10:34:56+00:00"
+  "all": "2026-12-05T13:47:44+00:00"
  },
  "narratives": [
   {
-   "article_count": 42,
+   "article_count": 43,
    "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "6b057e8b740107f1",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-05T11:01:05+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
     {
      "added": "2026-12-04",
      "id": "4f153e8e62826293",
@@ -1677,28 +1690,19 @@
      "title": "CISA Flags SonicWall SonicOS MFA Bypass Flaw Amid Reports of Possible Exploitation",
      "type": null,
      "url": "https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html"
-    },
-    {
-     "id": "11257773f7397e31",
-     "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-11-07T10:16:23+00:00",
-     "title": "SonicWall Patches Exploited SonicOS Vulnerability That Weakens VPN Logins",
-     "type": null,
-     "url": "https://www.securityweek.com/sonicwall-patches-exploited-sonicos-bug-that-weakens-vpn-logins/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
    "last_reported": "2026-12-04",
-   "last_updated": "2026-12-04",
+   "last_updated": "2026-12-05",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1939,9 +1943,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
    "title_from": {
     "backing": 2,
@@ -1952,8 +1956,24 @@
    }
   },
   {
-   "article_count": 31,
+   "article_count": 33,
    "articles": [
+    {
+     "added": "2026-12-05",
+     "dates": [
+      "2026-12-02"
+     ],
+     "id": "35e4a7f87aa690e4",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-05T12:50:15+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Hackers exploit critical JetBrains TeamCity flaw one day after disclosure",
+     "type": null,
+     "url": "https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html"
+    },
     {
      "added": "2026-12-04",
      "id": "388b9cf37c5b75e3",
@@ -1966,6 +1986,19 @@
      "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
      "type": null,
      "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "7d3d69584e3067d4",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-04T10:51:24+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure",
+     "type": null,
+     "url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/"
     },
     {
      "added": "2026-12-03",
@@ -2367,18 +2400,56 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
-   "last_reported": "2026-12-04",
-   "last_updated": "2026-12-04",
-   "outlets_today": 0,
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 2,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required"
    ],
    "reports": [
+    {
+     "articles": [
+      "35e4a7f87aa690e4",
+      "7d3d69584e3067d4"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek",
+      "Security Affairs"
+     ],
+     "published": "2026-12-04T10:51:24+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/), [Security Affairs](https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html) reported that a critical JetBrains TeamCity vulnerability tracked as CVE-2026-136858 was exploited by hackers one day after disclosure."
+    },
+    {
+     "articles": [
+      "7d3d69584e3067d4"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-04T10:51:24+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/) reported that the flaw allows attackers to impersonate a build agent and intercept builds assigned to it."
+    },
+    {
+     "articles": [
+      "35e4a7f87aa690e4"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-05T12:50:15+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html) reported that attackers impersonated build agents to steal secrets and tamper with software builds."
+    },
     {
      "articles": [
       "388b9cf37c5b75e3"
@@ -2656,7 +2727,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
    "title_from": {
     "backing": 2,
@@ -6686,5 +6757,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-05T10:34:56+00:00"
+ "updated": "2026-12-05T13:48:02+00:00"
 }
