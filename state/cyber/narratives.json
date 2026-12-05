@@ -805,25 +805,25 @@
   {
    "articles": 166,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 6,
-   "continuing": 2,
+   "calls": 5,
+   "candidates": 7,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-05",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 145,
-   "in_stories": 10,
+   "in_stories": 11,
    "kept": 10,
-   "merged": 1,
+   "merged": 2,
    "new": 3,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 5,
-   "sent": 6,
+   "runs": 6,
+   "sent": 7,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 3,
+   "updated": 4,
    "waiting": 0
   },
   {
@@ -1148,11 +1148,11 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-05T13:47:44+00:00"
+  "all": "2026-12-05T16:28:27+00:00"
  },
  "narratives": [
   {
-   "article_count": 43,
+   "article_count": 45,
    "articles": [
     {
      "added": "2026-12-05",
@@ -1166,6 +1166,35 @@
      "title": "U.S. CISA adds Microsoft Azure API and Ping Identity PingIDM flaws to its Known Exploited Vulnerabilities catalog",
      "type": null,
      "url": "https://securityaffairs.com/204704/hacking/u-s-cisa-adds-microsoft-azure-api-and-ping-identity-pingidm-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
+     "added": "2026-12-05",
+     "dates": [
+      "2026-12-04"
+     ],
+     "id": "278905f5d38c7510",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-05T06:30:10+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+     "type": null,
+     "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "c5b8fd72c5ea842e",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-05T05:51:09+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
     },
     {
      "added": "2026-12-04",
@@ -1668,47 +1697,51 @@
      "title": "U.S. CISA adds Check Point and UnrealIRCd flaws to its Known Exploited Vulnerabilities catalog",
      "type": null,
      "url": "https://securityaffairs.com/203040/hacking/u-s-cisa-adds-check-point-and-unrealircd-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-    },
-    {
-     "added": "2026-11-13",
-     "id": "f73ab41f497a8f68",
-     "lang": "en",
-     "outlet": "CISA Alerts",
-     "published": "2026-11-13T12:00:00+00:00",
-     "publisher": "CISA",
-     "region": null,
-     "section": "intel",
-     "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-     "type": null,
-     "url": "https://www.cisa.gov/news-events/alerts/2026/11/13/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "id": "76582942e89c3cc8",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-11-09T06:05:24+00:00",
-     "title": "CISA Flags SonicWall SonicOS MFA Bypass Flaw Amid Reports of Possible Exploitation",
-     "type": null,
-     "url": "https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
-   "last_reported": "2026-12-04",
+   "last_reported": "2026-12-05",
    "last_updated": "2026-12-05",
    "merged": [
-    "danfoss-refrigeration-controllers-vulnerability"
+    "danfoss-refrigeration-controllers-vulnerability",
+    "cisa-azure-and-pingidm-vulnerabilities-exploitatio"
    ],
-   "outlets_today": 1,
+   "outlets_today": 3,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
-    "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog"
+    "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
+    "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
    ],
    "reports": [
+    {
+     "articles": [
+      "c5b8fd72c5ea842e"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-05T05:51:09+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html) reported that the U.S. Cybersecurity and Infrastructure Security Agency added three flaws impacting Ping Identity PingIDM and Azure API Management to its catalog."
+    },
+    {
+     "articles": [
+      "278905f5d38c7510"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-05T06:30:10+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/) reported that attackers are exploiting a critical Microsoft Azure API Management vulnerability."
+    },
     {
      "articles": [
       "cba8558e4125f890"
@@ -1943,20 +1976,20 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
-   "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+   "status": "updated",
+   "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
    "title_from": {
     "backing": 2,
-    "date": "2026-12-01",
+    "date": "2026-12-05",
     "of": 2,
-    "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
    }
   },
   {
-   "article_count": 33,
+   "article_count": 34,
    "articles": [
     {
      "added": "2026-12-05",
@@ -1973,6 +2006,19 @@
      "title": "Hackers exploit critical JetBrains TeamCity flaw one day after disclosure",
      "type": null,
      "url": "https://securityaffairs.com/204721/hacking/hackers-exploit-critical-jetbrains-teamcity-flaw-one-day-after-disclosure.html"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "ee3398e3780f0a01",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-05T11:52:13+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
+     "type": null,
+     "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/"
     },
     {
      "added": "2026-12-04",
@@ -2400,16 +2446,17 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-05",
    "last_updated": "2026-12-05",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "previous_titles": [
-    "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required"
+    "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
+    "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT"
    ],
    "reports": [
     {
@@ -2728,13 +2775,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
+   "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
    "title_from": {
     "backing": 2,
-    "date": "2026-11-20",
+    "date": "2026-12-05",
     "of": 2,
-    "outlet": "SecurityWeek",
-    "url": "https://www.securityweek.com/newly-patched-vmware-vcenter-flaw-exploited-as-zero-day-by-chinese-apt/"
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/"
    }
   },
   {
@@ -6680,82 +6727,9 @@
    "status": "new",
    "title": "G.SKILL website malware distribution",
    "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-05",
-     "dates": [
-      "2026-12-04"
-     ],
-     "id": "278905f5d38c7510",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-05T06:30:10+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
-     "type": null,
-     "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
-    },
-    {
-     "added": "2026-12-05",
-     "id": "c5b8fd72c5ea842e",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-05T05:51:09+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
-    }
-   ],
-   "articles_today": 2,
-   "first_seen": "2026-12-05",
-   "group": "all",
-   "id": "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
-   "label": "CISA Azure and PingIDM vulnerabilities exploitation",
-   "last_reported": "2026-12-05",
-   "last_updated": "2026-12-05",
-   "outlets_today": 2,
-   "reports": [
-    {
-     "articles": [
-      "c5b8fd72c5ea842e"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-05T05:51:09+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html) reported that the U.S. Cybersecurity and Infrastructure Security Agency added three flaws impacting Ping Identity PingIDM and Azure API Management to its catalog."
-    },
-    {
-     "articles": [
-      "278905f5d38c7510"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-05T06:30:10+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/) reported that attackers are exploiting a critical Microsoft Azure API Management vulnerability."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "new",
-   "title": "CISA Azure and PingIDM vulnerabilities exploitation",
-   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-05T13:48:02+00:00"
+ "updated": "2026-12-05T16:28:44+00:00"
 }
