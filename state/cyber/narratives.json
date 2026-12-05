@@ -805,22 +805,22 @@
   {
    "articles": 166,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
+   "calls": 2,
+   "candidates": 2,
    "continuing": 0,
    "corroborated": 0,
    "date": "2026-12-05",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 145,
-   "in_stories": 2,
-   "kept": 2,
+   "in_stories": 4,
+   "kept": 4,
    "merged": 0,
-   "new": 1,
+   "new": 2,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 1,
-   "sent": 1,
+   "runs": 2,
+   "sent": 2,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-05T02:08:00+00:00"
+  "all": "2026-12-05T04:38:12+00:00"
  },
  "narratives": [
   {
@@ -6511,9 +6511,82 @@
    "status": "new",
    "title": "HiveMind backdoor espionage campaign",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-05",
+     "dates": [
+      "2026-12-04"
+     ],
+     "id": "678b40f15f6e5dac",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-05T02:12:14+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "G.SKILL’s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
+     "type": null,
+     "url": "https://cybersecuritynews.com/g-skills-official-website-hacked/"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "804056e297f790a8",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-04T21:56:42+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "G.SKILL website hacked to distribute malware in software downloads",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "g-skill-website-malware-distribution",
+   "label": "G.SKILL website malware distribution",
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "804056e297f790a8"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-04T21:56:42+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/) reported that threat actors hacked the official website of computer accessory manufacturer G.SKILL and modified software download links to distribute malware."
+    },
+    {
+     "articles": [
+      "678b40f15f6e5dac"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-05T02:12:14+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/g-skills-official-website-hacked/) reported that download links on the website sent Windows users to a lookalike domain serving malicious installers disguised as the company's software."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "G.SKILL website malware distribution",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-05T02:08:19+00:00"
+ "updated": "2026-12-05T04:38:31+00:00"
 }
