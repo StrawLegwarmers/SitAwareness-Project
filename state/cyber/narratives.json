@@ -805,25 +805,25 @@
   {
    "articles": 166,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 2,
-   "continuing": 0,
+   "calls": 3,
+   "candidates": 4,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-05",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 145,
-   "in_stories": 4,
-   "kept": 4,
+   "in_stories": 7,
+   "kept": 7,
    "merged": 0,
-   "new": 2,
+   "new": 3,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 2,
-   "sent": 2,
+   "runs": 3,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-05T04:38:12+00:00"
+  "all": "2026-12-05T07:54:09+00:00"
  },
  "narratives": [
   {
@@ -3520,8 +3520,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "9c9d994e95d6b127",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-05T05:55:22+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+    },
     {
      "added": "2026-12-01",
      "id": "34480b71af811f63",
@@ -3549,15 +3562,27 @@
      "url": "https://cybersecuritynews.com/spyware-hid-in-apples-app-store/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "apple-app-store-spyware-incidents",
    "label": "Apple App Store spyware incidents",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "9c9d994e95d6b127"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-05T05:55:22+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html) reported that an Italian spyware vendor named Robco SpA placed a spyware app on the Apple App Store that remained undetected for six months."
+    },
     {
      "articles": [
       "131fb359809e60fd"
@@ -3583,9 +3608,9 @@
      "text": "[Security Affairs](https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html) reported that an Italian firm put UltraMob spyware on Apple's App Store that could record audio, track users, and read WhatsApp on some iPhones."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Apple App Store spyware incidents",
    "topic": "cyber"
   },
@@ -6584,9 +6609,82 @@
    "status": "new",
    "title": "G.SKILL website malware distribution",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-05",
+     "dates": [
+      "2026-12-04"
+     ],
+     "id": "278905f5d38c7510",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-05T06:30:10+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+     "type": null,
+     "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "c5b8fd72c5ea842e",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-05T05:51:09+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
+   "label": "CISA Azure and PingIDM vulnerabilities exploitation",
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "c5b8fd72c5ea842e"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-05T05:51:09+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html) reported that the U.S. Cybersecurity and Infrastructure Security Agency added three flaws impacting Ping Identity PingIDM and Azure API Management to its catalog."
+    },
+    {
+     "articles": [
+      "278905f5d38c7510"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-05T06:30:10+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/) reported that attackers are exploiting a critical Microsoft Azure API Management vulnerability."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "CISA Azure and PingIDM vulnerabilities exploitation",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-05T04:38:31+00:00"
+ "updated": "2026-12-05T07:54:26+00:00"
 }

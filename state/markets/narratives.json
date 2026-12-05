@@ -805,25 +805,25 @@
   {
    "articles": 564,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 4,
-   "continuing": 2,
+   "calls": 3,
+   "candidates": 7,
+   "continuing": 4,
    "corroborated": 0,
    "date": "2026-12-05",
    "dropped": 1,
    "failed_calls": 0,
    "groups": 500,
-   "in_stories": 4,
-   "kept": 4,
-   "merged": 0,
+   "in_stories": 11,
+   "kept": 9,
+   "merged": 1,
    "new": 1,
    "rejected": 0,
    "reported_by_2": 2,
-   "runs": 2,
-   "sent": 4,
+   "runs": 3,
+   "sent": 7,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 4,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-05T04:41:00+00:00"
+  "all": "2026-12-05T07:57:33+00:00"
  },
  "narratives": [
   {
@@ -3970,8 +3970,34 @@
    "topic": "markets"
   },
   {
-   "article_count": 48,
+   "article_count": 50,
    "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "17b76f0cee450ab3",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-05T04:18:42+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Jensen Huang’s closed-door House testimony: five takeaways",
+     "type": "international",
+     "url": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "17538f783779bd64",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-05T02:18:36+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Takeaways from Nvidia CEO Huang’s US House testimony",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485"
+    },
     {
      "added": "2026-12-04",
      "id": "8ee625e543b40007",
@@ -4465,41 +4491,15 @@
      "title": "The three crucial questions facing Jensen Huang on Capitol Hill",
      "type": "international",
      "url": "https://www.ft.com/content/2c0f5414-4a08-4a33-90c2-49c694931f2a?syn-25a6b1a6=1"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "e283fbb1d8627692",
-     "lang": "en",
-     "outlet": "BBC Business",
-     "published": "2026-12-01T14:44:14+00:00",
-     "publisher": "BBC",
-     "region": null,
-     "section": "news",
-     "title": "Jensen Huang denies giving sensitive information to alleged China spy",
-     "type": "international",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "534568e9014d9bc0",
-     "lang": "en",
-     "outlet": "WSJ US Business",
-     "published": "2026-12-01T14:42:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
-     "type": "international",
-     "url": "https://www.wsj.com/politics/national-security/jensen-huang-says-he-didnt-give-sensitive-nvidia-information-to-alice-huang-5da20168?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
    "label": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "last_reported": "2026-12-04",
-   "last_updated": "2026-12-04",
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
    "merged": [
     "jensen-huang-tells-lawmakers-nvidia-didn",
     "nvidia-congressional-investigation",
@@ -4508,13 +4508,27 @@
     "nvidia-capitol-hill-hearings",
     "trump-says-he-saw-nothing-criminal"
    ],
-   "outlets_today": 0,
+   "outlets_today": 2,
    "previous_titles": [
     "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
     "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
     "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday"
    ],
    "reports": [
+    {
+     "articles": [
+      "17538f783779bd64",
+      "17b76f0cee450ab3"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "Investing.com"
+     ],
+     "published": "2026-12-05T02:18:36+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1), [Investing.com](https://www.investing.com/news/stock-market-news/takeaways-from-nvidia-ceo-huangs-us-house-testimony-5068485) reported that Nvidia CEO Jensen Huang testified before the US House in a closed-door session."
+    },
     {
      "articles": [
       "8765943203e5413e"
@@ -4892,7 +4906,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
    "title_from": {
     "backing": 6,
@@ -5092,8 +5106,47 @@
    "topic": "business"
   },
   {
-   "article_count": 5,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-05",
+     "id": "75c75e03ba825417",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-04T12:57:30+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "India bonds steady, shrug off outsized RBI rate hike",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "39462d0be70c1b86",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-04T10:31:45+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Outsized RBI rate hike helps Indian rupee hold ground in face of firmer dollar",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "47155d4f9e353be8",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-04T05:50:47+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "RBI's first outsized rate hike in 4 years drags Indian bonds lower",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms"
+    },
     {
      "added": "2026-12-01",
      "id": "02b21b4769868909",
@@ -5160,15 +5213,51 @@
      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 3,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "indian-rupee-gains",
    "label": "Indian rupee gains",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-01",
-   "outlets_today": 0,
+   "last_reported": "2026-12-05",
+   "last_updated": "2026-12-05",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "47155d4f9e353be8"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-04T05:50:47+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/bonds/rbis-first-outsized-rate-hike-in-4-years-drags-indian-bonds-lower/articleshow/136442114.cms) reported that the Reserve Bank of India delivered an outsized 50-basis-point repo rate hike to 6 percent, dragging Indian bonds lower."
+    },
+    {
+     "articles": [
+      "39462d0be70c1b86"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-04T10:31:45+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/outsized-rbi-rate-hike-helps-indian-rupee-hold-ground-in-face-of-firmer-dollar/articleshow/136449679.cms) reported that the Indian rupee closed nearly unchanged against the dollar following the Reserve Bank of India's benchmark repo rate increase."
+    },
+    {
+     "articles": [
+      "75c75e03ba825417"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-04T12:57:30+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/bonds/india-bonds-steady-shrug-off-outsized-rbi-rate-hike/articleshow/136454823.cms) reported that Indian government bonds ended steady after the Reserve Bank of India announced a 50 basis-point rate hike."
+    },
     {
      "articles": [
       "06a0346cc145338c"
@@ -5218,9 +5307,9 @@
      "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint/articleshow/136291869.cms) reported that the Indian rupee achieved its best monthly performance in eight years in November due to foreign investments, lower oil, and Reserve Bank of India restraint."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Indian rupee gains",
    "topic": "markets"
   },
@@ -10364,7 +10453,7 @@
    "topic": "business"
   },
   {
-   "article_count": 8,
+   "article_count": 10,
    "articles": [
     {
      "added": "2026-12-05",
@@ -10378,6 +10467,32 @@
      "title": "Nvidia delays filing quarterly report amid board investigation of CEO Huang",
      "type": "international",
      "url": "https://www.theguardian.com/technology/2026/dec/04/nvidia-delays-filing-quarterly-report"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "c6b291608fe18c8b",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-04T22:32:50+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia’s stock falls further as 10-Q filing is delayed",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e1aa941f-1997-46bf-a383-ed815d8e6fc0&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-05",
+     "id": "51c2c2d8c7f06f0d",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-04T22:32:03+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Nvidias stock falls further as 10-Q filing delayed, citing ‘material weakneses'",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=189f21c1-9adb-46f8-84f0-9dbcccbc1694&mod=mw_rss_bulletins"
     },
     {
      "added": "2026-12-05",
@@ -10471,15 +10586,27 @@
      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "nvidia-filing-deadline-reports",
    "label": "Nvidia filing deadline reports",
    "last_reported": "2026-12-05",
    "last_updated": "2026-12-05",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "51c2c2d8c7f06f0d"
+     ],
+     "date": "2026-12-05",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-04T22:32:03+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/bulletins/redirect/go?g=189f21c1-9adb-46f8-84f0-9dbcccbc1694&mod=mw_rss_bulletins) reported that Nvidia's stock fell further as its 10-Q filing was delayed, citing material weaknesses."
+    },
     {
      "articles": [
       "a10552ef7867f056"
@@ -10842,5 +10969,5 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-05T04:41:18+00:00"
+ "updated": "2026-12-05T07:58:38+00:00"
 }
