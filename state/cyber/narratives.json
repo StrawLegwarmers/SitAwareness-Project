@@ -803,6 +803,30 @@
  ],
  "coverage": [
   {
+   "articles": 71,
+   "attached_by_code": 0,
+   "calls": 0,
+   "candidates": 0,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-06",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 59,
+   "in_stories": 0,
+   "kept": 0,
+   "merged": 0,
+   "new": 0,
+   "rejected": 0,
+   "reported_by_2": 0,
+   "runs": 1,
+   "sent": 0,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
+  {
    "articles": 166,
    "attached_by_code": 0,
    "calls": 6,
@@ -1121,34 +1145,10 @@
    "split_calls": 0,
    "updated": 4,
    "waiting": 0
-  },
-  {
-   "articles": 62,
-   "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 0,
-   "corroborated": 0,
-   "date": "2026-11-22",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 61,
-   "in_stories": 2,
-   "kept": 2,
-   "merged": 1,
-   "new": 0,
-   "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 8,
-   "sent": 1,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 1,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-05T22:25:12+00:00"
+  "all": "2026-12-06T01:55:01+00:00"
  },
  "narratives": [
   {
@@ -1699,7 +1699,7 @@
      "url": "https://securityaffairs.com/203040/hacking/u-s-cisa-adds-check-point-and-unrealircd-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1710,7 +1710,7 @@
     "danfoss-refrigeration-controllers-vulnerability",
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio"
    ],
-   "outlets_today": 3,
+   "outlets_today": 0,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1978,7 +1978,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
    "title_from": {
     "backing": 2,
@@ -2446,14 +2446,14 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-05",
    "last_updated": "2026-12-05",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT"
@@ -2774,7 +2774,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
    "title_from": {
     "backing": 2,
@@ -3680,14 +3680,14 @@
      "url": "https://cybersecuritynews.com/spyware-hid-in-apples-app-store/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "apple-app-store-spyware-incidents",
    "label": "Apple App Store spyware incidents",
    "last_reported": "2026-12-05",
    "last_updated": "2026-12-05",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -3726,9 +3726,9 @@
      "text": "[Security Affairs](https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html) reported that an Italian firm put UltraMob spyware on Apple's App Store that could record audio, track users, and read WhatsApp on some iPhones."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Apple App Store spyware incidents",
    "topic": "cyber"
   },
@@ -6615,14 +6615,14 @@
      "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-05",
    "group": "all",
    "id": "hivemind-backdoor-espionage-campaign",
    "label": "HiveMind backdoor espionage campaign",
    "last_reported": "2026-12-05",
    "last_updated": "2026-12-05",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6651,7 +6651,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "HiveMind backdoor espionage campaign",
    "topic": "security"
   },
@@ -6688,14 +6688,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-05",
    "group": "all",
    "id": "g-skill-website-malware-distribution",
    "label": "G.SKILL website malware distribution",
    "last_reported": "2026-12-05",
    "last_updated": "2026-12-05",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6724,7 +6724,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "G.SKILL website malware distribution",
    "topic": "cyber"
   },
@@ -6758,14 +6758,14 @@
      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-05",
    "group": "all",
    "id": "openai-and-anthropic-cryptography-weaknesses",
    "label": "OpenAI and Anthropic cryptography weaknesses",
    "last_reported": "2026-12-05",
    "last_updated": "2026-12-05",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6796,12 +6796,12 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "OpenAI and Anthropic cryptography weaknesses",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-05T22:25:12+00:00"
+ "updated": "2026-12-06T01:55:02+00:00"
 }
