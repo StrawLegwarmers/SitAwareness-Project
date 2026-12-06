@@ -805,22 +805,22 @@
   {
    "articles": 191,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
+   "calls": 1,
+   "candidates": 1,
    "continuing": 0,
    "corroborated": 0,
    "date": "2026-12-06",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 169,
-   "in_stories": 0,
-   "kept": 0,
+   "in_stories": 2,
+   "kept": 2,
    "merged": 0,
-   "new": 0,
+   "new": 1,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 1,
-   "sent": 0,
+   "runs": 2,
+   "sent": 1,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-06T01:56:43+00:00"
+  "all": "2026-12-06T04:44:37+00:00"
  },
  "narratives": [
   {
@@ -10030,9 +10030,79 @@
    "status": "unchanged",
    "title": "Pakistan copper and gold mine attack",
    "topic": "business-strategic"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-06",
+     "id": "f699aa9e6ddb9662",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-06T03:41:20+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "U.S. blockade could wipe out Iran’s oil revenue by year-end, CIA chief says",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409"
+    },
+    {
+     "added": "2026-12-06",
+     "id": "dec4c29ecf2e49f5",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-06T00:13:07+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-06",
+   "group": "all",
+   "id": "iran-oil-revenue-blockade",
+   "label": "Iran oil revenue blockade",
+   "last_reported": "2026-12-06",
+   "last_updated": "2026-12-06",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "dec4c29ecf2e49f5"
+     ],
+     "date": "2026-12-06",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-06T00:13:07+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says) reported that CIA Director John Ratcliffe said Iran will lose all oil revenue by the end of the year."
+    },
+    {
+     "articles": [
+      "f699aa9e6ddb9662"
+     ],
+     "date": "2026-12-06",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-06T03:41:20+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/us-blockade-could-wipe-out-irans-oil-revenue-by-yearend-cia-chief-says-5069409) reported that a U.S. blockade could wipe out Iran's oil revenue by year-end according to the CIA chief."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Iran oil revenue blockade",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-06T01:56:43+00:00"
+ "updated": "2026-12-06T04:44:53+00:00"
 }
