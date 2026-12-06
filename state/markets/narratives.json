@@ -805,25 +805,25 @@
   {
    "articles": 191,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 3,
-   "continuing": 1,
+   "calls": 4,
+   "candidates": 4,
+   "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-06",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 169,
-   "in_stories": 5,
+   "in_stories": 6,
    "kept": 3,
    "merged": 0,
    "new": 2,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 5,
-   "sent": 3,
+   "runs": 6,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 2,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-06T13:48:35+00:00"
+  "all": "2026-12-06T22:36:13+00:00"
  },
  "narratives": [
   {
@@ -9781,8 +9781,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-06",
+     "id": "a6d9210cd47cef63",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-06T14:00:26+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Fed interest rate outlook set to test US stocks’ fragile rebound",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645"
+    },
     {
      "added": "2026-12-05",
      "id": "0adff99e8569a40e",
@@ -9810,14 +9823,14 @@
      "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound-5066712"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-05",
    "group": "all",
    "id": "federal-reserve-interest-rate-outlook",
    "label": "Federal Reserve interest rate outlook",
    "last_reported": "2026-12-05",
-   "last_updated": "2026-12-05",
-   "outlets_today": 0,
+   "last_updated": "2026-12-06",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -9846,9 +9859,9 @@
      "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms) said that the Federal Reserve is expected to raise interest rates to combat high inflation pressures."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Federal Reserve interest rate outlook",
    "topic": "economy"
   },
@@ -10175,5 +10188,5 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-06T13:48:54+00:00"
+ "updated": "2026-12-06T22:36:29+00:00"
 }
