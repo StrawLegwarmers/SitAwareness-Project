@@ -805,22 +805,22 @@
   {
    "articles": 191,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 2,
+   "calls": 3,
+   "candidates": 3,
    "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-06",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 169,
-   "in_stories": 3,
-   "kept": 2,
+   "in_stories": 5,
+   "kept": 3,
    "merged": 0,
-   "new": 1,
+   "new": 2,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 4,
-   "sent": 2,
+   "runs": 5,
+   "sent": 3,
    "skipped": 0,
    "split_calls": 0,
    "updated": 1,
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-06T10:37:18+00:00"
+  "all": "2026-12-06T13:48:35+00:00"
  },
  "narratives": [
   {
@@ -10113,9 +10113,67 @@
    "status": "new",
    "title": "Iran oil revenue blockade",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-06",
+     "id": "8226698b916344e0",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-06T10:24:14+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
+    },
+    {
+     "added": "2026-12-06",
+     "id": "8959c1f31bd21e09",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-05T18:48:24+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-06",
+   "group": "all",
+   "id": "openai-and-anthropic-cryptography-research",
+   "label": "OpenAI and Anthropic cryptography research",
+   "last_reported": "2026-12-06",
+   "last_updated": "2026-12-06",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8226698b916344e0"
+     ],
+     "date": "2026-12-06",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-06T10:24:14+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html) reported that OpenAI and Anthropic are speeding up efforts to prevent cryptography attacks after their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "OpenAI and Anthropic cryptography research",
+   "topic": "technology"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-06T10:37:36+00:00"
+ "updated": "2026-12-06T13:48:54+00:00"
 }

@@ -805,25 +805,25 @@
   {
    "articles": 71,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
-   "continuing": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-06",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 59,
-   "in_stories": 0,
-   "kept": 0,
+   "groups": 63,
+   "in_stories": 1,
+   "kept": 1,
    "merged": 0,
    "new": 0,
    "rejected": 0,
    "reported_by_2": 0,
-   "runs": 4,
-   "sent": 0,
+   "runs": 5,
+   "sent": 1,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-06T10:33:29+00:00"
+  "all": "2026-12-06T13:43:59+00:00"
  },
  "narratives": [
   {
@@ -6729,8 +6729,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-06",
+     "id": "8efc56546904c199",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-05T19:29:11+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+    },
     {
      "added": "2026-12-05",
      "id": "ffc1248066d2d7d6",
@@ -6758,15 +6771,27 @@
      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-05",
    "group": "all",
    "id": "openai-and-anthropic-cryptography-weaknesses",
    "label": "OpenAI and Anthropic cryptography weaknesses",
-   "last_reported": "2026-12-05",
-   "last_updated": "2026-12-05",
-   "outlets_today": 0,
+   "last_reported": "2026-12-06",
+   "last_updated": "2026-12-06",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "8efc56546904c199"
+     ],
+     "date": "2026-12-06",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-05T19:29:11+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/) reported that Anthropic and OpenAI disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet."
+    },
     {
      "articles": [
       "82268a7e13009750",
@@ -6794,14 +6819,14 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html) reported that the two companies said the findings are behind this week's U.S. government warning."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "OpenAI and Anthropic cryptography weaknesses",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-06T10:33:30+00:00"
+ "updated": "2026-12-06T13:44:15+00:00"
 }
