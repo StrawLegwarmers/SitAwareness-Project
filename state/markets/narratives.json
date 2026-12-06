@@ -805,25 +805,25 @@
   {
    "articles": 191,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 0,
+   "calls": 2,
+   "candidates": 2,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-06",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 169,
-   "in_stories": 2,
+   "in_stories": 3,
    "kept": 2,
    "merged": 0,
    "new": 1,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 3,
-   "sent": 1,
+   "runs": 4,
+   "sent": 2,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1153,7 +1153,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-06T07:56:38+00:00"
+  "all": "2026-12-06T10:37:18+00:00"
  },
  "narratives": [
   {
@@ -5242,8 +5242,21 @@
    "topic": "business"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-06",
+     "id": "d5d950a537ffa707",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-06T08:19:52+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "North Korea hails stronger China ties following Kim’s landmark Beijing visit",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/north-korea-hails-stronger-china-ties-following-kims-landmark-beijing-visit-5069544"
+    },
     {
      "added": "2026-12-02",
      "id": "44ec157cdaf3c473",
@@ -5297,14 +5310,14 @@
      "url": "https://www.bloomberg.com/news/videos/2026-12-01/kim-jong-un-heads-to-china-for-state-visit-video"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "kim-jong-un-state-visit-to",
    "label": "Kim Jong Un state visit to China",
    "last_reported": "2026-12-02",
-   "last_updated": "2026-12-02",
-   "outlets_today": 0,
+   "last_updated": "2026-12-06",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -5355,9 +5368,9 @@
      "text": "[CNBC](https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html) reported that Kim Jong Un met Xi Jinping in Beijing on his first state visit to China, marking the first by a North Korean leader since Kim Il Sung's 1982 trip."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Kim Jong Un state visit to China",
    "topic": "diplomacy"
   },
@@ -10104,5 +10117,5 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-06T07:56:38+00:00"
+ "updated": "2026-12-06T10:37:36+00:00"
 }
