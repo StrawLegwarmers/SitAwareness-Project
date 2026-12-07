@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 248,
+   "articles": 382,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 7,
-   "continuing": 5,
+   "calls": 2,
+   "candidates": 29,
+   "continuing": 11,
    "corroborated": 0,
    "date": "2026-12-07",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 239,
-   "in_stories": 10,
-   "kept": 5,
-   "merged": 0,
-   "new": 2,
-   "rejected": 3,
-   "reported_by_2": 2,
-   "runs": 1,
-   "sent": 7,
-   "skipped": 0,
+   "groups": 351,
+   "in_stories": 42,
+   "kept": 33,
+   "merged": 2,
+   "new": 13,
+   "rejected": 4,
+   "reported_by_2": 16,
+   "runs": 2,
+   "sent": 29,
+   "skipped": 4,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 9,
    "waiting": 0
   },
   {
@@ -1150,12 +1150,38 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-07T08:59:54+00:00"
+  "all": "2026-12-07T23:23:56+00:00"
  },
  "narratives": [
   {
-   "article_count": 54,
+   "article_count": 56,
    "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "388c3b2cd78be131",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-07T12:56:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Pare Gains as Traders Weigh Renewed Middle East Supply Concerns",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "a92a4a70fadb4547",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-07T08:48:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil rises as much as $1.50 a barrel on supply concerns, tanker attacks",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824"
+    },
     {
      "added": "2026-12-07",
      "id": "3f49607f11dc07f7",
@@ -1649,42 +1675,16 @@
      "title": "Oil Slides Nearly 4% as Returning Supply Outweighs Gulf Attacks",
      "type": "specialist",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Slides-Nearly-4-as-Returning-Supply-Outweighs-Gulf-Attacks.html"
-    },
-    {
-     "added": "2026-11-23",
-     "id": "f97fa4a6db87cc36",
-     "lang": "en",
-     "outlet": "WSJ US Business",
-     "published": "2026-11-23T09:09:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Edge Lower as Traders Weigh Supply Surplus, Gulf Attacks",
-     "type": "international",
-     "url": "https://www.wsj.com/business/energy-oil/oil-prices-edge-lower-as-traders-weigh-supply-surplus-gulf-attacks-6861119f?mod=pls_whats_news_us_business_f"
-    },
-    {
-     "added": "2026-11-20",
-     "id": "ef473c6e9c2f3ed4",
-     "lang": "en",
-     "outlet": "WSJ US Business",
-     "published": "2026-11-20T15:00:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Oil Futures Extend Decline on Improving Supply",
-     "type": "international",
-     "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-middle-east-tensions-cdf9de83?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-12-07",
    "last_updated": "2026-12-07",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1695,6 +1695,30 @@
     "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks"
    ],
    "reports": [
+    {
+     "articles": [
+      "a92a4a70fadb4547"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-07T08:48:22+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/oil-slips-for-third-session-on-concerns-about-rising-supplies-us-economy-5069824) reported that oil rose as much as $1.50 a barrel on supply concerns and tanker attacks."
+    },
+    {
+     "articles": [
+      "388c3b2cd78be131"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-07T12:56:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-prices-rebound-as-fresh-attacks-renew-middle-east-supply-concerns-21cd4ca3?mod=pls_whats_news_us_business_f) reported that oil prices pared earlier gains as traders weighed renewed Middle East supply concerns against signs of improving global supplies."
+    },
     {
      "articles": [
       "3f49607f11dc07f7"
@@ -2162,21 +2186,9 @@
      ],
      "published": "2026-11-16T08:57:00+00:00",
      "text": "[Wall Street Journal](https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-fresh-attacks-renew-middle-east-supply-concerns-bee22d97?mod=rss_markets_main) reported that oil prices rose Monday as traders weighed renewed attacks across the Middle East and threats to oil shipments through the Strait of Hormuz against expectations."
-    },
-    {
-     "articles": [
-      "82346f4bdfef9905"
-     ],
-     "date": "2026-11-13",
-     "group": "all",
-     "outlets": [
-      "Oilprice.com"
-     ],
-     "published": "2026-11-13T05:45:00+00:00",
-     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Second-Weekly-Loss-Despite-Fresh-Middle-East-Attacks.html) reported that crude oil prices were on course to book their second week of losses after two consecutive days of gains on news from the Middle East."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
@@ -3467,8 +3479,37 @@
    "topic": "markets"
   },
   {
-   "article_count": 51,
+   "article_count": 53,
    "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "3ca2c79ca9b5ed7b",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-07T22:55:00+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html"
+    },
+    {
+     "added": "2026-12-07",
+     "dates": [
+      "2026-12-01"
+     ],
+     "id": "37f3d8ebbdf86004",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2026-12-07T14:30:12+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "Trump fee, China strategy, security lapses: Nvidia CEO Jensen Huang’s closed-door grilling",
+     "type": "regional",
+     "url": "https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling"
+    },
     {
      "added": "2026-12-07",
      "id": "26dfbc5fb2b8f873",
@@ -3962,35 +4003,9 @@
      "title": "FirstFT: Jensen Huang says he did not give sensitive information to alleged Chinese spy",
      "type": "international",
      "url": "https://www.ft.com/content/53126a42-5e35-48bd-915b-4b54f6b67bd6?syn-25a6b1a6=1"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "52d18aae2f7a8cb3",
-     "lang": "en",
-     "outlet": "FT Companies",
-     "published": "2026-12-01T17:20:27+00:00",
-     "publisher": "Financial Times",
-     "region": null,
-     "section": "news",
-     "title": "Huang says he did not give sensitive information to suspected Chinese spy",
-     "type": "international",
-     "url": "https://www.ft.com/content/b13343d9-0394-4a01-b904-4ac3cb0236a7?syn-25a6b1a6=1"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "ad4568ad9416514e",
-     "lang": "en",
-     "outlet": "The Guardian Business",
-     "published": "2026-12-01T16:46:08+00:00",
-     "publisher": "The Guardian",
-     "region": null,
-     "section": "news",
-     "title": "House leaders question Jensen Huang over affair with alleged Chinese spy",
-     "type": "international",
-     "url": "https://www.theguardian.com/technology/2026/dec/01/jensen-huang-house-questioning-over-chinese-spy-affair"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
@@ -4005,13 +4020,37 @@
     "nvidia-capitol-hill-hearings",
     "trump-says-he-saw-nothing-criminal"
    ],
-   "outlets_today": 1,
+   "outlets_today": 3,
    "previous_titles": [
     "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
     "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
     "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday"
    ],
    "reports": [
+    {
+     "articles": [
+      "37f3d8ebbdf86004"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "South China Morning Post"
+     ],
+     "published": "2026-12-07T14:30:12+00:00",
+     "text": "[South China Morning Post](https://www.scmp.com/tech/big-tech/article/3377128/trumps-fee-china-strategy-security-lapses-inside-nvidia-ceos-closed-door-grilling) reported that a 253-page transcript of Nvidia CEO Jensen Huang's closed-door grilling by US lawmakers added fresh fuel to congressional probes."
+    },
+    {
+     "articles": [
+      "3ca2c79ca9b5ed7b"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-07T22:55:00+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html) reported that two House committees released the transcript of their interview with Nvidia general counsel Tim Teter regarding Megaspeed sales."
+    },
     {
      "articles": [
       "26dfbc5fb2b8f873"
@@ -4413,7 +4452,7 @@
      "text": "[The Guardian](https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels) reported that Nvidia CEO Jensen Huang will answer questions from three House panels regarding chip smuggling to China."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
@@ -6225,8 +6264,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "e2f13866b24d1260",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-07T21:30:32+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Northern Star Rejects Latest Takeover Offer From Gold Fields",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/northern-star-rejects-sweetened-takeover-bid-from-gold-fields"
+    },
     {
      "added": "2026-12-03",
      "id": "e2d2f57f7b6973b1",
@@ -6306,14 +6358,14 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-02",
    "group": "all",
    "id": "gold-fields-bid-for-northern-star",
    "label": "Gold Fields bid for Northern Star Resources",
    "last_reported": "2026-12-03",
-   "last_updated": "2026-12-03",
-   "outlets_today": 0,
+   "last_updated": "2026-12-07",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -6378,9 +6430,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-02/gold-fields-raises-cash-part-of-bid-for-gold-miner-northern-star), [Wall Street Journal](https://www.wsj.com/business/deals/gold-fields-raises-cash-component-in-bid-for-northern-star-resources-4b9ad234?mod=pls_whats_news_us_business_f) reported that Gold Fields increased the cash component of its takeover bid for Northern Star Resources, valuing the Australian miner at $25.23 billion."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
    "title_from": {
     "backing": 2,
@@ -7466,8 +7518,73 @@
    "topic": "economy"
   },
   {
-   "article_count": 3,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "0602fd27922d5b7e",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-07T19:35:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Stocks Decline, Tesla Shares Slide After SpaceX Merger Talks End",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/u-s-stock-indexes-steady-as-23-hour-trade-arrives-9852b1ca?mod=rss_markets_main"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "255f03975feb0e58",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-07T18:08:42+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Elon Musk’s Tesla and SpaceX end merger talks",
+     "type": "international",
+     "url": "https://www.theguardian.com/technology/2026/dec/07/elon-musk-tesla-spacex-end-merger-talks"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "d33ef6fa530aae74",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-07T14:50:45+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "cda4610027208cd8",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-07T14:38:55+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "US stocks today: US stocks slide as AI trade faces fresh scrutiny, Tesla plunges 11% after SpaceX deal collapse",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/us-stocks-today-nasdaq-falls-1-at-open-as-ai-jitters-linger-tesla-drops/articleshow/136533168.cms"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "0ea1f7f1ebcb59f7",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-07T10:08:32+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
+     "type": "international",
+     "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main"
+    },
     {
      "added": "2026-12-07",
      "id": "8c000d82c8ad1524",
@@ -7508,15 +7625,43 @@
      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 6,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "tesla-spacex-merger-talks",
    "label": "Tesla SpaceX merger talks",
    "last_reported": "2026-12-07",
    "last_updated": "2026-12-07",
-   "outlets_today": 1,
+   "merged": [
+    "tesla-and-spacex-merger-talks-2"
+   ],
+   "outlets_today": 5,
    "reports": [
+    {
+     "articles": [
+      "0602fd27922d5b7e",
+      "0ea1f7f1ebcb59f7"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-07T10:08:32+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main) reported that Tesla shares slid after SpaceX merger talks ended."
+    },
+    {
+     "articles": [
+      "d33ef6fa530aae74"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-07T14:50:45+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss) reported that Elon Musk's Tesla and SpaceX called off talks over a mega-merger."
+    },
     {
      "articles": [
       "8c000d82c8ad1524"
@@ -7554,10 +7699,17 @@
      "text": "[Financial Times](https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1) reported that Tesla chair Robyn Denholm pointed to progress on a SpaceX merger while cautioning there is no guarantee the deal will succeed."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Tesla SpaceX merger talks",
+   "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-07",
+    "of": 4,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026?mod=rss_markets_main"
+   },
    "topic": "business"
   },
   {
@@ -9102,8 +9254,21 @@
    "topic": "politics"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "6f6d7ceb04c56e1a",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-07T20:00:00+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Saudi Cuts All Oil Prices to Asia for Jan 2027",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/saudi_cuts_all_oil_prices_to_asia_for_jan_2027-07-dec-2026-185254-article/?rss=true"
+    },
     {
      "added": "2026-12-05",
      "id": "89638b32a41cfec8",
@@ -9131,15 +9296,27 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-05",
    "group": "all",
    "id": "saudi-arabia-oil-prices",
    "label": "Saudi Arabia oil prices",
-   "last_reported": "2026-12-05",
-   "last_updated": "2026-12-05",
-   "outlets_today": 0,
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "6f6d7ceb04c56e1a"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Rigzone"
+     ],
+     "published": "2026-12-07T20:00:00+00:00",
+     "text": "[Rigzone](https://www.rigzone.com/news/wire/saudi_cuts_all_oil_prices_to_asia_for_jan_2027-07-dec-2026-185254-article/?rss=true) reported that Saudi Arabia will cut all crude prices for buyers in its biggest market in Asia for a third straight month."
+    },
     {
      "articles": [
       "89638b32a41cfec8",
@@ -9155,9 +9332,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027), [Investing.com](https://www.investing.com/news/economy-news/saudi-arabia-cuts-january-oil-prices-for-asia-as-supply-recovery-weighs-5068742) reported that Saudi Arabia will cut all crude prices for buyers in Asia for January."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Saudi Arabia oil prices",
    "topic": "energy"
   },
@@ -9444,8 +9621,34 @@
    "topic": "technology-policy"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "553b5e5a8b901986",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-07T05:41:37+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Cyber attack derails Japan’s biggest IPO this year",
+     "type": "international",
+     "url": "https://www.ft.com/content/0e9a2473-a814-4c82-8099-1a7838484300?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "fd7658ae4d0b6028",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-07T04:32:21+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "WHI Blames Data Leak for Derailing Japan’s Biggest IPO of 2026",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/japan-s-biggest-ipo-of-year-shelved-because-of-data-leak"
+    },
     {
      "added": "2026-12-07",
      "id": "adbae22853d5cf4b",
@@ -9473,15 +9676,42 @@
      "url": "https://www.cnbc.com/2026/12/07/cyberattack-disrupts-bain-backed-software-firm-whis-ipo-plan-sources-say.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-07",
    "group": "all",
    "id": "whi-holdings-cyberattack-and-ipo-delay",
    "label": "WHI Holdings cyberattack and IPO delay",
    "last_reported": "2026-12-07",
    "last_updated": "2026-12-07",
-   "outlets_today": 2,
+   "merged": [
+    "whi-holdings-ipo-data-leak"
+   ],
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "fd7658ae4d0b6028"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-07T04:32:21+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-07/japan-s-biggest-ipo-of-year-shelved-because-of-data-leak) reported that WHI Holdings postponed what was set to be Japan's biggest initial public offering of the year, stating a data leak derailed the 105 billion yen deal."
+    },
+    {
+     "articles": [
+      "553b5e5a8b901986"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-07T05:41:37+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/0e9a2473-a814-4c82-8099-1a7838484300?syn-25a6b1a6=1) reported that a Bain-backed WHI Holdings canceled its 752 million dollar listing to respond to a cyber attack."
+    },
     {
      "articles": [
       "453617b9d2b758dc",
@@ -9502,9 +9732,674 @@
    "status": "new",
    "title": "WHI Holdings cyberattack and IPO delay",
    "topic": "business"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "6d1bfd90e771b8e9",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-07T08:45:43+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Wall Street begins 23-hour trading",
+     "type": "international",
+     "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "e2e3e7090bc32959",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-07T02:39:31+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "US stocks begin 23-hour trading in new era for Wall Street",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/articleshow/136512924.cms"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "ada7e9bb8dc43b69",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-06T23:00:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Tech Stocks Dominate Trading as Wall Street’s 23-Hour Day Begins",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "wall-street-extended-trading-hours",
+   "label": "Wall Street extended trading hours",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "ada7e9bb8dc43b69"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-06T23:00:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia) reported that technology stocks drew the most trading interest as Wall Street's new overnight session kicked off in Asia."
+    },
+    {
+     "articles": [
+      "6d1bfd90e771b8e9"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-07T08:45:43+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1) reported that the start of US stock exchange activity moved up to the Asia morning."
+    },
+    {
+     "articles": [
+      "e2e3e7090bc32959"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-07T02:39:31+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-begin-23-hour-trading-in-new-era-for-wall-street/articleshow/136512924.cms) reported that US stocks initiated 23-hour trading sessions to help investors react more swiftly to news, with major exchanges like the NYSE and Nasdaq expanding their hours."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Tech Stocks Dominate Trading as Wall Street’s 23-Hour Day Begins",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-07",
+    "of": 2,
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia"
+   },
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "19751da875d4e9bc",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-07T22:34:45+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia sinks 6% after DOJ investigates Alice Huang over alleged foreign agent ties",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "ef2dee2d923b0dc9",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-07T03:54:38+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "doj-investigation-into-alice-huang",
+   "label": "DOJ investigation into Alice Huang",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ef2dee2d923b0dc9"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-07T03:54:38+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html) reported that the US Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations."
+    },
+    {
+     "articles": [
+      "19751da875d4e9bc"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-07T22:34:45+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/doj-investigates-alice-huang-over-alleged-foreign-agent-ties-cbs-reports-5069808) reported that Nvidia sank 6% after the Justice Department investigated Alice Huang over alleged foreign agent ties."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "DOJ investigation into Alice Huang",
+   "topic": "justice"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "1c1a134875aadd66",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-07T15:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Vestas Shares Plunge 15% as Another V236 Blade Breaks at Sea",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Vestas-Shares-Plunge-15-as-Another-V236-Blade-Breaks-at-Sea.html"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "77c1c3028e98f5e8",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-07T08:30:27+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "vestas-wind-turbine-blade-breakage",
+   "label": "Vestas wind turbine blade breakage",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "77c1c3028e98f5e8"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-07T08:30:27+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks) reported that shares in Vestas Wind Systems slumped the most since March after a turbine blade broke at a recently completed offshore wind farm in the Netherlands."
+    },
+    {
+     "articles": [
+      "1c1a134875aadd66"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-07T15:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Vestas-Shares-Plunge-15-as-Another-V236-Blade-Breaks-at-Sea.html) reported that Vestas Wind Systems crashed 15% in Copenhagen after announcing that a blade on a turbine broke at sea."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Vestas wind turbine blade breakage",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "dates": [
+      "2026-12-07"
+     ],
+     "id": "a212223ce1b9b6e9",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-07T14:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "U.S. Diesel Prices Dip Below $5.50 for First Time Since August",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Diesel-Prices-Dip-Below-550-for-First-Time-Since-August.html"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "2192064e5dc10369",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-07T08:30:37+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Diesel Falls Below $5.50 for the First Time Since August",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/us-diesel-falls-below-5-50-for-the-first-time-since-august"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "us-retail-diesel-price-levels",
+   "label": "US retail diesel price levels",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "2192064e5dc10369"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-07T08:30:37+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-07/us-diesel-falls-below-5-50-for-the-first-time-since-august) reported that US retail diesel prices dropped below $5.50 a gallon for the first time since August."
+    },
+    {
+     "articles": [
+      "a212223ce1b9b6e9"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-07T14:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/US-Diesel-Prices-Dip-Below-550-for-First-Time-Since-August.html) reported that the average retail diesel price fell below the $5.50 per gallon threshold amid lower international energy costs."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US retail diesel price levels",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "df760e0c880c097c",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-07T15:32:58+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Blue Origin's valuation climbs after funding from Nvidia, Amazon, OpenAI",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=5c4df6c1-0c4e-467e-8759-9157b1bd30ed&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "ee7eaded025ec120",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-07T10:30:04+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Amazon backs founder Bezos’s Blue Origin at $140bn valuation",
+     "type": "international",
+     "url": "https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "blue-origin-funding-round",
+   "label": "Blue Origin funding round",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ee7eaded025ec120"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-07T10:30:04+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/5cc089ff-ccc6-4e43-ad3d-cf637b1c13a3?syn-25a6b1a6=1) reported that Amazon backed founder Bezos's Blue Origin at a 140 billion dollar valuation as the rocket company raised an additional 10 billion dollars."
+    },
+    {
+     "articles": [
+      "df760e0c880c097c"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-07T15:32:58+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/bulletins/redirect/go?g=5c4df6c1-0c4e-467e-8759-9157b1bd30ed&mod=mw_rss_bulletins) reported that Blue Origin's valuation climbed after receiving funding from Nvidia, Amazon, and OpenAI."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Blue Origin funding round",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "24190247bdd8cd84",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-07T13:57:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Accenture Dismisses Americas CEO John Walsh Over Employee Relationship",
+     "type": "international",
+     "url": "https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "e92af54cc6a49b90",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-07T11:35:08+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Accenture fires Americas chief over relationship with employee",
+     "type": "international",
+     "url": "https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "accenture-americas-ceo-dismissal",
+   "label": "Accenture Americas CEO dismissal",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "e92af54cc6a49b90"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-07T11:35:08+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/ae8ec4f9-d4e3-4fa5-a685-e66d63892490?syn-25a6b1a6=1) reported that Accenture fired Americas chief John Walsh after a 40-year career due to a relationship with an employee."
+    },
+    {
+     "articles": [
+      "24190247bdd8cd84"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-07T13:57:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/accenture-dismisses-americas-ceo-john-walsh-over-employee-relationship-b9ca36b9?mod=pls_whats_news_us_business_f) reported that the IT consulting firm terminated the longtime senior executive for cause following an external investigation."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Accenture Americas CEO dismissal",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "ec39b9b8010e9b4d",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-07T16:20:11+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Next ECB president vows to ‘act decisively’ in event of bond market turmoil",
+     "type": "international",
+     "url": "https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "a63ec8a10a0dcc24",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-07T14:07:15+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "De Cos Says He’s Ready to Act Decisively on Inflation at ECB",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/de-cos-says-he-s-ready-to-act-decisively-on-inflation-at-ecb"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "de-cos-says-he-s-ready",
+   "label": "De Cos Says He’s Ready to Act Decisively on Inflation at ECB",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a63ec8a10a0dcc24"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-07T14:07:15+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-07/de-cos-says-he-s-ready-to-act-decisively-on-inflation-at-ecb) reported that Pablo Hernandez de Cos, set to take over the European Central Bank early next year, said he is prepared to take resolute action as needed to return inflation to target."
+    },
+    {
+     "articles": [
+      "ec39b9b8010e9b4d"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-07T16:20:11+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/589c8baf-7859-42d5-bc22-a96b5ee6a461?syn-25a6b1a6=1) reported that Pablo Hernandez de Cos stressed that the central bank's fight against inflation must not be compromised by the financing needs of heavily indebted governments."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "De Cos Says He’s Ready to Act Decisively on Inflation at ECB",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "f39ef0c6b6b48ce1",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-07T17:15:51+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "New York Times to acquire film review platform Letterboxd",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "c8f863d6b1788490",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-07T14:36:36+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "New York Times agrees to acquire film platform Letterboxd for $330m",
+     "type": "international",
+     "url": "https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "new-york-times-letterboxd-acquisition",
+   "label": "New York Times Letterboxd acquisition",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "c8f863d6b1788490"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-07T14:36:36+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/media/2026/dec/07/letterboxd-new-york-times-acquisition) reported that the New York Times Company agreed to acquire the film platform Letterboxd for 330 million dollars, with the platform remaining free to access alongside paid subscription models."
+    },
+    {
+     "articles": [
+      "f39ef0c6b6b48ce1"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-07T17:15:51+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html) reported that the deal is set to close in early 2027."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "New York Times Letterboxd acquisition",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "e948edf945aff9fc",
+     "lang": "en",
+     "outlet": "FT Global Economy",
+     "published": "2026-12-07T16:06:58+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Mexico raises minimum wage by double digits for ninth time",
+     "type": "international",
+     "url": "https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "db869906a5b8442e",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-07T15:11:56+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Mexico Raises 2027 Minimum Wage 10.5% in Deal With Companies",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-07/mexico-raises-2027-minimum-wage-10-5-in-deal-with-companies"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "mexico-minimum-wage-increase",
+   "label": "Mexico minimum wage increase",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "db869906a5b8442e"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-07T15:11:56+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-07/mexico-raises-2027-minimum-wage-10-5-in-deal-with-companies) reported that Mexico will increase the minimum wage by 10.5% in 2027, bringing it to over 10,000 pesos per month for the first time."
+    },
+    {
+     "articles": [
+      "e948edf945aff9fc"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-07T16:06:58+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/00edc096-30e5-4959-be30-1622563a7747?syn-25a6b1a6=1) reported that the basic salary is almost four times 2018 levels at $17.55 per day, though some economists warn it could hurt formal job creation."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Mexico minimum wage increase",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-07T09:00:11+00:00"
+ "updated": "2026-12-07T23:24:26+00:00"
 }

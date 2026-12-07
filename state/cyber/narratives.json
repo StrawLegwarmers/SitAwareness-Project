@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 63,
+   "articles": 168,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
-   "continuing": 0,
-   "corroborated": 0,
+   "calls": 1,
+   "candidates": 9,
+   "continuing": 4,
+   "corroborated": 1,
    "date": "2026-12-07",
-   "dropped": 0,
+   "dropped": 2,
    "failed_calls": 0,
-   "groups": 63,
-   "in_stories": 0,
-   "kept": 0,
+   "groups": 160,
+   "in_stories": 11,
+   "kept": 6,
    "merged": 0,
-   "new": 0,
+   "new": 3,
    "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 1,
-   "sent": 0,
+   "reported_by_2": 6,
+   "runs": 2,
+   "sent": 9,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 2,
    "waiting": 0
   },
   {
@@ -1143,12 +1143,77 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-07T08:55:40+00:00"
+  "all": "2026-12-07T23:17:38+00:00"
  },
  "narratives": [
   {
-   "article_count": 45,
+   "article_count": 50,
    "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "1f6cfba74f843e87",
+     "lang": "en",
+     "outlet": "Dark Reading",
+     "published": "2026-12-07T22:53:21+00:00",
+     "publisher": "Dark Reading",
+     "region": null,
+     "section": "news",
+     "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+     "type": null,
+     "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "757d19509de54835",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-07T19:07:14+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds Microsoft Exchange Server flaw to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "1b3e685ea2defcf9",
+     "lang": "en",
+     "outlet": "CISA Alerts",
+     "published": "2026-12-07T12:00:00+00:00",
+     "publisher": "CISA",
+     "region": null,
+     "section": "intel",
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "type": null,
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "992ff692a07a7aaa",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-07T11:03:36+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV",
+     "type": null,
+     "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "0715e42392d19c7c",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-07T09:34:17+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/"
+    },
     {
      "added": "2026-12-05",
      "id": "6b057e8b740107f1",
@@ -1627,92 +1692,52 @@
      "title": "CISA Warns Hackers Are Actively Exploiting Four Flaws in Synology, LiteLLM, Apache Axis and REDCap",
      "type": null,
      "url": "https://cybersecuritynews.com/flaws-in-synology-litellm-apache-axis-and-redcap/"
-    },
-    {
-     "added": "2026-11-18",
-     "id": "5264bbe7f80f85b4",
-     "lang": "en",
-     "outlet": "CISA Alerts",
-     "published": "2026-11-18T12:00:00+00:00",
-     "publisher": "CISA",
-     "region": null,
-     "section": "intel",
-     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-     "type": null,
-     "url": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "added": "2026-11-18",
-     "id": "b727576c883eefa8",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-18T08:41:13+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "U.S. CISA adds Perforce Puppet Enterprise flaw to its Known Exploited Vulnerabilities catalog",
-     "type": null,
-     "url": "https://securityaffairs.com/203377/hacking/u-s-cisa-adds-perforce-puppet-enterprise-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
-    },
-    {
-     "added": "2026-11-18",
-     "id": "f076078af65b41f8",
-     "lang": "en",
-     "outlet": "Check Point Research",
-     "published": "2026-11-17T22:01:28+00:00",
-     "publisher": "Check Point Research",
-     "region": null,
-     "section": "intel",
-     "title": "The State of Ransomware Q3 2026",
-     "type": null,
-     "url": "https://research.checkpoint.com/2026/the-state-of-ransomware-q3-2026/"
-    },
-    {
-     "added": "2026-11-17",
-     "id": "2e376ac307fc9bdf",
-     "lang": "en",
-     "outlet": "CISA Alerts",
-     "published": "2026-11-17T12:00:00+00:00",
-     "publisher": "CISA",
-     "region": null,
-     "section": "intel",
-     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-     "type": null,
-     "url": "https://www.cisa.gov/news-events/alerts/2026/11/17/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
-     "added": "2026-11-14",
-     "id": "a28f1fd895d9a3ca",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-14T09:08:00+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "U.S. CISA adds Check Point and UnrealIRCd flaws to its Known Exploited Vulnerabilities catalog",
-     "type": null,
-     "url": "https://securityaffairs.com/203040/hacking/u-s-cisa-adds-check-point-and-unrealircd-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 5,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
-   "last_reported": "2026-12-05",
-   "last_updated": "2026-12-05",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability",
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio"
    ],
-   "outlets_today": 0,
+   "outlets_today": 5,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
     "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
-    "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws"
+    "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+    "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks"
    ],
    "reports": [
+    {
+     "articles": [
+      "992ff692a07a7aaa"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-07T11:03:36+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/) reported that CVE-2026-139934 could allow a remote, unauthorized attacker to perform operations with admin privileges."
+    },
+    {
+     "articles": [
+      "1f6cfba74f843e87"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Dark Reading"
+     ],
+     "published": "2026-12-07T22:53:21+00:00",
+     "text": "[Dark Reading](https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog) reported that Microsoft had already issued a platform-side fix for the vulnerability in November."
+    },
     {
      "articles": [
       "c5b8fd72c5ea842e"
@@ -1973,14 +1998,14 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
+   "status": "updated",
+   "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
    "title_from": {
-    "backing": 2,
-    "date": "2026-12-05",
-    "of": 2,
-    "outlet": "Cybersecurity News",
-    "url": "https://cybersecuritynews.com/microsoft-azure-api-authorization-vulnerability/"
+    "backing": 3,
+    "date": "2026-12-07",
+    "of": 4,
+    "outlet": "Dark Reading",
+    "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
    }
   },
   {
@@ -6323,8 +6348,34 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "f84a7e29ad4b31c3",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-07T15:00:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "7e4b9273efe0562c",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-07T12:53:58+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
+    },
     {
      "added": "2026-12-06",
      "id": "8efc56546904c199",
@@ -6365,15 +6416,27 @@
      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-05",
    "group": "all",
    "id": "openai-and-anthropic-cryptography-weaknesses",
    "label": "OpenAI and Anthropic cryptography weaknesses",
-   "last_reported": "2026-12-06",
-   "last_updated": "2026-12-06",
-   "outlets_today": 0,
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "f84a7e29ad4b31c3"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-07T15:00:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/) reported that OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256."
+    },
     {
      "articles": [
       "8efc56546904c199"
@@ -6387,6 +6450,14 @@
      "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/) reported that Anthropic and OpenAI disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet."
     },
     {
+     "also": [
+      {
+       "date": "2026-12-07",
+       "outlet": "Help Net Security",
+       "published": "2026-12-07T12:53:58+00:00",
+       "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
+      }
+     ],
      "articles": [
       "82268a7e13009750",
       "ffc1248066d2d7d6"
@@ -6415,12 +6486,165 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "OpenAI and Anthropic cryptography weaknesses",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "efba1842fb0d068b",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-07T20:30:40+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "LG Energy Solution cyberattack disrupts global production",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+    },
+    {
+     "added": "2026-12-07",
+     "id": "1cd7a2b00d1f51b4",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-07T12:28:59+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "LG Energy Solution resumes production at seven plants after global cyberattack",
+     "type": null,
+     "url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "lg-energy-solution-cyberattack",
+   "label": "LG Energy Solution cyberattack",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "1cd7a2b00d1f51b4",
+      "efba1842fb0d068b"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Security Affairs",
+      "BleepingComputer"
+     ],
+     "published": "2026-12-07T12:28:59+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html), [BleepingComputer](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/) reported that LG Energy Solution resumed production at seven plants after a cyberattack forced a global network shutdown and disrupted factories."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "LG Energy Solution cyberattack",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "dates": [
+      "2026-12-07"
+     ],
+     "id": "dfc220a6b162d166",
+     "lang": "en",
+     "outlet": "Check Point Research",
+     "published": "2026-12-07T15:08:54+00:00",
+     "publisher": "Check Point Research",
+     "region": null,
+     "section": "intel",
+     "title": "7th December– Threat Intelligence Report",
+     "type": null,
+     "url": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "check-point-threat-intelligence-report",
+   "label": "Check Point Threat Intelligence Report",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "dfc220a6b162d166"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "Check Point Research"
+     ],
+     "published": "2026-12-07T15:08:54+00:00",
+     "text": "[Check Point Research](https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/) reported discoveries in cyber research for the week of 7th December."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Check Point Threat Intelligence Report",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-07",
+     "id": "a2fe573ac135cc6f",
+     "lang": "en",
+     "outlet": "CrowdStrike Blog",
+     "published": "2026-12-07T23:15:53+00:00",
+     "publisher": "CrowdStrike Blog",
+     "region": null,
+     "section": "intel",
+     "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
+     "type": null,
+     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "crowdstrike-llm-assisted-campaign-against-apereo",
+   "label": "CrowdStrike LLM-Assisted Campaign Against Apereo CAS",
+   "last_reported": "2026-12-07",
+   "last_updated": "2026-12-07",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "a2fe573ac135cc6f"
+     ],
+     "date": "2026-12-07",
+     "group": "all",
+     "outlets": [
+      "CrowdStrike Blog"
+     ],
+     "published": "2026-12-07T23:15:53+00:00",
+     "text": "[CrowdStrike Blog](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/) reported on an LLM-assisted campaign against Apereo CAS that demonstrates iterative AI capabilities."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "CrowdStrike LLM-Assisted Campaign Against Apereo CAS",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-07T08:55:40+00:00"
+ "updated": "2026-12-07T23:17:55+00:00"
 }
