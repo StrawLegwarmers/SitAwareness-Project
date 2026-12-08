@@ -294,7 +294,7 @@ sources:
 
   # ── Middle East & North Africa ──
   - {name: Daily Sabah, feed: "https://www.dailysabah.com/rssFeed/turkey", region: mena, type: local, lang: en}
-  - {name: Arab News, feed: "https://www.arabnews.com/rss/", region: mena, type: regional, lang: en}
+  - {name: "Arab News", feed: "https://www.arabnews.com/rss/", region: "mena", type: "regional", lang: "en", enabled: false, note: "Auto-disabled 2026-12-08: failing since 2026-12-01 (42 runs, HTTP 403). Re-enable when it works again."}
   - {name: Asharq News, feed: "https://asharq.com/rss.xml", region: mena, type: regional, lang: ar}
   - {name: Enab Baladi, feed: "https://english.enabbaladi.net/feed/", region: mena, type: local, lang: en}
   - {name: Al-Masry Al-Youm, feed: "https://www.almasryalyoum.com/rss/rssfeed", region: mena, type: local, lang: ar}

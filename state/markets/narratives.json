@@ -805,25 +805,25 @@
   {
    "articles": 426,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 10,
-   "continuing": 4,
+   "calls": 2,
+   "candidates": 18,
+   "continuing": 6,
    "corroborated": 0,
    "date": "2026-12-08",
-   "dropped": 0,
+   "dropped": 2,
    "failed_calls": 0,
    "groups": 386,
-   "in_stories": 15,
-   "kept": 9,
+   "in_stories": 29,
+   "kept": 16,
    "merged": 1,
-   "new": 4,
+   "new": 8,
    "rejected": 0,
    "reported_by_2": 9,
-   "runs": 1,
-   "sent": 10,
+   "runs": 2,
+   "sent": 18,
    "skipped": 1,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1147,7 +1147,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-08T11:30:47+00:00"
+  "all": "2026-12-08T23:54:05+00:00"
  },
  "narratives": [
   {
@@ -6596,8 +6596,21 @@
    "topic": "business"
   },
   {
-   "article_count": 10,
+   "article_count": 11,
    "articles": [
+    {
+     "added": "2026-12-08",
+     "id": "3ef7ee8a5b4181e3",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-08T09:06:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories"
+    },
     {
      "added": "2026-12-05",
      "id": "47612e583fc892e5",
@@ -6729,14 +6742,14 @@
      "url": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "nvidia-filing-deadline-reports",
    "label": "Nvidia filing deadline reports",
    "last_reported": "2026-12-05",
-   "last_updated": "2026-12-05",
-   "outlets_today": 0,
+   "last_updated": "2026-12-08",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -6826,9 +6839,9 @@
      "text": "[MarketWatch](https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories), [Investing.com](https://www.investing.com/news/stock-market-news/nvidia-shares-slide-as-semafor-reports-company-expected-to-delay-10q-filing-5067502) reported that Nvidia's stock slid as a report said the company may miss its 10-Q filing deadline."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
    "title_from": {
     "backing": 2,
@@ -8486,8 +8499,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-08",
+     "id": "5c6302ce003823ae",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-08T14:52:05+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+     "type": "international",
+     "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+    },
     {
      "added": "2026-12-08",
      "id": "69fb4fd060d214d1",
@@ -8515,15 +8541,27 @@
      "url": "https://www.ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "new-york-times-lawsuit-against-spacex",
    "label": "New York Times lawsuit against SpaceX",
    "last_reported": "2026-12-08",
    "last_updated": "2026-12-08",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "5c6302ce003823ae"
+     ],
+     "date": "2026-12-08",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-08T14:52:05+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement) reported that the New York Times sued Elon Musk's AI company for copyright infringement, seeking billions in damages."
+    },
     {
      "articles": [
       "1eaf05fdc68382d4",
@@ -8542,7 +8580,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "New York Times lawsuit against SpaceX",
+   "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-08",
+    "of": 2,
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+   },
    "topic": "business"
   },
   {
@@ -8604,9 +8649,337 @@
    "status": "new",
    "title": "China Venezuelan oil imports",
    "topic": "economy"
+  },
+  {
+   "article_count": 5,
+   "articles": [
+    {
+     "added": "2026-12-08",
+     "id": "ffb6bf33100e58fe",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-08T22:46:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
+     "type": "international",
+     "url": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-08",
+     "id": "c33844a27ae301a4",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-08T22:20:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-08",
+     "id": "f563e35fe1023509",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-08T18:58:15+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-08",
+     "id": "17724b09b00438e6",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-08T18:42:58+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+     "type": "international",
+     "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-08",
+     "id": "af08f85eee8104e9",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-08T17:53:53+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "DOJ charges Chinese executive working for Megaspeed of diverting Nvidia chips",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=ce351f8e-7e56-4992-bb05-7d599d597ae2&mod=mw_rss_bulletins"
+    }
+   ],
+   "articles_today": 5,
+   "first_seen": "2026-12-08",
+   "group": "all",
+   "id": "megaspeed-nvidia-chip-smuggling-charges",
+   "label": "Megaspeed Nvidia chip smuggling charges",
+   "last_reported": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "outlets_today": 4,
+   "reports": [
+    {
+     "articles": [
+      "af08f85eee8104e9"
+     ],
+     "date": "2026-12-08",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-08T17:53:53+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/bulletins/redirect/go?g=ce351f8e-7e56-4992-bb05-7d599d597ae2&mod=mw_rss_bulletins) reported that the DOJ charged a Chinese executive working for Megaspeed with diverting Nvidia chips."
+    },
+    {
+     "articles": [
+      "17724b09b00438e6"
+     ],
+     "date": "2026-12-08",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-08T18:42:58+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1) reported that US charges link Megaspeed's alleged Nvidia chip smuggling to a Super Micro executive."
+    },
+    {
+     "articles": [
+      "f563e35fe1023509"
+     ],
+     "date": "2026-12-08",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-08T18:58:15+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss) reported that Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-08",
+    "of": 3,
+    "outlet": "Financial Times",
+    "url": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1"
+   },
+   "topic": "business-strategic"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-08",
+     "id": "cf164c1b85d80534",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-08T23:30:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Samsung to Buy Modexus Solutions",
+     "type": "international",
+     "url": "https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-08",
+     "id": "f9eb3e6ab5a42761",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-08T23:24:53+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+    },
+    {
+     "added": "2026-12-08",
+     "id": "379b44831f406353",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-08T23:23:10+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Samsung to acquire Modexus Solutions in $14.5 billion cash deal for AI cooling",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/samsung-to-acquire-modexus-solutions-in-145-billion-cash-deal-for-ai-cooling-5075025"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-08",
+   "group": "all",
+   "id": "samsung-acquisition-of-modexus-solutions",
+   "label": "Samsung acquisition of Modexus Solutions",
+   "last_reported": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "cf164c1b85d80534",
+      "f9eb3e6ab5a42761"
+     ],
+     "date": "2026-12-08",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-08T23:24:53+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html), [Wall Street Journal](https://www.wsj.com/business/deals/samsung-to-buy-modexus-solutions-9bd09d37?mod=pls_whats_news_us_business_f) reported that Samsung entered an agreement to acquire Modexus Solutions for $14.5 billion in an AI cooling push."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-08",
+    "of": 2,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+   },
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-08",
+     "id": "779f8a7abdb3ad0f",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-08T20:06:57+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Copper climbs above $12,000 ahead of Fed rate decision",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518"
+    },
+    {
+     "added": "2026-12-08",
+     "id": "aad1436347842212",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-08T02:08:51+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-08",
+   "group": "all",
+   "id": "copper-climbs-after-two-day-drop",
+   "label": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+   "last_reported": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "779f8a7abdb3ad0f",
+      "aad1436347842212"
+     ],
+     "date": "2026-12-08",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-12-08T02:08:51+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates), [Investing.com](https://www.investing.com/news/commodities-news/copper-climbs-above-12000-ahead-of-fed-rate-decision-93CH-5074518) reported that copper advanced ahead of the Federal Reserve's interest-rate decision on Wednesday."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-08",
+     "id": "a553aeec9e79b3dc",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-08T16:04:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Canada’s Trade Surplus Narrows in October With Drop in Aircraft, Gold Shipments",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-08",
+     "id": "ff6b191601783141",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-08T13:30:01+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Canada Trade Surplus Narrows as US Aircraft Exports Fall",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-08/canada-trade-surplus-narrows-as-us-aircraft-exports-fall"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-08",
+   "group": "all",
+   "id": "canada-trade-surplus",
+   "label": "Canada trade surplus",
+   "last_reported": "2026-12-08",
+   "last_updated": "2026-12-08",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a553aeec9e79b3dc",
+      "ff6b191601783141"
+     ],
+     "date": "2026-12-08",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-08T13:30:01+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-08/canada-trade-surplus-narrows-as-us-aircraft-exports-fall), [Wall Street Journal](https://www.wsj.com/economy/trade/canada-goods-trade-surplus-narrows-in-october-bd3f1685?mod=rss_socialeconomyfeed) reported that Canada's trade surplus narrowed in October as aircraft and gold exports declined."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Canada trade surplus",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-08T11:31:05+00:00"
+ "updated": "2026-12-08T23:54:23+00:00"
 }
