@@ -2,6 +2,46 @@
  "archived": [
   {
    "article_count": 1,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "neural-override-rat-deployment",
+   "last_updated": "2026-12-02",
+   "title": "Neural Override RAT deployment"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "export-controls-and-ai-compute-research",
+   "last_updated": "2026-12-02",
+   "title": "Export controls and AI compute research"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "artex-financial-campaign",
+   "last_updated": "2026-12-02",
+   "title": "ARTEX financial campaign"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-02",
+   "group": "all",
+   "id": "cyberstrikeai-isp-attacks",
+   "last_updated": "2026-12-02",
+   "title": "CyberStrikeAI ISP attacks"
+  },
+  {
+   "article_count": 4,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "tzrat-android-malware",
+   "last_updated": "2026-12-02",
+   "title": "TZRat Android malware"
+  },
+  {
+   "article_count": 1,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "crowdstrike-session-token-theft-research",
@@ -759,49 +799,33 @@
    "id": "malicious-npm-packages",
    "last_updated": "2026-11-17",
    "title": "Malicious npm packages"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-11-17",
-   "group": "all",
-   "id": "hijacked-optimizely-snippets-served-malicious-code",
-   "last_updated": "2026-11-17",
-   "title": "Hijacked Optimizely snippets served malicious code on major websites"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-11-17",
-   "group": "all",
-   "id": "oracle-java-vulnerabilities",
-   "last_updated": "2026-11-17",
-   "title": "Oracle Java vulnerabilities"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-11-17",
-   "group": "all",
-   "id": "danfoss-fridge-controller-vulnerabilities",
-   "last_updated": "2026-11-17",
-   "title": "Danfoss fridge controller vulnerabilities"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-11-17",
-   "group": "all",
-   "id": "operation-shadowcloud-cloud-service-based-backdoor",
-   "last_updated": "2026-11-17",
-   "title": "Operation ShadowCloud: cloud service–based backdoors targeting government networks in Asia and Afric"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-11-17",
-   "group": "all",
-   "id": "google-gemini-ai-website-hacking",
-   "last_updated": "2026-11-17",
-   "title": "Google Gemini AI website hacking"
   }
  ],
  "coverage": [
+  {
+   "articles": 200,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 5,
+   "continuing": 3,
+   "corroborated": 0,
+   "date": "2026-12-09",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 190,
+   "in_stories": 6,
+   "kept": 6,
+   "merged": 1,
+   "new": 1,
+   "rejected": 0,
+   "reported_by_2": 1,
+   "runs": 1,
+   "sent": 5,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 4,
+   "waiting": 0
+  },
   {
    "articles": 191,
    "attached_by_code": 0,
@@ -1113,37 +1137,10 @@
    "split_calls": 0,
    "updated": 3,
    "waiting": 0
-  },
-  {
-   "articles": 237,
-   "attached_by_code": 0,
-   "calls": 7,
-   "candidates": 30,
-   "continuing": 13,
-   "corroborated": 0,
-   "date": "2026-11-25",
-   "dropped": 2,
-   "errors": [
-    "call 1: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-   ],
-   "failed_calls": 1,
-   "groups": 209,
-   "in_stories": 25,
-   "kept": 22,
-   "merged": 0,
-   "new": 9,
-   "rejected": 1,
-   "reported_by_2": 5,
-   "runs": 8,
-   "sent": 30,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 6,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-08T23:48:12+00:00"
+  "all": "2026-12-09T11:59:07+00:00"
  },
  "narratives": [
   {
@@ -2492,14 +2489,14 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-08",
    "last_updated": "2026-12-08",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT"
@@ -2844,7 +2841,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
    "title_from": {
     "backing": 2,
@@ -3350,307 +3347,6 @@
     "outlet": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
    },
-   "topic": "cyber"
-  },
-  {
-   "article_count": 4,
-   "articles": [
-    {
-     "added": "2026-12-02",
-     "id": "d8076ddd7ce8aa11",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-02T20:57:23+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "New TZRat Android malware silently livestreams victims’ screens",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/"
-    },
-    {
-     "added": "2026-12-02",
-     "id": "6d60c943089c80dd",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-02T09:26:17+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "c5f73b5e5a0d1821",
-     "lang": "en",
-     "outlet": "Infosecurity Magazine",
-     "published": "2026-12-01T14:05:00+00:00",
-     "publisher": "Infosecurity Magazine",
-     "region": null,
-     "section": "news",
-     "title": "New TZRat Android Malware Abuses Debugging to Stream Screens",
-     "type": null,
-     "url": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "7068805bc98af083",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-01T11:20:41+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "New Android Malware Secretly Stream Victim’s Screen to Hackers Without any Notifications",
-     "type": null,
-     "url": "https://cybersecuritynews.com/new-android-malware-3/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-01",
-   "group": "all",
-   "id": "tzrat-android-malware",
-   "label": "TZRat Android malware",
-   "last_reported": "2026-12-01",
-   "last_updated": "2026-12-02",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "7068805bc98af083"
-     ],
-     "date": "2026-12-01",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-01T11:20:41+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/new-android-malware-3/) reported that a new Android malware family called TZRat can stream a victim's screen to remote operators without showing the usual screen-sharing prompt or cast icon."
-    },
-    {
-     "articles": [
-      "c5f73b5e5a0d1821"
-     ],
-     "date": "2026-12-01",
-     "group": "all",
-     "outlets": [
-      "Infosecurity Magazine"
-     ],
-     "published": "2026-12-01T14:05:00+00:00",
-     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/) reported that the new TZRat Android RAT abuses wireless debugging to stream victims' screens without consent."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "TZRat Android malware",
-   "topic": "security"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-02",
-     "id": "50982f503d9d98bc",
-     "lang": "en",
-     "outlet": "Infosecurity Magazine",
-     "published": "2026-12-02T13:15:00+00:00",
-     "publisher": "Infosecurity Magazine",
-     "region": null,
-     "section": "news",
-     "title": "CyberStrikeAI Used to Compromise ISP and Access Customer Data in Minutes",
-     "type": null,
-     "url": "https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/"
-    },
-    {
-     "added": "2026-12-02",
-     "id": "901de14968c85a11",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-02T07:03:20+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Microsoft Warns CyberStrikeAI Is Being Used to Attack Linux Servers and Access Customer Data",
-     "type": null,
-     "url": "https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-02",
-   "group": "all",
-   "id": "cyberstrikeai-isp-attacks",
-   "label": "CyberStrikeAI ISP attacks",
-   "last_reported": "2026-12-02",
-   "last_updated": "2026-12-02",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "901de14968c85a11"
-     ],
-     "date": "2026-12-02",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-02T07:03:20+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/microsoft-warns-cyberstrikeai/) reported that Microsoft linked an intrusion at an internet service provider to CyberStrikeAI, an AI-assisted security testing framework used to attack Linux servers and access customer data."
-    },
-    {
-     "articles": [
-      "50982f503d9d98bc"
-     ],
-     "date": "2026-12-02",
-     "group": "all",
-     "outlets": [
-      "Infosecurity Magazine"
-     ],
-     "published": "2026-12-02T13:15:00+00:00",
-     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/cyberstrikeai-isp-customer-data/) reported that Microsoft assessed that CyberStrikeAI sped up an operation and allowed attackers to adapt quickly during an attack on an internet service provider."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "CyberStrikeAI ISP attacks",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-02",
-     "id": "8c37b71c00582dab",
-     "lang": "en",
-     "outlet": "Sophos X-Ops",
-     "published": "2026-12-02T00:00:00+00:00",
-     "publisher": "Sophos X-Ops",
-     "region": null,
-     "section": "intel",
-     "title": "Access granted: Backstage at an ARTEX financial campaign",
-     "type": null,
-     "url": "https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-02",
-   "group": "all",
-   "id": "artex-financial-campaign",
-   "label": "ARTEX financial campaign",
-   "last_reported": "2026-12-02",
-   "last_updated": "2026-12-02",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "8c37b71c00582dab"
-     ],
-     "date": "2026-12-02",
-     "group": "all",
-     "outlets": [
-      "Sophos X-Ops"
-     ],
-     "published": "2026-12-02T00:00:00+00:00",
-     "text": "[Sophos X-Ops](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) reported that an agentic offensive framework was used to compromise more than 100 targeted organizations within approximately one month."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "ARTEX financial campaign",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-02",
-     "id": "63459833401f5f17",
-     "lang": "en",
-     "outlet": "SentinelLabs",
-     "published": "2026-12-02T14:00:03+00:00",
-     "publisher": "SentinelLabs",
-     "region": null,
-     "section": "intel",
-     "title": "LABScon26 Replay | Chips on the Move: Export Controls, Evasion, and the Race for Compute",
-     "type": null,
-     "url": "https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-02",
-   "group": "all",
-   "id": "export-controls-and-ai-compute-research",
-   "label": "Export controls and AI compute research",
-   "last_reported": "2026-12-02",
-   "last_updated": "2026-12-02",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "63459833401f5f17"
-     ],
-     "date": "2026-12-02",
-     "group": "all",
-     "outlets": [
-      "SentinelLabs"
-     ],
-     "published": "2026-12-02T14:00:03+00:00",
-     "text": "[SentinelLabs](https://www.sentinelone.com/labs/labscon26-replay-chips-on-the-move-export-controls-evasion-and-the-race-for-compute/) reported that Melissa Griffith examined when diverted chips become a strategic threat, contrasting drone parts in Ukraine with the flow of AI compute into China."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Export controls and AI compute research",
-   "topic": "technology-policy"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-02",
-     "id": "2b45b7e4b9c2c5f1",
-     "lang": "en",
-     "outlet": "Unit 42 (Palo Alto)",
-     "published": "2026-12-02T15:00:42+00:00",
-     "publisher": "Unit 42 (Palo Alto)",
-     "region": null,
-     "section": "intel",
-     "title": "Neural Override: The Evolution of a Python RAT That Uses AI to Plan Its Own Attacks and Target SCADA Systems",
-     "type": null,
-     "url": "https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-02",
-   "group": "all",
-   "id": "neural-override-rat-deployment",
-   "label": "Neural Override RAT deployment",
-   "last_reported": "2026-12-02",
-   "last_updated": "2026-12-02",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "2b45b7e4b9c2c5f1"
-     ],
-     "date": "2026-12-02",
-     "group": "all",
-     "outlets": [
-      "Unit 42 (Palo Alto)"
-     ],
-     "published": "2026-12-02T15:00:42+00:00",
-     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/neural-override-ai-telegram-rat/) reported that Neural Override is an AI-powered Windows RAT using Telegram for communication to run ransomware, DDoS, credential theft, and SCADA commands."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Neural Override RAT deployment",
    "topic": "cyber"
   },
   {
@@ -5518,14 +5214,14 @@
      "url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-07",
    "group": "all",
    "id": "lg-energy-solution-cyberattack",
    "label": "LG Energy Solution cyberattack",
    "last_reported": "2026-12-08",
    "last_updated": "2026-12-08",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5568,7 +5264,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "LG Energy Solution cyberattack",
    "topic": "cyber"
   },
@@ -5695,14 +5391,14 @@
      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "teamviewer-vulnerability",
    "label": "TeamViewer vulnerability",
    "last_reported": "2026-12-08",
    "last_updated": "2026-12-08",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5719,7 +5415,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "TeamViewer vulnerability",
    "topic": "cyber"
   },
@@ -5753,14 +5449,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "hackers-flood-github-with-fake-windows",
    "label": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "last_reported": "2026-12-08",
    "last_updated": "2026-12-08",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5789,7 +5485,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "topic": "cyber"
   },
@@ -5839,14 +5535,14 @@
      "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "whatsapp-scam-alert-feature",
    "label": "WhatsApp Scam Alert feature",
    "last_reported": "2026-12-08",
    "last_updated": "2026-12-08",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5875,7 +5571,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
    "title_from": {
     "backing": 2,
@@ -5887,8 +5583,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-09",
+     "id": "92d81568212aa838",
+     "lang": "en",
+     "outlet": "The Register Security",
+     "published": "2026-12-08T16:46:00+00:00",
+     "publisher": "The Register",
+     "region": null,
+     "section": "news",
+     "title": "Fortra pulls Cobalt Strike licenses after suspected AI-powered intrusion",
+     "type": null,
+     "url": "https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353"
+    },
     {
      "added": "2026-12-08",
      "id": "4c61df215ae85c92",
@@ -5932,15 +5641,27 @@
      "url": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 1,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "fortra-cobalt-strike-license-revocation",
    "label": "Fortra Cobalt Strike license revocation",
-   "last_reported": "2026-12-08",
-   "last_updated": "2026-12-08",
-   "outlets_today": 3,
+   "last_reported": "2026-12-09",
+   "last_updated": "2026-12-09",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "92d81568212aa838"
+     ],
+     "date": "2026-12-09",
+     "group": "all",
+     "outlets": [
+      "The Register"
+     ],
+     "published": "2026-12-08T16:46:00+00:00",
+     "text": "[The Register](https://www.theregister.com/security/2026/12/08/fortra-pulls-cobalt-strike-licenses-after-suspected-ai-powered-intrusion/5315353) reported that Fortra insists customer data is safe following the license revocation."
+    },
     {
      "articles": [
       "391a61a415bd2af7",
@@ -5968,9 +5689,9 @@
      "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/) reported that Fortra is reissuing all current Cobalt Strike license keys to every customer after a security incident."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "updated",
    "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
    "title_from": {
     "backing": 2,
@@ -5982,8 +5703,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-09",
+     "id": "4cd200e254f93be9",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-08T13:29:32+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "HashiCorp Restricts Software Releases Following Cyberattack",
+     "type": null,
+     "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
+    },
     {
      "added": "2026-12-08",
      "id": "3ba17f63a3494a07",
@@ -6015,15 +5749,27 @@
      "url": "https://cybersecuritynews.com/hashicorp-restricts-terraform/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 1,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "hashicorp-restricts-terraform-and-vault-software",
    "label": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach",
-   "last_reported": "2026-12-08",
-   "last_updated": "2026-12-08",
-   "outlets_today": 2,
+   "last_reported": "2026-12-09",
+   "last_updated": "2026-12-09",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "4cd200e254f93be9"
+     ],
+     "date": "2026-12-09",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-08T13:29:32+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/) reported that attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases."
+    },
     {
      "articles": [
       "6b62d92f61a58ad8"
@@ -6049,15 +5795,31 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html) reported that HashiCorp advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "updated",
    "title": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach",
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-09",
+     "dates": [
+      "2026-12-07"
+     ],
+     "id": "7e103ece2302be4e",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-09T10:08:39+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Two hacking groups claim to have breached Nestlé, one demands $80 million",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/"
+    },
     {
      "added": "2026-12-08",
      "id": "42ebbbba1be95631",
@@ -6085,15 +5847,27 @@
      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 1,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "nestle-cyberattack-investigation",
    "label": "Nestlé cyberattack investigation",
-   "last_reported": "2026-12-08",
-   "last_updated": "2026-12-08",
-   "outlets_today": 2,
+   "last_reported": "2026-12-09",
+   "last_updated": "2026-12-09",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "7e103ece2302be4e"
+     ],
+     "date": "2026-12-09",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-09T10:08:39+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/09/nestle-cyberattack-breach-claims/) reported that two hacking groups claim to have breached Nestlé, with one demanding $80 million."
+    },
     {
      "articles": [
       "b05b74c4085e634b"
@@ -6119,9 +5893,9 @@
      "text": "[Security Affairs](https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html) reported that two hacking groups claim to have stolen nearly one million Nestlé records."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "updated",
    "title": "Nestlé cyberattack investigation",
    "topic": "cyber"
   },
@@ -6142,14 +5916,14 @@
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "microsoft-threat-intelligence-clickfix-campaign",
    "label": "Microsoft Threat Intelligence ClickFix campaign",
    "last_reported": "2026-12-08",
    "last_updated": "2026-12-08",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6164,15 +5938,28 @@
      "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/) reported that Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Microsoft Threat Intelligence ClickFix campaign",
    "topic": "cyber"
   },
   {
-   "article_count": 1,
+   "article_count": 2,
    "articles": [
+    {
+     "added": "2026-12-09",
+     "id": "01352820d92396fa",
+     "lang": "en",
+     "outlet": "CrowdStrike Blog",
+     "published": "2026-12-09T11:57:04+00:00",
+     "publisher": "CrowdStrike Blog",
+     "region": null,
+     "section": "intel",
+     "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
+     "type": null,
+     "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/"
+    },
     {
      "added": "2026-12-08",
      "id": "52f93bef19dee82d",
@@ -6192,10 +5979,22 @@
    "group": "all",
    "id": "microsoft-december-2026-patch-tuesday",
    "label": "Microsoft December 2026 Patch Tuesday",
-   "last_reported": "2026-12-08",
-   "last_updated": "2026-12-08",
+   "last_reported": "2026-12-09",
+   "last_updated": "2026-12-09",
    "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "01352820d92396fa"
+     ],
+     "date": "2026-12-09",
+     "group": "all",
+     "outlets": [
+      "CrowdStrike Blog"
+     ],
+     "published": "2026-12-09T11:57:04+00:00",
+     "text": "[CrowdStrike Blog](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/) reported that the December 2026 Patch Tuesday includes 1,314 CVEs, featuring four zero-days and 105 critical vulnerabilities."
+    },
     {
      "articles": [
       "52f93bef19dee82d"
@@ -6211,12 +6010,85 @@
    ],
    "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "updated",
    "title": "Microsoft December 2026 Patch Tuesday",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-09",
+     "dates": [
+      "2026-12-09"
+     ],
+     "id": "306fc9625f5db1a3",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-09T11:10:50+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "UK Government Launches National Cyber Action Plan after Ransomware Payment Ban",
+     "type": null,
+     "url": "https://cybersecuritynews.com/uk-national-cyber-action-plan/"
+    },
+    {
+     "added": "2026-12-09",
+     "id": "381f05a3bf027a15",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-09T00:00:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "UK launches long-delayed National Cyber Action Plan",
+     "type": null,
+     "url": "https://therecord.media/uk-national-cyber-action-plan"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-09",
+   "group": "all",
+   "id": "uk-national-cyber-action-plan",
+   "label": "UK National Cyber Action Plan",
+   "last_reported": "2026-12-09",
+   "last_updated": "2026-12-09",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "381f05a3bf027a15"
+     ],
+     "date": "2026-12-09",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-09T00:00:00+00:00",
+     "text": "[The Record](https://therecord.media/uk-national-cyber-action-plan) reported that the British government is launching its long-delayed National Cyber Action Plan on Wednesday."
+    },
+    {
+     "articles": [
+      "306fc9625f5db1a3"
+     ],
+     "date": "2026-12-09",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-09T11:10:50+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/uk-national-cyber-action-plan/) reported that the UK government launched its National Cyber Action Plan on 9 December 2026, six days after announcing a proposed ransomware payment ban for public bodies."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "UK National Cyber Action Plan",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-08T23:48:35+00:00"
+ "updated": "2026-12-09T11:59:28+00:00"
 }

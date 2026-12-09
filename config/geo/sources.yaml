@@ -125,7 +125,7 @@ sources:
   - {name: Le Pays (Burkina Faso), feed: "https://lepays.bf/feed/",                             region: africa, type: local, lang: fr}
   - {name: Al Wihda (Chad),   feed: "https://www.alwihdainfo.com/rss/",                         region: africa, type: local, lang: fr}
   - {name: Nation (Kenya),    feed: "https://nation.africa/kenya/rss.xml",                      region: africa, type: local, lang: en}
-  - {name: The East African,  feed: "https://www.theeastafrican.co.ke/rss.xml",                 region: africa, type: regional, lang: en}
+  - {name: "The East African", feed: "https://www.theeastafrican.co.ke/rss.xml", region: "africa", type: "regional", lang: "en", enabled: false, note: "Auto-disabled 2026-12-09: failing since 2026-12-02 (40 runs, HTTP 404). Re-enable when it works again."}
   - {name: AMAP (Mali),       feed: "https://amap.ml/feed/",                                    region: africa, type: state-media, lang: fr}
   - {name: Journal du Mali,   feed: "https://journaldumali.com/feed/",                          region: africa, type: local, lang: fr}
   - {name: ANP (Niger),       feed: "https://anp.ne/feed/",                                     region: africa, type: state-media, lang: fr}
