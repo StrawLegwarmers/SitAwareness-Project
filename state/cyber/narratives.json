@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 191,
+   "articles": 277,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 18,
-   "continuing": 3,
+   "calls": 2,
+   "candidates": 29,
+   "continuing": 5,
    "corroborated": 1,
    "date": "2026-12-10",
    "dropped": 1,
    "failed_calls": 0,
-   "groups": 177,
-   "in_stories": 22,
-   "kept": 17,
-   "merged": 1,
-   "new": 7,
-   "rejected": 0,
+   "groups": 249,
+   "in_stories": 39,
+   "kept": 30,
+   "merged": 4,
+   "new": 12,
+   "rejected": 1,
    "reported_by_2": 9,
-   "runs": 1,
-   "sent": 18,
-   "skipped": 0,
+   "runs": 2,
+   "sent": 29,
+   "skipped": 2,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 8,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,38 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-10T03:38:26+00:00"
+  "all": "2026-12-10T18:57:28+00:00"
  },
  "narratives": [
   {
-   "article_count": 51,
+   "article_count": 53,
    "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "08f13fc8aea05402",
+     "lang": "en",
+     "outlet": "The Register Security",
+     "published": "2026-12-10T17:10:00+00:00",
+     "publisher": "The Register",
+     "region": null,
+     "section": "news",
+     "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA",
+     "type": null,
+     "url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "6d5352907978b0f7",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-10T08:15:13+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds WhatsApp, Linux Kernel, Microsoft .NET Framework, F5, and Cisco Secure Email Gateway flaws to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
     {
      "added": "2026-12-10",
      "id": "4daa20cfed910e9b",
@@ -1660,46 +1686,20 @@
      "title": "SAP NetWeaver, Cisco Expressway Flaws Exploited in Attacks",
      "type": null,
      "url": "https://www.securityweek.com/sap-netweaver-cisco-expressway-flaws-exploited-in-attacks/"
-    },
-    {
-     "added": "2026-11-21",
-     "id": "60ecd129b9fbbe2e",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-21T16:09:38+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "U.S. CISA adds Cisco Expressway, SAP NetWeaver, Broadcom VMware vCenter, and Apache Roller flaws to its Known Exploited Vulnerabilities catalog",
-     "type": null,
-     "url": "https://securityaffairs.com/203639/security/u-s-cisa-adds-cisco-expressway-sap-netweaver-broadcom-vmware-vcenter-and-apache-roller-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-    },
-    {
-     "added": "2026-11-19",
-     "id": "e27b39c4c422cd41",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-19T17:14:39+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "U.S. CISA adds Apache Axis, Vanderbilt REDCap,BerriAI LiteLLM, and Synology DSM flaws to its Known Exploited Vulnerabilities catalog",
-     "type": null,
-     "url": "https://securityaffairs.com/203504/hacking/u-s-cisa-adds-apache-axis-vanderbilt-redcapberriai-litellm-and-synology-dsm-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
-   "last_reported": "2026-12-07",
+   "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability",
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio"
    ],
-   "outlets_today": 1,
+   "outlets_today": 3,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1708,6 +1708,20 @@
     "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks"
    ],
    "reports": [
+    {
+     "articles": [
+      "08f13fc8aea05402",
+      "6d5352907978b0f7"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Security Affairs",
+      "The Register"
+     ],
+     "published": "2026-12-10T08:15:13+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/205132/security/u-s-cisa-adds-whatsapp-linux-kernel-microsoft-net-framework-f5-and-cisco-secure-email-gateway-flaws-to-its-known-exploited-vulnerabilities-catalog.html), [The Register](https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861) reported that CISA added the Cisco Secure Email Gateway flaw to its Known Exploited Vulnerabilities catalog under active exploit."
+    },
     {
      "articles": [
       "992ff692a07a7aaa"
@@ -1990,9 +2004,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
    "title_from": {
     "backing": 3,
@@ -2003,8 +2017,63 @@
    }
   },
   {
-   "article_count": 36,
+   "article_count": 40,
    "articles": [
+    {
+     "added": "2026-12-10",
+     "dates": [
+      "2026-12-09"
+     ],
+     "id": "1d16bb456fd53259",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-10T13:30:25+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Cisco Warns Hackers Are Exploiting Critical Email Gateway Flaw to Gain Root Access Without Login",
+     "type": null,
+     "url": "https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "672fdf14a61d573e",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-10T10:33:53+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "f24aea80aae5cb6b",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-10T07:40:54+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+     "type": null,
+     "url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "5443f20215f70b0c",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-10T06:20:08+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+    },
     {
      "added": "2026-12-08",
      "id": "d1ddaeac41d10c32",
@@ -2486,19 +2555,58 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-http2-flaw-could-let.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 4,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
-   "last_reported": "2026-12-08",
-   "last_updated": "2026-12-08",
-   "outlets_today": 0,
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 4,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
-    "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT"
+    "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
+    "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents"
    ],
    "reports": [
+    {
+     "articles": [
+      "5443f20215f70b0c"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-10T06:20:08+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html) reported that Cisco has released security updates for a critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild."
+    },
+    {
+     "articles": [
+      "672fdf14a61d573e",
+      "f24aea80aae5cb6b"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek",
+      "Help Net Security"
+     ],
+     "published": "2026-12-10T07:40:54+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/), [Help Net Security](https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/) reported that the vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code or run commands with root privileges."
+    },
+    {
+     "articles": [
+      "1d16bb456fd53259"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-10T13:30:25+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/cisco-email-gateway-flaw-exploited/) reported that Cisco has confirmed attackers are exploiting the flaw in Cisco Secure Email Gateway without requiring a login."
+    },
     {
      "articles": [
       "e3264be5f08b0199"
@@ -2838,14 +2946,14 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
+   "status": "updated",
+   "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
    "title_from": {
     "backing": 2,
-    "date": "2026-12-05",
-    "of": 2,
-    "outlet": "Cybersecurity News",
-    "url": "https://cybersecuritynews.com/teamcity-vulnerability-exploited/"
+    "date": "2026-12-10",
+    "of": 3,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
    }
   },
   {
@@ -4231,8 +4339,37 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-10",
+     "dates": [
+      "2026-12-09"
+     ],
+     "id": "22310e38eda61eb7",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-10T10:34:12+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Apache HTTP Server Reveals 14 Flaws Allowing Remote Code Execution and Authentication Bypass",
+     "type": null,
+     "url": "https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "7c8e86bb69e95395",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-10T07:27:01+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"
+    },
     {
      "added": "2026-12-08",
      "id": "948de0ef4945ceb3",
@@ -4260,15 +4397,39 @@
      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "teamviewer-vulnerability",
    "label": "TeamViewer vulnerability",
-   "last_reported": "2026-12-08",
-   "last_updated": "2026-12-08",
-   "outlets_today": 0,
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "7c8e86bb69e95395"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-10T07:27:01+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html) reported that Apache patched a critical HTTP/2 flaw that could allow remote code execution on servers using reverse DNS lookups by corrupting server memory and crashing child processes."
+    },
+    {
+     "articles": [
+      "22310e38eda61eb7"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-10T10:34:12+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-http-server-discloses-14-flaws/) reported that the Apache Software Foundation released version 2.4.72 fixing 14 vulnerabilities enabling remote code execution and authentication bypass."
+    },
     {
      "articles": [
       "e6add443f45d715b"
@@ -4284,7 +4445,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "TeamViewer vulnerability",
    "topic": "cyber"
   },
@@ -4721,8 +4882,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "83023ac633debdc5",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-10T14:21:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "Nestlé confirms data breach after two hacking groups claim responsibility",
+     "type": null,
+     "url": "https://therecord.media/nestle-data-breach-two-groups-claim-hack"
+    },
     {
      "added": "2026-12-09",
      "dates": [
@@ -4766,15 +4940,27 @@
      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "nestle-cyberattack-investigation",
    "label": "Nestlé cyberattack investigation",
-   "last_reported": "2026-12-09",
-   "last_updated": "2026-12-09",
-   "outlets_today": 0,
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "83023ac633debdc5"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-10T14:21:00+00:00",
+     "text": "[The Record](https://therecord.media/nestle-data-breach-two-groups-claim-hack) reported that Nestlé confirmed the data breach after two cybercrime groups claimed responsibility."
+    },
     {
      "articles": [
       "7e103ece2302be4e"
@@ -4812,9 +4998,9 @@
      "text": "[Security Affairs](https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html) reported that two hacking groups claim to have stolen nearly one million Nestlé records."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Nestlé cyberattack investigation",
    "topic": "cyber"
   },
@@ -5147,7 +5333,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Anthropic Claude cryptography policy update",
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-10",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+   },
    "topic": "security"
   },
   {
@@ -5507,8 +5700,21 @@
    "topic": "security"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "dde5298831e68c8c",
+     "lang": "en",
+     "outlet": "Kaspersky Securelist",
+     "published": "2026-12-10T14:00:31+00:00",
+     "publisher": "Kaspersky",
+     "region": null,
+     "section": "intel",
+     "title": "Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
+     "type": null,
+     "url": "https://securelist.com/tr/cve-2026-142748-nemesiis/122238/"
+    },
     {
      "added": "2026-12-10",
      "dates": [
@@ -5552,15 +5758,27 @@
      "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "nemesiis-asp-net-remote-code-execution",
    "label": "NemesIIS ASP.NET remote code execution vulnerability",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "dde5298831e68c8c"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Kaspersky"
+     ],
+     "published": "2026-12-10T14:00:31+00:00",
+     "text": "[Kaspersky](https://securelist.com/tr/cve-2026-142748-nemesiis/122238/) reported on an analysis of the critical NemesIIS remote code execution vulnerability tracked as CVE-2026-142748 in.NET Framework-based ASP.NET."
+    },
     {
      "articles": [
       "04910fb5b27d6e2e"
@@ -5591,9 +5809,264 @@
    "status": "new",
    "title": "NemesIIS ASP.NET remote code execution vulnerability",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "d1d8d69e710a4b4a",
+     "lang": "en",
+     "outlet": "AeroTime",
+     "published": "2026-12-10T10:25:51+00:00",
+     "publisher": "AeroTime",
+     "region": null,
+     "section": "aviation",
+     "title": "Switch on 13,000+ Airbus jets could cause accidental engine shutdown, says TAIC",
+     "type": null,
+     "url": "https://www.aerotime.aero/articles/switch-on-13000-airbus-jets-could-cause-accidental-engine-shutdown-says-taic"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "8a9abf31955f3470",
+     "lang": "en",
+     "outlet": "Simple Flying",
+     "published": "2026-12-09T22:32:06+00:00",
+     "publisher": "Simple Flying",
+     "region": null,
+     "section": "aviation",
+     "title": "New Zealand Investigators Warn 13,000 Airbus Jets’ Risk Of Engine Shutdown Without Warning",
+     "type": null,
+     "url": "https://simpleflying.com/new-zealand-investigators-warn-13000-airbus-jets-risk-engine-shutdown-without-warning/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-10",
+   "group": "all",
+   "id": "airbus-engine-shutdown-risk",
+   "label": "Airbus engine shutdown risk",
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8a9abf31955f3470",
+      "d1d8d69e710a4b4a"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Simple Flying",
+      "AeroTime"
+     ],
+     "published": "2026-12-09T22:32:06+00:00",
+     "text": "[Simple Flying](https://simpleflying.com/new-zealand-investigators-warn-13000-airbus-jets-risk-engine-shutdown-without-warning/), [AeroTime](https://www.aerotime.aero/articles/switch-on-13000-airbus-jets-could-cause-accidental-engine-shutdown-says-taic) reported that New Zealand investigators warned that defective cockpit fire switches could trigger unexpected engine shutdowns across over 13,000 Airbus planes and five aircraft families."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Airbus engine shutdown risk",
+   "topic": "infrastructure"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "78dbf5649b818b28",
+     "lang": "en",
+     "outlet": "The Business Times",
+     "published": "2026-12-10T09:36:00+00:00",
+     "publisher": "The Business Times",
+     "region": null,
+     "section": "aviation",
+     "title": "Changi Airport Group probing cyberattack; passport info of 1.7 million passengers exposed",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDgwWlJ4MEVUcUpYeXhQQl9XM1BKQTVDdUg5c3dHa0dxS0JpdThiMkJFd1VZMmE2MTZDUktyUlR4eHFTcEp1YnZhVmVJZjJycEtOamxTTFpPTHVrbFdYamx4OE8zX25XVXNoSTRlcVRZUm13SnlzeUhMWjEtNHg0amQ3Z01hTFlOdXNjaXpocVRrVjJoeGQxMnFSQ2I0MU1fOXlEakF4amI2MWw0Y2ZITnczZEt6dTM1YXZhZDVaZ0tUV0F0VXZv?oc=5"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "b9f4dce1151ba35a",
+     "lang": "en",
+     "outlet": "The Straits Times",
+     "published": "2026-12-10T09:22:00+00:00",
+     "publisher": "The Straits Times",
+     "region": null,
+     "section": "aviation",
+     "title": "Changi Airport Group probing cyberattack; passport info of 1.7m passengers exposed",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQXhUV094cGMtZ2hpbmtkR3phRmVFUjg4VjJxbTVKOWtlX2lDM2J3aTRKUkdtNUFxMHR2bnVKVENWT1JJTHVNRFo5clhSSmZHVkZPQmlQVlFfTWQxeTBFNjZpTkZ2dzRyd0Npb0Y1ODRXdkgzcDhzMFNFaVlCSHNVWVhIVkRMbVFfTW9EME94UmNkVFBsQjBwN2w5Q0Z5QlQ2NEZWQ3NZRVpVSFo0UklSSWV0N1ZnX29LSGpqallpY3I1RXd5LUcxZ01raw?oc=5"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-10",
+   "group": "all",
+   "id": "changi-airport-group-cyberattack",
+   "label": "Changi Airport Group cyberattack",
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "78dbf5649b818b28",
+      "b9f4dce1151ba35a"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "The Straits Times",
+      "The Business Times"
+     ],
+     "published": "2026-12-10T09:22:00+00:00",
+     "text": "[The Straits Times](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQXhUV094cGMtZ2hpbmtkR3phRmVFUjg4VjJxbTVKOWtlX2lDM2J3aTRKUkdtNUFxMHR2bnVKVENWT1JJTHVNRFo5clhSSmZHVkZPQmlQVlFfTWQxeTBFNjZpTkZ2dzRyd0Npb0Y1ODRXdkgzcDhzMFNFaVlCSHNVWVhIVkRMbVFfTW9EME94UmNkVFBsQjBwN2w5Q0Z5QlQ2NEZWQ3NZRVpVSFo0UklSSWV0N1ZnX29LSGpqallpY3I1RXd5LUcxZ01raw?oc=5), [The Business Times](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDgwWlJ4MEVUcUpYeXhQQl9XM1BKQTVDdUg5c3dHa0dxS0JpdThiMkJFd1VZMmE2MTZDUktyUlR4eHFTcEp1YnZhVmVJZjJycEtOamxTTFpPTHVrbFdYamx4OE8zX25XVXNoSTRlcVRZUm13SnlzeUhMWjEtNHg0amQ3Z01hTFlOdXNjaXpocVRrVjJoeGQxMnFSQ2I0MU1fOXlEakF4amI2MWw0Y2ZITnczZEt6dTM1YXZhZDVaZ0tUV0F0VXZv?oc=5) reported that Changi Airport Group is probing a cyberattack that exposed passport information of 1.7 million passengers."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Changi Airport Group cyberattack",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "7393686c8e52b748",
+     "lang": "en",
+     "outlet": "Google Project Zero",
+     "published": "2026-12-10T08:00:00+00:00",
+     "publisher": "Google",
+     "region": null,
+     "section": "intel",
+     "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+     "type": null,
+     "url": "https://projectzero.google/2026/12/ubiquitous-binary-zlib.html"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-10",
+   "group": "all",
+   "id": "testing-ubiquitous-binary-formats-part-1",
+   "label": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "7393686c8e52b748"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Google"
+     ],
+     "published": "2026-12-10T08:00:00+00:00",
+     "text": "[Google](https://projectzero.google/2026/12/ubiquitous-binary-zlib.html) reported on testing ubiquitous binary formats in complex low-level binary parsers like compression libraries and media decoders."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "38355402106e850a",
+     "lang": "en",
+     "outlet": "OpenSourceMalware",
+     "published": "2026-12-10T10:28:48+00:00",
+     "publisher": "OpenSourceMalware",
+     "region": null,
+     "section": "intel",
+     "title": "Two Hacks in Four Days: HashiCorp's CI Security Debt Comes Due",
+     "type": null,
+     "url": "https://opensourcemalware.com/blog/hashicorp-suffers-multiple-hacks"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-10",
+   "group": "all",
+   "id": "hashicorp-ci-security-incident",
+   "label": "HashiCorp CI security incident",
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "38355402106e850a"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "OpenSourceMalware"
+     ],
+     "published": "2026-12-10T10:28:48+00:00",
+     "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/hashicorp-suffers-multiple-hacks) reported that HashiCorp took Terraform Cloud offline after attackers stole AWS keys, release-signing credentials, and cloud identity tokens from GitHub CI jobs."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "HashiCorp CI security incident",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "580ccb8457c91f3e",
+     "lang": "en",
+     "outlet": "Check Point Research",
+     "published": "2026-12-10T15:38:28+00:00",
+     "publisher": "Check Point Research",
+     "region": null,
+     "section": "intel",
+     "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+     "type": null,
+     "url": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-10",
+   "group": "all",
+   "id": "zero-trust-is-not-enough-for",
+   "label": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "580ccb8457c91f3e"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Check Point Research"
+     ],
+     "published": "2026-12-10T15:38:28+00:00",
+     "text": "[Check Point Research](https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/) reported on how interconnected AI agents fail together as organizations move to systems where agents communicate, delegate tasks, and make decisions jointly."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-10T03:38:45+00:00"
+ "updated": "2026-12-10T18:57:48+00:00"
 }

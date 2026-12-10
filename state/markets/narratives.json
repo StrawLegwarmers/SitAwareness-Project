@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 443,
+   "articles": 499,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 6,
-   "continuing": 1,
+   "calls": 2,
+   "candidates": 13,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-10",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 419,
-   "in_stories": 14,
-   "kept": 7,
-   "merged": 0,
-   "new": 5,
-   "rejected": 0,
+   "groups": 470,
+   "in_stories": 26,
+   "kept": 15,
+   "merged": 1,
+   "new": 9,
+   "rejected": 1,
    "reported_by_2": 6,
-   "runs": 1,
-   "sent": 6,
+   "runs": 2,
+   "sent": 13,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1143,12 +1143,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-10T03:43:40+00:00"
+  "all": "2026-12-10T19:05:53+00:00"
  },
  "narratives": [
   {
-   "article_count": 59,
+   "article_count": 60,
    "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "4893e604dc406717",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-09T23:06:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Japan firms see Middle East conflict, oil prices as top risk for 2027: Reuters poll",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/japan-firms-see-middle-east-conflict-oil-prices-as-top-risk-for-2027-reuters-poll-5077794"
+    },
     {
      "added": "2026-12-09",
      "id": "d5d0ce3d73b5cec2",
@@ -1655,29 +1668,16 @@
      "title": "Oil Futures Decline as Traders Weigh Competing Supply Risks",
      "type": "international",
      "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-decline-as-traders-weigh-competing-supply-risks-9dd3835d?mod=rss_markets_main"
-    },
-    {
-     "added": "2026-11-25",
-     "id": "15c48c0efe5d3607",
-     "lang": "en",
-     "outlet": "Investing.com Commodities",
-     "published": "2026-11-25T01:26:05+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Oil mixed as Hormuz attacks mount, supply surplus and weak fuel margins weigh",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/commodities-news/oil-mixed-as-hormuz-attacks-mount-supply-surplus-and-weak-fuel-margins-weigh-5049487"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-12-09",
-   "last_updated": "2026-12-09",
-   "outlets_today": 0,
+   "last_updated": "2026-12-10",
+   "outlets_today": 1,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -2181,9 +2181,9 @@
      "text": "[Rigzone](https://www.rigzone.com/news/wire/oil_falls_3_despite_middle_east_attacks-18-nov-2026-185118-article/?rss=true) reported that oil fell 3% as traders focused on growing supplies, a stronger dollar, and weakening demand for risk."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
    "title_from": {
     "backing": 2,
@@ -2195,8 +2195,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 38,
+   "article_count": 39,
    "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "cc7bf2a678331586",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-10T03:27:10+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold Silver Rate Today Live: MCX Gold slips Rs 400/10g, silver drops Rs 1,200/kg as Fed signals further rate hikes",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-10th-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136610037.cms"
+    },
     {
      "added": "2026-12-07",
      "id": "f7846a0869297d01",
@@ -2692,17 +2705,17 @@
      "url": "https://www.investing.com/news/commodities-news/gold-clings-below-4000-as-inflation-fears-fuel-bets-on-bigger-fed-hikes-5020139"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
    "label": "US dollar and gold markets",
    "last_reported": "2026-12-03",
-   "last_updated": "2026-12-07",
+   "last_updated": "2026-12-10",
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
    ],
@@ -2885,9 +2898,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-13/dollar-poised-for-best-week-in-over-a-month-on-fed-hike-bets) reported that the dollar wrapped its best week in over a month and extended a rally fueled by expectations that the Federal Reserve will increase interest rates."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
    "title_from": {
     "backing": 2,
@@ -7232,8 +7245,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "1c0f2cd3d1f27163",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-10T06:20:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
+     "type": "international",
+     "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-10",
      "id": "6320909d47a0a99e",
@@ -7259,17 +7285,54 @@
      "title": "Nscale halts construction of $45bn Anthropic data centre",
      "type": "international",
      "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "0ccd642ba0b4aa40",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-10T01:42:49+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Nscale to temporarily pause work at West Virginia AI campus over financing delays",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "nscale-pauses-construction-of-anthropic-data",
    "label": "Nscale pauses construction of Anthropic data centre",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "1c0f2cd3d1f27163"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-10T06:20:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=pls_whats_news_us_business_f) reported that Nvidia-backed Nscale paused work on a massive West Virginia project due to a financing holdup."
+    },
+    {
+     "articles": [
+      "0ccd642ba0b4aa40"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-10T01:42:49+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953) reported that Nscale is to temporarily pause work at its West Virginia AI campus over financing delays."
+    },
     {
      "articles": [
       "5e495cfc7a6b4ee2",
@@ -7290,9 +7353,269 @@
    "status": "new",
    "title": "Nscale pauses construction of Anthropic data centre",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "5be07808c8e4d042",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-10T13:26:08+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "c93cfc525ac3c20e",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-10T05:40:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+     "type": "international",
+     "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-10",
+   "group": "all",
+   "id": "mamdani-and-nyc-council-agree-on",
+   "label": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "c93cfc525ac3c20e"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-10T05:40:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f) reported that Mamdani and the NYC Council agreed on a bill set to upend the Amazon delivery business, with the mayor stating the legislation will head for a final vote next week."
+    },
+    {
+     "articles": [
+      "5be07808c8e4d042"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-10T13:26:08+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html) reported that Amazon stated NYC customers may face a $5 surcharge or the company may move operations out of the city if the Zohran Mamdani-backed bill passes."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
+   "topic": "politics"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "f6627079f344e6a7",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-10T15:44:12+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Repsol, Reliance, ONGC Close to Signing VEN Oil Deal",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/repsol_reliance_ongc_close_to_signing_ven_oil_deal-10-dec-2026-185285-article/?rss=true"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "31d100c6212a2b95",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-10T14:23:22+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Repsol, Reliance, ONGC Close to Signing Venezuela Oil Deal",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-10",
+   "group": "all",
+   "id": "venezuela-oil-deal-negotiations",
+   "label": "Venezuela oil deal negotiations",
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "31d100c6212a2b95",
+      "f6627079f344e6a7"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Rigzone"
+     ],
+     "published": "2026-12-10T14:23:22+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal), [Rigzone](https://www.rigzone.com/news/wire/repsol_reliance_ongc_close_to_signing_ven_oil_deal-10-dec-2026-185285-article/?rss=true) reported that Repsol SA, Reliance Industries Ltd., and ONGC Videsh Ltd. are close to signing a joint oil deal in Venezuela, according to people familiar with the agreement."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Venezuela oil deal negotiations",
+   "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "eecfd580596f93ee",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-10T18:19:42+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Fed’s Warsh doesn’t want to take on his Board, Trump says",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/feds-warsh-doesnt-want-to-take-on-his-board-trump-says-5079963"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "28ef2e4e9fb77697",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-10T17:06:47+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-10",
+   "group": "all",
+   "id": "trump-says-fed-chairman-warsh-doesn",
+   "label": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "28ef2e4e9fb77697",
+      "eecfd580596f93ee"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-10T17:06:47+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html), [Investing.com](https://www.investing.com/news/economy-news/feds-warsh-doesnt-want-to-take-on-his-board-trump-says-5079963) reported that Donald Trump stated Fed Chairman Kevin Warsh does not want to take on the board."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-10",
+     "id": "0edefef512b1051c",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-10T18:26:56+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Fed’s capital overhaul: Smaller banks may get more relief than Wall Street giants",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/feds-capital-overhaul-smaller-banks-may-get-more-relief-than-wall-street-giants-5080118"
+    },
+    {
+     "added": "2026-12-10",
+     "id": "ac2e1c48120a1dd1",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-10T18:07:14+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-10",
+   "group": "all",
+   "id": "wall-street-banks-secure-contentious-capital",
+   "label": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+   "last_reported": "2026-12-10",
+   "last_updated": "2026-12-10",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ac2e1c48120a1dd1"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-10T18:07:14+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html) reported that Wall Street banks secured a contentious capital win as regulators adopt sweeping regulations lowering bank capital requirements."
+    },
+    {
+     "articles": [
+      "0edefef512b1051c"
+     ],
+     "date": "2026-12-10",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-10T18:26:56+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/feds-capital-overhaul-smaller-banks-may-get-more-relief-than-wall-street-giants-5080118) reported that smaller banks may get more relief than Wall Street giants under the Fed's capital overhaul."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-10T03:43:57+00:00"
+ "updated": "2026-12-10T19:06:11+00:00"
 }

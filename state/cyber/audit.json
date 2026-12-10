@@ -67,24 +67,64 @@
   "date": "2026-12-10",
   "kind": "merged",
   "group": "all",
-  "story": "Microsoft Threat Intelligence ClickFix campaign",
-  "text": "ClickFix OpenCode AI crypto campaign",
+  "story": "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents",
+  "text": "Cisco Secure Email Gateway vulnerability",
+  "reason": "duplicate story merged into an existing one"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "merged",
+  "group": "all",
+  "story": "TeamViewer vulnerability",
+  "text": "Apache HTTP Server vulnerabilities",
+  "reason": "duplicate story merged into an existing one"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "skipped",
+  "group": "all",
+  "story": "Nestlé cyberattack investigation",
+  "text": "",
+  "reason": "not added to this story (headline doesn't match it): Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "skipped",
+  "group": "all",
+  "story": "Nestlé cyberattack investigation",
+  "text": "",
+  "reason": "not added to this story (headline doesn't match it): Nestlé Confirms Data Breach Affecting Employee, Consumer and Partner Records"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "rejected",
+  "group": "all",
+  "story": "Nestlé cyberattack investigation",
+  "text": "[13][14] reported that Nestlé confirmed a data breach involving unauthorized third-party access to company data impacting employee, consumer, and partner information.",
+  "reason": "cites an article that doesn't belong to this story"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "title",
+  "group": "all",
+  "story": "Testing ubiquitous binary formats, Part 1: zlib(s)",
+  "text": "Google Project Zero zlib research",
+  "reason": "title replaced by a headline: number not in cited articles: 0"
+ },
+ {
+  "date": "2026-12-10",
+  "kind": "merged",
+  "group": "all",
+  "story": "NemesIIS ASP.NET remote code execution vulnerability",
+  "text": "Microsoft IIS ASP.NET vulnerability",
   "reason": "duplicate story merged into an existing one"
  },
  {
   "date": "2026-12-10",
   "kind": "title",
   "group": "all",
-  "story": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
-  "text": "GNU C Library glibc privilege escalation flaw",
-  "reason": "title replaced by a headline: analysis word not used by the source: 'escalation'"
- },
- {
-  "date": "2026-12-10",
-  "kind": "dropped",
-  "group": "all",
-  "story": "",
-  "text": "The Ex-Flight Attendant Who Scored Hundreds Of Free Flights By Posing As A Pilot For Nearly 5 Years",
-  "reason": "the AI returned no story for this group of 2 outlets (judged off-topic or not news)"
+  "story": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together",
+  "text": "Check Point AI security research",
+  "reason": "title replaced by a headline: names not in cited articles: Check, Point"
  }
 ]
