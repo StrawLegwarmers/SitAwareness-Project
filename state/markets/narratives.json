@@ -2,6 +2,30 @@
  "archived": [
   {
    "article_count": 2,
+   "first_seen": "2026-12-06",
+   "group": "all",
+   "id": "openai-and-anthropic-cryptography-research",
+   "last_updated": "2026-12-06",
+   "title": "OpenAI and Anthropic cryptography research"
+  },
+  {
+   "article_count": 3,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "federal-reserve-interest-rate-outlook",
+   "last_updated": "2026-12-06",
+   "title": "Federal Reserve interest rate outlook"
+  },
+  {
+   "article_count": 5,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "kim-jong-un-state-visit-to",
+   "last_updated": "2026-12-06",
+   "title": "Kim Jong Un state visit to China"
+  },
+  {
+   "article_count": 2,
    "first_seen": "2026-12-05",
    "group": "all",
    "id": "donald-trump-appointments",
@@ -775,33 +799,33 @@
    "id": "altria-acquisition-of-imperial-brands",
    "last_updated": "2026-11-27",
    "title": "Marlboro maker Altria explores takeover of UK's Imperial Brands"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-11-26",
-   "group": "all",
-   "id": "spacex-and-elon-musk-trump-accounts",
-   "last_updated": "2026-11-27",
-   "title": "SpaceX and Elon Musk Trump accounts donation"
-  },
-  {
-   "article_count": 4,
-   "first_seen": "2026-11-25",
-   "group": "all",
-   "id": "spacex-orbital-data-center-satellites-approval",
-   "last_updated": "2026-11-27",
-   "title": "SpaceX orbital data center satellites approval"
-  },
-  {
-   "article_count": 8,
-   "first_seen": "2026-11-24",
-   "group": "all",
-   "id": "brazil-fiscal-measures",
-   "last_updated": "2026-11-27",
-   "title": "Lula names banker as Brazil finance minister in attempt to calm markets"
   }
  ],
  "coverage": [
+  {
+   "articles": 490,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 9,
+   "continuing": 2,
+   "corroborated": 0,
+   "date": "2026-12-11",
+   "dropped": 1,
+   "failed_calls": 0,
+   "groups": 458,
+   "in_stories": 15,
+   "kept": 9,
+   "merged": 1,
+   "new": 5,
+   "rejected": 0,
+   "reported_by_2": 7,
+   "runs": 1,
+   "sent": 9,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 2,
+   "waiting": 0
+  },
   {
    "articles": 499,
    "attached_by_code": 0,
@@ -1116,34 +1140,10 @@
    "split_calls": 0,
    "updated": 1,
    "waiting": 0
-  },
-  {
-   "articles": 438,
-   "attached_by_code": 0,
-   "calls": 7,
-   "candidates": 32,
-   "continuing": 16,
-   "corroborated": 0,
-   "date": "2026-11-27",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 401,
-   "in_stories": 46,
-   "kept": 31,
-   "merged": 2,
-   "new": 13,
-   "rejected": 4,
-   "reported_by_2": 4,
-   "runs": 8,
-   "sent": 32,
-   "skipped": 3,
-   "split_calls": 0,
-   "updated": 14,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-10T19:05:53+00:00"
+  "all": "2026-12-11T11:18:11+00:00"
  },
  "narratives": [
   {
@@ -1670,14 +1670,14 @@
      "url": "https://www.wsj.com/finance/commodities-futures/oil-futures-decline-as-traders-weigh-competing-supply-risks-9dd3835d?mod=rss_markets_main"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-12-09",
    "last_updated": "2026-12-10",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -2181,9 +2181,9 @@
      "text": "[Rigzone](https://www.rigzone.com/news/wire/oil_falls_3_despite_middle_east_attacks-18-nov-2026-185118-article/?rss=true) reported that oil fell 3% as traders focused on growing supplies, a stronger dollar, and weakening demand for risk."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
    "title_from": {
     "backing": 2,
@@ -2195,8 +2195,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 39,
+   "article_count": 40,
    "articles": [
+    {
+     "added": "2026-12-11",
+     "id": "254705635c563676",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-11T02:30:57+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold heads for weekly drop as Fed signals more rate hikes",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms"
+    },
     {
      "added": "2026-12-10",
      "id": "cc7bf2a678331586",
@@ -2710,8 +2723,8 @@
    "group": "all",
    "id": "us-dollar-and-gold-markets",
    "label": "US dollar and gold markets",
-   "last_reported": "2026-12-03",
-   "last_updated": "2026-12-10",
+   "last_reported": "2026-12-11",
+   "last_updated": "2026-12-11",
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
@@ -2720,6 +2733,18 @@
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
    ],
    "reports": [
+    {
+     "articles": [
+      "254705635c563676"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-11T02:30:57+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-weekly-drop-as-fed-signals-more-rate-hikes/articleshow/136640780.cms) reported that spot gold prices dropped by 0.8% to $3,650.79 per ounce as gold heads for a weekly drop."
+    },
     {
      "articles": [
       "43027a6b20de847e"
@@ -2900,7 +2925,7 @@
    ],
    "single_source_today": true,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
    "title_from": {
     "backing": 2,
@@ -3899,139 +3924,6 @@
    "topic": "business-strategic"
   },
   {
-   "article_count": 5,
-   "articles": [
-    {
-     "added": "2026-12-06",
-     "id": "d5d950a537ffa707",
-     "lang": "en",
-     "outlet": "Investing.com Economy",
-     "published": "2026-12-06T08:19:52+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "North Korea hails stronger China ties following Kim’s landmark Beijing visit",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/economy-news/north-korea-hails-stronger-china-ties-following-kims-landmark-beijing-visit-5069544"
-    },
-    {
-     "added": "2026-12-02",
-     "id": "44ec157cdaf3c473",
-     "lang": "en",
-     "outlet": "CNBC Top News",
-     "published": "2026-12-02T09:18:21+00:00",
-     "publisher": "CNBC",
-     "region": null,
-     "section": "news",
-     "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
-     "type": "international",
-     "url": "https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html"
-    },
-    {
-     "added": "2026-12-02",
-     "id": "3c13d57d1377f3b2",
-     "lang": "en",
-     "outlet": "Bloomberg Markets",
-     "published": "2026-12-02T08:54:10+00:00",
-     "publisher": "Bloomberg",
-     "region": null,
-     "section": "news",
-     "title": "Kim Jong Un Says China Ties Are Top Foreign Policy Priority",
-     "type": "international",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-02/kim-jong-un-says-china-ties-are-top-policy-priority-video"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "f1d5d2d595353528",
-     "lang": "en",
-     "outlet": "CNBC Top News",
-     "published": "2026-12-01T14:10:44+00:00",
-     "publisher": "CNBC",
-     "region": null,
-     "section": "news",
-     "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
-     "type": "international",
-     "url": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "f3d1a206cc5fe77b",
-     "lang": "en",
-     "outlet": "Bloomberg Markets",
-     "published": "2026-12-01T04:21:03+00:00",
-     "publisher": "Bloomberg",
-     "region": null,
-     "section": "news",
-     "title": "Kim Jong Un Heads to China for State Visit at Xi’s Invite",
-     "type": "international",
-     "url": "https://www.bloomberg.com/news/videos/2026-12-01/kim-jong-un-heads-to-china-for-state-visit-video"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-01",
-   "group": "all",
-   "id": "kim-jong-un-state-visit-to",
-   "label": "Kim Jong Un state visit to China",
-   "last_reported": "2026-12-02",
-   "last_updated": "2026-12-06",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "3c13d57d1377f3b2"
-     ],
-     "date": "2026-12-02",
-     "group": "all",
-     "outlets": [
-      "Bloomberg"
-     ],
-     "published": "2026-12-02T08:54:10+00:00",
-     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-02/kim-jong-un-says-china-ties-are-top-policy-priority-video) reported that North Korean leader Kim Jong Un stated that strengthening ties with China is his top foreign policy priority during a meeting with President Xi Jinping in Beijing."
-    },
-    {
-     "articles": [
-      "44ec157cdaf3c473"
-     ],
-     "date": "2026-12-02",
-     "group": "all",
-     "outlets": [
-      "CNBC"
-     ],
-     "published": "2026-12-02T09:18:21+00:00",
-     "text": "[CNBC](https://www.cnbc.com/2026/12/02/china-north-korea-kim-jong-un-xi-jinping.html) reported that North Korean and Chinese leaders called for stronger collaboration and closer ties."
-    },
-    {
-     "articles": [
-      "f3d1a206cc5fe77b"
-     ],
-     "date": "2026-12-01",
-     "group": "all",
-     "outlets": [
-      "Bloomberg"
-     ],
-     "published": "2026-12-01T04:21:03+00:00",
-     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-01/kim-jong-un-heads-to-china-for-state-visit-video) reported that North Korean leader Kim Jong Un left Pyongyang on his private train for a state visit to China at the invitation of President Xi Jinping."
-    },
-    {
-     "articles": [
-      "f1d5d2d595353528"
-     ],
-     "date": "2026-12-01",
-     "group": "all",
-     "outlets": [
-      "CNBC"
-     ],
-     "published": "2026-12-01T14:10:44+00:00",
-     "text": "[CNBC](https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html) reported that Kim Jong Un met Xi Jinping in Beijing on his first state visit to China, marking the first by a North Korean leader since Kim Il Sung's 1982 trip."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Kim Jong Un state visit to China",
-   "topic": "diplomacy"
-  },
-  {
    "article_count": 8,
    "articles": [
     {
@@ -4815,91 +4707,6 @@
    "article_count": 3,
    "articles": [
     {
-     "added": "2026-12-06",
-     "id": "a6d9210cd47cef63",
-     "lang": "en",
-     "outlet": "Investing.com Economy",
-     "published": "2026-12-06T14:00:26+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Fed interest rate outlook set to test US stocks’ fragile rebound",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound-5069645"
-    },
-    {
-     "added": "2026-12-05",
-     "id": "0adff99e8569a40e",
-     "lang": "en",
-     "outlet": "ET Markets",
-     "published": "2026-12-05T03:43:11+00:00",
-     "publisher": "ET Markets",
-     "region": null,
-     "section": "news",
-     "title": "Wall St Week Ahead: Fed interest rate outlook set to test US stocks' fragile rebound",
-     "type": "regional",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms"
-    },
-    {
-     "added": "2026-12-05",
-     "id": "71461de7fe0a220e",
-     "lang": "en",
-     "outlet": "Investing.com Economy",
-     "published": "2026-12-04T10:07:33+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Fed interest rate outlook set to test US stock market’s rebound",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound-5066712"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-05",
-   "group": "all",
-   "id": "federal-reserve-interest-rate-outlook",
-   "label": "Federal Reserve interest rate outlook",
-   "last_reported": "2026-12-05",
-   "last_updated": "2026-12-06",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "0adff99e8569a40e",
-      "71461de7fe0a220e"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "Investing.com",
-      "ET Markets"
-     ],
-     "published": "2026-12-04T10:07:33+00:00",
-     "text": "[Investing.com](https://www.investing.com/news/economy-news/fed-interest-rate-outlook-set-to-test-us-stock-markets-rebound-5066712), [ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms) reported that the Federal Reserve interest rate outlook is set to test the US stock market's rebound."
-    },
-    {
-     "articles": [
-      "0adff99e8569a40e"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "ET Markets"
-     ],
-     "published": "2026-12-05T03:43:11+00:00",
-     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/wall-st-week-ahead-fed-interest-rate-outlook-set-to-test-us-stocks-fragile-rebound/articleshow/136470089.cms) said that the Federal Reserve is expected to raise interest rates to combat high inflation pressures."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Federal Reserve interest rate outlook",
-   "topic": "economy"
-  },
-  {
-   "article_count": 3,
-   "articles": [
-    {
      "added": "2026-12-07",
      "id": "6f6d7ceb04c56e1a",
      "lang": "en",
@@ -5172,64 +4979,6 @@
    "status": "unchanged",
    "title": "Iran oil revenue blockade",
    "topic": "economy"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-06",
-     "id": "8226698b916344e0",
-     "lang": "en",
-     "outlet": "CNBC Top News",
-     "published": "2026-12-06T10:24:14+00:00",
-     "publisher": "CNBC",
-     "region": null,
-     "section": "news",
-     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-     "type": "international",
-     "url": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html"
-    },
-    {
-     "added": "2026-12-06",
-     "id": "8959c1f31bd21e09",
-     "lang": "en",
-     "outlet": "Investing.com Stock Markets",
-     "published": "2026-12-05T18:48:24+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-06",
-   "group": "all",
-   "id": "openai-and-anthropic-cryptography-research",
-   "label": "OpenAI and Anthropic cryptography research",
-   "last_reported": "2026-12-06",
-   "last_updated": "2026-12-06",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "8226698b916344e0"
-     ],
-     "date": "2026-12-06",
-     "group": "all",
-     "outlets": [
-      "CNBC"
-     ],
-     "published": "2026-12-06T10:24:14+00:00",
-     "text": "[CNBC](https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html) reported that OpenAI and Anthropic are speeding up efforts to prevent cryptography attacks after their researchers separately found weaknesses in some of the cryptography that protects the internet while testing unreleased AI models."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "OpenAI and Anthropic cryptography research",
-   "topic": "technology"
   },
   {
    "article_count": 3,
@@ -5644,8 +5393,60 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-11",
+     "id": "5bf2e057a27203ca",
+     "lang": "en",
+     "outlet": "The Guardian Economics",
+     "published": "2026-12-11T10:49:18+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "80bc20f13b8fa91d",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-11T10:46:47+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil tumbles 5% to lowest since August as Iran war risk premium fades",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "9cd1484da6800c56",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-11T10:43:59+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "977b003c1b4cdd25",
+     "lang": "en",
+     "outlet": "The Guardian Economics",
+     "published": "2026-12-11T10:10:35+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+    },
     {
      "added": "2026-12-07",
      "dates": [
@@ -5676,15 +5477,42 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-07/us-diesel-falls-below-5-50-for-the-first-time-since-august"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 4,
    "first_seen": "2026-12-07",
    "group": "all",
    "id": "us-retail-diesel-price-levels",
    "label": "US retail diesel price levels",
-   "last_reported": "2026-12-07",
-   "last_updated": "2026-12-07",
-   "outlets_today": 0,
+   "last_reported": "2026-12-11",
+   "last_updated": "2026-12-11",
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "5bf2e057a27203ca",
+      "80bc20f13b8fa91d",
+      "977b003c1b4cdd25"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "The Guardian",
+      "Investing.com"
+     ],
+     "published": "2026-12-11T10:10:35+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates), [Investing.com](https://www.investing.com/news/commodities-news/oil-heads-for-weekly-loss-as-supply-outlook-outweighs-middle-east-risks-5080834) reported that oil prices fell to their lowest level since August."
+    },
+    {
+     "articles": [
+      "9cd1484da6800c56"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-11T10:43:59+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html) reported that oil prices fell 4% as political shifts in the U.S. and Israel raised hopes of Iran war de-escalation."
+    },
     {
      "articles": [
       "2192064e5dc10369"
@@ -5712,8 +5540,15 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "US retail diesel price levels",
+   "status": "updated",
+   "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-11",
+    "of": 2,
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/11/oil-prices-drop-iran-war-stock-markets-us-interest-rates"
+   },
    "topic": "economy"
   },
   {
@@ -6446,14 +6281,14 @@
      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=ce351f8e-7e56-4992-bb05-7d599d597ae2&mod=mw_rss_bulletins"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "megaspeed-nvidia-chip-smuggling-charges",
    "label": "Megaspeed Nvidia chip smuggling charges",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6508,7 +6343,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive",
    "title_from": {
     "backing": 3,
@@ -7009,14 +6844,14 @@
      "url": "https://www.wsj.com/finance/investing/apollo-global-names-john-zito-asset-management-ceo-overhauls-executive-pay-fd6502c9?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "apollo-global-management-leadership-and-pay",
    "label": "Apollo Global Management leadership and pay changes",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7046,7 +6881,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Apollo Global Management leadership and pay changes",
    "topic": "business"
   },
@@ -7093,14 +6928,14 @@
      "url": "https://www.wsj.com/politics/policy/fed-signals-a-longer-inflation-fight-with-another-rate-hike-cfb29070?mod=rss_markets_main"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "american-bar-association-law-school-accreditation",
    "label": "American Bar Association law school accreditation role revoked",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7120,7 +6955,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "American Bar Association law school accreditation role revoked",
    "topic": "politics"
   },
@@ -7154,14 +6989,14 @@
      "url": "https://www.bloomberg.com/news/videos/2026-12-09/kkr-s-wood-sees-deployment-problem-not-exit-issue-video"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "kkr-executive-comments-on-private-equity",
    "label": "KKR executive comments on private equity exit environment",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7180,7 +7015,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "KKR executive comments on private equity exit environment",
    "topic": "markets"
   },
@@ -7214,14 +7049,14 @@
      "url": "https://www.wsj.com/economy/housing/homes-sales-in-november-plunged-to-their-lowest-level-since-2010-0c3844a7?mod=rss_socialeconomyfeed"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "us-existing-home-sales-fall-to",
    "label": "US existing home sales fall to 16-year low",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7240,7 +7075,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "US existing home sales fall to 16-year low",
    "topic": "economy"
   },
@@ -7300,14 +7135,14 @@
      "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "nscale-pauses-construction-of-anthropic-data",
    "label": "Nscale pauses construction of Anthropic data centre",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7350,7 +7185,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Nscale pauses construction of Anthropic data centre",
    "topic": "business"
   },
@@ -7384,14 +7219,14 @@
      "url": "https://www.wsj.com/politics/policy/mamdani-and-nyc-council-agree-on-bill-set-to-upend-amazon-delivery-business-12eed28b?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "mamdani-and-nyc-council-agree-on",
    "label": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7420,7 +7255,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Mamdani and NYC Council Agree on Bill Set to Upend Amazon Delivery Business",
    "topic": "politics"
   },
@@ -7454,14 +7289,14 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-10/repsol-reliance-ongc-close-to-signing-joint-venezuela-oil-deal"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "venezuela-oil-deal-negotiations",
    "label": "Venezuela oil deal negotiations",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7480,7 +7315,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Venezuela oil deal negotiations",
    "topic": "energy"
   },
@@ -7514,14 +7349,14 @@
      "url": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "trump-says-fed-chairman-warsh-doesn",
    "label": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7540,7 +7375,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
    "topic": "economy"
   },
@@ -7574,14 +7409,14 @@
      "url": "https://www.cnbc.com/2026/12/10/wall-street-banks-secure-contentious-capital-win-as-fed-finalizes-overhaul.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "wall-street-banks-secure-contentious-capital",
    "label": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-10",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7610,12 +7445,325 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-11",
+     "id": "b673f32567fa7752",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-11T09:39:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Treasury, Eurozone Bond Yields Fall to Multiweek Lows Amid Equity Selloff",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "79285b030556fa1b",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-10T10:03:31+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Eurozone bond yields edge lower after US Treasury yields decline",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/eurozone-bond-yields-edge-lower-after-us-treasury-yields-decline/articleshow/136618400.cms"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-11",
+   "group": "all",
+   "id": "treasury-and-eurozone-bond-yields",
+   "label": "Treasury and Eurozone bond yields",
+   "last_reported": "2026-12-11",
+   "last_updated": "2026-12-11",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b673f32567fa7752"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-11T09:39:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/long-dated-u-s-treasury-yields-hit-two-week-low-225cc53a?mod=rss_markets_main) reported that long-dated Treasury yields fell to two-week lows, while German counterparts slid to multimonth lows."
+    },
+    {
+     "articles": [
+      "79285b030556fa1b"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-10T10:03:31+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/stocks/news/eurozone-bond-yields-edge-lower-after-us-treasury-yields-decline/articleshow/136618400.cms) reported that Eurozone government bond yields edged lower, tracking movements in US Treasury yields after the Federal Reserve's latest rate hike."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Treasury and Eurozone bond yields",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-11",
+     "dates": [
+      "2026-12-10"
+     ],
+     "id": "e90a6d7aada66c91",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-11T06:50:00+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Caterpillar shares crash: How AI funding fears hit the Dow heavyweight",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/caterpillar-shares-crash-how-ai-funding-fears-hit-the-dow-heavyweight/slideshow/136646194.cms"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "8f0ff1693273b508",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-10T16:32:16+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-11",
+   "group": "all",
+   "id": "caterpillar-shares-drop-as-nscale-pause",
+   "label": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
+   "last_reported": "2026-12-11",
+   "last_updated": "2026-12-11",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8f0ff1693273b508",
+      "e90a6d7aada66c91"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "ET Markets"
+     ],
+     "published": "2026-12-10T16:32:16+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-10/caterpillar-shares-drop-as-nscale-pause-raises-ai-trade-fears), [ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/caterpillar-shares-crash-how-ai-funding-fears-hit-the-dow-heavyweight/slideshow/136646194.cms) reported that Caterpillar Inc. shares tumbled after a data center developer paused construction on a West Virginia project."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-11",
+     "id": "c5a23374d5825a61",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-10T22:41:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang’s return",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "1c9dffeefb2b7211",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-10T21:03:54+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia stock erases gains sparked by Jensen Huang’s surprise return",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-11",
+   "group": "all",
+   "id": "nvidia-stock-movement",
+   "label": "Nvidia stock movement",
+   "last_reported": "2026-12-11",
+   "last_updated": "2026-12-11",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "1c9dffeefb2b7211",
+      "c5a23374d5825a61"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "MarketWatch"
+     ],
+     "published": "2026-12-10T21:03:54+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html), [MarketWatch](https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories) reported that Nvidia's stock has erased the gains sparked by Jensen Huang's return."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Nvidia stock movement",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-11",
+     "id": "70a28490ab8c9783",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-11T10:49:05+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Exclusive-Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/exclusivemegaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-5080275"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "cbb3ff00fa6d1c45",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-11T01:22:06+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/11/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-11",
+   "group": "all",
+   "id": "megaspeed-and-shuwei-shao",
+   "label": "Megaspeed and Shuwei Shao",
+   "last_reported": "2026-12-11",
+   "last_updated": "2026-12-11",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "70a28490ab8c9783",
+      "cbb3ff00fa6d1c45"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-11T01:22:06+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/11/megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings.html), [Investing.com](https://www.investing.com/news/stock-market-news/exclusivemegaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings-5080275) reported that Megaspeed disavowed any business connection to Chinese businessman Shuwei Shao after his US Justice Department indictment."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Megaspeed and Shuwei Shao",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-11",
+     "id": "fed3e28935c540ea",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-11T10:02:37+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Reliance Agrees $1.77B Gas Dispute Settlement",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/reliance_agrees_177b_gas_dispute_settlement-11-dec-2026-185289-article/?rss=true"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "2307b9de2b521928",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-11T06:40:47+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Reliance to Pay India $1.77 Billion to Settle Gas Dispute",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/reliance-to-pay-india-govt-1-77b-to-settle-kg-basin-case"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-11",
+   "group": "all",
+   "id": "reliance-gas-dispute-settlement",
+   "label": "Reliance gas dispute settlement",
+   "last_reported": "2026-12-11",
+   "last_updated": "2026-12-11",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "2307b9de2b521928",
+      "fed3e28935c540ea"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Rigzone"
+     ],
+     "published": "2026-12-11T06:40:47+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-11/reliance-to-pay-india-govt-1-77b-to-settle-kg-basin-case), [Rigzone](https://www.rigzone.com/news/wire/reliance_agrees_177b_gas_dispute_settlement-11-dec-2026-185289-article/?rss=true) reported that Reliance Industries Ltd. agreed to pay the Indian government 163.7 billion rupees to settle a decade-old gas dispute."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Reliance gas dispute settlement",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-10T19:06:11+00:00"
+ "updated": "2026-12-11T11:18:29+00:00"
 }
