@@ -805,25 +805,25 @@
   {
    "articles": 243,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 14,
-   "continuing": 5,
+   "calls": 2,
+   "candidates": 18,
+   "continuing": 8,
    "corroborated": 0,
    "date": "2026-12-12",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 217,
-   "in_stories": 20,
-   "kept": 15,
+   "in_stories": 25,
+   "kept": 19,
    "merged": 3,
-   "new": 6,
+   "new": 7,
    "rejected": 2,
    "reported_by_2": 6,
-   "runs": 1,
-   "sent": 14,
+   "runs": 2,
+   "sent": 18,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 6,
+   "updated": 8,
    "waiting": 0
   },
   {
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-12T06:09:43+00:00"
+  "all": "2026-12-12T22:43:49+00:00"
  },
  "narratives": [
   {
@@ -4782,8 +4782,21 @@
    "topic": "security"
   },
   {
-   "article_count": 8,
+   "article_count": 10,
    "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "0735ea2e4c5afa07",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-12T10:10:06+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
+    },
     {
      "added": "2026-12-12",
      "id": "b626bc6da47437fb",
@@ -4809,6 +4822,19 @@
      "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
      "type": null,
      "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+    },
+    {
+     "added": "2026-12-12",
+     "id": "8bdacfdaf09db00a",
+     "lang": "en",
+     "outlet": "ZDNet Security",
+     "published": "2026-12-11T16:27:12+00:00",
+     "publisher": "ZDNet Security",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft issues emergency Windows patch to business users after ‘active exploitation’",
+     "type": null,
+     "url": "https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/"
     },
     {
      "added": "2026-12-12",
@@ -4892,15 +4918,39 @@
      "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 6,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "nemesiis-asp-net-remote-code-execution",
    "label": "NemesIIS ASP.NET remote code execution vulnerability",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 4,
+   "outlets_today": 5,
    "reports": [
+    {
+     "articles": [
+      "0735ea2e4c5afa07"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-12T10:10:06+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html) reported that hackers exploiting the NemesIIS flaw used the ARTEX AI framework to search for machine keys, database credentials, and secrets."
+    },
+    {
+     "articles": [
+      "8bdacfdaf09db00a"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "ZDNet Security"
+     ],
+     "published": "2026-12-11T16:27:12+00:00",
+     "text": "[ZDNet Security](https://www.zdnet.com/tech/microsoft-emergency-security-patch-business-active-exploit/) reported that Microsoft issued an emergency Windows patch to business users following active exploitation and the discovery of a second security flaw in Windows Internet Information Services."
+    },
     {
      "articles": [
       "b626bc6da47437fb"
@@ -4977,7 +5027,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "NemesIIS ASP.NET remote code execution vulnerability",
+   "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-12",
+    "of": 4,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+   },
    "topic": "security"
   },
   {
@@ -5414,8 +5471,24 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-12",
+     "dates": [
+      "2026-12-11"
+     ],
+     "id": "e980e7b09ce961ba",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-12T10:53:27+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+    },
     {
      "added": "2026-12-11",
      "id": "5490d3279e93b75d",
@@ -5443,15 +5516,27 @@
      "url": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "hashicorp-hcp-terraform-unauthorized-access",
    "label": "HashiCorp HCP Terraform Unauthorized Access",
-   "last_reported": "2026-12-11",
-   "last_updated": "2026-12-11",
-   "outlets_today": 0,
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "e980e7b09ce961ba"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-12T10:53:27+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html) reported that HashiCorp confirmed the HCP Terraform breach impacted a small subset of customers while the service remained offline."
+    },
     {
      "articles": [
       "9a3ee9d94834516e"
@@ -5477,9 +5562,9 @@
      "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/) reported that unauthorized access inside HCP Terraform led IBM subsidiary HashiCorp to suspend the cloud service."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "HashiCorp HCP Terraform Unauthorized Access",
    "topic": "security"
   },
@@ -6316,9 +6401,69 @@
    "status": "new",
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "0e3fd05047919767",
+     "lang": "en",
+     "outlet": "South China Morning Post",
+     "published": "2026-12-12T11:58:08+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "aviation",
+     "title": "Data breach hits European airlines including Ryanair, Wizz Air",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0xzakhOZnpoTDJDMTR5M0tpQmVmdnM3SEdZalhtNTZWZUpBa0xBQVhBcllIX3JyQnhoRkNERm9fOERHM1NjeDZRRU5LaTNrVl9Sd1piOHdGaTJIeWZRU0ZqTkowUkw2ZkUyRzZJM3UtWUk1M2dJbnZlWlFOSFRKTXVmWHZ3QTdzemlQY2ZnSTdERGE4WWlGVldEbEU3X1VEMVpuSjItWF8wRzVBcWEwa000X0t4OEnSAbcBQVVfeXFMTl9RRVBKVWR1bEtNek5aYkFwWkt2RFpqYmF6WUp0Q1ZWN2FfZWlGZmhkYjZvRUg3Q0ZzWmhaN2lpeVhfSktfeXlRTmQ0ejhyV0w3R3hTYjNUd3B1SjZnTTY3QTZRQXRXYlpvZ2QwRTFDR3NvMUt0NGEwdEtoUnlVVVhRZ2VtMktGR1FkTThMWWhFdjBwcWRBN2s3MEdCbEkwMVZteFJwYXpuNTJMWXhUbXdWTS1IbWNr?oc=5"
+    },
+    {
+     "added": "2026-12-12",
+     "id": "40e3241305e4f2ae",
+     "lang": "en",
+     "outlet": "Reuters",
+     "published": "2026-12-12T01:33:44+00:00",
+     "publisher": "Reuters",
+     "region": null,
+     "section": "aviation",
+     "title": "Data breach hits European airlines including Ryanair and Wizz Air",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-12",
+   "group": "all",
+   "id": "european-airlines-data-breach",
+   "label": "European airlines data breach",
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0e3fd05047919767",
+      "40e3241305e4f2ae"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Reuters",
+      "South China Morning Post"
+     ],
+     "published": "2026-12-12T01:33:44+00:00",
+     "text": "[Reuters](https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5), [South China Morning Post](https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0xzakhOZnpoTDJDMTR5M0tpQmVmdnM3SEdZalhtNTZWZUpBa0xBQVhBcllIX3JyQnhoRkNERm9fOERHM1NjeDZRRU5LaTNrVl9Sd1piOHdGaTJIeWZRU0ZqTkowUkw2ZkUyRzZJM3UtWUk1M2dJbnZlWlFOSFRKTXVmWHZ3QTdzemlQY2ZnSTdERGE4WWlGVldEbEU3X1VEMVpuSjItWF8wRzVBcWEwa000X0t4OEnSAbcBQVVfeXFMTl9RRVBKVWR1bEtNek5aYkFwWkt2RFpqYmF6WUp0Q1ZWN2FfZWlGZmhkYjZvRUg3Q0ZzWmhaN2lpeVhfSktfeXlRTmQ0ejhyV0w3R3hTYjNUd3B1SjZnTTY3QTZRQXRXYlpvZ2QwRTFDR3NvMUt0NGEwdEtoUnlVVVhRZ2VtMktGR1FkTThMWWhFdjBwcWRBN2s3MEdCbEkwMVZteFJwYXpuNTJMWXhUbXdWTS1IbWNr?oc=5) reported that a data breach affected European airlines including Ryanair and Wizz Air."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "European airlines data breach",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-12T06:10:03+00:00"
+ "updated": "2026-12-12T22:44:06+00:00"
 }
