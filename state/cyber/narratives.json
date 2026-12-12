@@ -2,6 +2,30 @@
  "archived": [
   {
    "article_count": 2,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "g-skill-website-malware-distribution",
+   "last_updated": "2026-12-05",
+   "title": "G.SKILL website malware distribution"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "hivemind-backdoor-espionage-campaign",
+   "last_updated": "2026-12-05",
+   "title": "HiveMind backdoor espionage campaign"
+  },
+  {
+   "article_count": 3,
+   "first_seen": "2026-12-01",
+   "group": "all",
+   "id": "apple-app-store-spyware-incidents",
+   "last_updated": "2026-12-05",
+   "title": "Apple App Store spyware incidents"
+  },
+  {
+   "article_count": 2,
    "first_seen": "2026-12-04",
    "group": "all",
    "id": "google-chrome-p-256-ca-keys",
@@ -775,33 +799,33 @@
    "id": "php-security-vulnerabilities",
    "last_updated": "2026-11-19",
    "title": "PHP security vulnerabilities"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-11-19",
-   "group": "all",
-   "id": "check-point-llm-security-research",
-   "last_updated": "2026-11-19",
-   "title": "Check Point LLM security research"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-11-19",
-   "group": "all",
-   "id": "n-able-cloud-server-breach",
-   "last_updated": "2026-11-19",
-   "title": "N-able cloud server breach"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-11-19",
-   "group": "all",
-   "id": "wellington-it-cyberattack",
-   "last_updated": "2026-11-19",
-   "title": "Wellington IT cyberattack"
   }
  ],
  "coverage": [
+  {
+   "articles": 243,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 14,
+   "continuing": 5,
+   "corroborated": 0,
+   "date": "2026-12-12",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 217,
+   "in_stories": 20,
+   "kept": 15,
+   "merged": 3,
+   "new": 6,
+   "rejected": 2,
+   "reported_by_2": 6,
+   "runs": 1,
+   "sent": 14,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 6,
+   "waiting": 0
+  },
   {
    "articles": 264,
    "attached_by_code": 0,
@@ -1113,39 +1137,41 @@
    "split_calls": 0,
    "updated": 1,
    "waiting": 0
-  },
-  {
-   "articles": 133,
-   "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 2,
-   "continuing": 2,
-   "corroborated": 0,
-   "date": "2026-11-28",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 121,
-   "in_stories": 2,
-   "kept": 0,
-   "merged": 0,
-   "new": 0,
-   "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 8,
-   "sent": 2,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 2,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-11T11:10:34+00:00"
+  "all": "2026-12-12T06:09:43+00:00"
  },
  "narratives": [
   {
-   "article_count": 56,
+   "article_count": 60,
    "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "8890a73ad2081237",
+     "lang": "en",
+     "outlet": "CISA Alerts",
+     "published": "2026-12-11T12:00:00+00:00",
+     "publisher": "CISA",
+     "region": null,
+     "section": "intel",
+     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+     "type": null,
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "fb0d5bd162a094ed",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-11T10:42:05+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+     "type": null,
+     "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
+    },
     {
      "added": "2026-12-11",
      "id": "4acab411b263c82c",
@@ -1174,6 +1200,32 @@
      "title": "CISA Warns Hackers Are Exploiting Six Security Flaws Across Microsoft, Cisco, F5, Whatsapp and Linux",
      "type": null,
      "url": "https://cybersecuritynews.com/cisa-warns-hackers-exploiting-six-security-flaws/"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "28de2623e990aa3a",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-10T22:37:40+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
+    },
+    {
+     "added": "2026-12-11",
+     "id": "f459546fa3738f2b",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-10T18:18:28+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
     },
     {
      "added": "2026-12-10",
@@ -1634,75 +1686,21 @@
      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
      "type": null,
      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "added": "2026-11-25",
-     "id": "1096835b6ddb7d9c",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-25T11:46:54+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
-     "type": null,
-     "url": "https://securityaffairs.com/203965/uncategorized/u-s-cisa-adds-drupal-core-idunno-anticsrf-and-optimizely-web-experimentation-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-    },
-    {
-     "added": "2026-11-24",
-     "id": "7854eff9bf090303",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-24T12:48:09+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
-     "type": null,
-     "url": "https://securityaffairs.com/203882/hacking/u-s-cisa-adds-n-able-mailassure-and-project-monai-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-    },
-    {
-     "added": "2026-11-24",
-     "id": "293d73ef13e2a0c8",
-     "lang": "en",
-     "outlet": "CISA Alerts",
-     "published": "2026-11-24T12:00:00+00:00",
-     "publisher": "CISA",
-     "region": null,
-     "section": "intel",
-     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-     "type": null,
-     "url": "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "added": "2026-11-24",
-     "dates": [
-      "2026-11-20"
-     ],
-     "id": "9978808f228f610d",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-11-24T10:00:33+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "CISA Warns of VMware vCenter, SAP NetWeaver, Cisco Expressway, and Apache Roller Flaws Exploited in Attacks",
-     "type": null,
-     "url": "https://cybersecuritynews.com/cisa-warns-vmware-sap-cisco-apache-roller-flaws-exploited/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 1,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
    "last_reported": "2026-12-11",
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability",
-    "cisa-azure-and-pingidm-vulnerabilities-exploitatio"
+    "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
+    "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 3,
+   "outlets_today": 1,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1711,6 +1709,42 @@
     "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks"
    ],
    "reports": [
+    {
+     "articles": [
+      "f459546fa3738f2b"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-10T18:18:28+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html) reported that Palo Alto Networks disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild."
+    },
+    {
+     "articles": [
+      "28de2623e990aa3a"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-10T22:37:40+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/) reported that Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances."
+    },
+    {
+     "articles": [
+      "fb0d5bd162a094ed"
+     ],
+     "date": "2026-12-11",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-11T10:42:05+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/) reported that CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service."
+    },
     {
      "articles": [
       "4acab411b263c82c",
@@ -2021,9 +2055,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "covered",
    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
    "title_from": {
     "backing": 3,
@@ -2034,8 +2068,24 @@
    }
   },
   {
-   "article_count": 41,
+   "article_count": 42,
    "articles": [
+    {
+     "added": "2026-12-12",
+     "dates": [
+      "2026-12-10"
+     ],
+     "id": "52e7f63e21434701",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-11T12:42:06+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Critical Citrix NetScaler Console Flaws Could Let Hackers Execute Code and Gain Root Access",
+     "type": null,
+     "url": "https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/"
+    },
     {
      "added": "2026-12-10",
      "dates": [
@@ -2559,18 +2609,6 @@
      "title": "Palo Alto PAN-OS RCE Flaw Allows Attackers to Execute Arbitrary Code With Root Privileges",
      "type": null,
      "url": "https://cybersecuritynews.com/palo-alto-networks-pan-os-rce-vulnerability/"
-    },
-    {
-     "added": "2026-11-12",
-     "id": "03ed25e6ec9126d9",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-11-12T05:17:09+00:00",
-     "publisher": "Cybersecurity News",
-     "section": "news",
-     "title": "Apache Patches Critical HTTP/2 Flaw Allowing Remote Code Execution on Web Servers",
-     "type": null,
-     "url": "https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/"
     }
    ],
    "articles_today": 1,
@@ -2578,8 +2616,8 @@
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
-   "last_reported": "2026-12-11",
-   "last_updated": "2026-12-11",
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
    "outlets_today": 1,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
@@ -2587,6 +2625,18 @@
     "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents"
    ],
    "reports": [
+    {
+     "articles": [
+      "52e7f63e21434701"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-11T12:42:06+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/critical-citrix-netscaler-console-flaws/) reported that Citrix disclosed two critical vulnerabilities in NetScaler Console and NetScaler Console Agent that could let attackers run code remotely or disrupt service."
+    },
     {
      "articles": [
       "03115b97a3d029e7"
@@ -2987,244 +3037,6 @@
    }
   },
   {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-12-05",
-     "id": "9c9d994e95d6b127",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-05T05:55:22+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "34480b71af811f63",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-01T10:22:49+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "UltraMob: Italian Spyware That Got Onto Apple’s App Store",
-     "type": null,
-     "url": "https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "131fb359809e60fd",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-01T03:22:31+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Spyware in Apple’s App Store for Six Months Could Steal WhatsApp Chats and Record Conversations",
-     "type": null,
-     "url": "https://cybersecuritynews.com/spyware-hid-in-apples-app-store/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-01",
-   "group": "all",
-   "id": "apple-app-store-spyware-incidents",
-   "label": "Apple App Store spyware incidents",
-   "last_reported": "2026-12-05",
-   "last_updated": "2026-12-05",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "9c9d994e95d6b127"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-05T05:55:22+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html) reported that an Italian spyware vendor named Robco SpA placed a spyware app on the Apple App Store that remained undetected for six months."
-    },
-    {
-     "articles": [
-      "131fb359809e60fd"
-     ],
-     "date": "2026-12-01",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-01T03:22:31+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/spyware-hid-in-apples-app-store/) reported that an iPhone app that claimed to check mobile signal and call quality spent about six months on Apple's App Store before researchers exposed it as spyware."
-    },
-    {
-     "articles": [
-      "34480b71af811f63"
-     ],
-     "date": "2026-12-01",
-     "group": "all",
-     "outlets": [
-      "Security Affairs"
-     ],
-     "published": "2026-12-01T10:22:49+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/204381/malware/ultramob-italian-spyware-that-got-onto-apples-app-store.html) reported that an Italian firm put UltraMob spyware on Apple's App Store that could record audio, track users, and read WhatsApp on some iPhones."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Apple App Store spyware incidents",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-05",
-     "id": "23267aa7e0fe52c1",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-04T22:34:20+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "Kaspersky uncovers new HiveMind backdoor targeting Russia and Belarus",
-     "type": null,
-     "url": "https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html"
-    },
-    {
-     "added": "2026-12-05",
-     "id": "3ea2aa9d4c47f1fe",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-04T16:16:11+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-05",
-   "group": "all",
-   "id": "hivemind-backdoor-espionage-campaign",
-   "label": "HiveMind backdoor espionage campaign",
-   "last_reported": "2026-12-05",
-   "last_updated": "2026-12-05",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "3ea2aa9d4c47f1fe"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-04T16:16:11+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html) reported that cybersecurity researchers discovered a previously undocumented plugin associated with a backdoor called EAGERBEE used in attacks targeting Russia and Belarus."
-    },
-    {
-     "articles": [
-      "23267aa7e0fe52c1"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "Security Affairs"
-     ],
-     "published": "2026-12-04T22:34:20+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/204682/malware/kaspersky-uncovers-new-hivemind-backdoor-targeting-russia-and-belarus.html) reported that Kaspersky uncovered the HiveMind backdoor and linked three backdoors to an espionage campaign targeting organizations in Russia and Belarus."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "HiveMind backdoor espionage campaign",
-   "topic": "security"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-05",
-     "dates": [
-      "2026-12-04"
-     ],
-     "id": "678b40f15f6e5dac",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-05T02:12:14+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "G.SKILL’s Official Website Hacked to Deliver Windows Malware Via Software Downloads",
-     "type": null,
-     "url": "https://cybersecuritynews.com/g-skills-official-website-hacked/"
-    },
-    {
-     "added": "2026-12-05",
-     "id": "804056e297f790a8",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-04T21:56:42+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "G.SKILL website hacked to distribute malware in software downloads",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-05",
-   "group": "all",
-   "id": "g-skill-website-malware-distribution",
-   "label": "G.SKILL website malware distribution",
-   "last_reported": "2026-12-05",
-   "last_updated": "2026-12-05",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "804056e297f790a8"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-12-04T21:56:42+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/) reported that threat actors hacked the official website of computer accessory manufacturer G.SKILL and modified software download links to distribute malware."
-    },
-    {
-     "articles": [
-      "678b40f15f6e5dac"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-05T02:12:14+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/g-skills-official-website-hacked/) reported that download links on the website sent Windows users to a lookalike domain serving malicious installers disguised as the company's software."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "G.SKILL website malware distribution",
-   "topic": "cyber"
-  },
-  {
    "article_count": 5,
    "articles": [
     {
@@ -3510,14 +3322,14 @@
      "url": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-07",
    "group": "all",
    "id": "check-point-threat-intelligence-report",
    "label": "Check Point Threat Intelligence Report",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-11",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -3544,9 +3356,9 @@
      "text": "[Check Point Research](https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/) reported discoveries in cyber research for the week of 7th December."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Check Point Threat Intelligence Report",
    "topic": "security"
   },
@@ -4210,14 +4022,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "nestle-cyberattack-investigation",
    "label": "Nestlé cyberattack investigation",
    "last_reported": "2026-12-10",
    "last_updated": "2026-12-11",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -4268,9 +4080,9 @@
      "text": "[Security Affairs](https://securityaffairs.com/205011/data-breach/two-hacking-groups-claim-to-have-stolen-nearly-one-million-nestle-records.html) reported that two hacking groups claim to have stolen nearly one million Nestlé records."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Nestlé cyberattack investigation",
    "topic": "cyber"
   },
@@ -4970,8 +4782,60 @@
    "topic": "security"
   },
   {
-   "article_count": 4,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "b626bc6da47437fb",
+     "lang": "en",
+     "outlet": "Microsoft Threat Intelligence",
+     "published": "2026-12-11T21:40:18+00:00",
+     "publisher": "Microsoft",
+     "region": null,
+     "section": "intel",
+     "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+     "type": null,
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+    },
+    {
+     "added": "2026-12-12",
+     "id": "0241ccaca1b85bae",
+     "lang": "en",
+     "outlet": "Dark Reading",
+     "published": "2026-12-11T18:26:41+00:00",
+     "publisher": "Dark Reading",
+     "region": null,
+     "section": "news",
+     "title": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
+     "type": null,
+     "url": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
+    },
+    {
+     "added": "2026-12-12",
+     "id": "0cd03365b20b9c9d",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-11T10:30:49+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/"
+    },
+    {
+     "added": "2026-12-12",
+     "id": "04d2d51dcc390ffa",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-11T05:03:54+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
+    },
     {
      "added": "2026-12-10",
      "id": "dde5298831e68c8c",
@@ -5028,15 +4892,51 @@
      "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 4,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "nemesiis-asp-net-remote-code-execution",
    "label": "NemesIIS ASP.NET remote code execution vulnerability",
-   "last_reported": "2026-12-10",
-   "last_updated": "2026-12-10",
-   "outlets_today": 0,
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "b626bc6da47437fb"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Microsoft"
+     ],
+     "published": "2026-12-11T21:40:18+00:00",
+     "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) reported that Microsoft is tracking active exploitation of CVE-2026-142748 and CVE-2026-105519."
+    },
+    {
+     "articles": [
+      "04d2d51dcc390ffa"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-11T05:03:54+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) reported that Microsoft issued an out-of-band security update for a critical vulnerability affecting Internet Information Services that has been exploited."
+    },
+    {
+     "articles": [
+      "0cd03365b20b9c9d"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-11T10:30:49+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/) reported that administrators who patched their Internet Information Services servers against NemesIIS have another urgent update to install for CVE-2026-105519."
+    },
     {
      "articles": [
       "dde5298831e68c8c"
@@ -5076,7 +4976,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "NemesIIS ASP.NET remote code execution vulnerability",
    "topic": "security"
   },
@@ -5141,8 +5041,34 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "d79a907f7e008262",
+     "lang": "en",
+     "outlet": "Travel + Leisure",
+     "published": "2026-12-11T16:27:53+00:00",
+     "publisher": "Travel + Leisure",
+     "region": null,
+     "section": "aviation",
+     "title": "One of the World’s Busiest Airports Was Hit by a Data Breach Exposing 1.7 Million Travelers’ Passport Information",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM191bjFfcXVJamJrZWh1UnhJczY0eU9Vcnd2SlltZlZrYnFHaTlYbEpsd0YyM3hvLXFRUEZoNFQxVDhDUEVVRE9mWlRHRHQyYjFJR0dvU2F6d18zbEZsNlJHcmR2ZjFtWUszZVRQNHRaZkN2MlNyUmV4eVVHc2x6dmJVcVBqWV9fRk9DbklCSUM?oc=5"
+    },
+    {
+     "added": "2026-12-12",
+     "id": "92ef80c6f18f9bf9",
+     "lang": "en",
+     "outlet": "People.com",
+     "published": "2026-12-10T23:37:24+00:00",
+     "publisher": "People.com",
+     "region": null,
+     "section": "aviation",
+     "title": "1.7M Travelers’ Passport Data Exposed in ‘Cybersecurity Incident’ at One of the Busiest Airports in the World",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZk9jX0pndGVkbm0yOHBtNVlMY0Z4T28xVkprSE9BZlFfYXpZTFpMbjlVemMtRTJWS2pHcWxidHFZVEUyYjVUVGVISmw1VENKcThWQWI2b08yZEFzQXM5ZzFTY2NQRjBBejgyN3Y1ckpqZjlYak9sMThYUXlEdlJUcHB3M2phR3pMWFZKVFhOaVAxeEFnZ0hOd3dzalZrUllhbUs5ZDUxbTNHRkEzMGQ4NHByejF0U2hzU3BETFd3?oc=5"
+    },
     {
      "added": "2026-12-10",
      "id": "78dbf5649b818b28",
@@ -5170,15 +5096,27 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQXhUV094cGMtZ2hpbmtkR3phRmVFUjg4VjJxbTVKOWtlX2lDM2J3aTRKUkdtNUFxMHR2bnVKVENWT1JJTHVNRFo5clhSSmZHVkZPQmlQVlFfTWQxeTBFNjZpTkZ2dzRyd0Npb0Y1ODRXdkgzcDhzMFNFaVlCSHNVWVhIVkRMbVFfTW9EME94UmNkVFBsQjBwN2w5Q0Z5QlQ2NEZWQ3NZRVpVSFo0UklSSWV0N1ZnX29LSGpqallpY3I1RXd5LUcxZ01raw?oc=5"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "changi-airport-group-cyberattack",
    "label": "Changi Airport Group cyberattack",
-   "last_reported": "2026-12-10",
-   "last_updated": "2026-12-10",
-   "outlets_today": 0,
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "d79a907f7e008262"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Travel + Leisure"
+     ],
+     "published": "2026-12-11T16:27:53+00:00",
+     "text": "[Travel + Leisure](https://news.google.com/rss/articles/CBMikAFBVV95cUxNM191bjFfcXVJamJrZWh1UnhJczY0eU9Vcnd2SlltZlZrYnFHaTlYbEpsd0YyM3hvLXFRUEZoNFQxVDhDUEVVRE9mWlRHRHQyYjFJR0dvU2F6d18zbEZsNlJHcmR2ZjFtWUszZVRQNHRaZkN2MlNyUmV4eVVHc2x6dmJVcVBqWV9fRk9DbklCSUM?oc=5) reported that one of the busiest airports in the world was hit by a data breach exposing 1.7 million travelers' passport information."
+    },
     {
      "articles": [
       "78dbf5649b818b28",
@@ -5196,7 +5134,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Changi Airport Group cyberattack",
    "topic": "security"
   },
@@ -5336,108 +5274,6 @@
    "topic": "security"
   },
   {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-12-11",
-     "id": "fb0d5bd162a094ed",
-     "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-12-11T10:42:05+00:00",
-     "publisher": "SecurityWeek",
-     "region": null,
-     "section": "news",
-     "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-     "type": null,
-     "url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/"
-    },
-    {
-     "added": "2026-12-11",
-     "id": "28de2623e990aa3a",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-10T22:37:40+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "New Palo Alto Networks PAN-OS flaw actively targeted in attacks",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/"
-    },
-    {
-     "added": "2026-12-11",
-     "id": "f459546fa3738f2b",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-10T18:18:28+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
-    }
-   ],
-   "articles_today": 3,
-   "first_seen": "2026-12-11",
-   "group": "all",
-   "id": "palo-alto-networks-pan-os-saml",
-   "label": "Palo Alto Networks PAN-OS SAML Flaw",
-   "last_reported": "2026-12-11",
-   "last_updated": "2026-12-11",
-   "outlets_today": 3,
-   "reports": [
-    {
-     "articles": [
-      "f459546fa3738f2b"
-     ],
-     "date": "2026-12-11",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-10T18:18:28+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html) reported that Palo Alto Networks disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild."
-    },
-    {
-     "articles": [
-      "28de2623e990aa3a"
-     ],
-     "date": "2026-12-11",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-12-10T22:37:40+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/) reported that Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its PAN-OS software for firewall appliances."
-    },
-    {
-     "articles": [
-      "fb0d5bd162a094ed"
-     ],
-     "date": "2026-12-11",
-     "group": "all",
-     "outlets": [
-      "SecurityWeek"
-     ],
-     "published": "2026-12-11T10:42:05+00:00",
-     "text": "[SecurityWeek](https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/) reported that CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "new",
-   "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-   "title_from": {
-    "backing": 2,
-    "date": "2026-12-11",
-    "of": 2,
-    "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"
-   },
-   "topic": "security"
-  },
-  {
    "article_count": 2,
    "articles": [
     {
@@ -5467,14 +5303,14 @@
      "url": "https://securityaffairs.com/205155/malware/turntag-malware-targets-us-water-utilities-through-exposed-industrial-controllers.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "turntag-malware-attacks-on-water-utilities",
    "label": "TURNTAG Malware Attacks on Water Utilities",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-11",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5503,7 +5339,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "TURNTAG Malware Attacks on Water Utilities",
    "topic": "security"
   },
@@ -5537,14 +5373,14 @@
      "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "us-state-unemployment-systems-cyberattacks",
    "label": "US State Unemployment Systems Cyberattacks",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-11",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5573,7 +5409,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "US State Unemployment Systems Cyberattacks",
    "topic": "security"
   },
@@ -5607,14 +5443,14 @@
      "url": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "hashicorp-hcp-terraform-unauthorized-access",
    "label": "HashiCorp HCP Terraform Unauthorized Access",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-11",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5643,13 +5479,26 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "HashiCorp HCP Terraform Unauthorized Access",
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "22b1224ceb1bd271",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-11T17:48:35+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Unpatched critical orjson Python library flaws allow code execution",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/"
+    },
     {
      "added": "2026-12-11",
      "dates": [
@@ -5680,14 +5529,14 @@
      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 1,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "orjson-python-library-unpatched-code-execution",
    "label": "orjson Python Library Unpatched Code Execution Flaws",
    "last_reported": "2026-12-11",
-   "last_updated": "2026-12-11",
-   "outlets_today": 2,
+   "last_updated": "2026-12-12",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -5714,9 +5563,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/python-json-library-orjson-flaws/) reported that security researchers from Trail of Bits and OpenAI disclosed critical vulnerabilities in orjson that can allow attackers to run code."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "covered",
    "title": "orjson Python Library Unpatched Code Execution Flaws",
    "topic": "security"
   },
@@ -5750,14 +5599,14 @@
      "url": "https://www.malwarebytes.com/blog/threat-intel/2026/12/malicious-chrome-extension-secretly-redirects-your-bank-transfer-to-attackers"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "walletlink-malicious-chrome-extension-fraud",
    "label": "WalletLink Malicious Chrome Extension Fraud",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-11",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5786,13 +5635,26 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "WalletLink Malicious Chrome Extension Fraud",
    "topic": "security"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "fcdc4b5482ece0c7",
+     "lang": "en",
+     "outlet": "2oceansvibe News",
+     "published": "2026-12-11T11:29:45+00:00",
+     "publisher": "2oceansvibe News",
+     "region": null,
+     "section": "aviation",
+     "title": "OR Tambo Breach Probed After 16-Year-Old Allegedly Bypasses Flight Checks To Board Plane To Hong Kong",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNOUlQMzVyd3ZBem9MeDhxd05vVnltRWxiV29rTjhfdzE1aklzQkNvR1BMeDl0WWJ6Z3NmMnVhX1JxT0EzQVRWR0hXQXNVVWw5MjNWZ0g3Y1Z6X2NIemFRbU8zUTFGQUFfZmlpVE05X2tzdlFSOUdESE1uVkstNkVuT3M5Q18yUFRfVlE0R3NXQkRxOWU1Z1hIdUJoN1FsUkE?oc=5"
+    },
     {
      "added": "2026-12-11",
      "id": "9c8d79959eb3635a",
@@ -5846,14 +5708,14 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN3Fpa253MThEMDl4dE80N2hrNGJwV0NoUFlUS2JtVzQ5c1pLQURTRlllcWN5Wk9QdHA3VnRBeDNQb2tkY3VSSmhqOEZUZzFKWm40R2MwbDRDNXVpTXJzdGhyaGdOaDRfbkNIaDI3bllzcXFVdzZIX2diVW05cWJSU2cxRFpjd2ZPb1B3cHA1Nlh1Ti1IcTF1WG5RZUEzcUprb180aVFCR1c?oc=5"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 1,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "or-tambo-airport-security-breach",
    "label": "OR Tambo Airport Security Breach",
    "last_reported": "2026-12-11",
-   "last_updated": "2026-12-11",
-   "outlets_today": 4,
+   "last_updated": "2026-12-12",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -5872,9 +5734,9 @@
      "text": "[Cape Town ETC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN3Fpa253MThEMDl4dE80N2hrNGJwV0NoUFlUS2JtVzQ5c1pLQURTRlllcWN5Wk9QdHA3VnRBeDNQb2tkY3VSSmhqOEZUZzFKWm40R2MwbDRDNXVpTXJzdGhyaGdOaDRfbkNIaDI3bllzcXFVdzZIX2diVW05cWJSU2cxRFpjd2ZPb1B3cHA1Nlh1Ti1IcTF1WG5RZUEzcUprb180aVFCR1c?oc=5), [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tNEstZzhVMHU0LWw4TTA0Rk9UbFJwak44WW8xMzY2Nm5hLTV0V2w4Tl9qTGhPU1d0TzJ0c0JIV2d3NkM3akVDY2hMREt5NTJEZ3ZyLXdiMmx0TWs?oc=5), [https://explain.co.za/](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN1ZkLVU3ZC1qSW1MTFBSMmNrXzdUNHpCQUd3TVpwWlJONUpSckkwZGZLamFHRm1jbFFYR0dYWkpUMnIta1ZoTkJMY2ZYUU5vQ2ZCN2YtVFJwbTVZbnJaTXhQMGhRVlRtVnhISGFaTWZJLUcxZERYX09TM3NGLWdBMU9OZDROeHFHRDFQS0Z4c1U?oc=5) reported an OR Tambo airport security breach after a teenager boarded a Hong Kong flight."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "covered",
    "title": "OR Tambo Airport Security Breach",
    "topic": "security"
   },
@@ -5908,14 +5770,14 @@
      "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "gitlab-hidden-instructions-for-ai-agents",
    "label": "GitLab Hidden Instructions for AI Agents",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-11",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "also": [
@@ -5940,7 +5802,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "GitLab Hidden Instructions for AI Agents",
    "topic": "security"
   },
@@ -5961,14 +5823,14 @@
      "url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "cisco-talos-microsoft-iis-vulnerability-update",
    "label": "Cisco Talos Microsoft IIS Vulnerability Update",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-11",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5983,9 +5845,9 @@
      "text": "[Cisco](https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/) reported that Cisco Talos is tracking the out-of-band disclosure of CVE-2026-105519 affecting Microsoft IIS."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Cisco Talos Microsoft IIS Vulnerability Update",
    "topic": "security"
   },
@@ -6006,14 +5868,14 @@
      "url": "https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "kaspersky-ml-tool-for-lateral-movement",
    "label": "Kaspersky ML Tool for Lateral Movement Detection",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-11",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6028,9 +5890,9 @@
      "text": "[Kaspersky](https://securelist.com/ml-algorithm-for-detecting-lateral-movement/122219/) reported that Kaspersky experts have built a machine learning algorithm for detecting lateral movement."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Kaspersky ML Tool for Lateral Movement Detection",
    "topic": "security"
   },
@@ -6051,14 +5913,14 @@
      "url": "https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "new-details-emerge-on-vapor-panda",
    "label": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-11",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6073,14 +5935,390 @@
      "text": "[CrowdStrike Blog](https://www.crowdstrike.com/en-us/blog/new-details-vapor-panda-global-artex-campaign/) reported on new details emerging regarding VAPOR PANDA’s ongoing global ARTEX campaign."
     }
    ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "unchanged",
+   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "aedb00956cc1aa04",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-11T13:10:05+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Tricking offensive AI agents into wasting time playing video games could slow their attacks",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/"
+    },
+    {
+     "added": "2026-12-12",
+     "id": "07e66dadf8da13ee",
+     "lang": "en",
+     "outlet": "Dark Reading",
+     "published": "2026-12-10T21:43:49+00:00",
+     "publisher": "Dark Reading",
+     "region": null,
+     "section": "news",
+     "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+     "type": null,
+     "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-12",
+   "group": "all",
+   "id": "researchers-trick-offensive-ai-agents-into",
+   "label": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "07e66dadf8da13ee"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Dark Reading"
+     ],
+     "published": "2026-12-10T21:43:49+00:00",
+     "text": "[Dark Reading](https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games) reported that researchers tricked offensive AI agents into chasing Tetris, NetHack, and Frogger challenges instead of AWS vulnerabilities."
+    },
+    {
+     "articles": [
+      "aedb00956cc1aa04"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-11T13:10:05+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/11/ai-agents-video-games-distractions/) reported that AI agents sent to break into an AWS account lost time, money, and progress to video games planted in their path."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "65b847e8e55703e7",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-11T15:42:12+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Powerful Spyware Hacked Thai Opposition Leader’s iPhone and Was Built to Survive Updates",
+     "type": null,
+     "url": "https://cybersecuritynews.com/powerful-spyware/"
+    },
+    {
+     "added": "2026-12-12",
+     "dates": [
+      "2026-12-10"
+     ],
+     "id": "9fd6e8d5c7c17521",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-11T07:19:57+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-12",
+   "group": "all",
+   "id": "paragon-spyware-attack-on-thai-politician",
+   "label": "Paragon spyware attack on Thai politician",
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "9fd6e8d5c7c17521"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-11T07:19:57+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html) reported that the iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least five times between February and June with spyware made by Paragon."
+    },
+    {
+     "articles": [
+      "65b847e8e55703e7"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-11T15:42:12+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/powerful-spyware/) reported that Paragon spyware repeatedly compromised the iPhone of Thai opposition leader Natthaphong Ruengpanyawut during his 2026 campaign for prime minister."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Paragon spyware attack on Thai politician",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "31d91bc092ff5986",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-11T13:15:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/"
+    },
+    {
+     "added": "2026-12-12",
+     "id": "de32bb69a3c9492a",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-11T12:11:45+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "SharePoint Zero-Day Exploited Two Months Before Patch as Hackers Compromise NetScaler Firewalls",
+     "type": null,
+     "url": "https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-12",
+   "group": "all",
+   "id": "plume-castle-cyberespionage-sharepoint-and-netscal",
+   "label": "Plume Castle cyberespionage SharePoint and NetScaler exploits",
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "de32bb69a3c9492a"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-11T12:11:45+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html) reported that Plume Castle exploited a SharePoint zero-day before its patch and used a persistent bootkit to compromise NetScaler firewalls."
+    },
+    {
+     "articles": [
+      "31d91bc092ff5986"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-11T13:15:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/) reported that Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group tracked as Plume Castle."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Plume Castle cyberespionage SharePoint and NetScaler exploits",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "5280dc5a59b4db11",
+     "lang": "en",
+     "outlet": "Startup Fortune",
+     "published": "2026-12-12T03:27:46+00:00",
+     "publisher": "Startup Fortune",
+     "region": null,
+     "section": "aviation",
+     "title": "Ryanair confirms 500,000 customers hit in breach at payment firm Apexx",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX1JEWDZneVVxNUM3enpwR3VUZXUwdjdJOHVxZThiWm5NTjgtOWk1Yy1aNjNHRUp6aVhMMU9aQk9uYlF3YWhYZmcwelFYNW9YSHpxWkpuT3hJYWk0WTBrLXBIZHZUNU1UeXM0a3lybXhOODRyX01UTlB4c3N3YS05ci1fbTJYcGpsQk1WNHRReFgyajdNTzcwTl9SejJlZw?oc=5"
+    },
+    {
+     "added": "2026-12-12",
+     "dates": [
+      "2026-12-11"
+     ],
+     "id": "97e71d9d0d35a4ba",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-11T23:08:44+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Ryanair Confirms 500,000 Passengers Exposed in Breach at Payment Firm Apexx",
+     "type": null,
+     "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-12",
+   "group": "all",
+   "id": "ryanair-apexx-payment-firm-data-breach",
+   "label": "Ryanair Apexx payment firm data breach",
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "97e71d9d0d35a4ba"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-11T23:08:44+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html) reported that Ryanair confirmed a breach at payment provider Apexx exposed 500,000 passengers' personal and booking details without card data."
+    },
+    {
+     "articles": [
+      "5280dc5a59b4db11"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Startup Fortune"
+     ],
+     "published": "2026-12-12T03:27:46+00:00",
+     "text": "[Startup Fortune](https://news.google.com/rss/articles/CBMingFBVV95cUxQX1JEWDZneVVxNUM3enpwR3VUZXUwdjdJOHVxZThiWm5NTjgtOWk1Yy1aNjNHRUp6aVhMMU9aQk9uYlF3YWhYZmcwelFYNW9YSHpxWkpuT3hJYWk0WTBrLXBIZHZUNU1UeXM0a3lybXhOODRyX01UTlB4c3N3YS05ci1fbTJYcGpsQk1WNHRReFgyajdNTzcwTl9SejJlZw?oc=5) reported that Ryanair confirmed 500,000 customers were hit in a breach at payment firm Apexx."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Ryanair Apexx payment firm data breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "2689352629a99115",
+     "lang": "en",
+     "outlet": "Microsoft Threat Intelligence",
+     "published": "2026-12-11T17:00:00+00:00",
+     "publisher": "Microsoft",
+     "region": null,
+     "section": "intel",
+     "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
+     "type": null,
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-12",
+   "group": "all",
+   "id": "microsoft-threat-intelligence-secret-blizzard-anal",
+   "label": "Microsoft Threat Intelligence Secret Blizzard analysis",
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "2689352629a99115"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Microsoft"
+     ],
+     "published": "2026-12-11T17:00:00+00:00",
+     "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/) reported that Russian state actor Secret Blizzard extensively uses a.NET arsenal including ShadowWraith and FrostyMorph for long-term intelligence collection access."
+    }
+   ],
    "single_source_today": true,
    "state_media_only_today": false,
    "status": "new",
-   "title": "New Details Emerge on VAPOR PANDA’s Ongoing Global ARTEX Campaign",
+   "title": "Microsoft Threat Intelligence Secret Blizzard analysis",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-12",
+     "id": "5e5879238f55bf85",
+     "lang": "en",
+     "outlet": "Microsoft Threat Intelligence",
+     "published": "2026-12-12T03:20:24+00:00",
+     "publisher": "Microsoft",
+     "region": null,
+     "section": "intel",
+     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+     "type": null,
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-12",
+   "group": "all",
+   "id": "beyond-patching-protecting-your-business-against",
+   "label": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
+   "last_reported": "2026-12-12",
+   "last_updated": "2026-12-12",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "5e5879238f55bf85"
+     ],
+     "date": "2026-12-12",
+     "group": "all",
+     "outlets": [
+      "Microsoft"
+     ],
+     "published": "2026-12-12T03:20:24+00:00",
+     "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/) reported that attackers are abusing AI-powered penetration testing frameworks such as ARTEX to accelerate cyberattacks."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
    "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-11T11:12:49+00:00"
+ "updated": "2026-12-12T06:10:03+00:00"
 }
