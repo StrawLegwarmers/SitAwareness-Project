@@ -803,6 +803,30 @@
  ],
  "coverage": [
   {
+   "articles": 70,
+   "attached_by_code": 0,
+   "calls": 0,
+   "candidates": 0,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-13",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 67,
+   "in_stories": 0,
+   "kept": 0,
+   "merged": 0,
+   "new": 0,
+   "rejected": 0,
+   "reported_by_2": 0,
+   "runs": 1,
+   "sent": 0,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
+  {
    "articles": 243,
    "attached_by_code": 0,
    "calls": 2,
@@ -1113,34 +1137,10 @@
    "split_calls": 0,
    "updated": 1,
    "waiting": 0
-  },
-  {
-   "articles": 60,
-   "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 1,
-   "corroborated": 0,
-   "date": "2026-11-29",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 58,
-   "in_stories": 1,
-   "kept": 0,
-   "merged": 0,
-   "new": 0,
-   "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 8,
-   "sent": 1,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 1,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-12T22:43:49+00:00"
+  "all": "2026-12-13T13:52:17+00:00"
  },
  "narratives": [
   {
@@ -1688,7 +1688,7 @@
      "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1700,7 +1700,7 @@
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -2055,9 +2055,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
    "title_from": {
     "backing": 3,
@@ -2611,14 +2611,14 @@
      "url": "https://cybersecuritynews.com/palo-alto-networks-pan-os-rce-vulnerability/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
@@ -3024,9 +3024,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
    "title_from": {
     "backing": 2,
@@ -4918,14 +4918,14 @@
      "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys"
     }
    ],
-   "articles_today": 6,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "nemesiis-asp-net-remote-code-execution",
    "label": "NemesIIS ASP.NET remote code execution vulnerability",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 5,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5026,7 +5026,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
    "title_from": {
     "backing": 2,
@@ -5153,14 +5153,14 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQXhUV094cGMtZ2hpbmtkR3phRmVFUjg4VjJxbTVKOWtlX2lDM2J3aTRKUkdtNUFxMHR2bnVKVENWT1JJTHVNRFo5clhSSmZHVkZPQmlQVlFfTWQxeTBFNjZpTkZ2dzRyd0Npb0Y1ODRXdkgzcDhzMFNFaVlCSHNVWVhIVkRMbVFfTW9EME94UmNkVFBsQjBwN2w5Q0Z5QlQ2NEZWQ3NZRVpVSFo0UklSSWV0N1ZnX29LSGpqallpY3I1RXd5LUcxZ01raw?oc=5"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "changi-airport-group-cyberattack",
    "label": "Changi Airport Group cyberattack",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5191,7 +5191,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Changi Airport Group cyberattack",
    "topic": "security"
   },
@@ -5516,14 +5516,14 @@
      "url": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "hashicorp-hcp-terraform-unauthorized-access",
    "label": "HashiCorp HCP Terraform Unauthorized Access",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5562,9 +5562,9 @@
      "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/) reported that unauthorized access inside HCP Terraform led IBM subsidiary HashiCorp to suspend the cloud service."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "HashiCorp HCP Terraform Unauthorized Access",
    "topic": "security"
   },
@@ -5614,14 +5614,14 @@
      "url": "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "orjson-python-library-unpatched-code-execution",
    "label": "orjson Python Library Unpatched Code Execution Flaws",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-12",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5648,9 +5648,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/python-json-library-orjson-flaws/) reported that security researchers from Trail of Bits and OpenAI disclosed critical vulnerabilities in orjson that can allow attackers to run code."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "orjson Python Library Unpatched Code Execution Flaws",
    "topic": "security"
   },
@@ -5793,14 +5793,14 @@
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN3Fpa253MThEMDl4dE80N2hrNGJwV0NoUFlUS2JtVzQ5c1pLQURTRlllcWN5Wk9QdHA3VnRBeDNQb2tkY3VSSmhqOEZUZzFKWm40R2MwbDRDNXVpTXJzdGhyaGdOaDRfbkNIaDI3bllzcXFVdzZIX2diVW05cWJSU2cxRFpjd2ZPb1B3cHA1Nlh1Ti1IcTF1WG5RZUEzcUprb180aVFCR1c?oc=5"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-11",
    "group": "all",
    "id": "or-tambo-airport-security-breach",
    "label": "OR Tambo Airport Security Breach",
    "last_reported": "2026-12-11",
    "last_updated": "2026-12-12",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5819,9 +5819,9 @@
      "text": "[Cape Town ETC](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN3Fpa253MThEMDl4dE80N2hrNGJwV0NoUFlUS2JtVzQ5c1pLQURTRlllcWN5Wk9QdHA3VnRBeDNQb2tkY3VSSmhqOEZUZzFKWm40R2MwbDRDNXVpTXJzdGhyaGdOaDRfbkNIaDI3bllzcXFVdzZIX2diVW05cWJSU2cxRFpjd2ZPb1B3cHA1Nlh1Ti1IcTF1WG5RZUEzcUprb180aVFCR1c?oc=5), [BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tNEstZzhVMHU0LWw4TTA0Rk9UbFJwak44WW8xMzY2Nm5hLTV0V2w4Tl9qTGhPU1d0TzJ0c0JIV2d3NkM3akVDY2hMREt5NTJEZ3ZyLXdiMmx0TWs?oc=5), [https://explain.co.za/](https://news.google.com/rss/articles/CBMikAFBVV95cUxQN1ZkLVU3ZC1qSW1MTFBSMmNrXzdUNHpCQUd3TVpwWlJONUpSckkwZGZLamFHRm1jbFFYR0dYWkpUMnIta1ZoTkJMY2ZYUU5vQ2ZCN2YtVFJwbTVZbnJaTXhQMGhRVlRtVnhISGFaTWZJLUcxZERYX09TM3NGLWdBMU9OZDROeHFHRDFQS0Z4c1U?oc=5) reported an OR Tambo airport security breach after a teenager boarded a Hong Kong flight."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "OR Tambo Airport Security Breach",
    "topic": "security"
   },
@@ -6056,14 +6056,14 @@
      "url": "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-12",
    "group": "all",
    "id": "researchers-trick-offensive-ai-agents-into",
    "label": "Researchers Trick Offensive AI Agents Into Playing Video Games",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6092,7 +6092,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Researchers Trick Offensive AI Agents Into Playing Video Games",
    "topic": "security"
   },
@@ -6129,14 +6129,14 @@
      "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-12",
    "group": "all",
    "id": "paragon-spyware-attack-on-thai-politician",
    "label": "Paragon spyware attack on Thai politician",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6165,7 +6165,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Paragon spyware attack on Thai politician",
    "topic": "security"
   },
@@ -6199,14 +6199,14 @@
      "url": "https://securityaffairs.com/205275/apt/sharepoint-zero-day-exploited-two-months-before-patch-as-hackers-compromise-netscaler-firewalls.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-12",
    "group": "all",
    "id": "plume-castle-cyberespionage-sharepoint-and-netscal",
    "label": "Plume Castle cyberespionage SharePoint and NetScaler exploits",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6235,7 +6235,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Plume Castle cyberespionage SharePoint and NetScaler exploits",
    "topic": "security"
   },
@@ -6272,14 +6272,14 @@
      "url": "https://securityaffairs.com/205313/data-breach/ryanair-confirms-500000-passengers-exposed-in-breach-at-payment-firm-apexx.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-12",
    "group": "all",
    "id": "ryanair-apexx-payment-firm-data-breach",
    "label": "Ryanair Apexx payment firm data breach",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6308,7 +6308,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Ryanair Apexx payment firm data breach",
    "topic": "cyber"
   },
@@ -6329,14 +6329,14 @@
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-12",
    "group": "all",
    "id": "microsoft-threat-intelligence-secret-blizzard-anal",
    "label": "Microsoft Threat Intelligence Secret Blizzard analysis",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6351,9 +6351,9 @@
      "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/) reported that Russian state actor Secret Blizzard extensively uses a.NET arsenal including ShadowWraith and FrostyMorph for long-term intelligence collection access."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Microsoft Threat Intelligence Secret Blizzard analysis",
    "topic": "security"
   },
@@ -6374,14 +6374,14 @@
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-12",
    "group": "all",
    "id": "beyond-patching-protecting-your-business-against",
    "label": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6396,9 +6396,9 @@
      "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/) reported that attackers are abusing AI-powered penetration testing frameworks such as ARTEX to accelerate cyberattacks."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
    "topic": "security"
   },
@@ -6432,14 +6432,14 @@
      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc2l3UTZQbFVYWHBSSlZpZXhHMVJoWWMwU0UyRGFOV204QkM5cnM4bFFJb2lfNWNZenRoNEFiYmFRaEU0UWdqQXg4VWZjYVluYm5Pc1Z2ZXdYTk01el9JVWlxMVRQTmFIQkl1VXBGS1F4VUpWMnkzT1ZaWlpUMmt3dzZLOVpXdkw2V1ltTlk0UmY0VFhTQV9ZWHM3aGw1b0tQOGlpV1pac2hkV21FdFdTcXpNbDJrMy1xVWlfdEQxMjdOaUNXTW5IeVV3?oc=5"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-12",
    "group": "all",
    "id": "european-airlines-data-breach",
    "label": "European airlines data breach",
    "last_reported": "2026-12-12",
    "last_updated": "2026-12-12",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6458,12 +6458,12 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "European airlines data breach",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-12T22:44:06+00:00"
+ "updated": "2026-12-13T13:52:17+00:00"
 }
