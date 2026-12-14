@@ -1,6 +1,22 @@
 {
  "archived": [
   {
+   "article_count": 1,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "crowdstrike-llm-assisted-campaign-against-apereo",
+   "last_updated": "2026-12-07",
+   "title": "CrowdStrike LLM-Assisted Campaign Against Apereo CAS"
+  },
+  {
+   "article_count": 5,
+   "first_seen": "2026-12-05",
+   "group": "all",
+   "id": "openai-and-anthropic-cryptography-weaknesses",
+   "last_updated": "2026-12-07",
+   "title": "OpenAI and Anthropic cryptography weaknesses"
+  },
+  {
    "article_count": 2,
    "first_seen": "2026-12-05",
    "group": "all",
@@ -783,25 +799,33 @@
    "id": "coinbase-elon-musk-deepfake-scam",
    "last_updated": "2026-11-19",
    "title": "Coinbase Elon Musk deepfake scam"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-11-19",
-   "group": "all",
-   "id": "european-commission-cyberattack",
-   "last_updated": "2026-11-19",
-   "title": "European Commission Cyberattack: ARTEX AI Tool Suspected in Prolonged Disruption"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-11-19",
-   "group": "all",
-   "id": "php-security-vulnerabilities",
-   "last_updated": "2026-11-19",
-   "title": "PHP security vulnerabilities"
   }
  ],
  "coverage": [
+  {
+   "articles": 67,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 1,
+   "corroborated": 0,
+   "date": "2026-12-14",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 67,
+   "in_stories": 1,
+   "kept": 1,
+   "merged": 0,
+   "new": 0,
+   "rejected": 0,
+   "reported_by_2": 0,
+   "runs": 1,
+   "sent": 1,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 1,
+   "waiting": 0
+  },
   {
    "articles": 70,
    "attached_by_code": 0,
@@ -1113,39 +1137,28 @@
    "split_calls": 0,
    "updated": 5,
    "waiting": 0
-  },
-  {
-   "articles": 154,
-   "attached_by_code": 0,
-   "calls": 5,
-   "candidates": 14,
-   "continuing": 2,
-   "corroborated": 0,
-   "date": "2026-11-30",
-   "dropped": 1,
-   "failed_calls": 0,
-   "groups": 141,
-   "in_stories": 14,
-   "kept": 13,
-   "merged": 0,
-   "new": 7,
-   "rejected": 0,
-   "reported_by_2": 5,
-   "runs": 8,
-   "sent": 14,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 1,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-13T13:52:17+00:00"
+  "all": "2026-12-14T05:54:51+00:00"
  },
  "narratives": [
   {
-   "article_count": 60,
+   "article_count": 61,
    "articles": [
+    {
+     "added": "2026-12-14",
+     "id": "92abc396fb12b124",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-13T13:27:34+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds Vite flaw to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
     {
      "added": "2026-12-12",
      "id": "8890a73ad2081237",
@@ -1673,34 +1686,21 @@
      "title": "CISA warns of critical unpatched flaw in Danfoss refrigeration controllers",
      "type": null,
      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/"
-    },
-    {
-     "added": "2026-11-25",
-     "id": "69eb1b380962fd5c",
-     "lang": "en",
-     "outlet": "CISA Alerts",
-     "published": "2026-11-25T12:00:00+00:00",
-     "publisher": "CISA",
-     "region": null,
-     "section": "intel",
-     "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-     "type": null,
-     "url": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
-   "last_reported": "2026-12-11",
-   "last_updated": "2026-12-12",
+   "last_reported": "2026-12-14",
+   "last_updated": "2026-12-14",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability",
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1709,6 +1709,18 @@
     "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks"
    ],
    "reports": [
+    {
+     "articles": [
+      "92abc396fb12b124"
+     ],
+     "date": "2026-12-14",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-13T13:27:34+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/205403/security/u-s-cisa-adds-vite-flaw-to-its-known-exploited-vulnerabilities-catalog.html) reported that the U.S. Cybersecurity and Infrastructure Security Agency added Vite vulnerability CVE-2026-140097 to its Known Exploited Vulnerabilities catalog."
+    },
     {
      "articles": [
       "f459546fa3738f2b"
@@ -2055,9 +2067,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
    "title_from": {
     "backing": 3,
@@ -3037,149 +3049,6 @@
    }
   },
   {
-   "article_count": 5,
-   "articles": [
-    {
-     "added": "2026-12-07",
-     "id": "f84a7e29ad4b31c3",
-     "lang": "en",
-     "outlet": "Infosecurity Magazine",
-     "published": "2026-12-07T15:00:00+00:00",
-     "publisher": "Infosecurity Magazine",
-     "region": null,
-     "section": "news",
-     "title": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
-     "type": null,
-     "url": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/"
-    },
-    {
-     "added": "2026-12-07",
-     "id": "7e4b9273efe0562c",
-     "lang": "en",
-     "outlet": "Help Net Security",
-     "published": "2026-12-07T12:53:58+00:00",
-     "publisher": "Help Net Security",
-     "region": null,
-     "section": "news",
-     "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
-     "type": null,
-     "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
-    },
-    {
-     "added": "2026-12-06",
-     "id": "8efc56546904c199",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-05T19:29:11+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-    },
-    {
-     "added": "2026-12-05",
-     "id": "ffc1248066d2d7d6",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-05T18:25:15+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "OpenAI and Anthropic Confirm AI Models Discovered Weaknesses in Internet Cryptography",
-     "type": null,
-     "url": "https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/"
-    },
-    {
-     "added": "2026-12-05",
-     "id": "82268a7e13009750",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-05T18:12:30+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-05",
-   "group": "all",
-   "id": "openai-and-anthropic-cryptography-weaknesses",
-   "label": "OpenAI and Anthropic cryptography weaknesses",
-   "last_reported": "2026-12-07",
-   "last_updated": "2026-12-07",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "f84a7e29ad4b31c3"
-     ],
-     "date": "2026-12-07",
-     "group": "all",
-     "outlets": [
-      "Infosecurity Magazine"
-     ],
-     "published": "2026-12-07T15:00:00+00:00",
-     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/) reported that OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256."
-    },
-    {
-     "articles": [
-      "8efc56546904c199"
-     ],
-     "date": "2026-12-06",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-12-05T19:29:11+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/) reported that Anthropic and OpenAI disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet."
-    },
-    {
-     "also": [
-      {
-       "date": "2026-12-07",
-       "outlet": "Help Net Security",
-       "published": "2026-12-07T12:53:58+00:00",
-       "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/"
-      }
-     ],
-     "articles": [
-      "82268a7e13009750",
-      "ffc1248066d2d7d6"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "The Hacker News",
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-05T18:12:30+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html), [Cybersecurity News](https://cybersecuritynews.com/openai-and-anthropic-cryptography-weaknesses/) reported that researchers at OpenAI and Anthropic independently discovered cryptography weaknesses that protect the internet during AI model testing."
-    },
-    {
-     "articles": [
-      "82268a7e13009750"
-     ],
-     "date": "2026-12-05",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-05T18:12:30+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html) reported that the two companies said the findings are behind this week's U.S. government warning."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "OpenAI and Anthropic cryptography weaknesses",
-   "topic": "cyber"
-  },
-  {
    "article_count": 4,
    "articles": [
     {
@@ -3360,51 +3229,6 @@
    "state_media_only_today": false,
    "status": "unchanged",
    "title": "Check Point Threat Intelligence Report",
-   "topic": "security"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-07",
-     "id": "a2fe573ac135cc6f",
-     "lang": "en",
-     "outlet": "CrowdStrike Blog",
-     "published": "2026-12-07T23:15:53+00:00",
-     "publisher": "CrowdStrike Blog",
-     "region": null,
-     "section": "intel",
-     "title": "LLM-Assisted Campaign Against Apereo CAS Demonstrates Iterative AI Capabilities",
-     "type": null,
-     "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-07",
-   "group": "all",
-   "id": "crowdstrike-llm-assisted-campaign-against-apereo",
-   "label": "CrowdStrike LLM-Assisted Campaign Against Apereo CAS",
-   "last_reported": "2026-12-07",
-   "last_updated": "2026-12-07",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "a2fe573ac135cc6f"
-     ],
-     "date": "2026-12-07",
-     "group": "all",
-     "outlets": [
-      "CrowdStrike Blog"
-     ],
-     "published": "2026-12-07T23:15:53+00:00",
-     "text": "[CrowdStrike Blog](https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/) reported on an LLM-assisted campaign against Apereo CAS that demonstrates iterative AI capabilities."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "CrowdStrike LLM-Assisted Campaign Against Apereo CAS",
    "topic": "security"
   },
   {
@@ -6465,5 +6289,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-13T13:52:17+00:00"
+ "updated": "2026-12-14T05:55:08+00:00"
 }

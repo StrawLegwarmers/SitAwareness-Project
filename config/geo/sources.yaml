@@ -319,7 +319,7 @@ sources:
   - {name: Nigerian Tribune, feed: "https://tribuneonlineng.com/feed/", region: africa, type: local, lang: en}
 
   # ── Asia & Pacific ──
-  - {name: Antara, feed: "https://en.antaranews.com/feed/", region: asia, type: state-media, lang: en}
+  - {name: "Antara", feed: "https://en.antaranews.com/feed/", region: "asia", type: "state-media", lang: "en", enabled: false, note: "Auto-disabled 2026-12-14: failing since 2026-12-06 (12 runs, ConnectTimeout). Re-enable when it works again."}
   - {name: ABC Australia, feed: "https://www.abc.net.au/news/feed/2942460/rss.xml", region: asia, type: local, lang: en}
   - {name: NZ Herald, feed: "https://www.nzherald.co.nz/arc/outboundfeeds/rss/section/world/?outputType=xml", region: asia, type: local, lang: en}
   - {name: Dainik Bhaskar, feed: "https://www.bhaskar.com/rss-v1--category-1061.xml", region: asia, type: local, lang: hi}
