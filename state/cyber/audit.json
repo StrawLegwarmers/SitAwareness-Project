@@ -105,42 +105,90 @@
  },
  {
   "date": "2026-12-15",
-  "kind": "title",
+  "kind": "skipped",
   "group": "all",
-  "story": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
-  "text": "UK energy sector cyber attack attribution",
-  "reason": "title replaced by a headline: wording not from cited articles: cyber, attribution"
+  "story": "Akira ransomware international takedown",
+  "text": "",
+  "reason": "not added to this story (headline doesn't match it): Police disrupt over 300 servers and domains used by Akira ransomware"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "skipped",
+  "group": "all",
+  "story": "Akira ransomware international takedown",
+  "text": "",
+  "reason": "not added to this story (headline doesn't match it): Authorities Disrupt 300+ Servers and Domains Used by Akira Ransomware Operators"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "rejected",
+  "group": "all",
+  "story": "Akira ransomware international takedown",
+  "text": "[10] reported that Akira has been targeted in its first major disruption operation.",
+  "reason": "cites an article that doesn't belong to this story"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "rejected",
+  "group": "all",
+  "story": "Akira ransomware international takedown",
+  "text": "[11] reported that authorities arrested a suspected hosting provider in Romania and seized or disrupted more than 300 servers and domains used by the Akira ransomware group.",
+  "reason": "cites an article that doesn't belong to this story"
  },
  {
   "date": "2026-12-15",
   "kind": "merged",
   "group": "all",
   "story": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-  "text": "Microsoft 365 email spoofing flaw",
-  "reason": "duplicate story merged into an existing one"
- },
- {
-  "date": "2026-12-15",
-  "kind": "merged",
-  "group": "all",
-  "story": "Changi Airport Group cyberattack",
-  "text": "Changi Airport Group data breach",
+  "text": "Citrix NetScaler SVM vulnerability exploitation",
   "reason": "duplicate story merged into an existing one"
  },
  {
   "date": "2026-12-15",
   "kind": "title",
   "group": "all",
-  "story": "The cloud’s External layer: how pentesters cross the first trust boundary",
-  "text": "Cloud external layer security research",
-  "reason": "title replaced by a headline: wording not from cited articles: security, research"
+  "story": "How AI Complicates Pattern-Based Detection",
+  "text": "Recorded Future AI pattern detection research",
+  "reason": "title replaced by a headline: names not in cited articles: Future, Recorded"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "title",
+  "group": "all",
+  "story": "Additional details on Cisco FMC attacks delivering Cyclops Blink",
+  "text": "Sophos X-Ops Cisco FMC attacks research",
+  "reason": "title replaced by a headline: names not in cited articles: Sophos, X-Ops"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "title",
+  "group": "all",
+  "story": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
+  "text": "Kaspersky Silver Fox Belarus research",
+  "reason": "title replaced by a headline: wording not from cited articles: kaspersky, research"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "title",
+  "group": "all",
+  "story": "MIOU Malware Hides in Fake Crypto Tools and MCP Servers",
+  "text": "OpenSourceMalware MIOU malware campaign",
+  "reason": "title replaced by a headline: names not in cited articles: OpenSourceMalware"
+ },
+ {
+  "date": "2026-12-15",
+  "kind": "title",
+  "group": "all",
+  "story": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+  "text": "Unit 42 blockchain malware research",
+  "reason": "title replaced by a headline: wording not from cited articles: blockchain, research"
  },
  {
   "date": "2026-12-15",
   "kind": "merged",
   "group": "all",
-  "story": "Check Point Threat Intelligence Report",
-  "text": "Check Point weekly threat intelligence report",
-  "reason": "duplicate story merged into an existing one"
+  "story": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
+  "text": "Microsoft IIS flaw US agency breaches",
+  "reason": "same event, confirmed by the AI's duplicate check: merged into the older story"
  }
 ]

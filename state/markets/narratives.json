@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 413,
+   "articles": 561,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 13,
-   "continuing": 4,
+   "calls": 2,
+   "candidates": 27,
+   "continuing": 7,
    "corroborated": 0,
    "date": "2026-12-15",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 393,
-   "in_stories": 24,
-   "kept": 20,
-   "merged": 0,
-   "new": 9,
+   "groups": 519,
+   "in_stories": 48,
+   "kept": 40,
+   "merged": 1,
+   "new": 17,
    "rejected": 2,
-   "reported_by_2": 9,
-   "runs": 1,
-   "sent": 13,
-   "skipped": 0,
+   "reported_by_2": 11,
+   "runs": 2,
+   "sent": 27,
+   "skipped": 1,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1143,12 +1143,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-15T02:44:46+00:00"
+  "all": "2026-12-15T23:55:16+00:00"
  },
  "narratives": [
   {
-   "article_count": 63,
+   "article_count": 64,
    "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "150a2700a29135b5",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-15T20:57:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Falls Further as Global Surplus Prospects Outweigh Hormuz Risks",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-15",
      "id": "ace7a0d6300ce8b1",
@@ -1655,29 +1668,16 @@
      "title": "Oil Rises Amid Ongoing Middle East Tensions",
      "type": "international",
      "url": "https://www.wsj.com/finance/commodities-futures/oil-rises-amid-ongoing-middle-east-tensions-c730426d?mod=rss_markets_main"
-    },
-    {
-     "added": "2026-11-26",
-     "id": "3e4052866fb82079",
-     "lang": "en",
-     "outlet": "Rigzone",
-     "published": "2026-11-25T21:16:34+00:00",
-     "publisher": "Rigzone",
-     "region": null,
-     "section": "news",
-     "title": "Oil Up as Hormuz Attacks Counter Recovery in Supply",
-     "type": "specialist",
-     "url": "https://www.rigzone.com/news/wire/oil_up_as_hormuz_attacks_counter_recovery_in_supply-25-nov-2026-185171-article/?rss=true"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1688,6 +1688,18 @@
     "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks"
    ],
    "reports": [
+    {
+     "articles": [
+      "150a2700a29135b5"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-15T20:57:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-slips-as-global-surplus-prospects-outweigh-hormuz-risks-e8965a3d?mod=pls_whats_news_us_business_f) reported that oil prices fell as traders navigated expectations of a global supply surplus next year and concerns over escalating attacks on shipping and energy infrastructure."
+    },
     {
      "articles": [
       "ace7a0d6300ce8b1"
@@ -2165,23 +2177,9 @@
      ],
      "published": "2026-11-20T05:51:00+00:00",
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-as-Houthi-Attacks-Reignite-Middle-East-Supply-Fears.html) reported that crude oil prices rebounded and gained on reports of fresh Houthi attacks on Saudi targets and continued tank..."
-    },
-    {
-     "articles": [
-      "204d4fe08b31e7d8",
-      "990d0c7166b72d90"
-     ],
-     "date": "2026-11-20",
-     "group": "all",
-     "outlets": [
-      "ET Markets",
-      "Investing.com"
-     ],
-     "published": "2026-11-20T02:19:44+00:00",
-     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-edge-higher-as-houthi-attacks-on-riyadh-raise-supply-concerns/articleshow/136010331.cms), [Investing.com](https://www.investing.com/news/commodities-news/oil-prices-edge-higher-as-houthi-attacks-on-riyadh-raise-supply-concerns-5040518) reported that oil prices saw a slight uptick due to worries over supply disruptions triggered by recent Houthi strikes on Riyadh."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
@@ -5724,8 +5722,21 @@
    "topic": "business-strategic"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "7249559c934fddff",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-15T10:09:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "AstraZeneca to Buy U.S. Obesity Specialist Rhythm for Up to $11.2 Billion",
+     "type": "international",
+     "url": "https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-13",
      "id": "058ea2f392d1174f",
@@ -5753,15 +5764,27 @@
      "url": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-13",
    "group": "all",
    "id": "astrazeneca-acquisition-of-rhythm",
    "label": "AstraZeneca acquisition of Rhythm",
-   "last_reported": "2026-12-13",
-   "last_updated": "2026-12-13",
-   "outlets_today": 0,
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "7249559c934fddff"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-15T10:09:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/deals/astrazeneca-to-buy-rhythm-for-up-to-11-2-billion-926283b8?mod=pls_whats_news_us_business_f) reported that AstraZeneca is to buy U.S. obesity specialist Rhythm for up to $11.2 billion in a move that expands the pharmaceutical giant’s portfolio into rare obesity treatments."
+    },
     {
      "articles": [
       "058ea2f392d1174f",
@@ -5777,9 +5800,9 @@
      "text": "[Financial Times](https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1) reported that AstraZeneca is nearing a $10 billion deal to buy rare disease biotech Rhythm to increase revenues. [CNBC](https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html) reported that the companies are discussing a sweetened deal compared with a previous October offer."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "AstraZeneca acquisition of Rhythm",
    "topic": "business"
   },
@@ -6406,8 +6429,60 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "25c8397357c9612a",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-15T21:06:41+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Fed’s Williams says ’some further’ policy tightening likely in 2027",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/feds-williams-says-some-further-tightening-of-us-monetary-policy-likely-5088058"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "c9aaaaeeaa6f9b3e",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-15T20:34:26+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "180b9abdfb40446f",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-15T18:35:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/central-banking/new-york-feds-williams-further-tightening-will-likely-be-appropriate-next-year-bcf4577a?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "f059ee474ed96ce8",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-15T18:15:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Fed’s Williams Says More Rate Hikes Needed to Curb Inflation",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation"
+    },
     {
      "added": "2026-12-15",
      "id": "a82a72cdd874cd59",
@@ -6435,15 +6510,51 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 6,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "federal-reserve-interest-rate-path",
    "label": "Federal Reserve interest rate path",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "f059ee474ed96ce8"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-15T18:15:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation) reported that Federal Reserve Bank of New York President John Williams said the US central bank will need to raise interest rates further to rein in inflation."
+    },
+    {
+     "articles": [
+      "c9aaaaeeaa6f9b3e"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-15T20:34:26+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html) reported that Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike."
+    },
+    {
+     "articles": [
+      "180b9abdfb40446f"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-15T18:35:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/central-banking/new-york-feds-williams-further-tightening-will-likely-be-appropriate-next-year-bcf4577a?mod=rss_socialeconomyfeed) reported that New York Federal Reserve President John Williams said recent data confirm that underlying trends in inflation are not yet moving in the desired direction."
+    },
     {
      "articles": [
       "e688143b635eef99"
@@ -6472,12 +6583,45 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Federal Reserve interest rate path",
+   "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-15",
+    "of": 3,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/economy/central-banking/new-york-feds-williams-further-tightening-will-likely-be-appropriate-next-year-bcf4577a?mod=rss_socialeconomyfeed"
+   },
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "22ee86021c37b05d",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-15T21:24:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Trump talks up fusion’s ‘tremendous potential’ a day after Trump Media shareholders OK fusion-company merger",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "1b096a0121ca7c76",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-15T17:57:40+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Trump talks up nuclear fusion a day after Trump Media merger vote",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=dbc61dc4-ef72-4be5-a559-405c3cda261f&mod=mw_rss_bulletins"
+    },
     {
      "added": "2026-12-15",
      "id": "e6174bcb6017a542",
@@ -6505,15 +6649,27 @@
      "url": "https://www.ft.com/content/a8e673c4-2763-442a-8576-5835e762ce70?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "trump-media-and-tae-merger",
    "label": "Trump Media and TAE merger",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "22ee86021c37b05d"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-15T21:24:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories) reported that in a discussion with the president, Energy Secretary Chris Wright said the fusion industry is going to be huge."
+    },
     {
      "articles": [
       "e6174bcb6017a542"
@@ -6530,7 +6686,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Trump Media and TAE merger",
+   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-15",
+    "of": 2,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html"
+   },
    "topic": "business"
   },
   {
@@ -6602,9 +6765,547 @@
    "status": "new",
    "title": "Chipotle grill equipment change",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "7cb592cd48e1d6f8",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-15T00:34:43+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Warren Buffett’s will sets aside millions for his longtime employees",
+     "type": "international",
+     "url": "https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "8ea551435378677f",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-14T23:27:58+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Billionaire Warren Buffett leaves millions for longtime employees",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "warren-buffett-will",
+   "label": "Warren Buffett will",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8ea551435378677f"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-14T23:27:58+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss) reported that Warren Buffett left $100m to his wife and $20m to each of his three children."
+    },
+    {
+     "articles": [
+      "7cb592cd48e1d6f8"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-15T00:34:43+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details) reported that Buffett’s will sets aside millions for his family, assistant and CFO, and $100,000 for Berkshire Hathaway workers of six months or more."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Warren Buffett will",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "06184b12ac611591",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-15T05:18:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "U.S. and India Sign Trade Deal, With Tariff Details Still Unclear",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "7156496fb0df956a",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-15T00:30:49+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US, India Sign Trade Deal But Offer Scant Details",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-15/us-india-sign-trade-deal-but-offer-scant-details-video"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "us-and-india-trade-deal",
+   "label": "US and India trade deal",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "7156496fb0df956a"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-15T00:30:49+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-15/us-india-sign-trade-deal-but-offer-scant-details-video) reported that the US and India signed a trade agreement during the G20 summit in Florida with a promise to boost bilateral trade but offered few details on exact terms."
+    },
+    {
+     "articles": [
+      "06184b12ac611591"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-15T05:18:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/trade/u-s-and-india-sign-trade-deal-with-tariff-details-still-unclear-6c647b45?mod=rss_socialeconomyfeed) reported that President Trump and Indian Prime Minister Narendra Modi signed a trade deal under which India plans to buy $500 billion in U.S. goods over five years."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US and India trade deal",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "163d91f6eb9bf46e",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-15T20:42:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Dollar hovers around one-year high ahead of central bank meetings",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/dollar-at-oneyear-high-pressure-ahead-from-central-bank-rate-moves-5086096"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "d12bebd218f25c51",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-15T02:02:11+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Dollar at one-year high; pressure ahead from central bank rate moves",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves/articleshow/136744381.cms"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "dollar-at-one-year-high-pressure",
+   "label": "Dollar at one-year high; pressure ahead from central bank rate moves",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "d12bebd218f25c51"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-15T02:02:11+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves/articleshow/136744381.cms) reported that the US dollar remained close to a one-year peak at 105.93 as markets awaited central-bank decisions."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Dollar at one-year high; pressure ahead from central bank rate moves",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "d97ad7b329073b84",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-15T07:01:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "177a11c0e669c12b",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-15T05:39:48+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Australian central bank sells almost half its gold reserves",
+     "type": "international",
+     "url": "https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "reserve-bank-of-australia-gold-sale",
+   "label": "Reserve Bank of Australia gold sale",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "177a11c0e669c12b"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-15T05:39:48+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/e19a5cff-e247-4a2f-abde-8952abe9addb?syn-25a6b1a6=1) reported that the Australian central bank sold almost half its gold reserves as a weak currency prompted redistribution of forex holdings."
+    },
+    {
+     "articles": [
+      "d97ad7b329073b84"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-15T07:01:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/central-banking/reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves-316bca0a?mod=rss_socialeconomyfeed) reported that Australia’s central bank received US$4.65 billion from its sale of around 36 metric tons of gold since September."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Reserve Bank of Australia gold sale",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "b65b6de2d583536c",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-15T12:34:00+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Tesla gets EU approval for ‘hands-off’ driving technology",
+     "type": "international",
+     "url": "https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "9a068b8149eeacde",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-15T12:19:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Tesla Wins EU Approval for Assisted Driving Rollout",
+     "type": "international",
+     "url": "https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "tesla-eu-assisted-driving-approval",
+   "label": "Tesla EU assisted driving approval",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "9a068b8149eeacde"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-15T12:19:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/autos/european-union-votes-to-approve-teslas-assisted-driving-software-17c47da0?mod=pls_whats_news_us_business_f) reported that Tesla said European Union countries voted in favor of its assisted-driving technology."
+    },
+    {
+     "articles": [
+      "b65b6de2d583536c"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-15T12:34:00+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/d260038e-c603-47e5-bbc9-25c2d569dbb2?syn-25a6b1a6=1) reported that the carmaker will roll out assisted driving software after countries representing two-thirds of the EU population voted in favour."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Tesla EU assisted driving approval",
+   "topic": "business-strategic"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "66ff1bb133722c05",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-15T15:22:51+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Mis-sold car finance scheme scrapped - what happens now?",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "aae7aa459448ffce",
+     "lang": "en",
+     "outlet": "The Guardian Economics",
+     "published": "2026-12-15T15:01:25+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "UK motor finance compensation scheme abandoned in ‘absolute shambles’ after watchdog’s data errors – as it happened",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "uk-motor-finance-compensation-scheme",
+   "label": "UK motor finance compensation scheme",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "aae7aa459448ffce"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-15T15:01:25+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/business/live/2026/dec/15/uk-unemployment-rises-real-wages-stagnate-stock-markets-motor-finance-scheme-latest-news-updates) reported that the FCA is naturally disappointed that a second error in its calculations means it will not defend a £9.1bn motor finance scheme against legal challenges."
+    },
+    {
+     "articles": [
+      "66ff1bb133722c05"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-15T15:22:51+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss) reported that drivers who were mis-sold car finance could face more delays and upheaval after the UK financial watchdog abandoned a compensation scheme."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "UK motor finance compensation scheme",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "d2a52d6ea2d9bbbd",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-15T20:00:00+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Qatar Appears to Restart Nearly All Operable LNG Output Units",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/qatar_appears_to_restart_nearly_all_operable_lng_output_units-15-dec-2026-185318-article/?rss=true"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "2858a5b01a37732e",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-15T15:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Qatar Restarts All Undamaged LNG Production Units",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatar-Restarts-All-Undamaged-LNG-Production-Units.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "qatar-lng-production-restart",
+   "label": "Qatar LNG production restart",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "2858a5b01a37732e",
+      "d2a52d6ea2d9bbbd"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com",
+      "Rigzone"
+     ],
+     "published": "2026-12-15T15:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Qatar-Restarts-All-Undamaged-LNG-Production-Units.html), [Rigzone](https://www.rigzone.com/news/wire/qatar_appears_to_restart_nearly_all_operable_lng_output_units-15-dec-2026-185318-article/?rss=true) reported that an analysis of satellite data by Bloomberg showed Qatar has resumed operations at all its undamaged LNG processing units."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Qatar LNG production restart",
+   "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "0f20f78ba9b1fdb7",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-15T23:18:25+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Kalshi asks US Supreme Court to intervene in prediction markets disputes",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/kalshi-asks-us-supreme-court-to-intervene-in-prediction-markets-disputes-5088520"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "7b988316e1344030",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-15T22:25:03+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "kalshi-supreme-court-petition",
+   "label": "Kalshi Supreme Court petition",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "7b988316e1344030"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-15T22:25:03+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html) reported that Kalshi filed briefs after the CFTC's finalized rule earlier this month that would decide whether event contracts are contrary to the public interest."
+    },
+    {
+     "articles": [
+      "0f20f78ba9b1fdb7"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-15T23:18:25+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/kalshi-asks-us-supreme-court-to-intervene-in-prediction-markets-disputes-5088520) reported that Kalshi asked the US Supreme Court to intervene in prediction markets disputes."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Kalshi Supreme Court petition",
+   "topic": "justice"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-15T02:45:05+00:00"
+ "updated": "2026-12-15T23:55:36+00:00"
 }
