@@ -54,7 +54,7 @@ sources:
   # Trade press covers the whole industry; the pipeline keeps the security-relevant items.
   # The Google News search feed catches aviation cyber stories from any outlet.
   - {name: "Google News: aviation cyber", feed: "https://news.google.com/rss/search?q=(airline+OR+airport+OR+aviation+OR+aerospace)+(cyberattack+OR+ransomware+OR+breach+OR+hackers)&hl=en-US&gl=US&ceid=US:en", section: aviation, lang: en, note: "search feed: edit the q= words to tune it"}
-  - {name: FlightGlobal,          feed: "https://www.flightglobal.com/feed/",               section: aviation, lang: en}
+  - {name: "FlightGlobal", feed: "https://www.flightglobal.com/feed/", section: "aviation", lang: "en", enabled: false, note: "Auto-disabled 2026-12-15: failing since 2026-12-07 (11 runs, HTTP 403). Re-enable when it works again."}
   - {name: AeroTime,              feed: "https://www.aerotime.aero/feed",                   section: aviation, lang: en}
   - {name: Simple Flying,         feed: "https://simpleflying.com/feed/",                   section: aviation, lang: en}
   - {name: Airport Technology,    feed: "https://www.airport-technology.com/feed/",         section: aviation, lang: en}

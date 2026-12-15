@@ -231,7 +231,7 @@ sources:
   - {name: NYT US, feed: "https://rss.nytimes.com/services/xml/rss/nyt/US.xml", region: namerica, type: international, lang: en}
   - {name: The Guardian US, feed: "https://www.theguardian.com/us-news/rss", region: namerica, type: international, lang: en}
   - {name: CBC News, feed: "https://news.google.com/rss/search?q=site:cbc.ca+news&hl=en-US&gl=US&ceid=US:en", region: namerica, type: international, lang: en, note: "via Google News; cbc.ca blocks cloud servers"}
-  - {name: The Washington Times, feed: "https://www.washingtontimes.com/rss/headlines/news/national/", region: namerica, type: local, lang: en}
+  - {name: "The Washington Times", feed: "https://www.washingtontimes.com/rss/headlines/news/national/", region: "namerica", type: "local", lang: "en", enabled: false, note: "Auto-disabled 2026-12-15: failing since 2026-12-07 (11 runs, HTTP 403). Re-enable when it works again."}
   - {name: US Department of Defense, feed: "https://www.war.gov/DesktopModules/ArticleCS/RSS.ashx?ContentType=9&Site=945&max=10", region: namerica, type: government, lang: en}
   - {name: MILNEWS.ca, feed: "https://milnewsca.wordpress.com/feed/", region: namerica, type: specialist, lang: en}
   - {name: National Defence (Canada), feed: "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentnationaldefense&type=newsreleases&sort=publishedDate&orderBy=desc&pick=50&format=atom&atomtitle=National%20Defence", region: namerica, type: government, lang: en}

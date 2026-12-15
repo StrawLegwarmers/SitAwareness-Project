@@ -1,6 +1,22 @@
 {
  "archived": [
   {
+   "article_count": 3,
+   "first_seen": "2026-12-08",
+   "group": "all",
+   "id": "whatsapp-scam-alert-feature",
+   "last_updated": "2026-12-08",
+   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved"
+  },
+  {
+   "article_count": 4,
+   "first_seen": "2026-12-07",
+   "group": "all",
+   "id": "lg-energy-solution-cyberattack",
+   "last_updated": "2026-12-08",
+   "title": "LG Energy Solution cyberattack"
+  },
+  {
    "article_count": 1,
    "first_seen": "2026-12-07",
    "group": "all",
@@ -783,25 +799,33 @@
    "id": "uat-12643-suspected-north-korea-aligned",
    "last_updated": "2026-11-20",
    "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infosteali"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-11-19",
-   "group": "all",
-   "id": "crowdstrike-java4shell-cve-2026-114938-discovery",
-   "last_updated": "2026-11-19",
-   "title": "CrowdStrike Java4Shell CVE-2026-114938 discovery"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-11-19",
-   "group": "all",
-   "id": "coinbase-elon-musk-deepfake-scam",
-   "last_updated": "2026-11-19",
-   "title": "Coinbase Elon Musk deepfake scam"
   }
  ],
  "coverage": [
+  {
+   "articles": 211,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 16,
+   "continuing": 1,
+   "corroborated": 0,
+   "date": "2026-12-15",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 196,
+   "in_stories": 27,
+   "kept": 25,
+   "merged": 3,
+   "new": 11,
+   "rejected": 0,
+   "reported_by_2": 11,
+   "runs": 1,
+   "sent": 16,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 4,
+   "waiting": 0
+  },
   {
    "articles": 67,
    "attached_by_code": 0,
@@ -1113,34 +1137,10 @@
    "split_calls": 0,
    "updated": 3,
    "waiting": 0
-  },
-  {
-   "articles": 204,
-   "attached_by_code": 0,
-   "calls": 7,
-   "candidates": 28,
-   "continuing": 7,
-   "corroborated": 0,
-   "date": "2026-12-01",
-   "dropped": 2,
-   "failed_calls": 0,
-   "groups": 174,
-   "in_stories": 39,
-   "kept": 35,
-   "merged": 0,
-   "new": 19,
-   "rejected": 2,
-   "reported_by_2": 8,
-   "runs": 8,
-   "sent": 28,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 5,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-14T05:54:51+00:00"
+  "all": "2026-12-15T02:39:21+00:00"
  },
  "narratives": [
   {
@@ -1688,7 +1688,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-unpatched-flaw-in-danfoss-refrigeration-controllers/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1700,7 +1700,7 @@
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -2067,9 +2067,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
    "title_from": {
     "backing": 3,
@@ -2080,8 +2080,34 @@
    }
   },
   {
-   "article_count": 42,
+   "article_count": 44,
    "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "190abf6ead8eaf0b",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-14T17:01:55+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "eebf6b00c69b63db",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-14T14:04:56+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/"
+    },
     {
      "added": "2026-12-12",
      "dates": [
@@ -2596,47 +2622,46 @@
      "title": "Apache HTTP Server patches critical HTTP/2 remote code execution flaw",
      "type": null,
      "url": "https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/"
-    },
-    {
-     "added": "2026-11-13",
-     "id": "7f607d864fcb5a50",
-     "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-11-12T15:38:31+00:00",
-     "publisher": "SecurityWeek",
-     "region": null,
-     "section": "news",
-     "title": "Apache Patches Critical HTTP Server RCE Found by Anthropic, Google",
-     "type": null,
-     "url": "https://www.securityweek.com/apache-patches-critical-http-server-rce-found-by-anthropic-google/"
-    },
-    {
-     "added": "2026-11-12",
-     "id": "26e1904512fa2efe",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-11-12T08:09:33+00:00",
-     "publisher": "Cybersecurity News",
-     "section": "news",
-     "title": "Palo Alto PAN-OS RCE Flaw Allows Attackers to Execute Arbitrary Code With Root Privileges",
-     "type": null,
-     "url": "https://cybersecuritynews.com/palo-alto-networks-pan-os-rce-vulnerability/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
-   "last_reported": "2026-12-12",
-   "last_updated": "2026-12-12",
-   "outlets_today": 0,
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
     "Hackers Actively Exploit Critical JetBrains TeamCity Flaw to Hijack Build Agents"
    ],
    "reports": [
+    {
+     "articles": [
+      "eebf6b00c69b63db"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-14T14:04:56+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/) reported that attackers sent more than 10 million phishing emails impersonating well-known brands that passed Microsoft 365 email authentication checks by exploiting a flaw."
+    },
+    {
+     "articles": [
+      "190abf6ead8eaf0b"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-14T17:01:55+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html) reported that attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in an active campaign."
+    },
     {
      "articles": [
       "52e7f63e21434701"
@@ -3038,7 +3063,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
    "title_from": {
     "backing": 2,
@@ -3049,118 +3074,24 @@
    }
   },
   {
-   "article_count": 4,
+   "article_count": 3,
    "articles": [
     {
-     "added": "2026-12-08",
-     "id": "1b4a3bf7364798d8",
+     "added": "2026-12-15",
+     "dates": [
+      "2026-12-14"
+     ],
+     "id": "7e4dd59b77c76414",
      "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-12-08T10:50:20+00:00",
-     "publisher": "SecurityWeek",
+     "outlet": "Check Point Research",
+     "published": "2026-12-14T15:52:09+00:00",
+     "publisher": "Check Point Research",
      "region": null,
-     "section": "news",
-     "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
+     "section": "intel",
+     "title": "14th December– Threat Intelligence Report",
      "type": null,
-     "url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
+     "url": "https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/"
     },
-    {
-     "added": "2026-12-07",
-     "id": "efba1842fb0d068b",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-07T20:30:40+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "LG Energy Solution cyberattack disrupts global production",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
-    },
-    {
-     "added": "2026-12-08",
-     "id": "fee164955173fdb7",
-     "lang": "en",
-     "outlet": "The Record",
-     "published": "2026-12-07T13:00:00+00:00",
-     "publisher": "The Record",
-     "region": null,
-     "section": "news",
-     "title": "Battery giant LG Energy Solution restarts some factories after cyberattack halts production",
-     "type": null,
-     "url": "https://therecord.media/lg-energy-cyberattack-factories"
-    },
-    {
-     "added": "2026-12-07",
-     "id": "1cd7a2b00d1f51b4",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-07T12:28:59+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "LG Energy Solution resumes production at seven plants after global cyberattack",
-     "type": null,
-     "url": "https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-07",
-   "group": "all",
-   "id": "lg-energy-solution-cyberattack",
-   "label": "LG Energy Solution cyberattack",
-   "last_reported": "2026-12-08",
-   "last_updated": "2026-12-08",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "fee164955173fdb7"
-     ],
-     "date": "2026-12-08",
-     "group": "all",
-     "outlets": [
-      "The Record"
-     ],
-     "published": "2026-12-07T13:00:00+00:00",
-     "text": "[The Record](https://therecord.media/lg-energy-cyberattack-factories) reported that South Korean battery giant LG Energy Solution said it is gradually resuming production at its factories after a cyberattack forced the company to halt manufacturing."
-    },
-    {
-     "articles": [
-      "1b4a3bf7364798d8"
-     ],
-     "date": "2026-12-08",
-     "group": "all",
-     "outlets": [
-      "SecurityWeek"
-     ],
-     "published": "2026-12-08T10:50:20+00:00",
-     "text": "[SecurityWeek](https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/) reported that LG Energy Solution proactively took systems offline after detecting an external cyberattack."
-    },
-    {
-     "articles": [
-      "1cd7a2b00d1f51b4",
-      "efba1842fb0d068b"
-     ],
-     "date": "2026-12-07",
-     "group": "all",
-     "outlets": [
-      "Security Affairs",
-      "BleepingComputer"
-     ],
-     "published": "2026-12-07T12:28:59+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/204874/hacking/lg-energy-solution-resumes-production-at-seven-plants-after-global-cyberattack.html), [BleepingComputer](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/) reported that LG Energy Solution resumed production at seven plants after a cyberattack forced a global network shutdown and disrupted factories."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "LG Energy Solution cyberattack",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
     {
      "added": "2026-12-11",
      "id": "6cebec800cf8af2a",
@@ -3191,15 +3122,27 @@
      "url": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-07",
    "group": "all",
    "id": "check-point-threat-intelligence-report",
    "label": "Check Point Threat Intelligence Report",
-   "last_reported": "2026-12-11",
-   "last_updated": "2026-12-11",
-   "outlets_today": 0,
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "7e4dd59b77c76414"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Check Point Research"
+     ],
+     "published": "2026-12-14T15:52:09+00:00",
+     "text": "[Check Point Research](https://research.checkpoint.com/2026/14th-december-threat-intelligence-report/) published threat intelligence findings for the week of December 14th covering top attacks and breaches."
+    },
     {
      "articles": [
       "6cebec800cf8af2a"
@@ -3225,9 +3168,9 @@
      "text": "[Check Point Research](https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/) reported discoveries in cyber research for the week of 7th December."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Check Point Threat Intelligence Report",
    "topic": "security"
   },
@@ -3343,8 +3286,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "cf244ce31692ea49",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-14T19:19:20+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Chinese Hackers Hijack Nepal Government Email to Spread Malware Using Fake Flood Victim Appeals",
+     "type": null,
+     "url": "https://cybersecuritynews.com/nepal-government-email/"
+    },
     {
      "added": "2026-12-08",
      "id": "b929437cb2d9d859",
@@ -3372,15 +3328,27 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "hackers-flood-github-with-fake-windows",
    "label": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "last_reported": "2026-12-08",
-   "last_updated": "2026-12-08",
-   "outlets_today": 0,
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "cf244ce31692ea49"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-14T19:19:20+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/nepal-government-email/) reported that a Chinese cyber espionage group known as StormBamboo hijacked a Nepal government email account to send fake humanitarian appeals after deadly flooding."
+    },
     {
      "articles": [
       "4738f60ca8dce9df"
@@ -3406,103 +3374,10 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/fake-windows-apps/) reported that hackers used inflated star counts to make the fake listings look trustworthy."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-12-08",
-     "id": "5888986d8b886dea",
-     "lang": "en",
-     "outlet": "Help Net Security",
-     "published": "2026-12-08T11:07:30+00:00",
-     "publisher": "Help Net Security",
-     "region": null,
-     "section": "news",
-     "title": "WhatsApp rolls out Scam Alerts to flag scam-like messages from non-contacts",
-     "type": null,
-     "url": "https://www.helpnetsecurity.com/2026/12/08/whatsapp-scam-alert-feature/"
-    },
-    {
-     "added": "2026-12-08",
-     "dates": [
-      "2026-12-08"
-     ],
-     "id": "81606f83f5952247",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-08T10:18:58+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "WhatsApp Rolls Out AI Scam Alert to Warn Users Without Breaking Encryption",
-     "type": null,
-     "url": "https://cybersecuritynews.com/whatsapp-rolls-out-ai-scam-alert/"
-    },
-    {
-     "added": "2026-12-08",
-     "id": "058744a96174ff57",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-08T07:44:42+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-08",
-   "group": "all",
-   "id": "whatsapp-scam-alert-feature",
-   "label": "WhatsApp Scam Alert feature",
-   "last_reported": "2026-12-08",
-   "last_updated": "2026-12-08",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "058744a96174ff57"
-     ],
-     "date": "2026-12-08",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-08T07:44:42+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html) reported that Meta-owned WhatsApp began to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that is likely a scam while preserving end-to-end encryption."
-    },
-    {
-     "articles": [
-      "81606f83f5952247"
-     ],
-     "date": "2026-12-08",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-08T10:18:58+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/whatsapp-rolls-out-ai-scam-alert/) reported that WhatsApp began rolling out Scam Alert to give users an optional warning when a message from someone outside their contacts looks like a scam."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-   "title_from": {
-    "backing": 2,
-    "date": "2026-12-08",
-    "of": 2,
-    "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
-   },
    "topic": "cyber"
   },
   {
@@ -4922,8 +4797,34 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 4,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "88c7b9c3d11a98d4",
+     "lang": "en",
+     "outlet": "The Straits Times",
+     "published": "2026-12-15T01:23:00+00:00",
+     "publisher": "The Straits Times",
+     "region": null,
+     "section": "aviation",
+     "title": "Changi Airport Group data breach: Stolen data tied to flights completed before Aug 1, 2026",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0ZrZF9CcjEzYms3SkhlaHhTMFA1dm1USkpybXBFcGthM19SZnQ5dFJ0TjhpTXRIUXVlbjVrbmtHSnJOUEJrdVE0VzcyS3RkNVozUXhzZEdpRDdHVFNOOEtxTk9hemtKamJWbThpQVh0bUlIeWktSXppRHhOVEZsSEMwRGFPTmpGdlJaVFg5V1VEc3dzenIxYzdnX0VTRERNd0JzeTRGV2M0U0RFcGpDV3NyRnhzWkhzbnZ2dDhnUDlhUTBsZ3c?oc=5"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "34d553ddeb3de5a5",
+     "lang": "en",
+     "outlet": "CNA",
+     "published": "2026-12-15T01:23:00+00:00",
+     "publisher": "CNA",
+     "region": null,
+     "section": "aviation",
+     "title": "Stolen passenger data linked to flights before Aug 1: Changi Airport Group",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaW1QVEotZGRud0I0bjE3SzQwR0pzUjRCV2d5dU9HYUdLeUVLbjdOa3E5a2tMM01kMGdqSVhyR1NZY01wMzQzRTVNNDZyVmpMdzVRWFo1YVNISDBtMEtDQXJmMm1aZ19zVW12NklZSFZVWjZNV0dISFVKVnZZbG0tOVhXbUlPcW1OT3J6MG80ZmFLY25ndVZnanhmNTE4QmRfd3c?oc=5"
+    },
     {
      "added": "2026-12-12",
      "id": "d79a907f7e008262",
@@ -4977,15 +4878,27 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQXhUV094cGMtZ2hpbmtkR3phRmVFUjg4VjJxbTVKOWtlX2lDM2J3aTRKUkdtNUFxMHR2bnVKVENWT1JJTHVNRFo5clhSSmZHVkZPQmlQVlFfTWQxeTBFNjZpTkZ2dzRyd0Npb0Y1ODRXdkgzcDhzMFNFaVlCSHNVWVhIVkRMbVFfTW9EME94UmNkVFBsQjBwN2w5Q0Z5QlQ2NEZWQ3NZRVpVSFo0UklSSWV0N1ZnX29LSGpqallpY3I1RXd5LUcxZ01raw?oc=5"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "changi-airport-group-cyberattack",
    "label": "Changi Airport Group cyberattack",
-   "last_reported": "2026-12-12",
-   "last_updated": "2026-12-12",
-   "outlets_today": 0,
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "88c7b9c3d11a98d4"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "The Straits Times"
+     ],
+     "published": "2026-12-15T01:23:00+00:00",
+     "text": "[The Straits Times](https://news.google.com/rss/articles/CBMixgFBVV95cUxPT0ZrZF9CcjEzYms3SkhlaHhTMFA1dm1USkpybXBFcGthM19SZnQ5dFJ0TjhpTXRIUXVlbjVrbmtHSnJOUEJrdVE0VzcyS3RkNVozUXhzZEdpRDdHVFNOOEtxTk9hemtKamJWbThpQVh0bUlIeWktSXppRHhOVEZsSEMwRGFPTmpGdlJaVFg5V1VEc3dzenIxYzdnX0VTRERNd0JzeTRGV2M0U0RFcGpDV3NyRnhzWkhzbnZ2dDhnUDlhUTBsZ3c?oc=5) reported that Changi Airport Group experienced a data breach with stolen data tied to flights completed before August 1, 2026."
+    },
     {
      "articles": [
       "d79a907f7e008262"
@@ -5015,7 +4928,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Changi Airport Group cyberattack",
    "topic": "security"
   },
@@ -6285,9 +6198,745 @@
    "status": "unchanged",
    "title": "European airlines data breach",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "c3f709f903aa8dc3",
+     "lang": "en",
+     "outlet": "Nacionale",
+     "published": "2026-12-14T05:24:54+00:00",
+     "publisher": "Nacionale",
+     "region": null,
+     "section": "aviation",
+     "title": "Is the Flair Airlines email asking for payment real? No: the airline confirms a booking system breach",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNHdZRWl4cDRzVmxGWUNlNkdZR0pwLXJtel9hWWNiV2ZwaFJ5ZkJKanBqSi05RWhic0xMVDlhZWR6c3Mwc3BfMld1bnlaaUtoQ2F6WTFNNmxKV19JRkNRU0VyYWZkbjZfdVRnaV90QUY3VzF6OE5sRC1neE5EMTRjd1pWZXZCVmxPVGNVdXlUU0FDVFRNWW9fMHEzNDBraGo1MGNUOU1MYWhCaTQ?oc=5"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "697748482df0b33c",
+     "lang": "en",
+     "outlet": "CBC",
+     "published": "2026-12-14T00:55:36+00:00",
+     "publisher": "CBC",
+     "region": null,
+     "section": "aviation",
+     "title": "Flair Airlines confirms unauthorized access to booking system amid fraudulent emails",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNEtzSElGNlZvMlhTMTdmRmZCX2ZZU1hSZFJIZ3kxNVRIbWVsdFN4NlVieW9TN2xGNlNsS1VPSTUzeDRJN08wVHVqRjNWTHU5QTllZUVObmhTeUNCQi1sb21qZDFkUF9OX0ZoUjRJQk51TTNWeFpXQTU4OUpzbEl5OEdVMjh4T001WjZIWW5BMXE2SXZfM1E?oc=5"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "flair-airlines-booking-system-breach",
+   "label": "Flair Airlines booking system breach",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "697748482df0b33c"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "CBC"
+     ],
+     "published": "2026-12-14T00:55:36+00:00",
+     "text": "[CBC](https://news.google.com/rss/articles/CBMilgFBVV95cUxPNEtzSElGNlZvMlhTMTdmRmZCX2ZZU1hSZFJIZ3kxNVRIbWVsdFN4NlVieW9TN2xGNlNsS1VPSTUzeDRJN08wVHVqRjNWTHU5QTllZUVObmhTeUNCQi1sb21qZDFkUF9OX0ZoUjRJQk51TTNWeFpXQTU4OUpzbEl5OEdVMjh4T001WjZIWW5BMXE2SXZfM1E?oc=5) reported that Flair Airlines confirmed unauthorized access to booking systems amid fraudulent emails."
+    },
+    {
+     "articles": [
+      "c3f709f903aa8dc3"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Nacionale"
+     ],
+     "published": "2026-12-14T05:24:54+00:00",
+     "text": "[Nacionale](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNHdZRWl4cDRzVmxGWUNlNkdZR0pwLXJtel9hWWNiV2ZwaFJ5ZkJKanBqSi05RWhic0xMVDlhZWR6c3Mwc3BfMld1bnlaaUtoQ2F6WTFNNmxKV19JRkNRU0VyYWZkbjZfdVRnaV90QUY3VzF6OE5sRC1neE5EMTRjd1pWZXZCVmxPVGNVdXlUU0FDVFRNWW9fMHEzNDBraGo1MGNUOU1MYWhCaTQ?oc=5) stated that the airline confirmed a booking system breach and that the email asking for payment is not real."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Flair Airlines booking system breach",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "46f3ffc30bc8ee3e",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-14T12:54:44+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "WhatsApp and Telegram Users Face Account Restrictions Under India’s New SIM Security Rules",
+     "type": null,
+     "url": "https://cybersecuritynews.com/whatsapp-and-telegram-sim-binding/"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "bea51113e218b843",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-14T09:28:23+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "India Orders WhatsApp, Telegram, and Signal to Bind Accounts to SIMs From January 2027",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "india-messaging-app-sim-binding-regulations",
+   "label": "India messaging app SIM binding regulations",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "bea51113e218b843"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-14T09:28:23+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html) reported that the Indian government ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting from January 2027."
+    },
+    {
+     "articles": [
+      "46f3ffc30bc8ee3e"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-14T12:54:44+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/whatsapp-and-telegram-sim-binding/) reported that users in India could face account restrictions from January 1, 2027, if their apps cannot verify the SIM tied to their registered mobile numbers."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "India messaging app SIM binding regulations",
+   "topic": "technology-policy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "8d5d1a0414858eb3",
+     "lang": "en",
+     "outlet": "The Register Security",
+     "published": "2026-12-14T12:34:00+00:00",
+     "publisher": "The Register",
+     "region": null,
+     "section": "news",
+     "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+     "type": null,
+     "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "a33d3d060c7e0e9f",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-14T10:05:56+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Cyber incident disrupts Microsoft services at UK’s nuclear fusion research agency",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "uk-atomic-fusion-lab-cyber-incident",
+   "label": "UK atomic fusion lab cyber incident",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a33d3d060c7e0e9f"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-14T10:05:56+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/) reported that the UK's nuclear fusion research agency switched off some of its Microsoft services after a cyber incident."
+    },
+    {
+     "articles": [
+      "8d5d1a0414858eb3"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "The Register"
+     ],
+     "published": "2026-12-14T12:34:00+00:00",
+     "text": "[The Register](https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366) reported that Britain's national fusion lab stated the incident is contained, but the full extent of the breach remains unclear."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "UK atomic fusion lab cyber incident",
+   "topic": "infrastructure"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "0a89f10597121672",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-14T20:59:49+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Official Windows Mailbird installer compromised to push malware",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "9e0c03a74881cf3a",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-14T10:59:08+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Malware Found in Official Mailbird Email Client Installers and In-App Updates for Windows",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "mailbird-installer-malware-compromise",
+   "label": "Mailbird installer malware compromise",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "9e0c03a74881cf3a"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-14T10:59:08+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html) reported that official Windows installers and in-app updates for Mailbird Next were modified to include malware."
+    },
+    {
+     "articles": [
+      "0a89f10597121672"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-14T20:59:49+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/) reported that an official installer and update packages for the Mailbird email client were modified in a supply-chain attack to deliver malware that provided attackers with access."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Mailbird installer malware compromise",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "00a25445f71707f8",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-14T14:30:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "UK Blames Russia's FSB For June Cyber-Attack on Energy Sector",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "47f915c9d84a2b4a",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-14T11:00:00+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+     "type": null,
+     "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "british-leader-says-russia-was-behind",
+   "label": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "47f915c9d84a2b4a"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-14T11:00:00+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/) reported that the British government stated a cyberattack on the UK energy sector in June had only a limited impact and did not threaten energy supply."
+    },
+    {
+     "articles": [
+      "00a25445f71707f8"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-14T14:30:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/uk-fsb-centre-16-energy-cyber/) reported that Britain sanctioned FSB Centre 16, naming it as the unit behind the June attack on its energy sector."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "52684fcfd4a35069",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-14T20:00:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+     "type": null,
+     "url": "https://therecord.media/ransomware-kazu-morocco-arrest"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "b082c814a01d837e",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-14T14:27:10+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Suspected Kazu Ransomware Operator Arrested in Morocco",
+     "type": null,
+     "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "kazu-ransomware-arrest-and-takedown",
+   "label": "Kazu ransomware arrest and takedown",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b082c814a01d837e"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-14T14:27:10+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/) reported that a suspected Kazu ransomware operator was arrested in Morocco."
+    },
+    {
+     "articles": [
+      "52684fcfd4a35069"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-14T20:00:00+00:00",
+     "text": "[The Record](https://therecord.media/ransomware-kazu-morocco-arrest) reported that an alleged key operator behind the Kazu ransomware gang was arrested in Morocco after US and New Zealand law enforcement agencies partnered to dismantle the group's operations."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Kazu ransomware arrest and takedown",
+   "topic": "crime"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "d0b8e2b966148ab4",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-14T17:09:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "International law enforcement maneuver takes down Akira ransomware gang",
+     "type": null,
+     "url": "https://therecord.media/akira-ransomware-takedown"
+    },
+    {
+     "added": "2026-12-15",
+     "dates": [
+      "2026-12-09"
+     ],
+     "id": "79c845e0e9f7ba75",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-14T16:52:05+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "27fb67419587e87a",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-14T16:36:17+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "e727b0f42fc5b830",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-14T15:43:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "Global Law Enforcement Operation Targets Akira Ransomware Gang",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "akira-ransomware-international-takedown",
+   "label": "Akira ransomware international takedown",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 4,
+   "reports": [
+    {
+     "articles": [
+      "e727b0f42fc5b830"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-14T15:43:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/) reported that a global law enforcement operation resulted in the seizure of over 300 servers used for hosting Akira's operations and the arrest of an individual suspected of providing bulletproof hosting."
+    },
+    {
+     "articles": [
+      "d0b8e2b966148ab4"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-14T17:09:00+00:00",
+     "text": "[The Record](https://therecord.media/akira-ransomware-takedown) reported that a three-year operation by multiple countries disrupted the Akira ransomware gang."
+    },
+    {
+     "articles": [
+      "27fb67419587e87a"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-14T16:36:17+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/) reported that an international law enforcement operation targeting Akira led to the arrest of a suspected member in Romania and the seizure or disruption of 300 servers and domains."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Akira ransomware international takedown",
+   "topic": "crime"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "2b85a25f059e2f91",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-14T19:25:59+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit Microsoft IIS Flaw to Target Hundreds of Government Agencies, including NASA and Energy Department",
+     "type": null,
+     "url": "https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html"
+    },
+    {
+     "added": "2026-12-15",
+     "id": "1558508459a1a4ab",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-14T17:35:28+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "AI-Powered Hackers Breach NASA and US Government Agencies Through Microsoft IIS Flaw",
+     "type": null,
+     "url": "https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "microsoft-iis-flaw-us-agency-breaches",
+   "label": "Microsoft IIS flaw US agency breaches",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "1558508459a1a4ab"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-14T17:35:28+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/nasa-us-government-ai-cyberattack-iis-flaw/) reported that hackers using an AI-powered hacking tool broke into dozens of U.S. government servers, including systems tied to NASA, the Department of Energy, and others through a Microsoft IIS flaw."
+    },
+    {
+     "articles": [
+      "2b85a25f059e2f91"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-14T19:25:59+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/205495/security/hackers-exploit-microsoft-iis-flaw-to-target-hundreds-of-government-agencies-including-nasa-and-energy-department.html) reported that hackers exploited a Microsoft IIS flaw to breach NASA and nearly 80 US agencies, identifying over 300 potential victims."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Microsoft IIS flaw US agency breaches",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "f1e91b1054625fb9",
+     "lang": "en",
+     "outlet": "OpenSourceMalware",
+     "published": "2026-12-14T07:15:00+00:00",
+     "publisher": "OpenSourceMalware",
+     "region": null,
+     "section": "intel",
+     "title": "Xiaoxin Spider Pool Operators Abuse 54,000 Repos for Gambling SEO",
+     "type": null,
+     "url": "https://opensourcemalware.com/blog/xiaoxin-spider-pool"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "xiaoxin-spider-pool-seo-abuse-research",
+   "label": "Xiaoxin Spider Pool SEO abuse research",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "f1e91b1054625fb9"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "OpenSourceMalware"
+     ],
+     "published": "2026-12-14T07:15:00+00:00",
+     "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/xiaoxin-spider-pool) reported that about 2,800 bot accounts abused GitHub and GitLab repository authority to rank 91 unlicensed gambling domains."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Xiaoxin Spider Pool SEO abuse research",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "24344ebe6e0f1db4",
+     "lang": "en",
+     "outlet": "Kaspersky Securelist",
+     "published": "2026-12-14T10:00:49+00:00",
+     "publisher": "Kaspersky",
+     "region": null,
+     "section": "intel",
+     "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+     "type": null,
+     "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "the-cloud-s-external-layer-how",
+   "label": "The cloud’s External layer: how pentesters cross the first trust boundary",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "24344ebe6e0f1db4"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Kaspersky"
+     ],
+     "published": "2026-12-14T10:00:49+00:00",
+     "text": "[Kaspersky](https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/) reported research on attack vectors against the cloud's External layer including OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and container escapes."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-15",
+     "id": "b8f27d74406899ec",
+     "lang": "en",
+     "outlet": "Unit 42 (Palo Alto)",
+     "published": "2026-12-14T23:00:26+00:00",
+     "publisher": "Unit 42 (Palo Alto)",
+     "region": null,
+     "section": "intel",
+     "title": "Booba Project: A New Extortion Group Targeting Healthcare",
+     "type": null,
+     "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "booba-project-healthcare-extortion-threat",
+   "label": "Booba Project healthcare extortion threat",
+   "last_reported": "2026-12-15",
+   "last_updated": "2026-12-15",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "b8f27d74406899ec"
+     ],
+     "date": "2026-12-15",
+     "group": "all",
+     "outlets": [
+      "Unit 42 (Palo Alto)"
+     ],
+     "published": "2026-12-14T23:00:26+00:00",
+     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/booba-project-extortion/) reported an analysis of a rising extortion threat named Booba Project targeting medical groups."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Booba Project healthcare extortion threat",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-14T05:55:08+00:00"
+ "updated": "2026-12-15T02:39:45+00:00"
 }
