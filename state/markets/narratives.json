@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 476,
+   "articles": 661,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 9,
-   "continuing": 6,
+   "calls": 2,
+   "candidates": 24,
+   "continuing": 11,
    "corroborated": 0,
    "date": "2026-12-16",
-   "dropped": 0,
+   "dropped": 2,
    "failed_calls": 0,
-   "groups": 442,
-   "in_stories": 13,
-   "kept": 10,
+   "groups": 601,
+   "in_stories": 33,
+   "kept": 18,
    "merged": 0,
-   "new": 2,
-   "rejected": 0,
-   "reported_by_2": 4,
-   "runs": 1,
-   "sent": 9,
-   "skipped": 0,
+   "new": 9,
+   "rejected": 3,
+   "reported_by_2": 11,
+   "runs": 2,
+   "sent": 24,
+   "skipped": 1,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 7,
    "waiting": 0
   },
   {
@@ -1143,7 +1143,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-16T12:02:23+00:00"
+  "all": "2026-12-16T21:39:57+00:00"
  },
  "narratives": [
   {
@@ -2193,7 +2193,7 @@
    "topic": "energy"
   },
   {
-   "article_count": 44,
+   "article_count": 45,
    "articles": [
     {
      "added": "2026-12-16",
@@ -2233,6 +2233,19 @@
      "title": "Gold, silver slide up to 2% on MCX amid rising US Fed rate hike bets: Gold Silver Prices Live Updates",
      "type": "regional",
      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "672fe95b9cd9c7e4",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-16T02:02:52+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold eases on prospects of further Fed rate hikes",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-on-fed-rate-hike-bets/articleshow/136775366.cms"
     },
     {
      "added": "2026-12-15",
@@ -2701,22 +2714,9 @@
      "title": "Gold hovers near over one-year low as firm dollar, Fed-hike bets weigh",
      "type": "regional",
      "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-hovers-near-over-one-year-low-as-firm-dollar-fed-hike-bets-weigh/articleshow/135907217.cms"
-    },
-    {
-     "added": "2026-11-17",
-     "id": "1f5f0db47b32dced",
-     "lang": "en",
-     "outlet": "Investing.com Commodities",
-     "published": "2026-11-17T01:39:06+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Gold hovers near 14-month low as Fed hike bets and tech selloff weigh",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/commodities-news/gold-hovers-near-14month-low-as-fed-hike-bets-and-tech-selloff-weigh-5031431"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
@@ -4009,8 +4009,21 @@
    "topic": "business-strategic"
   },
   {
-   "article_count": 7,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "7304612ceb65f42c",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-16T10:43:45+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Excess Liquidity Falls Below €2 Trillion, First Time Since 2020",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/excess-liquidity-falls-below-2-trillion-first-time-since-2020"
+    },
     {
      "added": "2026-12-12",
      "id": "73ba47f4e14e31e2",
@@ -4106,15 +4119,27 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-07/us-diesel-falls-below-5-50-for-the-first-time-since-august"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-07",
    "group": "all",
    "id": "us-retail-diesel-price-levels",
    "label": "US retail diesel price levels",
-   "last_reported": "2026-12-12",
-   "last_updated": "2026-12-12",
-   "outlets_today": 0,
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "7304612ceb65f42c"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-16T10:43:45+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/excess-liquidity-falls-below-2-trillion-first-time-since-2020) reported that the amount of spare cash in the euro-area economy fell below €2 trillion for the first time since 2020."
+    },
     {
      "articles": [
       "73ba47f4e14e31e2"
@@ -4179,9 +4204,9 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/US-Diesel-Prices-Dip-Below-550-for-First-Time-Since-August.html) reported that the average retail diesel price fell below the $5.50 per gallon threshold amid lower international energy costs."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Oil prices drop to lowest level since August amid hopes of de-escalation in Iran war",
    "title_from": {
     "backing": 2,
@@ -5471,8 +5496,21 @@
    "topic": "business-strategic"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "61269adec9750c4e",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-16T19:28:03+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "AstraZeneca Finds Obesity Niche With $11B Rhythm Deal",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-16/astrazeneca-finds-obesity-niche-with-11b-rhythm-deal-video"
+    },
     {
      "added": "2026-12-15",
      "id": "7249559c934fddff",
@@ -5513,14 +5551,14 @@
      "url": "https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-13",
    "group": "all",
    "id": "astrazeneca-acquisition-of-rhythm",
    "label": "AstraZeneca acquisition of Rhythm",
    "last_reported": "2026-12-15",
-   "last_updated": "2026-12-15",
-   "outlets_today": 0,
+   "last_updated": "2026-12-16",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -5549,9 +5587,9 @@
      "text": "[Financial Times](https://www.ft.com/content/fdf87dbc-c95a-4c37-a0b9-af5aee9ec22d?syn-25a6b1a6=1) reported that AstraZeneca is nearing a $10 billion deal to buy rare disease biotech Rhythm to increase revenues. [CNBC](https://www.cnbc.com/2026/12/13/astrazeneca-nears-deal-to-buy-obesity-drugmaker-for-10-billion-ft.html) reported that the companies are discussing a sweetened deal compared with a previous October offer."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "AstraZeneca acquisition of Rhythm",
    "topic": "business"
   },
@@ -7092,8 +7130,34 @@
    "topic": "justice"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "50f6a1560ccd16e8",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-16T19:42:36+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Altria, Japan Tobacco Sweeten Imperial Bid to £28.5B",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-16/altria-japan-tobacco-sweeten-imperial-bid-to-28-5b-video"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "821b06221e0bfef6",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-16T17:18:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Marlboro Maker Altria, Japan Tobacco Make $37 Billion Move for Britain’s Imperial Brands",
+     "type": "international",
+     "url": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-16",
      "id": "e75ba7d118c31b2a",
@@ -7121,15 +7185,29 @@
      "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "imperial-brands-takeover-bid",
    "label": "Imperial Brands takeover bid",
    "last_reported": "2026-12-16",
    "last_updated": "2026-12-16",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "50f6a1560ccd16e8",
+      "821b06221e0bfef6"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal",
+      "Bloomberg"
+     ],
+     "published": "2026-12-16T17:18:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=pls_whats_news_us_business_f), [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-16/altria-japan-tobacco-sweeten-imperial-bid-to-28-5b-video) reported that Altria Group and Japan Tobacco submitted a sweetened takeover offer worth $36.3 billion, or £28.5 billion, for Imperial Brands."
+    },
     {
      "articles": [
       "b865b7c104c72e7c"
@@ -7158,11 +7236,18 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Imperial Brands takeover bid",
+   "title": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-16",
+    "of": 2,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=rss_markets_main"
+   },
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
     {
      "added": "2026-12-16",
@@ -7189,17 +7274,42 @@
      "title": "Indonesia central bank surprises with rate hike to defend ’too cheap’ rupiah",
      "type": "specialist",
      "url": "https://www.investing.com/news/economy-news/indonesia-central-bank-hikes-rates-again-to-support-rupiah-5089095"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "67a40cd37e4f9ffc",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-16T07:19:28+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Indonesia Raises Rate, Signals More Hikes to Boost Rupiah",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "bank-indonesia-interest-rate-hike",
    "label": "Bank Indonesia interest rate hike",
    "last_reported": "2026-12-16",
    "last_updated": "2026-12-16",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "67a40cd37e4f9ffc"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-16T07:19:28+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/indonesia-hikes-key-rate-to-6-25-after-rupiah-tests-record-lows) reported that Indonesia's central bank raised its benchmark interest rate for a second straight month and signaled readiness to hike further."
+    },
     {
      "articles": [
       "2742e242644abba9"
@@ -7228,11 +7338,400 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Bank Indonesia interest rate hike",
+   "title": "Bank Indonesia Tightens Again as Fed Rates, Dollar Pressure Rupiah",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-16",
+    "of": 2,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/economy/central-banking/bank-indonesia-tightens-again-as-fed-rates-dollar-pressure-rupiah-f5c5b728?mod=rss_socialeconomyfeed"
+   },
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "f96d3c10427c81de",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-16T12:04:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Canada, Mexico and Brazil to Launch Trade Group to Curb Dependence on U.S.",
+     "type": "international",
+     "url": "https://www.wsj.com/logistics-report/canada-mexico-and-brazil-to-launch-trade-group-to-curb-dependence-on-u-s-c70a3d42?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "4f703dccf84b4c45",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-15T22:55:04+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/brazil-canada-mexico-agree-to-deepen-cooperation-after-g20-talks-5088010"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "canada-mexico-and-brazil-trade-pact",
+   "label": "Canada, Mexico and Brazil trade pact",
+   "last_updated": "2026-12-16",
+   "outlets_today": 2,
+   "reports": [],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Canada, Mexico and Brazil trade pact",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "b2a429e2df57c752",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-16T20:06:01+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Vail Resorts Board Says It’s Reviewing Shareholder Vote Results",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-16/vail-resorts-board-reviews-shareholder-vote-results-video"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "d2b74577fabb6f57",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-16T02:54:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Vail Resorts Boardroom Battle Leads to Vote Mix-Up, Setting Up Likely Challenge",
+     "type": "international",
+     "url": "https://www.wsj.com/business/deals/vail-resorts-boardroom-battle-leads-to-vote-mix-up-setting-up-likely-challenge-13cfa4c4?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "vail-resorts-board-election",
+   "label": "Vail Resorts board election",
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "d2b74577fabb6f57"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-16T02:54:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/deals/vail-resorts-boardroom-battle-leads-to-vote-mix-up-setting-up-likely-challenge-13cfa4c4?mod=pls_whats_news_us_business_f) reported that a last-minute ballot submitted by a large shareholder could flip a seat to former Disney CEO Bob Chapek in a boardroom battle."
+    },
+    {
+     "articles": [
+      "b2a429e2df57c752"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-16T20:06:01+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-16/vail-resorts-board-reviews-shareholder-vote-results-video) reported that Vail Resorts' board of directors said it is reviewing initial election results."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Vail Resorts board election",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "f6524f9312ae04a6",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-16T20:29:12+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "New York AG James Launches Probe of Nvidia and Huang Scandal",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "62b03df8f9664ce3",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-16T03:53:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "New York Attorney General Probes Nvidia Over Huang’s Affairs, Megaspeed Dealings",
+     "type": "international",
+     "url": "https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "nvidia-board-and-executive-investigation",
+   "label": "Nvidia board and executive investigation",
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "62b03df8f9664ce3",
+      "f6524f9312ae04a6"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal",
+      "Bloomberg"
+     ],
+     "published": "2026-12-16T03:53:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/tech/new-york-attorney-general-probes-nvidia-over-huangs-affairs-megaspeed-dealings-ca6b499e?mod=rss_markets_main), [Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/new-york-ag-james-launches-probe-of-nvidia-and-huang-scandal) reported that New York Attorney General Letitia James launched an investigation into what Nvidia's board knew about CEO Jensen Huang's relationship with a former Megaspeed executive and dealings with her company."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Nvidia board and executive investigation",
+   "topic": "justice"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "bae35bc2dd204151",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-16T13:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "3bcc6e73324968e3",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-16T11:06:11+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil holds near 4-month lows amid recovery in Persian Gulf supply flows",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "persian-gulf-oil-supply-flows",
+   "label": "Persian Gulf oil supply flows",
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "3bcc6e73324968e3",
+      "bae35bc2dd204151"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Investing.com",
+      "Oilprice.com"
+     ],
+     "published": "2026-12-16T11:06:11+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/oil-holds-near-4mth-lows-amid-supply-glut-concerns-us-inventory-in-focus-5088736), [Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html) reported that oil prices held near four-month lows as recovering oil flows from the Persian Gulf eased concerns about supply disruptions despite continued attacks against tankers."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Persian Gulf oil supply flows",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "7b59f00cca344398",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-16T12:13:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Volkswagen Approves New Audi Plant in U.S.",
+     "type": "international",
+     "url": "https://www.wsj.com/business/autos/volkswagen-approves-new-audi-plant-in-u-s-cd099465?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "c256dcb1bb48dc7e",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-16T11:37:13+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Volkswagen clears way for Audi division’s first US plant",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/volkswagen-board-clears-way-for-audi-units-first-plant-in-us-5089579"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "volkswagen-approves-new-audi-plant-in",
+   "label": "Volkswagen Approves New Audi Plant in U.S.",
+   "last_updated": "2026-12-16",
+   "outlets_today": 2,
+   "reports": [],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Volkswagen Approves New Audi Plant in U.S.",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "071a10efe7d077ae",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-16T16:10:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "U.S. Retail Sales Gains Masked by Cheaper Gas in November",
+     "type": "international",
+     "url": "https://www.wsj.com/business/retail/u-s-retail-sales-remained-stable-in-november-51bd0ac8?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "d808ae8536cc2aa5",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-16T13:32:22+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/us-retail-sales-flat-as-gas-price-drop-masks-broad-resilience"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "us-retail-sales-flat-as-cheaper",
+   "label": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
+   "last_updated": "2026-12-16",
+   "outlets_today": 2,
+   "reports": [],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US Retail Sales Flat as Cheaper Gasoline Offsets Broad Gains",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "1e628e979c5ac675",
+     "lang": "en",
+     "outlet": "The Guardian Economics",
+     "published": "2026-12-16T17:28:12+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "US homebuilders’ confidence falls to 15-year low in warning for 2027 economy",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "4e056e950af4a1d8",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-16T15:27:07+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "homebuilders-warn-frozen-housing-market-could",
+   "label": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "1e628e979c5ac675",
+      "4e056e950af4a1d8"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "The Guardian"
+     ],
+     "published": "2026-12-16T15:27:07+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html), [The Guardian](https://www.theguardian.com/business/2026/dec/16/us-homebuilders-confidence-falls) reported that homebuilder sentiment in December dropped to a 15-year low as builders struggle with higher interest rates and economic uncertainty."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
    "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-16T12:03:35+00:00"
+ "updated": "2026-12-16T21:40:16+00:00"
 }
