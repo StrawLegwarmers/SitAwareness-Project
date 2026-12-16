@@ -1,6 +1,22 @@
 {
  "archived": [
   {
+   "article_count": 2,
+   "first_seen": "2026-12-08",
+   "group": "all",
+   "id": "microsoft-december-2026-patch-tuesday",
+   "last_updated": "2026-12-09",
+   "title": "Microsoft December 2026 Patch Tuesday"
+  },
+  {
+   "article_count": 3,
+   "first_seen": "2026-12-08",
+   "group": "all",
+   "id": "hashicorp-restricts-terraform-and-vault-software",
+   "last_updated": "2026-12-09",
+   "title": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach"
+  },
+  {
    "article_count": 3,
    "first_seen": "2026-12-08",
    "group": "all",
@@ -783,25 +799,33 @@
    "id": "transport-for-london-data-breach",
    "last_updated": "2026-11-20",
    "title": "265,000 Oyster photocard customers’ data exposed in Transport for London breach"
-  },
-  {
-   "article_count": 8,
-   "first_seen": "2026-11-19",
-   "group": "all",
-   "id": "jpmorgan-chase-data-breach",
-   "last_updated": "2026-11-20",
-   "title": "n0n extortion gang leaks data of JPMorgan Chase, Visa, and Mastercard customers"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-11-18",
-   "group": "all",
-   "id": "uat-12643-suspected-north-korea-aligned",
-   "last_updated": "2026-11-20",
-   "title": "UAT-12643: Suspected North Korea-aligned actor blends blockchain resilience with targeted infosteali"
   }
  ],
  "coverage": [
+  {
+   "articles": 233,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 9,
+   "continuing": 2,
+   "corroborated": 0,
+   "date": "2026-12-16",
+   "dropped": 1,
+   "failed_calls": 0,
+   "groups": 205,
+   "in_stories": 9,
+   "kept": 6,
+   "merged": 1,
+   "new": 3,
+   "rejected": 0,
+   "reported_by_2": 4,
+   "runs": 1,
+   "sent": 9,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 3,
+   "waiting": 0
+  },
   {
    "articles": 328,
    "attached_by_code": 0,
@@ -1113,39 +1137,41 @@
    "split_calls": 0,
    "updated": 11,
    "waiting": 0
-  },
-  {
-   "articles": 216,
-   "attached_by_code": 0,
-   "calls": 6,
-   "candidates": 13,
-   "continuing": 3,
-   "corroborated": 0,
-   "date": "2026-12-02",
-   "dropped": 2,
-   "failed_calls": 0,
-   "groups": 197,
-   "in_stories": 10,
-   "kept": 7,
-   "merged": 0,
-   "new": 5,
-   "rejected": 0,
-   "reported_by_2": 3,
-   "runs": 8,
-   "sent": 13,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 3,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-15T23:48:28+00:00"
+  "all": "2026-12-16T11:57:06+00:00"
  },
  "narratives": [
   {
-   "article_count": 62,
+   "article_count": 64,
    "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "db13fe7145c5faad",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-16T08:13:48+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds ONLYOFFICE Workspace and VMware vCenter Server flaws to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "cedb07cefef8dd9e",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-16T05:46:48+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    },
     {
      "added": "2026-12-15",
      "id": "75149dd0e436f437",
@@ -1657,50 +1683,21 @@
      "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
      "type": null,
      "url": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"
-    },
-    {
-     "added": "2026-11-26",
-     "id": "7ca73063fca1d317",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-26T06:05:09+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "U.S. CISA adds HPE, Danfoss, Mitel MiCollab, and Vates Xen Orchestra flaws to its Known Exploited Vulnerabilities catalog",
-     "type": null,
-     "url": "https://securityaffairs.com/204014/hacking/u-s-cisa-adds-hpe-juniper-session-smart-conductor-and-session-smart-router-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
-    },
-    {
-     "added": "2026-11-25",
-     "dates": [
-      "2026-11-24"
-     ],
-     "id": "0739bb612a7edf39",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-11-25T16:57:24+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "CISA Warns of Drupal Core RCE, Idunno AntiCsrf and Optimizely Flaws Exploited in Attacks",
-     "type": null,
-     "url": "https://cybersecuritynews.com/drupal-idunno-anticsrf-optimizely-flaws-exploited/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
-   "last_reported": "2026-12-14",
-   "last_updated": "2026-12-15",
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability",
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1709,6 +1706,20 @@
     "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks"
    ],
    "reports": [
+    {
+     "articles": [
+      "cedb07cefef8dd9e",
+      "db13fe7145c5faad"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "The Hacker News",
+      "Security Affairs"
+     ],
+     "published": "2026-12-16T05:46:48+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html), [Security Affairs](https://securityaffairs.com/205662/hacking/u-s-cisa-adds-onlyoffice-workspace-and-vmware-vcenter-server-flaws-to-its-known-exploited-vulnerabilities-catalog.html) reported that the U.S. Cybersecurity and Infrastructure Security Agency added VMware vCenter and ONLYOFFICE Workspace flaws to its Known Exploited Vulnerabilities catalog."
+    },
     {
      "articles": [
       "92abc396fb12b124"
@@ -2067,9 +2078,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
    "title_from": {
     "backing": 3,
@@ -2621,14 +2632,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/"
     }
    ],
-   "articles_today": 5,
+   "articles_today": 0,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 4,
+   "outlets_today": 0,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
@@ -3097,7 +3108,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
    "title_from": {
     "backing": 2,
@@ -3156,14 +3167,14 @@
      "url": "https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-07",
    "group": "all",
    "id": "check-point-threat-intelligence-report",
    "label": "Check Point Threat Intelligence Report",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -3202,9 +3213,9 @@
      "text": "[Check Point Research](https://research.checkpoint.com/2026/7th-december-threat-intelligence-report/) reported discoveries in cyber research for the week of 7th December."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Check Point Threat Intelligence Report",
    "topic": "security"
   },
@@ -3375,14 +3386,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "hackers-flood-github-with-fake-windows",
    "label": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -3433,9 +3444,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/fake-windows-apps/) reported that hackers used inflated star counts to make the fake listings look trustworthy."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "topic": "cyber"
   },
@@ -3607,105 +3618,6 @@
     "outlet": "The Hacker News",
     "url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
    },
-   "topic": "cyber"
-  },
-  {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-12-09",
-     "id": "4cd200e254f93be9",
-     "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-12-08T13:29:32+00:00",
-     "publisher": "SecurityWeek",
-     "region": null,
-     "section": "news",
-     "title": "HashiCorp Restricts Software Releases Following Cyberattack",
-     "type": null,
-     "url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
-    },
-    {
-     "added": "2026-12-08",
-     "id": "3ba17f63a3494a07",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-08T08:48:17+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
-    },
-    {
-     "added": "2026-12-08",
-     "dates": [
-      "2026-12-05",
-      "2026-12-07"
-     ],
-     "id": "6b62d92f61a58ad8",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-08T08:35:21+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach",
-     "type": null,
-     "url": "https://cybersecuritynews.com/hashicorp-restricts-terraform/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-08",
-   "group": "all",
-   "id": "hashicorp-restricts-terraform-and-vault-software",
-   "label": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach",
-   "last_reported": "2026-12-09",
-   "last_updated": "2026-12-09",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "4cd200e254f93be9"
-     ],
-     "date": "2026-12-09",
-     "group": "all",
-     "outlets": [
-      "SecurityWeek"
-     ],
-     "published": "2026-12-08T13:29:32+00:00",
-     "text": "[SecurityWeek](https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/) reported that attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases."
-    },
-    {
-     "articles": [
-      "6b62d92f61a58ad8"
-     ],
-     "date": "2026-12-08",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-08T08:35:21+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/hashicorp-restricts-terraform/) reported that HashiCorp restricted new software releases after detecting potentially malicious activity in its continuous integration systems."
-    },
-    {
-     "articles": [
-      "3ba17f63a3494a07"
-     ],
-     "date": "2026-12-08",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-08T08:48:17+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html) reported that HashiCorp advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach",
    "topic": "cyber"
   },
   {
@@ -3940,76 +3852,6 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-09",
-     "id": "01352820d92396fa",
-     "lang": "en",
-     "outlet": "CrowdStrike Blog",
-     "published": "2026-12-09T11:57:04+00:00",
-     "publisher": "CrowdStrike Blog",
-     "region": null,
-     "section": "intel",
-     "title": "December 2026 Patch Tuesday: 1,314 CVEs Include Four Zero-Days, 105 Critical Vulnerabilities",
-     "type": null,
-     "url": "https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/"
-    },
-    {
-     "added": "2026-12-08",
-     "id": "52f93bef19dee82d",
-     "lang": "en",
-     "outlet": "Cisco Talos",
-     "published": "2026-12-08T21:47:53+00:00",
-     "publisher": "Cisco",
-     "region": null,
-     "section": "intel",
-     "title": "Microsoft Patch Tuesday for December 2026 — Snort rules and prominent vulnerabilities",
-     "type": null,
-     "url": "https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-08",
-   "group": "all",
-   "id": "microsoft-december-2026-patch-tuesday",
-   "label": "Microsoft December 2026 Patch Tuesday",
-   "last_reported": "2026-12-09",
-   "last_updated": "2026-12-09",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "01352820d92396fa"
-     ],
-     "date": "2026-12-09",
-     "group": "all",
-     "outlets": [
-      "CrowdStrike Blog"
-     ],
-     "published": "2026-12-09T11:57:04+00:00",
-     "text": "[CrowdStrike Blog](https://www.crowdstrike.com/en-us/blog/patch-tuesday-analysis-december-2026/) reported that the December 2026 Patch Tuesday includes 1,314 CVEs, featuring four zero-days and 105 critical vulnerabilities."
-    },
-    {
-     "articles": [
-      "52f93bef19dee82d"
-     ],
-     "date": "2026-12-08",
-     "group": "all",
-     "outlets": [
-      "Cisco"
-     ],
-     "published": "2026-12-08T21:47:53+00:00",
-     "text": "[Cisco](https://blog.talosintelligence.com/microsoft-patch-tuesday-for-december-2026/) reported that Microsoft released its monthly security update for December 2026, which includes 1330 vulnerabilities affecting a range of products."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Microsoft December 2026 Patch Tuesday",
-   "topic": "cyber"
-  },
-  {
    "article_count": 3,
    "articles": [
     {
@@ -4226,14 +4068,14 @@
      "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "woolworths-cyberattack-and-data-breach",
    "label": "Woolworths cyberattack and data breach",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -4272,9 +4114,9 @@
      "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/09/woolworths-data-breach-online-shopping/) reported that a second cyber security incident in four days forced Woolworths to shut down online shopping and its Everyday Rewards loyalty program."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Woolworths cyberattack and data breach",
    "topic": "security"
   },
@@ -4565,8 +4407,34 @@
    "topic": "security"
   },
   {
-   "article_count": 14,
+   "article_count": 16,
    "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "7dbfa4469c81f322",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-16T11:04:57+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "16b8626d1831481b",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-15T15:00:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/"
+    },
     {
      "added": "2026-12-15",
      "id": "c75b3dd912b54bbc",
@@ -4753,18 +4621,42 @@
      "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 2,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "nemesiis-asp-net-remote-code-execution",
    "label": "NemesIIS ASP.NET remote code execution vulnerability",
-   "last_reported": "2026-12-15",
-   "last_updated": "2026-12-15",
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
    "merged": [
     "microsoft-iis-flaw-us-agency-breaches"
    ],
-   "outlets_today": 3,
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "16b8626d1831481b"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-15T15:00:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/) reported that ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute."
+    },
+    {
+     "articles": [
+      "7dbfa4469c81f322"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-16T11:04:57+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/) reported that attackers exploited the NemesIIS vulnerability to breach one of Trend Micro's IIS servers and steal partner portal login data."
+    },
     {
      "articles": [
       "1558508459a1a4ab"
@@ -4984,8 +4876,21 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 9,
+   "article_count": 10,
    "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "4725a2c8c901ee19",
+     "lang": "en",
+     "outlet": "Myanmar Digital News",
+     "published": "2026-12-16T08:08:18+00:00",
+     "publisher": "Myanmar Digital News",
+     "region": null,
+     "section": "aviation",
+     "title": "Changi Airport Group data breach linked to pre-August flights",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pZWtxS1J2VURmVUJqRnBhY3dKVU1YQXpMRFdtQlVHSGVpclFqUGFZZ3B1NVNMUkFaN2V5Nmc2cmh2UXFkNGs4T0hNbTFiTXlLUTZVQ3piejdHQQ?oc=5"
+    },
     {
      "added": "2026-12-15",
      "id": "88c7b9c3d11a98d4",
@@ -5104,14 +5009,14 @@
      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQXhUV094cGMtZ2hpbmtkR3phRmVFUjg4VjJxbTVKOWtlX2lDM2J3aTRKUkdtNUFxMHR2bnVKVENWT1JJTHVNRFo5clhSSmZHVkZPQmlQVlFfTWQxeTBFNjZpTkZ2dzRyd0Npb0Y1ODRXdkgzcDhzMFNFaVlCSHNVWVhIVkRMbVFfTW9EME94UmNkVFBsQjBwN2w5Q0Z5QlQ2NEZWQ3NZRVpVSFo0UklSSWV0N1ZnX29LSGpqallpY3I1RXd5LUcxZ01raw?oc=5"
     }
    ],
-   "articles_today": 5,
+   "articles_today": 1,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "changi-airport-group-cyberattack",
    "label": "Changi Airport Group cyberattack",
    "last_reported": "2026-12-15",
-   "last_updated": "2026-12-15",
-   "outlets_today": 5,
+   "last_updated": "2026-12-16",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -5152,9 +5057,9 @@
      "text": "[The Straits Times](https://news.google.com/rss/articles/CBMiywFBVV95cUxPQXhUV094cGMtZ2hpbmtkR3phRmVFUjg4VjJxbTVKOWtlX2lDM2J3aTRKUkdtNUFxMHR2bnVKVENWT1JJTHVNRFo5clhSSmZHVkZPQmlQVlFfTWQxeTBFNjZpTkZ2dzRyd0Npb0Y1ODRXdkgzcDhzMFNFaVlCSHNVWVhIVkRMbVFfTW9EME94UmNkVFBsQjBwN2w5Q0Z5QlQ2NEZWQ3NZRVpVSFo0UklSSWV0N1ZnX29LSGpqallpY3I1RXd5LUcxZ01raw?oc=5), [The Business Times](https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDgwWlJ4MEVUcUpYeXhQQl9XM1BKQTVDdUg5c3dHa0dxS0JpdThiMkJFd1VZMmE2MTZDUktyUlR4eHFTcEp1YnZhVmVJZjJycEtOamxTTFpPTHVrbFdYamx4OE8zX25XVXNoSTRlcVRZUm13SnlzeUhMWjEtNHg0amQ3Z01hTFlOdXNjaXpocVRrVjJoeGQxMnFSQ2I0MU1fOXlEakF4amI2MWw0Y2ZITnczZEt6dTM1YXZhZDVaZ0tUV0F0VXZv?oc=5) reported that Changi Airport Group is probing a cyberattack that exposed passport information of 1.7 million passengers."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "covered",
    "title": "Singapore’s Changi Airport Breach: Passport Data of About 1.7M Passengers Stolen",
    "title_from": {
     "backing": 4,
@@ -6462,14 +6367,14 @@
      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNEtzSElGNlZvMlhTMTdmRmZCX2ZZU1hSZFJIZ3kxNVRIbWVsdFN4NlVieW9TN2xGNlNsS1VPSTUzeDRJN08wVHVqRjNWTHU5QTllZUVObmhTeUNCQi1sb21qZDFkUF9OX0ZoUjRJQk51TTNWeFpXQTU4OUpzbEl5OEdVMjh4T001WjZIWW5BMXE2SXZfM1E?oc=5"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "flair-airlines-booking-system-breach",
    "label": "Flair Airlines booking system breach",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6498,7 +6403,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Flair Airlines booking system breach",
    "topic": "security"
   },
@@ -6532,14 +6437,14 @@
      "url": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "india-messaging-app-sim-binding-regulations",
    "label": "India messaging app SIM binding regulations",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6568,7 +6473,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "India messaging app SIM binding regulations",
    "topic": "technology-policy"
   },
@@ -6602,14 +6507,14 @@
      "url": "https://www.helpnetsecurity.com/2026/12/14/uk-atomic-energy-authority-cyber-incident-microsoft-services/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "uk-atomic-fusion-lab-cyber-incident",
    "label": "UK atomic fusion lab cyber incident",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6638,7 +6543,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "UK atomic fusion lab cyber incident",
    "topic": "infrastructure"
   },
@@ -6698,14 +6603,14 @@
      "url": "https://thehackernews.com/2026/12/malware-found-in-official-mailbird.html"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "mailbird-installer-malware-compromise",
    "label": "Mailbird installer malware compromise",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 4,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6758,7 +6663,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
    "title_from": {
     "backing": 3,
@@ -6799,14 +6704,14 @@
      "url": "https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "british-leader-says-russia-was-behind",
    "label": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6835,7 +6740,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June",
    "topic": "security"
   },
@@ -6882,14 +6787,14 @@
      "url": "https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "kazu-ransomware-arrest-and-takedown",
    "label": "Kazu ransomware arrest and takedown",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6930,7 +6835,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
    "title_from": {
     "backing": 2,
@@ -7042,14 +6947,14 @@
      "url": "https://www.infosecurity-magazine.com/news/law-enforcement-dismantles-kazu/"
     }
    ],
-   "articles_today": 7,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "akira-ransomware-international-takedown",
    "label": "Akira ransomware international takedown",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 6,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7090,7 +6995,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "International law enforcement maneuver takes down Akira ransomware gang",
    "title_from": {
     "backing": 2,
@@ -7118,14 +7023,14 @@
      "url": "https://opensourcemalware.com/blog/xiaoxin-spider-pool"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "xiaoxin-spider-pool-seo-abuse-research",
    "label": "Xiaoxin Spider Pool SEO abuse research",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7140,9 +7045,9 @@
      "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/xiaoxin-spider-pool) reported that about 2,800 bot accounts abused GitHub and GitLab repository authority to rank 91 unlicensed gambling domains."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Xiaoxin Spider Pool SEO abuse research",
    "topic": "cyber"
   },
@@ -7163,14 +7068,14 @@
      "url": "https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "the-cloud-s-external-layer-how",
    "label": "The cloud’s External layer: how pentesters cross the first trust boundary",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7185,9 +7090,9 @@
      "text": "[Kaspersky](https://securelist.com/how-pentesters-cross-the-first-trust-boundary/122280/) reported research on attack vectors against the cloud's External layer including OpenStack vulnerabilities, SSRF via AI connectors, IDOR in cloud APIs, and container escapes."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "The cloud’s External layer: how pentesters cross the first trust boundary",
    "topic": "cyber"
   },
@@ -7208,14 +7113,14 @@
      "url": "https://unit42.paloaltonetworks.com/booba-project-extortion/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "booba-project-healthcare-extortion-threat",
    "label": "Booba Project healthcare extortion threat",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7230,9 +7135,9 @@
      "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/booba-project-extortion/) reported an analysis of a rising extortion threat named Booba Project targeting medical groups."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Booba Project healthcare extortion threat",
    "topic": "security"
   },
@@ -7266,14 +7171,14 @@
      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "kryptos-logic-zero-day-exploits",
    "label": "Kryptos Logic zero-day exploits",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7302,7 +7207,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Kryptos Logic zero-day exploits",
    "topic": "cyber"
   },
@@ -7336,14 +7241,14 @@
      "url": "https://www.securityweek.com/medical-imaging-giant-radnet-discloses-multiple-cybersecurity-incidents/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "radnet-cyber-intrusions",
    "label": "RadNet cyber intrusions",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7372,7 +7277,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "RadNet cyber intrusions",
    "topic": "cyber"
   },
@@ -7406,14 +7311,14 @@
      "url": "https://therecord.media/iran-cyberattacks-france-eu"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "eu-sanctions-iranian-cyber-unit",
    "label": "EU sanctions Iranian cyber unit",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7442,7 +7347,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "EU sanctions Iranian cyber unit",
    "topic": "cyber"
   },
@@ -7476,14 +7381,14 @@
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "artex-offensive-framework-supply-chain-attack",
    "label": "Artex offensive framework supply chain attack",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7512,7 +7417,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Artex offensive framework supply chain attack",
    "topic": "cyber"
   },
@@ -7546,14 +7451,14 @@
      "url": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "apple-ios-icloud-private-relay-bug",
    "label": "Apple iOS iCloud Private Relay bug",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7582,7 +7487,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Apple iOS iCloud Private Relay bug",
    "topic": "cyber"
   },
@@ -7619,14 +7524,14 @@
      "url": "https://cybersecuritynews.com/trend-micro-data-breach/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "trend-micro-nemesiis-data-breach",
    "label": "Trend Micro NemesIIS data breach",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7655,7 +7560,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Trend Micro NemesIIS data breach",
    "topic": "cyber"
   },
@@ -7676,14 +7581,14 @@
      "url": "https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "how-ai-complicates-pattern-based-detection",
    "label": "How AI Complicates Pattern-Based Detection",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7698,9 +7603,9 @@
      "text": "[Recorded Future Research](https://www.recordedfuture.com/blog/ai-attack-tools-pattern-based-detection) reported that AI-driven attack tools complicate traditional pattern-based detection."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "How AI Complicates Pattern-Based Detection",
    "topic": "cyber"
   },
@@ -7721,14 +7626,14 @@
      "url": "https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "additional-details-on-cisco-fmc-attacks",
    "label": "Additional details on Cisco FMC attacks delivering Cyclops Blink",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7743,9 +7648,9 @@
      "text": "[Sophos X-Ops](https://www.sophos.com/en-us/blog/additional-details-on-cisco-fmc-attacks-delivering-cyclops-blink) reported additional details on Cisco FMC attacks delivering Cyclops Blink, enabling privileged access for internal reconnaissance."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Additional details on Cisco FMC attacks delivering Cyclops Blink",
    "topic": "cyber"
   },
@@ -7766,14 +7671,14 @@
      "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "tracking-silver-fox-in-belarus-from",
    "label": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7788,9 +7693,9 @@
      "text": "[Kaspersky](https://securelist.com/tr/valleyrat-targets-belarus/122281/) reported a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
    "topic": "cyber"
   },
@@ -7811,14 +7716,14 @@
      "url": "https://opensourcemalware.com/blog/miou-malware-fake-tools"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "miou-malware-hides-in-fake-crypto",
    "label": "MIOU Malware Hides in Fake Crypto Tools and MCP Servers",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7833,9 +7738,9 @@
      "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/miou-malware-fake-tools) reported that the MIOU campaign spreads malware through fake security tools, crypto utilities, and GitHub MCP servers."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "MIOU Malware Hides in Fake Crypto Tools and MCP Servers",
    "topic": "cyber"
   },
@@ -7856,14 +7761,14 @@
      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "blockchain-powered-malware-how-16-open",
    "label": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
    "last_reported": "2026-12-15",
    "last_updated": "2026-12-15",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7878,14 +7783,164 @@
      "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/) reported an analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory."
     }
    ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "unchanged",
+   "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "e96fea41420c3e91",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-16T09:45:54+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Allstate blames AI-driven cyberattacks for widespread system outages",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/"
+    },
+    {
+     "added": "2026-12-16",
+     "id": "4e0b7429a6b3297e",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-16T09:34:00+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "allstate-service-disruptions",
+   "label": "Allstate service disruptions",
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "4e0b7429a6b3297e",
+      "e96fea41420c3e91"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer",
+      "Help Net Security"
+     ],
+     "published": "2026-12-16T09:34:00+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/), [Help Net Security](https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/) reported that Allstate blamed service disruptions that began in November on artificial intelligence-driven cyberattacks."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Allstate service disruptions",
+   "topic": "infrastructure"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "fe86f4683024002f",
+     "lang": "en",
+     "outlet": "Kaspersky Securelist",
+     "published": "2026-12-16T08:00:30+00:00",
+     "publisher": "Kaspersky",
+     "region": null,
+     "section": "intel",
+     "title": "Pickle attacks: how threat actors use AI models and PyInstaller for stealthy code execution",
+     "type": null,
+     "url": "https://securelist.com/python-pickle-exploitation/122317/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "pickle-attacks-and-ai-model-threats",
+   "label": "Pickle attacks and AI model threats",
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "fe86f4683024002f"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Kaspersky"
+     ],
+     "published": "2026-12-16T08:00:30+00:00",
+     "text": "[Kaspersky](https://securelist.com/python-pickle-exploitation/122317/) reported that researchers analyzed how attackers exploit Python's pickle format, including infected models on Hugging Face and hidden threats in PyInstaller files."
+    }
+   ],
    "single_source_today": true,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
+   "title": "Pickle attacks and AI model threats",
    "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-16",
+     "id": "73d8ec3853fc2849",
+     "lang": "en",
+     "outlet": "Proofpoint Threat Insight",
+     "published": "2026-12-16T11:55:31+00:00",
+     "publisher": "Proofpoint Threat Insight",
+     "region": null,
+     "section": "intel",
+     "title": "Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing",
+     "type": null,
+     "url": "https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "ta393-credential-phishing-campaigns",
+   "label": "TA393 credential phishing campaigns",
+   "last_reported": "2026-12-16",
+   "last_updated": "2026-12-16",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "73d8ec3853fc2849"
+     ],
+     "date": "2026-12-16",
+     "group": "all",
+     "outlets": [
+      "Proofpoint Threat Insight"
+     ],
+     "published": "2026-12-16T11:55:31+00:00",
+     "text": "[Proofpoint Threat Insight](https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing) reported that Proofpoint Threat Research tracked a cluster of espionage-motivated activity called TA393 targeting government and other entities for credential phishing since November 2025."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "TA393 credential phishing campaigns",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-15T23:48:53+00:00"
+ "updated": "2026-12-16T11:57:28+00:00"
 }
