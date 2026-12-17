@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 223,
+   "articles": 251,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 4,
-   "continuing": 2,
-   "corroborated": 0,
+   "calls": 3,
+   "candidates": 11,
+   "continuing": 4,
+   "corroborated": 1,
    "date": "2026-12-17",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 192,
-   "in_stories": 4,
-   "kept": 2,
+   "groups": 229,
+   "in_stories": 13,
+   "kept": 9,
    "merged": 1,
-   "new": 1,
+   "new": 4,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 2,
-   "sent": 4,
+   "reported_by_2": 3,
+   "runs": 3,
+   "sent": 11,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 3,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-17T10:31:29+00:00"
+  "all": "2026-12-17T18:04:38+00:00"
  },
  "narratives": [
   {
@@ -7409,8 +7409,21 @@
    "topic": "technology-policy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "27d294288ab81f5f",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-17T12:30:04+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
+    },
     {
      "added": "2026-12-16",
      "id": "1450974df11ba1da",
@@ -7441,14 +7454,14 @@
      "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "cisco-secure-firewall-asa-and-ftd",
    "label": "Cisco Secure Firewall ASA and FTD vulnerability",
    "last_reported": "2026-12-16",
-   "last_updated": "2026-12-16",
-   "outlets_today": 0,
+   "last_updated": "2026-12-17",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -7475,15 +7488,28 @@
      "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/) reported that Cisco warned of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Cisco Secure Firewall ASA and FTD vulnerability",
    "topic": "security"
   },
   {
-   "article_count": 1,
+   "article_count": 2,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "26b2d967d018b780",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-17T14:53:41+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
+     "type": null,
+     "url": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/"
+    },
     {
      "added": "2026-12-16",
      "id": "9b58dff1b8e2f1d2",
@@ -7498,15 +7524,27 @@
      "url": "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "hashwhisker-windows-rat-discovery",
    "label": "HashWhisker Windows RAT discovery",
-   "last_reported": "2026-12-16",
-   "last_updated": "2026-12-16",
-   "outlets_today": 0,
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "26b2d967d018b780"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-17T14:53:41+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/new-hashwhisker-windows-rat/) reported that a previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer using 22 commands."
+    },
     {
      "articles": [
       "9b58dff1b8e2f1d2"
@@ -7520,9 +7558,9 @@
      "text": "[Recorded Future Research](https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis) reported that Insikt Group identified a new Windows remote-access implant named HashWhisker featuring 22 commands in an open directory that also held agents for the Ligolo-mp tunneling framework."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "HashWhisker Windows RAT discovery",
    "topic": "security"
   },
@@ -7615,9 +7653,247 @@
    "status": "new",
    "title": "OAuth Threats and AI Agent Security",
    "topic": "cyber"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "245cac1e2ced0aa1",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-17T16:13:19+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Candiru Spyware Uses Zero-Click RCE Exploit to Hack Android WeChat Users",
+     "type": null,
+     "url": "https://cybersecuritynews.com/candiru-android-zero-click-exploit/"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "35e91e99d4169e68",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-17T13:51:19+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "6a61af255b501c10",
+     "lang": "en",
+     "outlet": "WIRED Security",
+     "published": "2026-12-17T12:00:00+00:00",
+     "publisher": "WIRED Security",
+     "region": null,
+     "section": "news",
+     "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+     "type": null,
+     "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "candiru-spyware-wechat-android-exploit",
+   "label": "Candiru spyware WeChat Android exploit",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "6a61af255b501c10"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "WIRED Security"
+     ],
+     "published": "2026-12-17T12:00:00+00:00",
+     "text": "[WIRED Security](https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/) reported that now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack linked to the spyware firm Candiru."
+    },
+    {
+     "articles": [
+      "35e91e99d4169e68"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-17T13:51:19+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html) reported that a friend request that the recipient never accepted allowed an attacker to run code inside WeChat for Android once the target later opened or switched apps."
+    },
+    {
+     "articles": [
+      "245cac1e2ced0aa1"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-17T16:13:19+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/candiru-android-zero-click-exploit/) reported that the zero-click remote code execution exploit targeting WeChat’s Android app through its friend-request system was named BADFRIE."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-17",
+    "of": 2,
+    "outlet": "WIRED Security",
+    "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
+   },
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "2e4aae24c3941008",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-17T17:32:37+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Germany sends Android device alerts to Keenadu malware victims",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "f2cbb9d268de2efa",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-16T17:00:55+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "germany-bsi-keenadu-malware-alerts",
+   "label": "Germany BSI Keenadu malware alerts",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "also": [
+      {
+       "date": "2026-12-17",
+       "outlet": "BleepingComputer",
+       "published": "2026-12-17T17:32:37+00:00",
+       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
+      }
+     ],
+     "articles": [
+      "f2cbb9d268de2efa"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-16T17:00:55+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) reported that Germany's Federal Office for Information Security (BSI) began displaying a warning on the screens of Android devices infected with Keenadu using the backdoor itself."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Germany BSI Keenadu malware alerts",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "c932ff5667188a72",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-17T15:29:51+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "a23e2a66542ee322",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-17T11:30:39+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "google-ftc-gemini-privacy-settlement",
+   "label": "Google FTC Gemini privacy settlement",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a23e2a66542ee322"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-17T11:30:39+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html) reported that Google agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without certain constraints."
+    },
+    {
+     "articles": [
+      "c932ff5667188a72"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-17T15:29:51+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/) reported that the Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Google FTC Gemini privacy settlement",
+   "topic": "technology-policy"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-17T10:31:51+00:00"
+ "updated": "2026-12-17T18:05:53+00:00"
 }

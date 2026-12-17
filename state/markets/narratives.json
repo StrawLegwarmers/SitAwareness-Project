@@ -805,25 +805,25 @@
   {
    "articles": 613,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 17,
-   "continuing": 8,
+   "calls": 3,
+   "candidates": 32,
+   "continuing": 12,
    "corroborated": 0,
    "date": "2026-12-17",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 553,
-   "in_stories": 26,
-   "kept": 18,
-   "merged": 1,
-   "new": 7,
-   "rejected": 1,
-   "reported_by_2": 8,
-   "runs": 2,
-   "sent": 17,
+   "in_stories": 57,
+   "kept": 42,
+   "merged": 2,
+   "new": 17,
+   "rejected": 4,
+   "reported_by_2": 14,
+   "runs": 3,
+   "sent": 32,
    "skipped": 1,
    "split_calls": 0,
-   "updated": 6,
+   "updated": 9,
    "waiting": 0
   },
   {
@@ -1143,12 +1143,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-17T10:43:45+00:00"
+  "all": "2026-12-17T18:16:48+00:00"
  },
  "narratives": [
   {
-   "article_count": 67,
+   "article_count": 69,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "59e7ad5c4a5f4a06",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-17T16:04:38+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    },
     {
      "added": "2026-12-17",
      "id": "778bfb4a99203505",
@@ -1187,6 +1200,19 @@
      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns",
      "type": "specialist",
      "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "2edaf7a729cde294",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-16T16:36:33+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Iran steps up attacks on tankers around Strait of Hormuz to squeeze oil trade",
+     "type": "international",
+     "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
     },
     {
      "added": "2026-12-15",
@@ -1642,42 +1668,16 @@
      "title": "Oil Prices Rise Ahead of OPEC+ Meeting as Middle East Supply Risks Persist",
      "type": "international",
      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=pls_whats_news_us_business_f"
-    },
-    {
-     "added": "2026-11-27",
-     "id": "a27d661eef85214f",
-     "lang": "en",
-     "outlet": "Oilprice.com",
-     "published": "2026-11-27T05:18:44+00:00",
-     "publisher": "Oilprice.com",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Climb as Middle East Supply Risks Overshadow Glut Fears",
-     "type": "specialist",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Middle-East-Supply-Risks-Overshadow-Glut-Fears.html"
-    },
-    {
-     "added": "2026-11-26",
-     "id": "54808526f4e97d04",
-     "lang": "en",
-     "outlet": "Oilprice.com",
-     "published": "2026-11-26T12:30:00+00:00",
-     "publisher": "Oilprice.com",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Rebound as Middle East Supply Fears Return",
-     "type": "specialist",
-     "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Rebound-as-Middle-East-Supply-Fears-Return.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 5,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 3,
+   "outlets_today": 5,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1688,6 +1688,18 @@
     "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks"
    ],
    "reports": [
+    {
+     "articles": [
+      "2edaf7a729cde294"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-16T16:36:33+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1) reported that ships suffered one of the heaviest weeks of attacks since the U.S. and Israel launched the latest war as Iran stepped up attacks on tankers around the Strait of Hormuz."
+    },
     {
      "articles": [
       "3aac130539c67b4c"
@@ -2165,30 +2177,18 @@
      ],
      "published": "2026-11-20T15:00:00+00:00",
      "text": "[Wall Street Journal](https://www.wsj.com/finance/commodities-futures/oil-rises-amid-middle-east-tensions-cdf9de83?mod=pls_whats_news_us_business_f) reported that crude futures headed for a third consecutive weekly loss with increasing supply out of the Middle East outweighing concerns about conflict in the region."
-    },
-    {
-     "articles": [
-      "b6b5dd7594bf4786"
-     ],
-     "date": "2026-11-20",
-     "group": "all",
-     "outlets": [
-      "Investing.com"
-     ],
-     "published": "2026-11-20T08:52:01+00:00",
-     "text": "[Investing.com](https://www.investing.com/news/commodities-news/european-gas-gains-on-fresh-middle-east-attacks-but-eyes-weekly-drop-5040776) reported that European gas gained on fresh Middle East attacks."
     }
    ],
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
+   "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
    "title_from": {
-    "backing": 2,
-    "date": "2026-12-03",
-    "of": 3,
-    "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/oil-extends-threeday-rally-as-hormuz-clashes-intensify-supply-concerns-mount-5063010"
+    "backing": 3,
+    "date": "2026-12-17",
+    "of": 4,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
    },
    "topic": "energy"
   },
@@ -5176,8 +5176,47 @@
    "topic": "business"
   },
   {
-   "article_count": 7,
+   "article_count": 10,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "9cfe37556c9798de",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-17T16:01:21+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "ECB officials weigh further rate hikes in 2027 as inflation remains sticky",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/ecb-officials-weigh-further-rate-hikes-in-2027-as-inflation-remains-sticky-5093098"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "0c8bc69499b10741",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-17T15:46:37+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/ecb-officials-weigh-further-tightening-on-sticky-inflation"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "b8edcdbdf507d076",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-17T12:48:36+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Fed’s Hammack Says ‘a Few More’ Rate Hikes Needed in 2027",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/fed-s-hammack-says-a-few-more-rate-hikes-needed-in-2027"
+    },
     {
      "added": "2026-12-16",
      "id": "fa3fe26d25e5a45b",
@@ -5270,15 +5309,39 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 3,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "federal-reserve-interest-rate-path",
    "label": "Federal Reserve interest rate path",
-   "last_reported": "2026-12-16",
-   "last_updated": "2026-12-16",
-   "outlets_today": 0,
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "b8edcdbdf507d076"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-17T12:48:36+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-17/fed-s-hammack-says-a-few-more-rate-hikes-needed-in-2027) reported that Federal Reserve Bank of Cleveland President Beth Hammack said she expects policymakers will need to raise interest rates a few more times next year."
+    },
+    {
+     "articles": [
+      "0c8bc69499b10741"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-17T15:46:37+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-17/ecb-officials-weigh-further-tightening-on-sticky-inflation) reported that European Central Bank officials are leaving the door open to further monetary tightening after new projections pointed to lingering inflation effects."
+    },
     {
      "articles": [
       "fa3fe26d25e5a45b"
@@ -5354,7 +5417,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
    "title_from": {
     "backing": 2,
@@ -5469,8 +5532,21 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "75c7d9f7cbe5501a",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-17T14:46:22+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html"
+    },
     {
      "added": "2026-12-15",
      "id": "4ebcba7d3a31af97",
@@ -5498,15 +5574,27 @@
      "url": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "chipotle-grill-equipment-change",
    "label": "Chipotle grill equipment change",
-   "last_reported": "2026-12-15",
-   "last_updated": "2026-12-15",
-   "outlets_today": 0,
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "75c7d9f7cbe5501a"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-17T14:46:22+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html) reported that while Chipotle is getting rid of nonstick grill liners, there is no guarantee other chains that use them will follow suit."
+    },
     {
      "articles": [
       "92fadb5f3e1c874b"
@@ -5532,9 +5620,9 @@
      "text": "[Wall Street Journal](https://www.wsj.com/business/hospitality/chipotle-to-remove-nonstick-coating-from-grills-after-customer-backlash-ff50ab58?mod=pls_whats_news_us_business_f) reported that the burrito chain will remove nonstick coating from grills after customer backlash."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Chipotle grill equipment change",
    "topic": "business"
   },
@@ -6792,8 +6880,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "8519d83f88ce4db0",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-17T16:17:21+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+    },
     {
      "added": "2026-12-17",
      "id": "07183432e620357b",
@@ -6834,7 +6935,7 @@
      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "charles-schwab-platform-outage",
@@ -6843,6 +6944,18 @@
    "last_updated": "2026-12-17",
    "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "8519d83f88ce4db0"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-17T16:17:21+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html) reported that Charles Schwab said its Thinkorswim outage was caused by suspicious activity found during a cybersecurity review."
+    },
     {
      "articles": [
       "930e6e54cd2afe70"
@@ -7302,9 +7415,756 @@
    "status": "new",
    "title": "Epstein files bill veto",
    "topic": "politics"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "d473d4f5e6b3ebf3",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-17T18:01:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "6bb6e402b6e72304",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-17T17:36:53+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Moderna shares jump on promising bladder cancer results",
+     "type": "international",
+     "url": "https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "da2cd1b5bedc1587",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-17T15:04:28+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "ec973c4a72a91fd6",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-17T12:16:12+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Moderna's stock jumps over 30% as cancer vaccine shows 'encouraging' results",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=74ba0b74-9f25-43f0-acc5-1dcab1877e8e&mod=mw_rss_bulletins"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "moderna-and-merck-cancer-vaccine-trial",
+   "label": "Moderna and Merck cancer vaccine trial",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "ec973c4a72a91fd6"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-17T12:16:12+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/bulletins/redirect/go?g=74ba0b74-9f25-43f0-acc5-1dcab1877e8e&mod=mw_rss_bulletins) reported that Moderna's stock jumped over 30% as its cancer vaccine showed encouraging results."
+    },
+    {
+     "articles": [
+      "da2cd1b5bedc1587"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-17T15:04:28+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html) reported that the trial on the Merck and Moderna vaccine will continue as planned until more data mature for a final readout."
+    },
+    {
+     "articles": [
+      "6bb6e402b6e72304"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-17T17:36:53+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/48f9404c-eab0-4511-9383-52dafcc90fb6?syn-25a6b1a6=1) reported that preliminary findings from a mid-stage study boosted prospects for the personalised oncology vaccine beyond melanoma."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Moderna's stock jumps over 30% as cancer vaccine shows 'encouraging' results",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-17",
+    "of": 2,
+    "outlet": "MarketWatch",
+    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=74ba0b74-9f25-43f0-acc5-1dcab1877e8e&mod=mw_rss_bulletins"
+   },
+   "topic": "business"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "51658517961c5484",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-17T17:34:10+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "European shares rise as ECB raises rates and BoE springs hold",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "49a363028bac4468",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-17T12:37:50+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Tech Leads Stock Gains Ahead of Micron Earnings; Lutnick to Testify; BOE, ECB Decisions",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-17/bloomberg-brief-12-17-2026-video"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "ea4f9e463645ccdb",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-17T09:46:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "treasury-european-bond-yields-rise-ahead",
+   "label": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "ea4f9e463645ccdb"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-17T09:46:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main) reported that U.S. Treasury and European government bond yields rose on Thursday as improved equity sentiment damped demand for safe havens."
+    },
+    {
+     "articles": [
+      "51658517961c5484"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-17T17:34:10+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795) reported that European shares rose as the ECB raised rates and the BoE sprang a hold."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
+   "topic": "economy"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "cfc0dbfe80b6dff6",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-17T17:47:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia’s advanced chips at Senate hearing",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "de99629db2034d8b",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-17T14:06:55+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Lutnick defends handling of Nvidia chip exports to China at Senate hearing",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1382ba3e-f34a-4ce3-a02b-cf2336a0a857&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "eae246a5fc5b8376",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-17T10:00:01+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "howard-lutnick-senate-hearing-on-nvidia",
+   "label": "Howard Lutnick Senate hearing on Nvidia chips",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "eae246a5fc5b8376"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-17T10:00:01+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html) reported that Senate Banking chair Tim Scott is set to ask Commerce Secretary Howard Lutnick if the U.S. acted fast enough to stop advanced Nvidia chips from reaching China."
+    },
+    {
+     "articles": [
+      "de99629db2034d8b"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-17T14:06:55+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/bulletins/redirect/go?g=1382ba3e-f34a-4ce3-a02b-cf2336a0a857&mod=mw_rss_bulletins) reported that Lutnick defended his handling of Nvidia chip exports to China at a Senate hearing."
+    },
+    {
+     "articles": [
+      "cfc0dbfe80b6dff6"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-17T17:47:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories) reported that Commerce Secretary Howard Lutnick said an indictment is coming very soon for former Megaspeed executive Alice Huang."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Howard Lutnick Senate hearing on Nvidia chips",
+   "topic": "technology-policy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "fcf5bba93065dbbf",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-16T21:15:58+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Google to pay record $1bn over 'pushing' AI tools on children and schools",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "0841e2f3619c51a2",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-16T19:38:10+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
+     "type": "international",
+     "url": "https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "google-agrees-to-allow-schools-to",
+   "label": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0841e2f3619c51a2"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-16T19:38:10+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1) reported that Google agreed to allow schools to turn off AI features in a $1 billion U.S. settlement with the Federal Trade Commission."
+    },
+    {
+     "articles": [
+      "fcf5bba93065dbbf"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-16T21:15:58+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss) reported that Google said schools would be allowed to use its search engine even if they ban AI."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
+   "topic": "technology-policy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "abad5e0ca4654422",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-17T16:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "IEA: India's Coal Demand to Top 1.6 Billion Tons by 2031",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Indias-Coal-Demand-to-Top-16-Billion-Tons-by-2031.html"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "b8c68163832d0ac1",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-17T06:16:15+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "IEA sees record coal demand in 2026 at 8.9 billion tonnes",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/iea-sees-record-coal-demand-in-2026-at-89-billion-tonnes-93CH-5091703"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "global-coal-demand-report",
+   "label": "Global coal demand report",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b8c68163832d0ac1"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-17T06:16:15+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/iea-sees-record-coal-demand-in-2026-at-89-billion-tonnes-93CH-5091703) reported that the IEA sees record coal demand in 2026 at 8.9 billion tonnes."
+    },
+    {
+     "articles": [
+      "abad5e0ca4654422"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-17T16:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/IEA-Indias-Coal-Demand-to-Top-16-Billion-Tons-by-2031.html) reported that global coal demand growth is expected to flatline after this year's increase to record highs, but India will remain an increasingly important source of demand."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Global coal demand report",
+   "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "a1f45dea765cd965",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-17T13:05:08+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "India-EU FTA: Key concessions, safeguards & opportunities for India from the ‘mother of all trade deals’",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "22422e4f2eba0edf",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-17T06:22:05+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "india-and-european-union-trade-deal",
+   "label": "India and European Union trade deal",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "22422e4f2eba0edf"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-17T06:22:05+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss) reported that India and the EU signed a landmark trade deal opening markets and reshaping ties."
+    },
+    {
+     "articles": [
+      "a1f45dea765cd965"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-17T13:05:08+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/stocks/news/india-eu-fta-key-concessions-safeguards-amp-opportunities-for-india-from-the-mother-of-all-trade-deals/slideshow/136823358.cms) reported that the free trade agreement grants preferential access across 97% of India's tariff lines and offers zero tariffs."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "India and European Union trade deal",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "6a447beefd7522cf",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-17T14:04:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Stellantis Recalls Nearly 88,000 Chrysler Vehicles Over Air Bag, Brake Issues, NHTSA Says",
+     "type": "international",
+     "url": "https://www.wsj.com/business/autos/stellantis-recalls-nearly-88-000-chrysler-vehicles-over-air-bag-brake-issues-nhtsa-says-50558697?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "1dcd0179df801ebe",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-17T10:12:51+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Stellantis recalls 87,793 US vehicles over brake and airbag defects",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/stellantis-recalls-87793-us-vehicles-over-brake-and-airbag-defects-93CH-5092020"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "stellantis-vehicle-recall",
+   "label": "Stellantis vehicle recall",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "6a447beefd7522cf"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-17T14:04:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/autos/stellantis-recalls-nearly-88-000-chrysler-vehicles-over-air-bag-brake-issues-nhtsa-says-50558697?mod=pls_whats_news_us_business_f) reported that Stellantis recalled nearly 88,000 Chrysler vehicles in the U.S. over air bag and electronic brake booster issues, according to the NHTSA."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Stellantis vehicle recall",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "14ae0d460c5b3b37",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-17T16:00:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Bank of England Holds at 4% but Says a February Hike Is Possible",
+     "type": "specialist",
+     "url": "https://oilprice.com/Finance/the-Economy/Bank-of-England-Holds-at-4-but-Says-a-February-Hike-Is-Possible.html"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "ae5a246158ad6153",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-17T12:00:04+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Bank of England Holds Rates, Says February Hike ‘Possible’",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "bank-of-england-interest-rate-decision",
+   "label": "Bank of England interest rate decision",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ae5a246158ad6153"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-17T12:00:04+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible) reported that the Bank of England held interest rates at 4% and suggested a hike could happen as soon as its next meeting in February."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Bank of England interest rate decision",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "d8e6d2ff63ef4256",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-17T17:43:27+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "New York City due to pass safety bill regulating Amazon package deliveries",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "53936b91356d0c5e",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-17T14:39:23+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "New York City Council votes on delivery bill Amazon has fought for months",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "new-york-city-delivery-regulation-bill",
+   "label": "New York City delivery regulation bill",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "53936b91356d0c5e"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-17T14:39:23+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html) reported that the New York City Council voted on a delivery bill that Amazon has fiercely opposed."
+    },
+    {
+     "articles": [
+      "d8e6d2ff63ef4256"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-17T17:43:27+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218) reported that New York City is due to pass a safety bill regulating Amazon package deliveries."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "New York City delivery regulation bill",
+   "topic": "politics"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "67db2e83f893bbf4",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-17T17:44:34+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "VW unit to invest $800 million in South Carolina plant to build Audi vehicle",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/vw-unit-to-invest-800-million-in-south-carolina-plant-to-build-audi-vehicle-5093240"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "af56a2818300ccdf",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-17T16:15:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Audi to Build ‘Rugged’ SUV in South Carolina in Bid for American Buyers",
+     "type": "international",
+     "url": "https://www.wsj.com/business/autos/audi-to-build-rugged-suv-in-south-carolina-in-bid-for-american-buyers-22810733?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "audi-to-build-rugged-suv-in",
+   "label": "Audi to Build ‘Rugged’ SUV in South Carolina in Bid for American Buyers",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "af56a2818300ccdf"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-17T16:15:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/autos/audi-to-build-rugged-suv-in-south-carolina-in-bid-for-american-buyers-22810733?mod=pls_whats_news_us_business_f) reported that Audi will build a rugged SUV in South Carolina using Scout Motors' factory before its new Georgia plant opens."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Audi to Build ‘Rugged’ SUV in South Carolina in Bid for American Buyers",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-17T10:44:52+00:00"
+ "updated": "2026-12-17T18:17:12+00:00"
 }
