@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 482,
+   "articles": 613,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 7,
-   "continuing": 2,
+   "calls": 2,
+   "candidates": 17,
+   "continuing": 8,
    "corroborated": 0,
    "date": "2026-12-17",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 434,
-   "in_stories": 12,
-   "kept": 6,
-   "merged": 0,
-   "new": 4,
+   "groups": 553,
+   "in_stories": 26,
+   "kept": 18,
+   "merged": 1,
+   "new": 7,
    "rejected": 1,
    "reported_by_2": 8,
-   "runs": 1,
-   "sent": 7,
+   "runs": 2,
+   "sent": 17,
    "skipped": 1,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1143,12 +1143,38 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-17T02:01:25+00:00"
+  "all": "2026-12-17T10:43:45+00:00"
  },
  "narratives": [
   {
-   "article_count": 65,
+   "article_count": 67,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "778bfb4a99203505",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-17T09:51:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Extends Gains as Middle East Shipping Risks Threaten Resilient Gulf Flows",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "3aac130539c67b4c",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-17T05:40:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html"
+    },
     {
      "added": "2026-12-17",
      "id": "819602918df845fb",
@@ -1642,42 +1668,16 @@
      "title": "Oil Prices Rebound as Middle East Supply Fears Return",
      "type": "specialist",
      "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Rebound-as-Middle-East-Supply-Fears-Return.html"
-    },
-    {
-     "added": "2026-11-26",
-     "id": "ce02defd66af6262",
-     "lang": "en",
-     "outlet": "Investing.com Commodities",
-     "published": "2026-11-26T11:14:58+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Europe gas prices rangebound as markets weigh Middle East tensions",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/commodities-news/europe-gas-prices-rangebound-as-markets-weigh-middle-east-tensions-5052229"
-    },
-    {
-     "added": "2026-11-26",
-     "id": "1b234118ccad1929",
-     "lang": "en",
-     "outlet": "WSJ US Business",
-     "published": "2026-11-26T08:28:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
-     "type": "international",
-     "url": "https://www.wsj.com/business/energy-oil/oil-prices-mixed-as-traders-weigh-middle-east-supply-risks-opec-meeting-c234598a?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
-   "last_reported": "2026-12-15",
+   "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 1,
+   "outlets_today": 3,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1688,6 +1688,30 @@
     "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks"
    ],
    "reports": [
+    {
+     "articles": [
+      "3aac130539c67b4c"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-17T05:40:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html) reported that crude oil prices moved higher, extending gains made earlier this week as daily reports of tanker attacks in the Persian Gulf caught attention."
+    },
+    {
+     "articles": [
+      "778bfb4a99203505"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-17T09:51:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-extends-gains-as-middle-east-shipping-risks-threaten-resilient-gulf-flows-1f9e954c?mod=pls_whats_news_us_business_f) reported that oil prices extended previous session gains with the U.S. gauge WTI briefly climbing above $80 a barrel on Thursday."
+    },
     {
      "articles": [
       "150a2700a29135b5"
@@ -2153,35 +2177,11 @@
      ],
      "published": "2026-11-20T08:52:01+00:00",
      "text": "[Investing.com](https://www.investing.com/news/commodities-news/european-gas-gains-on-fresh-middle-east-attacks-but-eyes-weekly-drop-5040776) reported that European gas gained on fresh Middle East attacks."
-    },
-    {
-     "articles": [
-      "74149cff4f23e882"
-     ],
-     "date": "2026-11-20",
-     "group": "all",
-     "outlets": [
-      "Wall Street Journal"
-     ],
-     "published": "2026-11-20T09:17:00+00:00",
-     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-prices-edge-higher-as-traders-assess-middle-east-shipping-risks-supply-outlook-faf8f60a?mod=pls_whats_news_us_business_f) reported that oil prices retreated Friday as traders assessed global supply conditions and Middle East risks."
-    },
-    {
-     "articles": [
-      "02293cce53edbf3e"
-     ],
-     "date": "2026-11-20",
-     "group": "all",
-     "outlets": [
-      "Oilprice.com"
-     ],
-     "published": "2026-11-20T05:51:00+00:00",
-     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rebound-as-Houthi-Attacks-Reignite-Middle-East-Supply-Fears.html) reported that crude oil prices rebounded and gained on reports of fresh Houthi attacks on Saudi targets and continued tank..."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
    "title_from": {
     "backing": 2,
@@ -5679,8 +5679,34 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "0960834534fce2fb",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-17T05:48:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/dollar-holds-near-21month-high-as-focus-turns-to-ecb-boe-meetings-5091456"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "8eed1376242f4841",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-17T02:21:57+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms"
+    },
     {
      "added": "2026-12-15",
      "id": "163d91f6eb9bf46e",
@@ -5708,15 +5734,27 @@
      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves/articleshow/136744381.cms"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "dollar-at-one-year-high-pressure",
    "label": "Dollar at one-year high; pressure ahead from central bank rate moves",
-   "last_reported": "2026-12-15",
-   "last_updated": "2026-12-15",
-   "outlets_today": 0,
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "8eed1376242f4841"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-17T02:21:57+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings/articleshow/136807055.cms) reported that the dollar strengthened near a 21-month high as markets priced in a more hawkish Federal Reserve, leaving the euro and pound near recent lows and the yen slipping beyond 162 per dollar."
+    },
     {
      "articles": [
       "d12bebd218f25c51"
@@ -5732,7 +5770,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Dollar at one-year high; pressure ahead from central bank rate moves",
    "topic": "markets"
   },
@@ -6020,8 +6058,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "ebb4d283a5779b6f",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-16T17:18:16+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html"
+    },
     {
      "added": "2026-12-15",
      "id": "0f20f78ba9b1fdb7",
@@ -6049,15 +6100,27 @@
      "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "kalshi-supreme-court-petition",
    "label": "Kalshi Supreme Court petition",
-   "last_reported": "2026-12-15",
-   "last_updated": "2026-12-15",
-   "outlets_today": 0,
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "ebb4d283a5779b6f"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-16T17:18:16+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html) reported that the Supreme Court will hear an appeal of an $83 million verdict against Donald Trump in the E. Jean Carroll case."
+    },
     {
      "articles": [
       "7b988316e1344030"
@@ -6083,15 +6146,41 @@
      "text": "[Investing.com](https://www.investing.com/news/stock-market-news/kalshi-asks-us-supreme-court-to-intervene-in-prediction-markets-disputes-5088520) reported that Kalshi asked the US Supreme Court to intervene in prediction markets disputes."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Kalshi Supreme Court petition",
    "topic": "justice"
   },
   {
-   "article_count": 4,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "a723dde9fc6fae0a",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-17T08:16:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=rss_markets_main"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "7135e4efbbba3f51",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-17T08:09:28+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Imperial Brands rejects £28.8bn bid from rivals",
+     "type": "international",
+     "url": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1"
+    },
     {
      "added": "2026-12-16",
      "id": "50f6a1560ccd16e8",
@@ -6145,15 +6234,27 @@
      "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "imperial-brands-takeover-bid",
    "label": "Imperial Brands takeover bid",
-   "last_reported": "2026-12-16",
-   "last_updated": "2026-12-16",
-   "outlets_today": 0,
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "a723dde9fc6fae0a"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-17T08:16:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=rss_markets_main) reported that the London-listed company stated the latest takeover approach from Altria Group and Japan Tobacco significantly undervalued it."
+    },
     {
      "articles": [
       "50f6a1560ccd16e8",
@@ -6195,7 +6296,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
    "title_from": {
     "backing": 2,
@@ -6774,8 +6875,21 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "c72688647680b3ef",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-17T03:28:01+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+    },
     {
      "added": "2026-12-17",
      "id": "dfc0d26e7c9a17db",
@@ -6816,15 +6930,27 @@
      "url": "https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "white-house-ai-safety-accord",
    "label": "White House AI safety accord",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "c72688647680b3ef"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-17T03:28:01+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss) reported that Microsoft President Brad Smith told the BBC that the tech industry is struggling with cyber-attacks."
+    },
     {
      "articles": [
       "864a589336c1b04c"
@@ -6841,7 +6967,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "White House AI safety accord",
+   "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-17",
+    "of": 2,
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss"
+   },
    "topic": "technology-policy"
   },
   {
@@ -6959,9 +7092,219 @@
    "status": "new",
    "title": "US Chinese automaker ban",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "8be302cfe9d0e59d",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-17T05:00:09+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "France’s economic woes deepen ahead of uncertain presidential election",
+     "type": "international",
+     "url": "https://www.ft.com/content/ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "d9b95e3691f8fd73",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-16T16:00:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "France’s Economic Gloom to Persist Through Presidential Election",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "france-economic-outlook-and-presidential-election",
+   "label": "France economic outlook and presidential election",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "d9b95e3691f8fd73"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-16T16:00:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election) reported that France's economy will remain listless through the first half of 2027 due to high energy and borrowing costs and hesitant investment."
+    },
+    {
+     "articles": [
+      "8be302cfe9d0e59d"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-17T05:00:09+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/ecc6c0b0-adfa-4df7-9a6f-2a48f7b89ad3?syn-25a6b1a6=1) reported that business investment has dropped as the highly indebted state withdraws support and raises taxes."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "France economic outlook and presidential election",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "5949d33b628a93d2",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-17T02:56:03+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "India tech stocks’ lead over Asian peers faces Accenture earnings test",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "37c19d20a1416bf9",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-17T01:00:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "India Tech’s Widest Lead in Asia Since 2000 Faces Accenture Test",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-17/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "india-technology-stocks-and-accenture-earnings",
+   "label": "India technology stocks and Accenture earnings",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "37c19d20a1416bf9"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-17T01:00:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-17/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test) reported that Indian technology stocks are headed for their biggest quarterly outperformance against Asian peers since 2000 ahead of Accenture Plc's earnings."
+    },
+    {
+     "articles": [
+      "5949d33b628a93d2"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-17T02:56:03+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms) reported that Nifty IT climbed as attention turns to Accenture's earnings for clues on worldwide technology spending."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "India technology stocks and Accenture earnings",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "ab52a2057bac06d5",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-17T07:29:23+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "5bb7f2880d22bca9",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-17T05:57:57+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump vetoes Epstein Files bill, setting up showdown with Congress",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/trump-vetoes-epstein-files-bill-setting-up-showdown-with-congress-5091677"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "epstein-files-bill-veto",
+   "label": "Epstein files bill veto",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ab52a2057bac06d5"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-17T07:29:23+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html) reported that President Trump vetoed a bill that would let Epstein survivors sue over withheld records, and the House plans an override vote."
+    },
+    {
+     "articles": [
+      "5bb7f2880d22bca9"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-17T05:57:57+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/trump-vetoes-epstein-files-bill-setting-up-showdown-with-congress-5091677) reported that the veto sets up a showdown with Congress."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Epstein files bill veto",
+   "topic": "politics"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-17T02:01:43+00:00"
+ "updated": "2026-12-17T10:44:52+00:00"
 }

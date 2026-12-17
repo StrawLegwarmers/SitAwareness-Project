@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 186,
+   "articles": 223,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 3,
-   "continuing": 1,
+   "calls": 2,
+   "candidates": 4,
+   "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-17",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 159,
-   "in_stories": 3,
+   "groups": 192,
+   "in_stories": 4,
    "kept": 2,
    "merged": 1,
    "new": 1,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 1,
-   "sent": 3,
+   "runs": 2,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-17T01:56:33+00:00"
+  "all": "2026-12-17T10:31:29+00:00"
  },
  "narratives": [
   {
-   "article_count": 67,
+   "article_count": 68,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "2b2187baf3094ca6",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-17T07:06:58+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds a record-breaking 22 vulnerabilities to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/205774/security/u-s-cisa-adds-a-record-breaking-22-vulnerabilities-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
     {
      "added": "2026-12-16",
      "id": "83aa9f8b35cfb99b",
@@ -1664,22 +1677,9 @@
      "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
      "type": null,
      "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
-    },
-    {
-     "added": "2026-11-26",
-     "id": "b3309653a7a93be4",
-     "lang": "en",
-     "outlet": "Infosecurity Magazine",
-     "published": "2026-11-26T14:15:00+00:00",
-     "publisher": "Infosecurity Magazine",
-     "region": null,
-     "section": "news",
-     "title": "CISA Issues Alert After Danfoss Reveals Critical Flaw in Fridge Controllers",
-     "type": null,
-     "url": "https://www.infosecurity-magazine.com/news/cisa-alert-danfoss-critical-flaw/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1691,7 +1691,7 @@
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -2097,7 +2097,7 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "covered",
    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
@@ -7619,5 +7619,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-17T01:56:52+00:00"
+ "updated": "2026-12-17T10:31:51+00:00"
 }
