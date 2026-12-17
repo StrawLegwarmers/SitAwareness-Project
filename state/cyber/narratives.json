@@ -805,25 +805,25 @@
   {
    "articles": 251,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 11,
-   "continuing": 4,
+   "calls": 4,
+   "candidates": 14,
+   "continuing": 6,
    "corroborated": 1,
    "date": "2026-12-17",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 229,
-   "in_stories": 13,
-   "kept": 9,
+   "in_stories": 16,
+   "kept": 11,
    "merged": 1,
    "new": 4,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 3,
-   "sent": 11,
+   "runs": 4,
+   "sent": 14,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-17T18:04:38+00:00"
+  "all": "2026-12-17T22:28:47+00:00"
  },
  "narratives": [
   {
-   "article_count": 68,
+   "article_count": 69,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "dcea907e2d92ffae",
+     "lang": "en",
+     "outlet": "CISA Alerts",
+     "published": "2026-12-17T12:00:00+00:00",
+     "publisher": "CISA",
+     "region": null,
+     "section": "intel",
+     "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+     "type": null,
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    },
     {
      "added": "2026-12-17",
      "id": "2b2187baf3094ca6",
@@ -1664,22 +1677,9 @@
      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
      "type": null,
      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-    },
-    {
-     "added": "2026-11-28",
-     "id": "89bbefb854de892a",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-28T18:44:38+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "U.S. CISA adds Drupal Core and GeoServer flaws to its Known Exploited Vulnerabilities catalog",
-     "type": null,
-     "url": "https://securityaffairs.com/204185/hacking/u-s-cisa-adds-drupal-core-and-geoserver-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -7655,8 +7655,34 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "89f885d16ea31acc",
+     "lang": "en",
+     "outlet": "The Register Security",
+     "published": "2026-12-17T22:02:00+00:00",
+     "publisher": "The Register",
+     "region": null,
+     "section": "news",
+     "title": "Spyware maker vibe coded a zero-click exploit in WeChat",
+     "type": null,
+     "url": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "b732b3c3f9939c8c",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-17T19:33:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "Spyware maker Candiru developed zero-click exploit targeting WeChat users, researchers say",
+     "type": null,
+     "url": "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat"
+    },
     {
      "added": "2026-12-17",
      "id": "245cac1e2ced0aa1",
@@ -7697,15 +7723,39 @@
      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 5,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "candiru-spyware-wechat-android-exploit",
    "label": "Candiru spyware WeChat Android exploit",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 3,
+   "outlets_today": 5,
    "reports": [
+    {
+     "articles": [
+      "b732b3c3f9939c8c"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-17T19:33:00+00:00",
+     "text": "[The Record](https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat) reported that researchers say spyware maker Candiru developed a zero-click exploit targeting WeChat users, and logs showed deployment against a small number of phone numbers in Israel, Finland, China, and Yemen."
+    },
+    {
+     "articles": [
+      "89f885d16ea31acc"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "The Register"
+     ],
+     "published": "2026-12-17T22:02:00+00:00",
+     "text": "[The Register](https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501) reported that spyware maker vibe coded a zero-click exploit in WeChat, providing the first public signal that spyware companies are using commercial LLMs to develop attack chains."
+    },
     {
      "articles": [
       "6a61af255b501c10"
@@ -7895,5 +7945,5 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-17T18:05:53+00:00"
+ "updated": "2026-12-17T22:29:04+00:00"
 }

@@ -805,25 +805,25 @@
   {
    "articles": 613,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 32,
-   "continuing": 12,
+   "calls": 4,
+   "candidates": 38,
+   "continuing": 17,
    "corroborated": 0,
    "date": "2026-12-17",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 553,
-   "in_stories": 57,
-   "kept": 42,
+   "in_stories": 66,
+   "kept": 47,
    "merged": 2,
-   "new": 17,
+   "new": 18,
    "rejected": 4,
    "reported_by_2": 14,
-   "runs": 3,
-   "sent": 32,
+   "runs": 4,
+   "sent": 38,
    "skipped": 1,
    "split_calls": 0,
-   "updated": 9,
+   "updated": 12,
    "waiting": 0
   },
   {
@@ -1143,7 +1143,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-17T18:16:48+00:00"
+  "all": "2026-12-17T22:35:25+00:00"
  },
  "narratives": [
   {
@@ -2193,8 +2193,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 46,
+   "article_count": 47,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "d4b0f194c24df2d3",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-17T06:42:27+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Gold edges higher, but stronger dollar and Fed hike bets limit upside",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/gold-edges-higher-but-stronger-dollar-and-fed-hike-bets-limit-upside-5091443"
+    },
     {
      "added": "2026-12-17",
      "id": "4ef86bcfa4c2719a",
@@ -2701,22 +2714,9 @@
      "title": "Gold Rises From 14-Month Low as Dip Buying Offsets Hawkish Fed",
      "type": "international",
      "url": "https://www.bloomberg.com/news/articles/2026-11-18/gold-steadies-near-14-month-low-as-fed-signals-more-rate-hikes"
-    },
-    {
-     "added": "2026-11-18",
-     "id": "2804cbbcaf85aef4",
-     "lang": "en",
-     "outlet": "Bloomberg Markets",
-     "published": "2026-11-17T23:33:52+00:00",
-     "publisher": "Bloomberg",
-     "region": null,
-     "section": "news",
-     "title": "Gold Declines to 14-Month Low as Fed Officials Signal Rate Hikes",
-     "type": "international",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-17/gold-steadies-near-14-month-low-as-rate-hike-pressure-mounts"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
@@ -2726,7 +2726,7 @@
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
    ],
@@ -2981,7 +2981,7 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-13/dollar-poised-for-best-week-in-over-a-month-on-fed-hike-bets) reported that the dollar wrapped its best week in over a month and extended a rally fueled by expectations that the Federal Reserve will increase interest rates."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
@@ -6542,8 +6542,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "b9dadbcd599fe05e",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-17T20:23:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Vail Resorts Seeks to Include Shareholder Votes to Give Chapek Board Seat",
+     "type": "international",
+     "url": "https://www.wsj.com/business/vail-resorts-seeks-to-include-shareholder-votes-to-give-chapek-board-seat-8160ef4e?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-16",
      "id": "b2a429e2df57c752",
@@ -6571,15 +6584,27 @@
      "url": "https://www.wsj.com/business/deals/vail-resorts-boardroom-battle-leads-to-vote-mix-up-setting-up-likely-challenge-13cfa4c4?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "vail-resorts-board-election",
    "label": "Vail Resorts board election",
-   "last_reported": "2026-12-16",
-   "last_updated": "2026-12-16",
-   "outlets_today": 0,
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "b9dadbcd599fe05e"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-17T20:23:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/vail-resorts-seeks-to-include-shareholder-votes-to-give-chapek-board-seat-8160ef4e?mod=pls_whats_news_us_business_f) reported that Vail Resorts said it would ask the independent inspector for its board election to include votes from a large investor that would push Bob Chapek to victory."
+    },
     {
      "articles": [
       "d2b74577fabb6f57"
@@ -6605,9 +6630,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-16/vail-resorts-board-reviews-shareholder-vote-results-video) reported that Vail Resorts' board of directors said it is reviewing initial election results."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Vail Resorts board election",
    "topic": "business"
   },
@@ -6732,8 +6757,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "53e951cd8dcd79a4",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-17T18:10:00+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html"
+    },
     {
      "added": "2026-12-16",
      "id": "7b59f00cca344398",
@@ -6761,17 +6799,31 @@
      "url": "https://www.investing.com/news/stock-market-news/volkswagen-board-clears-way-for-audi-units-first-plant-in-us-5089579"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "volkswagen-approves-new-audi-plant-in",
    "label": "Volkswagen Approves New Audi Plant in U.S.",
-   "last_updated": "2026-12-16",
-   "outlets_today": 0,
-   "reports": [],
-   "single_source_today": false,
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "53e951cd8dcd79a4"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-17T18:10:00+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html) reported that Volkswagen is to build a new Audi vehicle at EV startup Scout Motors' US plant."
+    }
+   ],
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Volkswagen Approves New Audi Plant in U.S.",
    "topic": "business"
   },
@@ -7615,8 +7667,34 @@
    "topic": "economy"
   },
   {
-   "article_count": 3,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "1b0d0678d972b65f",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-17T19:15:50+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+     "type": "international",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "84a81eca7d583aa8",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-17T18:03:37+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Lutnick grilled at Senate hearing, defends his handling of Nvidia AI chips",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=253a522c-e31c-44f5-88de-24bc242d878a&mod=mw_rss_bulletins"
+    },
     {
      "added": "2026-12-17",
      "id": "cfc0dbfe80b6dff6",
@@ -7657,15 +7735,27 @@
      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 5,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "howard-lutnick-senate-hearing-on-nvidia",
    "label": "Howard Lutnick Senate hearing on Nvidia chips",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "1b0d0678d972b65f"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-17T19:15:50+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia) reported that US commerce secretary Howard Lutnick faced bipartisan grilling and questions over personal conflicts of interest with his firm at a Senate hearing."
+    },
     {
      "articles": [
       "eae246a5fc5b8376"
@@ -8036,8 +8126,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "61e75e1341f0033c",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-17T21:25:11+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "New York passes bill targeting Amazon delivery model",
+     "type": "international",
+     "url": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1"
+    },
     {
      "added": "2026-12-17",
      "id": "d8e6d2ff63ef4256",
@@ -8063,17 +8166,42 @@
      "title": "New York City Council votes on delivery bill Amazon has fought for months",
      "type": "international",
      "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "33e6f81c61d2949f",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-17T00:54:20+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Analysis-NYC safety bill could disrupt Amazon’s low-cost delivery model",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/analysisnyc-safety-bill-could-disrupt-amazons-lowcost-delivery-model-5090574"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "new-york-city-delivery-regulation-bill",
    "label": "New York City delivery regulation bill",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "61e75e1341f0033c"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-17T21:25:11+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1) reported that New York passed legislation backed by mayor Zohran Mamdani making it mandatory for delivery operators to be licensed."
+    },
     {
      "articles": [
       "53936b91356d0c5e"
@@ -8102,7 +8230,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "New York City delivery regulation bill",
+   "title": "New York City Council votes on delivery bill Amazon has fought for months",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-17",
+    "of": 2,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html"
+   },
    "topic": "politics"
   },
   {
@@ -8162,9 +8297,69 @@
    "status": "new",
    "title": "Audi to Build ‘Rugged’ SUV in South Carolina in Bid for American Buyers",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-17",
+     "id": "61fca6bab02469b1",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-17T22:00:48+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Activist investor Elliott ramps up pressure on PepsiCo, WSJ reports",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/activist-investor-elliott-ramps-up-pressure-on-pepsico-wsj-reports-5093567"
+    },
+    {
+     "added": "2026-12-17",
+     "id": "42741b35f0a8ae84",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-17T20:47:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Activist Investor Elliott Ramps Up Pressure on PepsiCo",
+     "type": "international",
+     "url": "https://www.wsj.com/business/retail/activist-investor-elliott-ramps-up-pressure-on-pepsico-ed3a50c0?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "activist-investor-elliott-ramps-up-pressure",
+   "label": "Activist Investor Elliott Ramps Up Pressure on PepsiCo",
+   "last_reported": "2026-12-17",
+   "last_updated": "2026-12-17",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "42741b35f0a8ae84",
+      "61fca6bab02469b1"
+     ],
+     "date": "2026-12-17",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal",
+      "Investing.com"
+     ],
+     "published": "2026-12-17T20:47:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/retail/activist-investor-elliott-ramps-up-pressure-on-pepsico-ed3a50c0?mod=pls_whats_news_us_business_f), [Investing.com](https://www.investing.com/news/stock-market-news/activist-investor-elliott-ramps-up-pressure-on-pepsico-wsj-reports-5093567) reported that activist investor hedge fund Elliott has been reaching out to potential board members for PepsiCo."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Activist Investor Elliott Ramps Up Pressure on PepsiCo",
+   "topic": "business-strategic"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-17T18:17:12+00:00"
+ "updated": "2026-12-17T22:35:44+00:00"
 }
