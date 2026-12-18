@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 552,
+   "articles": 555,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 8,
-   "continuing": 4,
+   "calls": 2,
+   "candidates": 13,
+   "continuing": 6,
    "corroborated": 0,
    "date": "2026-12-18",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 490,
-   "in_stories": 14,
-   "kept": 8,
+   "groups": 496,
+   "in_stories": 23,
+   "kept": 15,
    "merged": 0,
-   "new": 3,
+   "new": 6,
    "rejected": 0,
    "reported_by_2": 5,
-   "runs": 1,
-   "sent": 8,
+   "runs": 2,
+   "sent": 13,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 3,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-18T05:59:50+00:00"
+  "all": "2026-12-18T13:29:34+00:00"
  },
  "narratives": [
   {
-   "article_count": 72,
+   "article_count": 73,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "2721423e09fa6eeb",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-18T12:56:43+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    },
     {
      "added": "2026-12-18",
      "id": "cf513f50b61120bc",
@@ -1652,29 +1665,16 @@
      "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
      "type": "specialist",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html"
-    },
-    {
-     "added": "2026-11-30",
-     "id": "a0391d0a2a67896d",
-     "lang": "en",
-     "outlet": "Bloomberg Markets",
-     "published": "2026-11-30T05:52:32+00:00",
-     "publisher": "Bloomberg",
-     "region": null,
-     "section": "news",
-     "title": "Palm Oil Price Heads for Worst Monthly Drop Since April 2025",
-     "type": "international",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-30/palm-oil-price-heads-for-worst-monthly-drop-since-april-2025"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
    "last_reported": "2026-12-18",
    "last_updated": "2026-12-18",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -2195,8 +2195,34 @@
    "topic": "energy"
   },
   {
-   "article_count": 47,
+   "article_count": 49,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "eec319c13391504b",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-18T05:17:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Gold heads for second weekly loss as Fed rate hike bets weigh on bullion",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/gold-prices-hold-gains-as-dollar-rally-stalls-tech-stocks-revive-risk-appetite-5094025"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "c7ffed9a3917d028",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-18T02:05:46+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold poised for second weekly fall as Fed rate concerns loom",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms"
+    },
     {
      "added": "2026-12-17",
      "id": "d4b0f194c24df2d3",
@@ -2690,49 +2716,35 @@
      "title": "Gold prices fall marginally, silver rises up to 0.5% on MCX: Gold Silver Rates Live Updates",
      "type": "regional",
      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-19th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/135979606.cms"
-    },
-    {
-     "added": "2026-11-19",
-     "id": "5c6209108f64bc26",
-     "lang": "en",
-     "outlet": "Investing.com Commodities",
-     "published": "2026-11-19T01:30:48+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Gold rebounds from 14-month low as bargain hunters emerge despite Fed hike risks",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/commodities-news/gold-rebounds-from-14month-low-as-bargain-hunters-emerge-despite-fed-hike-risks-5037506"
-    },
-    {
-     "added": "2026-11-19",
-     "id": "f02bd7bca299d156",
-     "lang": "en",
-     "outlet": "Bloomberg Markets",
-     "published": "2026-11-18T23:24:06+00:00",
-     "publisher": "Bloomberg",
-     "region": null,
-     "section": "news",
-     "title": "Gold Rises From 14-Month Low as Dip Buying Offsets Hawkish Fed",
-     "type": "international",
-     "url": "https://www.bloomberg.com/news/articles/2026-11-18/gold-steadies-near-14-month-low-as-fed-signals-more-rate-hikes"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
    "label": "US dollar and gold markets",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 0,
+   "outlets_today": 2,
    "previous_titles": [
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
    ],
    "reports": [
+    {
+     "articles": [
+      "c7ffed9a3917d028"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-18T02:05:46+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/commodities/news/gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/articleshow/136837354.cms) reported that gold fell Friday and extended weekly losses as inflation raised expectations for more Federal Reserve rate hikes."
+    },
     {
      "articles": [
       "4ef86bcfa4c2719a"
@@ -2985,7 +2997,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
    "title_from": {
     "backing": 2,
@@ -8507,9 +8519,219 @@
    "status": "new",
    "title": "Senoko Energy power plant expansion",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "4500826088432a88",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2026-12-18T12:00:28+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "Hong Kong luxury home rents rise 9% in third quarter, the second-fastest globally",
+     "type": "regional",
+     "url": "https://www.scmp.com/business/markets/article/3378652/hong-kong-luxury-home-rents-rise-9-third-quarter-second-fastest-globally"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "ed9bbaafe6431ba2",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-18T02:27:54+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "hong-kong-luxury-property-market",
+   "label": "Hong Kong luxury property market",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ed9bbaafe6431ba2"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-18T02:27:54+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video) reported that financial executives in Hong Kong are driving a surge in luxury property purchases after a strong year for equity offerings and trading."
+    },
+    {
+     "articles": [
+      "4500826088432a88"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "South China Morning Post"
+     ],
+     "published": "2026-12-18T12:00:28+00:00",
+     "text": "[South China Morning Post](https://www.scmp.com/business/markets/article/3378652/hong-kong-luxury-home-rents-rise-9-third-quarter-second-fastest-globally) reported that Hong Kong luxury home rents rose 9 per cent in the third quarter from a year earlier, marking the second-fastest increase among 15 major global cities."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Hong Kong luxury property market",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "f1cd856aa25ccc93",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-18T10:34:01+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "0d709c8092a979c6",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-18T07:48:21+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "elizabeth-holmes-fraud-conviction-appeal",
+   "label": "Elizabeth Holmes fraud conviction appeal",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0d709c8092a979c6"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-18T07:48:21+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss) reported that lawyers for Elizabeth Holmes have alleged that evidence central to her defense was suppressed by prosecutors."
+    },
+    {
+     "articles": [
+      "f1cd856aa25ccc93"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-18T10:34:01+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html) reported that Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction while serving a prison sentence of more than 10 years."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Elizabeth Holmes fraud conviction appeal",
+   "topic": "justice"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "c6c668455b830fb8",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-18T12:55:10+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "8927a8231d5fae1d",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-18T12:54:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
+     "type": "international",
+     "url": "https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "darden-restaurants-sales-gain-on-olive",
+   "label": "Darden Restaurants Sales Gain on Olive Garden Strength",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8927a8231d5fae1d"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-18T12:54:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/earnings/darden-restaurants-sales-gain-on-olive-garden-strength-9d820598?mod=pls_whats_news_us_business_f) reported that Darden Restaurants' second-quarter sales rose on growth across the majority of its portfolio with particular strength at Olive Garden."
+    },
+    {
+     "articles": [
+      "c6c668455b830fb8"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-18T12:55:10+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html) reported that Darden Restaurants posted same-store sales growth of 3% for its fiscal second quarter."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-18T06:00:09+00:00"
+ "updated": "2026-12-18T13:29:52+00:00"
 }

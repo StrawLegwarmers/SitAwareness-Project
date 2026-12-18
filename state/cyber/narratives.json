@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 199,
+   "articles": 219,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 3,
-   "continuing": 2,
+   "calls": 2,
+   "candidates": 10,
+   "continuing": 6,
    "corroborated": 0,
    "date": "2026-12-18",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 184,
-   "in_stories": 3,
-   "kept": 2,
+   "groups": 201,
+   "in_stories": 13,
+   "kept": 12,
    "merged": 0,
-   "new": 1,
+   "new": 4,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 1,
-   "sent": 3,
+   "reported_by_2": 2,
+   "runs": 2,
+   "sent": 10,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-18T05:54:20+00:00"
+  "all": "2026-12-18T13:20:59+00:00"
  },
  "narratives": [
   {
-   "article_count": 70,
+   "article_count": 71,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "f109e879a126c3af",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-18T08:56:08+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
+    },
     {
      "added": "2026-12-18",
      "id": "0f46cabd2822e989",
@@ -1664,34 +1677,21 @@
      "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
      "type": null,
      "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "33a2af7c90edbfb3",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-01T05:10:24+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
-   "last_reported": "2026-12-16",
+   "last_reported": "2026-12-18",
    "last_updated": "2026-12-18",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability",
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -1701,6 +1701,18 @@
     "CISA Adds Critical Azure API Flaw to KEV Catalog"
    ],
    "reports": [
+    {
+     "articles": [
+      "f109e879a126c3af"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-18T08:56:08+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) reported that the U.S. Cybersecurity and Infrastructure Security Agency added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway, and Drupal to its catalog."
+    },
     {
      "articles": [
       "2d4ad5c2b1c788ab"
@@ -2097,9 +2109,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
    "title_from": {
     "backing": 3,
@@ -6792,8 +6804,21 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "60007e4bbf55b6f6",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-17T12:30:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/"
+    },
     {
      "added": "2026-12-16",
      "id": "60ccf7631c8f18c3",
@@ -6821,15 +6846,27 @@
      "url": "https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "google-titanium-cyber-defense-ai-model",
    "label": "Google Titanium cyber defense AI model",
-   "last_reported": "2026-12-16",
-   "last_updated": "2026-12-16",
-   "outlets_today": 0,
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "60007e4bbf55b6f6"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-17T12:30:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/) reported that Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems."
+    },
     {
      "articles": [
       "ef68979f2133a5d5"
@@ -6855,9 +6892,9 @@
      "text": "[CyberScoop](https://cyberscoop.com/google-debuts-gemini-titanium-ai-cyber-defense-fairwind-beacon/) reported that access to Titanium will run through a new Fairwind Beacon tier for critical infrastructure operators, allied governments, and authorized red-team providers."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Google Titanium cyber defense AI model",
    "topic": "technology-policy"
   },
@@ -7108,8 +7145,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "2a32f3b5df613c68",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-18T12:47:39+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Commercial spyware vendor Candiru Used Zero-Click Exploit to Target WeChat Android Users",
+     "type": null,
+     "url": "https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html"
+    },
     {
      "added": "2026-12-17",
      "id": "89f885d16ea31acc",
@@ -7176,15 +7226,27 @@
      "url": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "candiru-spyware-wechat-android-exploit",
    "label": "Candiru spyware WeChat Android exploit",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 0,
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "2a32f3b5df613c68"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-18T12:47:39+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/205878/uncategorized/commercial-spyware-vendor-candiru-used-zero-click-exploit-to-target-wechat-android-users.html) reported that Citizen Lab uncovered Candiru's zero-click WeChat exploit and warned that AI could reshape the mercenary spyware industry."
+    },
     {
      "articles": [
       "b732b3c3f9939c8c"
@@ -7246,9 +7308,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/candiru-android-zero-click-exploit/) reported that the zero-click remote code execution exploit targeting WeChat’s Android app through its friend-request system was named BADFRIE."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
    "title_from": {
     "backing": 2,
@@ -7326,8 +7388,21 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "f81ac538a995b0ae",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-18T09:14:20+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Google Faces Record $1 Billion Penalty Over Gemini and Children’s Privacy",
+     "type": null,
+     "url": "https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html"
+    },
     {
      "added": "2026-12-17",
      "id": "c932ff5667188a72",
@@ -7355,15 +7430,27 @@
      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "google-ftc-gemini-privacy-settlement",
    "label": "Google FTC Gemini privacy settlement",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 0,
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "f81ac538a995b0ae"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-18T09:14:20+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/205849/laws-and-regulations/google-faces-record-1-billion-penalty-over-gemini-and-childrens-privacy.html) reported that Google will pay a record $1 billion to settle FTC charges that it switched Gemini on by default for children under 13 without parental consent."
+    },
     {
      "articles": [
       "a23e2a66542ee322"
@@ -7389,9 +7476,9 @@
      "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/) reported that the Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it violated the Children's Online Privacy Protection Rule."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Google FTC Gemini privacy settlement",
    "topic": "technology-policy"
   },
@@ -7464,9 +7551,232 @@
    "status": "new",
    "title": "Node.js JSON.parse vulnerability",
    "topic": "cyber"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "a87f22d097e0b233",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-18T08:13:51+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "1Password links November security breach to fake job interview",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+    },
+    {
+     "added": "2026-12-18",
+     "dates": [
+      "2026-12-17"
+     ],
+     "id": "a617a040e2dcde70",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-18T06:04:58+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+     "added": "2026-12-18",
+     "dates": [
+      "2026-12-17"
+     ],
+     "id": "8875bd56cbc2c796",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-18T04:40:41+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
+     "type": null,
+     "url": "https://cybersecuritynews.com/1password-breach/"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "1password-data-breach-2",
+   "label": "1Password data breach",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "8875bd56cbc2c796"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-18T04:40:41+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/1password-breach/) reported that a fake LinkedIn job interview gave an attacker entry into 1Password's development systems, exposing customer emails and account details."
+    },
+    {
+     "articles": [
+      "a617a040e2dcde70"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-18T06:04:58+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html) reported that an attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records."
+    },
+    {
+     "articles": [
+      "a87f22d097e0b233"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-18T08:13:51+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/) reported that 1Password stated attackers who stole customer data in a November breach first infected a developer's personal computer with malware in a fake job interview."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-18",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+   },
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "cc950fa3262fc770",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-18T10:55:29+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Russian cybercriminal who funded SCADA attacks on oil and gas sites gets 100 months behind bars",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "ab5695b1c8411a84",
+     "lang": "en",
+     "outlet": "CyberScoop",
+     "published": "2026-12-17T23:20:14+00:00",
+     "publisher": "CyberScoop",
+     "region": null,
+     "section": "news",
+     "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+     "type": null,
+     "url": "https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "russian-man-gets-100-months-in",
+   "label": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ab5695b1c8411a84"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "CyberScoop"
+     ],
+     "published": "2026-12-17T23:20:14+00:00",
+     "text": "[CyberScoop](https://cyberscoop.com/russian-access-broker-artem-revenskii-100-months-prison-sector16-scada/) reported that a 31-year-old Russian man was sentenced to 100 months in prison for conspiring with a Russian government-sponsored hacking group to attack oil and gas infrastructure."
+    },
+    {
+     "articles": [
+      "cc950fa3262fc770"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-18T10:55:29+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/18/russian-cybercriminal-scada-attacks/) reported that a Russian cybercriminal who funded SCADA attacks on oil and gas facilities received 100 months behind bars after trying to sell one of the attacks."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Russian man gets 100 months in prison for role in oil and gas hacking conspiracy",
+   "topic": "crime"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "077f11f1f34a95d7",
+     "lang": "en",
+     "outlet": "Kaspersky Securelist",
+     "published": "2026-12-18T08:00:20+00:00",
+     "publisher": "Kaspersky",
+     "region": null,
+     "section": "intel",
+     "title": "A new Rekoobe variant seen in the wild",
+     "type": null,
+     "url": "https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "kaspersky-discovers-new-rekoobe-backdoor-variant",
+   "label": "Kaspersky discovers new Rekoobe backdoor variant",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "077f11f1f34a95d7"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Kaspersky"
+     ],
+     "published": "2026-12-18T08:00:20+00:00",
+     "text": "[Kaspersky](https://securelist.com/new-rekoobe-variant-linux-backdoor/122374/) reported that Kaspersky GERT discovered a new variant of the Rekoobe backdoor targeting Linux systems, based on open-source Tiny SHell and using XOR and AES encryption."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Kaspersky discovers new Rekoobe backdoor variant",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-18T05:54:37+00:00"
+ "updated": "2026-12-18T13:21:39+00:00"
 }
