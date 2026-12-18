@@ -2,6 +2,22 @@
  "archived": [
   {
    "article_count": 2,
+   "first_seen": "2026-12-13",
+   "group": "all",
+   "id": "canada-india-trade-agreement",
+   "last_updated": "2026-12-13",
+   "title": "Canada India trade agreement"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-13",
+   "group": "all",
+   "id": "serbia-defense-plant-explosions",
+   "last_updated": "2026-12-13",
+   "title": "Serbia defense plant explosions"
+  },
+  {
+   "article_count": 2,
    "first_seen": "2026-12-12",
    "group": "all",
    "id": "pepsico-s-board-considers-replacements-for",
@@ -783,25 +799,33 @@
    "id": "ford-vehicle-production-end-in-germany",
    "last_updated": "2026-12-03",
    "title": "Ford Motor to End Vehicle Production in Germany"
-  },
-  {
-   "article_count": 5,
-   "first_seen": "2026-12-01",
-   "group": "all",
-   "id": "thames-water-rescue-plans",
-   "last_updated": "2026-12-03",
-   "title": "Thames Water creditors offer government ‘golden share’ in rescue plan"
-  },
-  {
-   "article_count": 7,
-   "first_seen": "2026-12-01",
-   "group": "all",
-   "id": "south-korea-exports-milestone",
-   "last_updated": "2026-12-03",
-   "title": "South Korea’s Exports Top $1 Trillion for First Time as Chip Shipments Surge"
   }
  ],
  "coverage": [
+  {
+   "articles": 552,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 8,
+   "continuing": 4,
+   "corroborated": 0,
+   "date": "2026-12-18",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 490,
+   "in_stories": 14,
+   "kept": 8,
+   "merged": 0,
+   "new": 3,
+   "rejected": 0,
+   "reported_by_2": 5,
+   "runs": 1,
+   "sent": 8,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 3,
+   "waiting": 0
+  },
   {
    "articles": 613,
    "attached_by_code": 0,
@@ -1113,42 +1137,54 @@
    "split_calls": 0,
    "updated": 5,
    "waiting": 0
-  },
-  {
-   "articles": 605,
-   "attached_by_code": 0,
-   "calls": 8,
-   "candidates": 38,
-   "continuing": 13,
-   "corroborated": 1,
-   "date": "2026-12-04",
-   "dropped": 0,
-   "errors": [
-    "call 1: HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
-   ],
-   "failed_calls": 1,
-   "groups": 556,
-   "in_stories": 65,
-   "kept": 41,
-   "merged": 2,
-   "new": 18,
-   "rejected": 6,
-   "reported_by_2": 5,
-   "runs": 8,
-   "sent": 38,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 11,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-17T22:35:25+00:00"
+  "all": "2026-12-18T05:59:50+00:00"
  },
  "narratives": [
   {
-   "article_count": 69,
+   "article_count": 72,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "cf513f50b61120bc",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-18T05:50:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "6483944e92f372ec",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-18T04:36:21+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "b948351294664e16",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-18T02:08:05+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Oil slips but Middle East tanker attacks reboot risk premium",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms"
+    },
     {
      "added": "2026-12-17",
      "id": "59e7ad5c4a5f4a06",
@@ -1629,55 +1665,16 @@
      "title": "Palm Oil Price Heads for Worst Monthly Drop Since April 2025",
      "type": "international",
      "url": "https://www.bloomberg.com/news/articles/2026-11-30/palm-oil-price-heads-for-worst-monthly-drop-since-april-2025"
-    },
-    {
-     "added": "2026-11-30",
-     "id": "1c78735b9e1e7562",
-     "lang": "en",
-     "outlet": "Investing.com Commodities",
-     "published": "2026-11-30T01:49:08+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Oil heads for first monthly loss in five on Middle East exports",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports-5054808"
-    },
-    {
-     "added": "2026-11-30",
-     "id": "8f1b3ed01a8463ee",
-     "lang": "en",
-     "outlet": "Investing.com Commodities",
-     "published": "2026-11-30T01:17:47+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/commodities-news/oil-heads-for-first-monthly-drop-since-june-as-gulf-exports-recover-surplus-looms-5054795"
-    },
-    {
-     "added": "2026-11-27",
-     "id": "371a6238061bd934",
-     "lang": "en",
-     "outlet": "WSJ US Business",
-     "published": "2026-11-27T08:27:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Rise Ahead of OPEC+ Meeting as Middle East Supply Risks Persist",
-     "type": "international",
-     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-ahead-of-opec-meeting-as-middle-east-supply-risks-persist-63fbb550?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 5,
+   "articles_today": 3,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 5,
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 3,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1685,9 +1682,26 @@
     "Oil heads for first monthly drop since June as Gulf exports recover, surplus looms",
     "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
     "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
-    "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks"
+    "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
+    "Oil prices surge 3% as Iran escalates attacks on Middle East tankers"
    ],
    "reports": [
+    {
+     "articles": [
+      "6483944e92f372ec",
+      "b948351294664e16",
+      "cf513f50b61120bc"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "ET Markets",
+      "Investing.com",
+      "Oilprice.com"
+     ],
+     "published": "2026-12-18T02:08:05+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/commodities/news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium/articleshow/136837412.cms), [Investing.com](https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046), [Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html) reported that oil prices headed for a weekly gain as Middle East tanker attacks fueled supply concerns."
+    },
     {
      "articles": [
       "2edaf7a729cde294"
@@ -2165,30 +2179,18 @@
      ],
      "published": "2026-11-23T09:09:00+00:00",
      "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-prices-edge-lower-as-traders-weigh-supply-surplus-gulf-attacks-6861119f?mod=pls_whats_news_us_business_f) reported that oil prices edged lower as traders weighed supply surplus and Gulf attacks."
-    },
-    {
-     "articles": [
-      "ef473c6e9c2f3ed4"
-     ],
-     "date": "2026-11-20",
-     "group": "all",
-     "outlets": [
-      "Wall Street Journal"
-     ],
-     "published": "2026-11-20T15:00:00+00:00",
-     "text": "[Wall Street Journal](https://www.wsj.com/finance/commodities-futures/oil-rises-amid-middle-east-tensions-cdf9de83?mod=pls_whats_news_us_business_f) reported that crude futures headed for a third consecutive weekly loss with increasing supply out of the Middle East outweighing concerns about conflict in the region."
     }
    ],
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+   "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
    "title_from": {
-    "backing": 3,
-    "date": "2026-12-17",
-    "of": 4,
-    "outlet": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html"
+    "backing": 2,
+    "date": "2026-12-18",
+    "of": 2,
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046"
    },
    "topic": "energy"
   },
@@ -2716,7 +2718,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-11-18/gold-steadies-near-14-month-low-as-fed-signals-more-rate-hikes"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
@@ -2726,7 +2728,7 @@
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 2,
+   "outlets_today": 0,
    "previous_titles": [
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
    ],
@@ -2983,7 +2985,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
    "title_from": {
     "backing": 2,
@@ -2995,8 +2997,34 @@
    "topic": "markets"
   },
   {
-   "article_count": 60,
+   "article_count": 62,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "495e18cff8490ead",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-17T15:35:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia’s stock heads for its biggest gain since the day of Jensen Huang’s return",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "a45569323a0b485e",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-17T15:34:50+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Nvidia’s stock is having its best day since Jensen Huang’s reinstatement as CEO",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=830ab5be-f345-46d8-b3ef-f4349ef78bf3&mod=mw_rss_bulletins"
+    },
     {
      "added": "2026-12-16",
      "id": "93425a03bf42b47e",
@@ -3493,41 +3521,15 @@
      "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling",
      "type": "international",
      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=fd0c49e9-28e2-479c-ae5e-67715eb6c5f0&mod=mw_rss_bulletins"
-    },
-    {
-     "added": "2026-12-03",
-     "id": "771450f7e31b83ef",
-     "lang": "en",
-     "outlet": "MarketWatch Bulletins",
-     "published": "2026-12-02T20:39:29+00:00",
-     "publisher": "MarketWatch",
-     "region": null,
-     "section": "news",
-     "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday",
-     "type": "international",
-     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=7bcccfbc-4f67-42a4-977b-fb3fa1aa9c54&mod=mw_rss_bulletins"
-    },
-    {
-     "added": "2026-12-03",
-     "id": "40d9f5f1725fd117",
-     "lang": "en",
-     "outlet": "MarketWatch Top Stories",
-     "published": "2026-12-02T20:33:00+00:00",
-     "publisher": "MarketWatch",
-     "region": null,
-     "section": "news",
-     "title": "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
-     "type": "international",
-     "url": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
    "label": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-   "last_reported": "2026-12-16",
-   "last_updated": "2026-12-16",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
    "merged": [
     "jensen-huang-tells-lawmakers-nvidia-didn",
     "nvidia-congressional-investigation",
@@ -3536,13 +3538,26 @@
     "nvidia-capitol-hill-hearings",
     "trump-says-he-saw-nothing-criminal"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
     "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
     "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday"
    ],
    "reports": [
+    {
+     "articles": [
+      "495e18cff8490ead",
+      "a45569323a0b485e"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-17T15:34:50+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/bulletins/redirect/go?g=830ab5be-f345-46d8-b3ef-f4349ef78bf3&mod=mw_rss_bulletins) reported that Nvidia stock experienced its best day and biggest gain since Jensen Huang's return."
+    },
     {
      "articles": [
       "03c858c734aa884e",
@@ -4007,9 +4022,9 @@
      "text": "[The Guardian](https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels) reported that Nvidia CEO Jensen Huang will answer questions from three House panels regarding chip smuggling to China."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
    "title_from": {
     "backing": 6,
@@ -4396,66 +4411,6 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-13",
-     "id": "b17d31aed42edf73",
-     "lang": "en",
-     "outlet": "FT Companies",
-     "published": "2026-12-13T13:26:28+00:00",
-     "publisher": "Financial Times",
-     "region": null,
-     "section": "news",
-     "title": "Serbia seeks cause of arms factory explosions as death toll rises",
-     "type": "international",
-     "url": "https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1"
-    },
-    {
-     "added": "2026-12-13",
-     "id": "ed00f399215adadb",
-     "lang": "en",
-     "outlet": "Bloomberg Markets",
-     "published": "2026-12-12T07:04:45+00:00",
-     "publisher": "Bloomberg",
-     "region": null,
-     "section": "news",
-     "title": "Death Toll Rises as Serbia Probes Cause of Defense Plant Blast",
-     "type": "international",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-13",
-   "group": "all",
-   "id": "serbia-defense-plant-explosions",
-   "label": "Serbia defense plant explosions",
-   "last_reported": "2026-12-13",
-   "last_updated": "2026-12-13",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "b17d31aed42edf73",
-      "ed00f399215adadb"
-     ],
-     "date": "2026-12-13",
-     "group": "all",
-     "outlets": [
-      "Bloomberg",
-      "Financial Times"
-     ],
-     "published": "2026-12-12T07:04:45+00:00",
-     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-12/serbia-defense-factory-blasts-injure-many-force-evacuations) reported that Serbia declared three days of national mourning while investigating the cause of a series of blasts at a large explosives manufactu. [Financial Times](https://www.ft.com/content/5a81f058-c7b0-444c-86d3-c5d6a9ad548a?syn-25a6b1a6=1) said that thirteen people were confirmed dead and almost 2,000 injured as a result of blasts outside Belgrade."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Serbia defense plant explosions",
-   "topic": "business-strategic"
-  },
-  {
    "article_count": 4,
    "articles": [
     {
@@ -4552,66 +4507,6 @@
    "status": "unchanged",
    "title": "AstraZeneca acquisition of Rhythm",
    "topic": "business"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-13",
-     "id": "8521e8dc2d052b51",
-     "lang": "en",
-     "outlet": "Investing.com Economy",
-     "published": "2026-12-13T13:00:24+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762"
-    },
-    {
-     "added": "2026-12-13",
-     "id": "e18468bab0685cfc",
-     "lang": "en",
-     "outlet": "CNBC Top News",
-     "published": "2026-12-13T07:50:02+00:00",
-     "publisher": "CNBC",
-     "region": null,
-     "section": "news",
-     "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-     "type": "international",
-     "url": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-13",
-   "group": "all",
-   "id": "canada-india-trade-agreement",
-   "label": "Canada India trade agreement",
-   "last_reported": "2026-12-13",
-   "last_updated": "2026-12-13",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "8521e8dc2d052b51",
-      "e18468bab0685cfc"
-     ],
-     "date": "2026-12-13",
-     "group": "all",
-     "outlets": [
-      "CNBC",
-      "Investing.com"
-     ],
-     "published": "2026-12-13T07:50:02+00:00",
-     "text": "[CNBC](https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html), [Investing.com](https://www.investing.com/news/economy-news/canada-clinches-india-trade-deal-with-farm-tariff-concessions-investment-pledges-5083762) reported that Canada and India clinched a trade deal with farm tariff concessions and investment pledges. [CNBC](https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html) added that Canadian Prime Minister Mark Carney said negotiations will eliminate or reduce tariffs on 95% of bilateral trade."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Canada India trade agreement",
-   "topic": "economy"
   },
   {
    "article_count": 4,
@@ -5309,14 +5204,14 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "federal-reserve-interest-rate-path",
    "label": "Federal Reserve interest rate path",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5417,7 +5312,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
    "title_from": {
     "backing": 2,
@@ -5574,14 +5469,14 @@
      "url": "https://www.cnbc.com/2026/12/14/chipotle-to-remove-nonstick-cooking-surface-after-online-backlash.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "chipotle-grill-equipment-change",
    "label": "Chipotle grill equipment change",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5620,9 +5515,9 @@
      "text": "[Wall Street Journal](https://www.wsj.com/business/hospitality/chipotle-to-remove-nonstick-coating-from-grills-after-customer-backlash-ff50ab58?mod=pls_whats_news_us_business_f) reported that the burrito chain will remove nonstick coating from grills after customer backlash."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Chipotle grill equipment change",
    "topic": "business"
   },
@@ -5822,14 +5717,14 @@
      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-at-one-year-high-pressure-ahead-from-central-bank-rate-moves/articleshow/136744381.cms"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "dollar-at-one-year-high-pressure",
    "label": "Dollar at one-year high; pressure ahead from central bank rate moves",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5858,7 +5753,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Dollar at one-year high; pressure ahead from central bank rate moves",
    "topic": "markets"
   },
@@ -6188,14 +6083,14 @@
      "url": "https://www.cnbc.com/2026/12/15/kalshi-asks-supreme-court-to-send-rulings-on-sports-contracts-back-to-appeals-courts.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "kalshi-supreme-court-petition",
    "label": "Kalshi Supreme Court petition",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6234,9 +6129,9 @@
      "text": "[Investing.com](https://www.investing.com/news/stock-market-news/kalshi-asks-us-supreme-court-to-intervene-in-prediction-markets-disputes-5088520) reported that Kalshi asked the US Supreme Court to intervene in prediction markets disputes."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Kalshi Supreme Court petition",
    "topic": "justice"
   },
@@ -6322,14 +6217,14 @@
      "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "imperial-brands-takeover-bid",
    "label": "Imperial Brands takeover bid",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6384,7 +6279,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
    "title_from": {
     "backing": 2,
@@ -6584,14 +6479,14 @@
      "url": "https://www.wsj.com/business/deals/vail-resorts-boardroom-battle-leads-to-vote-mix-up-setting-up-likely-challenge-13cfa4c4?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "vail-resorts-board-election",
    "label": "Vail Resorts board election",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6630,9 +6525,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-16/vail-resorts-board-reviews-shareholder-vote-results-video) reported that Vail Resorts' board of directors said it is reviewing initial election results."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Vail Resorts board election",
    "topic": "business"
   },
@@ -6799,14 +6694,14 @@
      "url": "https://www.investing.com/news/stock-market-news/volkswagen-board-clears-way-for-audi-units-first-plant-in-us-5089579"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "volkswagen-approves-new-audi-plant-in",
    "label": "Volkswagen Approves New Audi Plant in U.S.",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6821,9 +6716,9 @@
      "text": "[CNBC](https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html) reported that Volkswagen is to build a new Audi vehicle at EV startup Scout Motors' US plant."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Volkswagen Approves New Audi Plant in U.S.",
    "topic": "business"
   },
@@ -6987,14 +6882,14 @@
      "url": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "charles-schwab-platform-outage",
    "label": "Charles Schwab platform outage",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7035,7 +6930,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Charles Schwab platform outage",
    "topic": "infrastructure"
   },
@@ -7095,14 +6990,14 @@
      "url": "https://www.investing.com/news/stock-market-news/trump-says-microsoft-amazon-to-join-white-house-ai-accord-5091393"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "white-house-ai-safety-accord",
    "label": "White House AI safety accord",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7131,7 +7026,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
    "title_from": {
     "backing": 2,
@@ -7172,14 +7067,14 @@
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Recover-After-Surprise-US-Crude-Inventory-Draw.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "us-crude-oil-inventory-draw",
    "label": "US crude oil inventory draw",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7196,7 +7091,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "US crude oil inventory draw",
    "topic": "energy"
   },
@@ -7230,14 +7125,14 @@
      "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-chinese-car-ban-through-at-least-2042-5091325"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "us-chinese-automaker-ban",
    "label": "US Chinese automaker ban",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7254,7 +7149,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "US Chinese automaker ban",
    "topic": "economy"
   },
@@ -7288,14 +7183,14 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-16/france-s-economic-gloom-to-persist-through-presidential-election"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "france-economic-outlook-and-presidential-election",
    "label": "France economic outlook and presidential election",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7324,7 +7219,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "France economic outlook and presidential election",
    "topic": "economy"
   },
@@ -7358,14 +7253,14 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-17/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "india-technology-stocks-and-accenture-earnings",
    "label": "India technology stocks and Accenture earnings",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7394,13 +7289,26 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "India technology stocks and Accenture earnings",
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "f028dd87ab259d09",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-18T03:24:57+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Congress overrides Trump veto on Epstein Files bill",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/congress-overrides-trump-veto-on-epstein-files-bill-5094125"
+    },
     {
      "added": "2026-12-17",
      "id": "ab52a2057bac06d5",
@@ -7428,15 +7336,27 @@
      "url": "https://www.investing.com/news/economy-news/trump-vetoes-epstein-files-bill-setting-up-showdown-with-congress-5091677"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 1,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "epstein-files-bill-veto",
    "label": "Epstein files bill veto",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "f028dd87ab259d09"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-18T03:24:57+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/congress-overrides-trump-veto-on-epstein-files-bill-5094125) reported that Congress overrode the Trump veto on the Epstein Files bill."
+    },
     {
      "articles": [
       "ab52a2057bac06d5"
@@ -7462,9 +7382,9 @@
      "text": "[Investing.com](https://www.investing.com/news/economy-news/trump-vetoes-epstein-files-bill-setting-up-showdown-with-congress-5091677) reported that the veto sets up a showdown with Congress."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "updated",
    "title": "Epstein files bill veto",
    "topic": "politics"
   },
@@ -7524,14 +7444,14 @@
      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=74ba0b74-9f25-43f0-acc5-1dcab1877e8e&mod=mw_rss_bulletins"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "moderna-and-merck-cancer-vaccine-trial",
    "label": "Moderna and Merck cancer vaccine trial",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7572,7 +7492,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Moderna's stock jumps over 30% as cancer vaccine shows 'encouraging' results",
    "title_from": {
     "backing": 2,
@@ -7626,14 +7546,14 @@
      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "treasury-european-bond-yields-rise-ahead",
    "label": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7662,7 +7582,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
    "topic": "economy"
   },
@@ -7735,14 +7655,14 @@
      "url": "https://www.cnbc.com/2026/12/17/tim-scott-lutnick-chip-exports-china.html"
     }
    ],
-   "articles_today": 5,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "howard-lutnick-senate-hearing-on-nvidia",
    "label": "Howard Lutnick Senate hearing on Nvidia chips",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7795,7 +7715,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Howard Lutnick Senate hearing on Nvidia chips",
    "topic": "technology-policy"
   },
@@ -7829,14 +7749,14 @@
      "url": "https://www.ft.com/content/d5d6b14c-ba4d-4dc0-bdee-ff09e0190c2f?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "google-agrees-to-allow-schools-to",
    "label": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7865,7 +7785,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Google agrees to allow schools to turn off AI features in $1bn US settlement",
    "topic": "technology-policy"
   },
@@ -7899,14 +7819,14 @@
      "url": "https://www.investing.com/news/commodities-news/iea-sees-record-coal-demand-in-2026-at-89-billion-tonnes-93CH-5091703"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "global-coal-demand-report",
    "label": "Global coal demand report",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7935,7 +7855,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Global coal demand report",
    "topic": "energy"
   },
@@ -7969,14 +7889,14 @@
      "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "india-and-european-union-trade-deal",
    "label": "India and European Union trade deal",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -8005,7 +7925,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "India and European Union trade deal",
    "topic": "economy"
   },
@@ -8039,14 +7959,14 @@
      "url": "https://www.investing.com/news/stock-market-news/stellantis-recalls-87793-us-vehicles-over-brake-and-airbag-defects-93CH-5092020"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "stellantis-vehicle-recall",
    "label": "Stellantis vehicle recall",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -8063,7 +7983,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Stellantis vehicle recall",
    "topic": "business"
   },
@@ -8097,14 +8017,14 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-17/bank-of-england-holds-rates-says-february-hike-is-possible"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "bank-of-england-interest-rate-decision",
    "label": "Bank of England interest rate decision",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -8121,7 +8041,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Bank of England interest rate decision",
    "topic": "economy"
   },
@@ -8181,14 +8101,14 @@
      "url": "https://www.investing.com/news/stock-market-news/analysisnyc-safety-bill-could-disrupt-amazons-lowcost-delivery-model-5090574"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "new-york-city-delivery-regulation-bill",
    "label": "New York City delivery regulation bill",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -8229,7 +8149,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "New York City Council votes on delivery bill Amazon has fought for months",
    "title_from": {
     "backing": 2,
@@ -8270,14 +8190,14 @@
      "url": "https://www.wsj.com/business/autos/audi-to-build-rugged-suv-in-south-carolina-in-bid-for-american-buyers-22810733?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "audi-to-build-rugged-suv-in",
    "label": "Audi to Build ‘Rugged’ SUV in South Carolina in Bid for American Buyers",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -8294,7 +8214,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Audi to Build ‘Rugged’ SUV in South Carolina in Bid for American Buyers",
    "topic": "business"
   },
@@ -8328,14 +8248,14 @@
      "url": "https://www.wsj.com/business/retail/activist-investor-elliott-ramps-up-pressure-on-pepsico-ed3a50c0?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "activist-investor-elliott-ramps-up-pressure",
    "label": "Activist Investor Elliott Ramps Up Pressure on PepsiCo",
    "last_reported": "2026-12-17",
    "last_updated": "2026-12-17",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -8354,12 +8274,242 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Activist Investor Elliott Ramps Up Pressure on PepsiCo",
    "topic": "business-strategic"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "d70377e96d706843",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-17T21:20:29+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "1eaf22c15ee57750",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-17T13:42:07+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
+     "type": "international",
+     "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "lutnick-spars-with-us-lawmakers-in",
+   "label": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "1eaf22c15ee57750"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-17T13:42:07+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1) reported that official testified before Congress over how sophisticated AI chips fell into the hands of Chinese companies."
+    },
+    {
+     "articles": [
+      "d70377e96d706843"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-17T21:20:29+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss) reported that Lutnick faced calls to quit as he rejected blame for Nvidia chip smuggling."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
+   "topic": "business-strategic"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "eb8631cad6b6e34a",
+     "lang": "en",
+     "outlet": "FT Global Economy",
+     "published": "2026-12-18T04:19:52+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Bank of Japan raises rates to 31-year high",
+     "type": "international",
+     "url": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "02d3fb0e3cc36c1e",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-18T03:58:03+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "99a819a8e391ad1f",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-18T03:48:35+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023-5093988"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "8bd8f8f960c83de5",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-18T02:03:18+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Yen sags as markets brace for BOJ hike, dollar eyes best run since 2023",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "bank-of-japan-interest-rate-hike",
+   "label": "Bank of Japan interest rate hike",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 4,
+   "reports": [
+    {
+     "articles": [
+      "8bd8f8f960c83de5",
+      "99a819a8e391ad1f"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "ET Markets",
+      "Investing.com"
+     ],
+     "published": "2026-12-18T02:03:18+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023/articleshow/136837330.cms), [Investing.com](https://www.investing.com/news/economy-news/yen-sags-as-markets-brace-for-boj-hike-dollar-eyes-best-run-since-2023-5093988) reported that the yen held ground and remained close to a four-month low as investors waited for the Bank of Japan policy announcement."
+    },
+    {
+     "articles": [
+      "02d3fb0e3cc36c1e",
+      "eb8631cad6b6e34a"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Financial Times"
+     ],
+     "published": "2026-12-18T03:58:03+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html), [Financial Times](https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1) reported that the Bank of Japan raised rates to a 31-year high as Japanese inflation accelerated."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Bank of Japan interest rate hike",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "1655e1cbaf895633",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-18T04:15:57+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Sembcorp-backed Senoko plans $1.9 bln investment in Singapore gas power",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/sembcorpbacked-senoko-plans-19-bln-investment-in-singapore-gas-power-5094183"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "844544cde2c14ab6",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-18T03:38:26+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Singapore’s Senoko Plans Power Plant Expansion as Demand Grows",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/singapore-s-senoko-plans-power-plant-expansion-as-demand-grows"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "senoko-energy-power-plant-expansion",
+   "label": "Senoko Energy power plant expansion",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "1655e1cbaf895633",
+      "844544cde2c14ab6"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-12-18T03:38:26+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-18/singapore-s-senoko-plans-power-plant-expansion-as-demand-grows), [Investing.com](https://www.investing.com/news/stock-market-news/sembcorpbacked-senoko-plans-19-bln-investment-in-singapore-gas-power-5094183) reported that Senoko Energy plans to invest as much as $1.9 billion in new gas-fired power capacity in Singapore."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Senoko Energy power plant expansion",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-17T22:35:44+00:00"
+ "updated": "2026-12-18T06:00:09+00:00"
 }
