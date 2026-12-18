@@ -805,25 +805,25 @@
   {
    "articles": 219,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 10,
-   "continuing": 6,
+   "calls": 3,
+   "candidates": 16,
+   "continuing": 8,
    "corroborated": 0,
    "date": "2026-12-18",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 201,
-   "in_stories": 13,
-   "kept": 12,
+   "in_stories": 21,
+   "kept": 18,
    "merged": 0,
-   "new": 4,
+   "new": 8,
    "rejected": 0,
    "reported_by_2": 2,
-   "runs": 2,
-   "sent": 10,
+   "runs": 3,
+   "sent": 16,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,28 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-18T13:20:59+00:00"
+  "all": "2026-12-18T20:03:09+00:00"
  },
  "narratives": [
   {
-   "article_count": 71,
+   "article_count": 72,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "dates": [
+      "2026-12-17"
+     ],
+     "id": "1ff1fbed3ba3e095",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-18T09:36:40+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Warns of Three Actively Exploited Flaws Affecting Barracuda, Ping Identity and Drupal",
+     "type": null,
+     "url": "https://cybersecuritynews.com/cisa-warns-of-three-actively-exploited-flaws/"
+    },
     {
      "added": "2026-12-18",
      "id": "f109e879a126c3af",
@@ -1664,22 +1680,9 @@
      "title": "CISA orders federal agencies to patch HFS servers by Thursday",
      "type": null,
      "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "d9b87ab8ada14fc8",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-01T06:20:22+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1691,14 +1694,15 @@
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 2,
+   "outlets_today": 3,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
     "CISA Adds 10 Flaws from Danfoss, HPE, Mitel MiCollab and Vates Xen to Exploited Catalog",
     "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
     "CISA Warns of Microsoft Azure API Authorization Vulnerability Exploited in Attacks",
-    "CISA Adds Critical Azure API Flaw to KEV Catalog"
+    "CISA Adds Critical Azure API Flaw to KEV Catalog",
+    "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks"
    ],
    "reports": [
     {
@@ -2112,13 +2116,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks",
+   "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
    "title_from": {
-    "backing": 3,
-    "date": "2026-12-16",
-    "of": 3,
+    "backing": 2,
+    "date": "2026-12-18",
+    "of": 2,
     "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/cisa-flags-critical-vmware-vcenter-and.html"
+    "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
    }
   },
   {
@@ -7553,8 +7557,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "38c02665fbed8c47",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-18T14:31:09+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Fake Job Interview Led to 1Password Data Breach",
+     "type": null,
+     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+    },
     {
      "added": "2026-12-18",
      "id": "a87f22d097e0b233",
@@ -7601,14 +7618,14 @@
      "url": "https://cybersecuritynews.com/1password-breach/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "1password-data-breach-2",
    "label": "1Password data breach",
    "last_reported": "2026-12-18",
    "last_updated": "2026-12-18",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "reports": [
     {
      "articles": [
@@ -7774,9 +7791,239 @@
    "status": "new",
    "title": "Kaspersky discovers new Rekoobe backdoor variant",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "8f9c7e19d1822601",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-18T14:26:44+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Use Fake Atlantic Council Meetings to Infect Computers With Dangerous Backdoors",
+     "type": null,
+     "url": "https://cybersecuritynews.com/fake-atlantic-council-meetings/"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "5fd934b2289cd6fc",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-18T11:37:38+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "iranian-cyber-espionage-campaign",
+   "label": "Iranian cyber espionage campaign",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "5fd934b2289cd6fc"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-18T11:37:38+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html) reported that a suspected Iranian cyber espionage campaign utilized fake Atlantic Council and CBS News pages to host backdoors for macOS and Windows."
+    },
+    {
+     "articles": [
+      "8f9c7e19d1822601"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-18T14:26:44+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/fake-atlantic-council-meetings/) reported that hackers deployed a fake Atlantic Council meeting portal, tracked as RandApp, to deliver backdoors to Mac and Windows computers."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Iranian cyber espionage campaign",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "f5646c85f9c7f5df",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-18T14:20:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "FBI warns of fake ‘CITA Lab’ company operating as North Korean front for blockchain attacks",
+     "type": null,
+     "url": "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "86eac23267ddb295",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-18T12:05:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "north-korean-crypto-targeting-via-fake",
+   "label": "North Korean crypto targeting via fake company",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "86eac23267ddb295"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-18T12:05:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/) reported that the FBI stated North Korean actor TraderTraitor lured crypto company developers into installing malware by advertising jobs through a fake company."
+    },
+    {
+     "articles": [
+      "f5646c85f9c7f5df"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-18T14:20:00+00:00",
+     "text": "[The Record](https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front) reported that the FBI issued an alert stating that North Korean hacking group TraderTraitor operated a fake company named CITA Lab to lure targets into fraudulent employment interviews."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "North Korean crypto targeting via fake company",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "26d2c708cd1c8607",
+     "lang": "en",
+     "outlet": "Google Project Zero",
+     "published": "2026-12-18T08:00:00+00:00",
+     "publisher": "Google",
+     "region": null,
+     "section": "intel",
+     "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+     "type": null,
+     "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "concurrency-in-the-linux-ip-stack",
+   "label": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "26d2c708cd1c8607"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Google"
+     ],
+     "published": "2026-12-18T08:00:00+00:00",
+     "text": "[Google](https://projectzero.google/2026/12/linux-ip-concurrency.html) reported that the Linux kernel TCP race condition CVE-2026-98432 can be triggered through concurrent processing of incoming packets associated with a single TCP connection."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "c94b437edc48f1fc",
+     "lang": "en",
+     "outlet": "Unit 42 (Palo Alto)",
+     "published": "2026-12-18T15:00:21+00:00",
+     "publisher": "Unit 42 (Palo Alto)",
+     "region": null,
+     "section": "intel",
+     "title": "The Com’s Identity-Centric Extortion Operations Are Using Cloud-Enabled Lateral Movement",
+     "type": null,
+     "url": "https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "unit-42-cloud-enabled-extortion-operations",
+   "label": "Unit 42 cloud-enabled extortion operations research",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "c94b437edc48f1fc"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Unit 42 (Palo Alto)"
+     ],
+     "published": "2026-12-18T15:00:21+00:00",
+     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/identity-extortion-cloud-lateral-movement/) reported that Com-affiliated attackers hijack enterprise identities for cloud lateral movement and extortion."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Unit 42 cloud-enabled extortion operations research",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-18T13:21:39+00:00"
+ "updated": "2026-12-18T20:03:34+00:00"
 }

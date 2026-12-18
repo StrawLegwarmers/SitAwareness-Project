@@ -805,25 +805,25 @@
   {
    "articles": 555,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 13,
-   "continuing": 6,
+   "calls": 3,
+   "candidates": 21,
+   "continuing": 9,
    "corroborated": 0,
    "date": "2026-12-18",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 496,
-   "in_stories": 23,
-   "kept": 15,
+   "in_stories": 36,
+   "kept": 23,
    "merged": 0,
-   "new": 6,
-   "rejected": 0,
+   "new": 10,
+   "rejected": 2,
    "reported_by_2": 5,
-   "runs": 2,
-   "sent": 13,
+   "runs": 3,
+   "sent": 21,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 8,
    "waiting": 0
   },
   {
@@ -1140,11 +1140,11 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-18T13:29:34+00:00"
+  "all": "2026-12-18T20:14:28+00:00"
  },
  "narratives": [
   {
-   "article_count": 73,
+   "article_count": 74,
    "articles": [
     {
      "added": "2026-12-18",
@@ -1158,6 +1158,19 @@
      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
      "type": "international",
      "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "68027bcb90e875b3",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-18T12:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Surge Above $80 as Iran Strikes Eight Tankers",
+     "type": "specialist",
+     "url": "https://oilprice.com/Energy/Energy-General/Oil-Prices-Surge-Above-80-as-Iran-Strikes-Eight-Tankers.html"
     },
     {
      "added": "2026-12-18",
@@ -1652,22 +1665,9 @@
      "title": "Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook",
      "type": "international",
      "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c?mod=rss_markets_main"
-    },
-    {
-     "added": "2026-11-30",
-     "id": "571c9778e50f278c",
-     "lang": "en",
-     "outlet": "Oilprice.com",
-     "published": "2026-11-30T06:30:00+00:00",
-     "publisher": "Oilprice.com",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
-     "type": "specialist",
-     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 5,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
@@ -1683,7 +1683,8 @@
     "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
     "Oil extends three-day rally as Hormuz clashes intensify, supply concerns mount",
     "Oil Prices Edge Lower Despite Mounting Middle East Supply Risks",
-    "Oil prices surge 3% as Iran escalates attacks on Middle East tankers"
+    "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+    "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium"
    ],
    "reports": [
     {
@@ -2184,13 +2185,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
+   "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
    "title_from": {
-    "backing": 2,
+    "backing": 3,
     "date": "2026-12-18",
-    "of": 2,
-    "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/oil-slips-but-middle-east-tanker-attacks-reboot-risk-premium-5094046"
+    "of": 3,
+    "outlet": "Oilprice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Set-for-5-Weekly-Gain-as-Iran-Escalates-Tanker-Attacks.html"
    },
    "topic": "energy"
   },
@@ -5083,8 +5084,21 @@
    "topic": "business"
   },
   {
-   "article_count": 10,
+   "article_count": 11,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "96413d2feaa821a9",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-18T19:54:20+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"
+    },
     {
      "added": "2026-12-17",
      "id": "9cfe37556c9798de",
@@ -5216,15 +5230,27 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-14/fed-s-musalem-says-a-few-more-rate-hikes-needed-to-tame-prices"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "federal-reserve-interest-rate-path",
    "label": "Federal Reserve interest rate path",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 0,
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "96413d2feaa821a9"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-18T19:54:20+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) reported that New York Fed President Williams told CNBC in a live interview that AI-driven inflation likely will require higher interest rates because AI is creating demand that is driving up prices."
+    },
     {
      "articles": [
       "b8edcdbdf507d076"
@@ -5322,9 +5348,9 @@
      "text": "[CNBC](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html) reported that St. Louis Fed President Musalem voiced a hawkish tone on inflation during an interview with CNBC."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
    "title_from": {
     "backing": 2,
@@ -8058,8 +8084,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "06cef4ca5e294113",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-17T23:08:01+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
+     "type": "international",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees"
+    },
     {
      "added": "2026-12-17",
      "id": "61e75e1341f0033c",
@@ -8113,15 +8152,27 @@
      "url": "https://www.investing.com/news/stock-market-news/analysisnyc-safety-bill-could-disrupt-amazons-lowcost-delivery-model-5090574"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "new-york-city-delivery-regulation-bill",
    "label": "New York City delivery regulation bill",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 0,
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "06cef4ca5e294113"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-17T23:08:01+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees) reported that the New York City council approved legislation to regulate Amazon deliveries that limits the practice of hiring outside delivery companies and provides worker protections."
+    },
     {
      "articles": [
       "61e75e1341f0033c"
@@ -8159,9 +8210,9 @@
      "text": "[Investing.com](https://www.investing.com/news/stock-market-news/new-york-city-due-to-pass-safety-bill-regulating-amazon-package-deliveries-5093218) reported that New York City is due to pass a safety bill regulating Amazon package deliveries."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "New York City Council votes on delivery bill Amazon has fought for months",
    "title_from": {
     "backing": 2,
@@ -8729,9 +8780,302 @@
    "status": "new",
    "title": "Darden Restaurants Sales Gain on Olive Garden Strength",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "6cc028a9addc43b7",
+     "lang": "en",
+     "outlet": "The Guardian Economics",
+     "published": "2026-12-18T09:41:21+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Retail sales in Great Britain rise as Grand Theft Auto VI helps defy expected fall",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "ebc760b3a4a5a218",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-18T07:49:42+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "‘Grand Theft Auto VI’ release helps drive unexpected rise in British retail sales",
+     "type": "international",
+     "url": "https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "british-retail-sales",
+   "label": "British retail sales",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ebc760b3a4a5a218"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-18T07:49:42+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/d1f5b15b-8c13-4bec-b45e-6bd25a439330?syn-25a6b1a6=1) reported that the ONS stated that British retail sales had an unexpected 0.3% increase in November driven in part by strong video game sales."
+    },
+    {
+     "articles": [
+      "6cc028a9addc43b7"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-18T09:41:21+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/business/2026/dec/18/retail-sales-expected-rise-november-great-britain-grand-theft-auto-vi) reported that retail sales in Great Britain rose in November as Grand Theft Auto VI helped defy an expected fall, despite food sales falling 1.1%."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "British retail sales",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "bdc9863706a5ddce",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-18T19:51:40+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Luigi Mangione's lawyer urges judge to spare him life sentence for insurance CEO killing",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "682ab1ed1563c15c",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-18T12:24:23+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Mangione due for sentencing in health insurance CEO killing case",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case-5094741"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "luigi-mangione-sentencing",
+   "label": "Luigi Mangione sentencing",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "bdc9863706a5ddce"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-18T19:51:40+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html) reported that Luigi Mangione's lawyer urged a judge to spare him a life sentence for the insurance CEO killing, while prosecutors recommended a life sentence and defense lawyers asked for no more than 25 years in prison."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Luigi Mangione sentencing",
+   "topic": "justice"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "cb52b21ab97fa202",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-18T19:54:44+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US Senate passes farm bill, sending bipartisan legislation to Trump’s desk",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/us-senate-passes-farm-bill-sending-bipartisan-legislation-to-trumps-desk-5095340"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "5f41e10de484b4f1",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-18T17:06:34+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US biofuels industry scores major win as Senate passes farm bill with year-round E15",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/us-biofuels-industry-scores-major-win-as-senate-passes-farm-bill-with-yearround-e15-5095414"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "7a82d7f6aa4f4347",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-18T16:11:14+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/18/senate-passes-farm-bill-sends-to-trumps-desk.html"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "62b3b8db05e0c8a4",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-18T15:50:10+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "us-senate-farm-bill",
+   "label": "US Senate farm bill",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "5f41e10de484b4f1",
+      "62b3b8db05e0c8a4"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-12-18T15:50:10+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels), [Investing.com](https://www.investing.com/news/commodities-news/us-biofuels-industry-scores-major-win-as-senate-passes-farm-bill-with-yearround-e15-5095414) reported that the US Senate passed the farm bill allowing year-round, nationwide sales of higher-ethanol gasoline."
+    },
+    {
+     "articles": [
+      "7a82d7f6aa4f4347",
+      "cb52b21ab97fa202"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-18T16:11:14+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/18/senate-passes-farm-bill-sends-to-trumps-desk.html), [Investing.com](https://www.investing.com/news/commodities-news/us-senate-passes-farm-bill-sending-bipartisan-legislation-to-trumps-desk-5095340) reported that the US Senate passed the farm bill in an 88-9 vote, sending the bipartisan legislation to President Trump's desk."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-18",
+    "of": 2,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/18/senate-passes-farm-bill-sends-to-trumps-desk.html"
+   },
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-18",
+     "id": "3e10184a42d8810c",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-18T17:13:19+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump to review White House report on Fed’s Cook ’soon,’ Hassett says",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/trump-to-review-white-house-report-on-feds-cook-soon-hassett-says-5095147"
+    },
+    {
+     "added": "2026-12-18",
+     "id": "4b86d336c56c066b",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-18T16:22:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "A White House committee is preparing a report for President Trump on whether he has cause to fire Federal Reserve governor Lisa Cook, a senior White House adviser said",
+     "type": "international",
+     "url": "https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "federal-reserve-governor-lisa-cook-review",
+   "label": "Federal Reserve governor Lisa Cook review",
+   "last_reported": "2026-12-18",
+   "last_updated": "2026-12-18",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "4b86d336c56c066b"
+     ],
+     "date": "2026-12-18",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-18T16:22:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/politics/policy/trump-will-make-the-call-on-feds-lisa-cook-after-hearing-she-skipped-hassett-says-7a2b61b8?mod=rss_socialeconomyfeed) reported that a White House committee is preparing a report for President Trump on whether he has cause to fire Federal Reserve governor Lisa Cook, and that Justice Department civil attorneys presented evidence at a session."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Federal Reserve governor Lisa Cook review",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-18T13:29:52+00:00"
+ "updated": "2026-12-18T20:15:04+00:00"
 }
