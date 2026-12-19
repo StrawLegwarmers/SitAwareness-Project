@@ -805,22 +805,22 @@
   {
    "articles": 460,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 11,
+   "calls": 4,
+   "candidates": 12,
    "continuing": 6,
    "corroborated": 0,
    "date": "2026-12-19",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 412,
-   "in_stories": 16,
-   "kept": 8,
+   "in_stories": 18,
+   "kept": 10,
    "merged": 0,
-   "new": 4,
+   "new": 5,
    "rejected": 1,
    "reported_by_2": 3,
-   "runs": 3,
-   "sent": 11,
+   "runs": 4,
+   "sent": 12,
    "skipped": 1,
    "split_calls": 0,
    "updated": 5,
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-19T15:20:14+00:00"
+  "all": "2026-12-19T19:22:16+00:00"
  },
  "narratives": [
   {
@@ -9383,9 +9383,79 @@
    "status": "new",
    "title": "US and South Korea trade and security summit",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-19",
+     "id": "1ffb266f6ad4e480",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-19T16:02:42+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526"
+    },
+    {
+     "added": "2026-12-19",
+     "id": "9ceee78d01e7fac3",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-19T14:56:56+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-19",
+   "group": "all",
+   "id": "iraq-oilfield-deals",
+   "label": "Iraq oilfield deals",
+   "last_reported": "2026-12-19",
+   "last_updated": "2026-12-19",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "9ceee78d01e7fac3"
+     ],
+     "date": "2026-12-19",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-19T14:56:56+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-19/iraq-lures-exxon-chevron-with-oil-riches-as-opec-relations-sour) reported that Iraq is offering lucrative new contracts to lure US oil companies back to its vast crude fields."
+    },
+    {
+     "articles": [
+      "1ffb266f6ad4e480"
+     ],
+     "date": "2026-12-19",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-19T16:02:42+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/iraq-clears-preliminary-chevron-exxon-oilfield-deals-tied-to-oil-prices--report-5096526) reported that Iraq cleared preliminary Chevron and Exxon oilfield deals tied to oil prices."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Iraq oilfield deals",
+   "topic": "energy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-19T15:20:49+00:00"
+ "updated": "2026-12-19T19:22:33+00:00"
 }
