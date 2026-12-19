@@ -805,25 +805,25 @@
   {
    "articles": 157,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 1,
+   "calls": 2,
+   "candidates": 4,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-19",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 138,
-   "in_stories": 1,
-   "kept": 0,
+   "in_stories": 5,
+   "kept": 4,
    "merged": 0,
-   "new": 0,
+   "new": 1,
    "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 1,
-   "sent": 1,
+   "reported_by_2": 1,
+   "runs": 2,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-19T00:54:27+00:00"
+  "all": "2026-12-19T09:39:23+00:00"
  },
  "narratives": [
   {
@@ -2126,8 +2126,21 @@
    }
   },
   {
-   "article_count": 47,
+   "article_count": 48,
    "articles": [
+    {
+     "added": "2026-12-19",
+     "id": "16e4d6359ec86581",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-18T09:28:13+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Critical ServiceNow AI Platform Flaw Could Let Unauthenticated Hackers Execute Arbitrary Code",
+     "type": null,
+     "url": "https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/"
+    },
     {
      "added": "2026-12-15",
      "id": "59ee4b667f32378e",
@@ -2652,29 +2665,16 @@
      "title": "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
      "type": null,
      "url": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html"
-    },
-    {
-     "added": "2026-11-19",
-     "id": "f5b1c39d2a9163d0",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-11-18T10:35:05+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Apache warns of Roller RCE vulnerability exploited in attacks",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/apache-warns-of-roller-rce-vulnerability-exploited-in-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
-   "last_reported": "2026-12-15",
-   "last_updated": "2026-12-15",
-   "outlets_today": 0,
+   "last_reported": "2026-12-19",
+   "last_updated": "2026-12-19",
+   "outlets_today": 1,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
@@ -2682,6 +2682,18 @@
     "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
    ],
    "reports": [
+    {
+     "articles": [
+      "16e4d6359ec86581"
+     ],
+     "date": "2026-12-19",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-18T09:28:13+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/critical-servicenow-ai-platform-flaw/) reported that ServiceNow fixed a critical vulnerability in its AI Platform that could let attackers run code on an affected instance without signing in."
+    },
     {
      "articles": [
       "59ee4b667f32378e"
@@ -3141,9 +3153,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
    "title_from": {
     "backing": 2,
@@ -6836,7 +6848,7 @@
    "topic": "cyber"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
     {
      "added": "2026-12-18",
@@ -6850,6 +6862,19 @@
      "title": "Fake Job Interview Led to 1Password Data Breach",
      "type": null,
      "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
+    },
+    {
+     "added": "2026-12-19",
+     "id": "2cfb171f935e0f64",
+     "lang": "en",
+     "outlet": "The Register Security",
+     "published": "2026-12-18T14:27:00+00:00",
+     "publisher": "The Register",
+     "region": null,
+     "section": "news",
+     "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
+     "type": null,
+     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
     },
     {
      "added": "2026-12-18",
@@ -6897,15 +6922,27 @@
      "url": "https://cybersecuritynews.com/1password-breach/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "1password-data-breach-2",
    "label": "1Password data breach",
-   "last_reported": "2026-12-18",
-   "last_updated": "2026-12-18",
-   "outlets_today": 0,
+   "last_reported": "2026-12-19",
+   "last_updated": "2026-12-19",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "2cfb171f935e0f64"
+     ],
+     "date": "2026-12-19",
+     "group": "all",
+     "outlets": [
+      "The Register"
+     ],
+     "published": "2026-12-18T14:27:00+00:00",
+     "text": "[The Register](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) reported that the password manager's postmortem reveals holes in endpoint security and software release controls."
+    },
     {
      "articles": [
       "8875bd56cbc2c796"
@@ -6943,9 +6980,9 @@
      "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/) reported that 1Password stated attackers who stole customer data in a November breach first infected a developer's personal computer with malware in a fake job interview."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
    "title_from": {
     "backing": 2,
@@ -7300,9 +7337,82 @@
    "status": "unchanged",
    "title": "Unit 42 cloud-enabled extortion operations research",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-19",
+     "dates": [
+      "2026-12-13"
+     ],
+     "id": "7c61515c6e3acebd",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-19T02:49:03+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
+     "type": null,
+     "url": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/"
+    },
+    {
+     "added": "2026-12-19",
+     "id": "bcbe810e60af3037",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-18T12:53:57+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft Security Scan Triggered Major Azure Outage",
+     "type": null,
+     "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-19",
+   "group": "all",
+   "id": "microsoft-azure-storage-outage",
+   "label": "Microsoft Azure storage outage",
+   "last_reported": "2026-12-19",
+   "last_updated": "2026-12-19",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "bcbe810e60af3037"
+     ],
+     "date": "2026-12-19",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-18T12:53:57+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) reported that an internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions."
+    },
+    {
+     "articles": [
+      "7c61515c6e3acebd"
+     ],
+     "date": "2026-12-19",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-19T02:49:03+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/) reported that an authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public regions."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Microsoft Azure storage outage",
+   "topic": "infrastructure"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-19T00:54:43+00:00"
+ "updated": "2026-12-19T09:40:26+00:00"
 }
