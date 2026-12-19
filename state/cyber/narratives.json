@@ -805,25 +805,25 @@
   {
    "articles": 157,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 4,
-   "continuing": 3,
+   "calls": 3,
+   "candidates": 6,
+   "continuing": 4,
    "corroborated": 0,
    "date": "2026-12-19",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 138,
-   "in_stories": 5,
-   "kept": 4,
+   "in_stories": 8,
+   "kept": 6,
    "merged": 0,
-   "new": 1,
+   "new": 2,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 2,
-   "sent": 4,
+   "runs": 3,
+   "sent": 6,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 3,
+   "updated": 4,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-19T09:39:23+00:00"
+  "all": "2026-12-19T15:13:37+00:00"
  },
  "narratives": [
   {
-   "article_count": 73,
+   "article_count": 74,
    "articles": [
+    {
+     "added": "2026-12-19",
+     "id": "04adef957fc42597",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-19T11:43:56+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds Acronis and Mitel flaws to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/205952/security/u-s-cisa-adds-acronis-and-mitel-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
     {
      "added": "2026-12-19",
      "id": "8a2c95d3da48bef1",
@@ -1667,22 +1680,9 @@
      "title": "CISA Flags Rejetto HFS Flaw Used by Hackers Targeting Check Point Servers",
      "type": null,
      "url": "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw/"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "a923a3c448f85ce9",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-01T14:38:37+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "U.S. CISA adds Rejetto HTTP File Server and TYPO3 CMS flaws to its Known Exploited Vulnerabilities catalog",
-     "type": null,
-     "url": "https://securityaffairs.com/204439/security/u-s-cisa-adds-rejetto-http-file-server-and-typo3-cms-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1694,7 +1694,7 @@
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -2113,7 +2113,7 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "covered",
    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -7410,9 +7410,79 @@
    "status": "new",
    "title": "Microsoft Azure storage outage",
    "topic": "infrastructure"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-19",
+     "id": "202479d2ebceba05",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-19T12:58:06+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+     "type": null,
+     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
+    },
+    {
+     "added": "2026-12-19",
+     "id": "de627bab2777fda7",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-19T06:49:06+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-19",
+   "group": "all",
+   "id": "hackers-exploit-two-acronis-backup-plugin",
+   "label": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "last_reported": "2026-12-19",
+   "last_updated": "2026-12-19",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "de627bab2777fda7"
+     ],
+     "date": "2026-12-19",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-19T06:49:06+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html) reported that the U.S. Cybersecurity and Infrastructure Security Agency added two security vulnerabilities impacting Acronis Backup to its catalog."
+    },
+    {
+     "articles": [
+      "202479d2ebceba05"
+     ],
+     "date": "2026-12-19",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-19T12:58:06+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/) reported that Acronis warned that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-19T09:40:26+00:00"
+ "updated": "2026-12-19T15:13:54+00:00"
 }
