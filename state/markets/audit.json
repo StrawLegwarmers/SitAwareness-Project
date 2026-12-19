@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-12-11",
-  "kind": "merged",
-  "group": "all",
-  "story": "US retail diesel price levels",
-  "text": "Oil prices drop",
-  "reason": "duplicate story merged into an existing one"
- },
- {
-  "date": "2026-12-11",
-  "kind": "title",
-  "group": "all",
-  "story": "Caterpillar Shares Drop as Nscale Pause Raises AI Trade Fears",
-  "text": "Caterpillar share price drop",
-  "reason": "title replaced by a headline: wording not from cited articles: share, price"
- },
- {
-  "date": "2026-12-11",
-  "kind": "dropped",
-  "group": "all",
-  "story": "",
-  "text": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-  "reason": "the AI returned no story for this group of 3 outlets (judged off-topic or not news)"
- },
- {
   "date": "2026-12-12",
   "kind": "title",
   "group": "all",
@@ -158,5 +134,29 @@
   "story": "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium",
   "text": "[12] reported that oil prices surged above $80 as Iran struck eight tankers.",
   "reason": "analysis word not used by the source: 'surged'"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "rejected",
+  "group": "all",
+  "story": "Luigi Mangione sentencing",
+  "text": "[3] reported that the judge described the act as an ideological as [word cut off].",
+  "reason": "wording not from cited articles: described, word, cut"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "title",
+  "group": "all",
+  "story": "US stocks rise for third day but Micron stalls chip rally",
+  "text": "US stock market movement",
+  "reason": "title replaced by a headline: wording not from cited articles: market, movement"
+ },
+ {
+  "date": "2026-12-19",
+  "kind": "skipped",
+  "group": "all",
+  "story": "Polymarket insider trading conviction",
+  "text": "",
+  "reason": "off-topic for this site (topic: crime): not created"
  }
 ]
