@@ -803,6 +803,30 @@
  ],
  "coverage": [
   {
+   "articles": 74,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-20",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 68,
+   "in_stories": 1,
+   "kept": 1,
+   "merged": 0,
+   "new": 1,
+   "rejected": 0,
+   "reported_by_2": 0,
+   "runs": 1,
+   "sent": 1,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
+  {
    "articles": 157,
    "attached_by_code": 0,
    "calls": 3,
@@ -1113,34 +1137,10 @@
    "split_calls": 0,
    "updated": 2,
    "waiting": 0
-  },
-  {
-   "articles": 71,
-   "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 1,
-   "corroborated": 0,
-   "date": "2026-12-06",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 63,
-   "in_stories": 1,
-   "kept": 1,
-   "merged": 0,
-   "new": 0,
-   "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 6,
-   "sent": 1,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 1,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-19T19:17:40+00:00"
+  "all": "2026-12-20T00:01:18+00:00"
  },
  "narratives": [
   {
@@ -1682,7 +1682,7 @@
      "url": "https://cybersecuritynews.com/cisa-flags-rejetto-hfs-flaw/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1694,7 +1694,7 @@
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 2,
+   "outlets_today": 0,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -2115,7 +2115,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
    "title_from": {
     "backing": 2,
@@ -2667,14 +2667,14 @@
      "url": "https://thehackernews.com/2026/11/critical-apache-roller-rce-flaw-under.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-19",
    "last_updated": "2026-12-19",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
@@ -3153,9 +3153,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
    "title_from": {
     "backing": 2,
@@ -6922,14 +6922,14 @@
      "url": "https://cybersecuritynews.com/1password-breach/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "1password-data-breach-2",
    "label": "1Password data breach",
    "last_reported": "2026-12-19",
    "last_updated": "2026-12-19",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6980,9 +6980,9 @@
      "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/) reported that 1Password stated attackers who stole customer data in a November breach first infected a developer's personal computer with malware in a fake job interview."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
    "title_from": {
     "backing": 2,
@@ -7371,14 +7371,14 @@
      "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-19",
    "group": "all",
    "id": "microsoft-azure-storage-outage",
    "label": "Microsoft Azure storage outage",
    "last_reported": "2026-12-19",
    "last_updated": "2026-12-19",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7407,7 +7407,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Microsoft Azure storage outage",
    "topic": "infrastructure"
   },
@@ -7441,14 +7441,14 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-19",
    "group": "all",
    "id": "hackers-exploit-two-acronis-backup-plugin",
    "label": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
    "last_reported": "2026-12-19",
    "last_updated": "2026-12-19",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7477,12 +7477,57 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-20",
+     "id": "3c9c9a915ea66574",
+     "lang": "en",
+     "outlet": "OpenSourceMalware",
+     "published": "2026-12-19T23:48:43+00:00",
+     "publisher": "OpenSourceMalware",
+     "region": null,
+     "section": "intel",
+     "title": "Open an Issue, Steal the Secrets: Inside the \"80-Second Kraken\" GitHub Actions Campaign",
+     "type": null,
+     "url": "https://opensourcemalware.com/blog/80-second-kraken"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-20",
+   "group": "all",
+   "id": "github-actions-campaign",
+   "label": "GitHub Actions campaign",
+   "last_reported": "2026-12-20",
+   "last_updated": "2026-12-20",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "3c9c9a915ea66574"
+     ],
+     "date": "2026-12-20",
+     "group": "all",
+     "outlets": [
+      "OpenSourceMalware"
+     ],
+     "published": "2026-12-19T23:48:43+00:00",
+     "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/80-second-kraken) reported that the '80-Second Kraken' campaign plants shell commands in GitHub issues and pull requests so vulnerable Actions workflows run them and print their own secrets into public logs."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "GitHub Actions campaign",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-19T19:17:40+00:00"
+ "updated": "2026-12-20T00:01:34+00:00"
 }
