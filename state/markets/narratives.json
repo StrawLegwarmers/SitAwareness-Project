@@ -805,22 +805,22 @@
   {
    "articles": 214,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
+   "calls": 1,
+   "candidates": 2,
    "continuing": 0,
    "corroborated": 0,
    "date": "2026-12-20",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 188,
-   "in_stories": 0,
-   "kept": 0,
+   "in_stories": 4,
+   "kept": 1,
    "merged": 0,
-   "new": 0,
-   "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 2,
-   "sent": 0,
+   "new": 2,
+   "rejected": 1,
+   "reported_by_2": 2,
+   "runs": 3,
+   "sent": 2,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-20T05:40:56+00:00"
+  "all": "2026-12-20T12:56:24+00:00"
  },
  "narratives": [
   {
@@ -8365,9 +8365,113 @@
    "status": "unchanged",
    "title": "Iraq oilfield deals",
    "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-20",
+     "id": "b14406e2b26cf835",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-20T10:56:34+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Senate blocks defense policy bill; approves FISA renewal",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html"
+    },
+    {
+     "added": "2026-12-20",
+     "id": "3551f68e60d6448c",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-20T10:25:23+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "U.S. Senate blocks $1.15 trillion defense bill, approves surveillance renewal",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/us-senate-blocks-115-trillion-defense-bill-approves-surveillance-renewal-5096963"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-20",
+   "group": "all",
+   "id": "u-s-defense-policy-bill-and",
+   "label": "U.S. defense policy bill and FISA renewal",
+   "last_reported": "2026-12-20",
+   "last_updated": "2026-12-20",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "3551f68e60d6448c",
+      "b14406e2b26cf835"
+     ],
+     "date": "2026-12-20",
+     "group": "all",
+     "outlets": [
+      "CNBC",
+      "Investing.com"
+     ],
+     "published": "2026-12-20T10:25:23+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/20/senate-blocks-defense-policy-bill-approves-fisa-renewal.html), [Investing.com](https://www.investing.com/news/economy-news/us-senate-blocks-115-trillion-defense-bill-approves-surveillance-renewal-5096963) reported that the U.S. Senate blocked a defense policy bill and approved a surveillance renewal."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "U.S. defense policy bill and FISA renewal",
+   "topic": "politics"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-20",
+     "id": "95be565092465bcb",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-20T12:06:23+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "OpenAI faces harsher demands from lenders, FT reports",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/openai-faces-harsher-demands-from-lenders-ft-reports-5097012"
+    },
+    {
+     "added": "2026-12-20",
+     "id": "5c26f99bac6d534c",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-20T11:00:01+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+     "type": "international",
+     "url": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-20",
+   "group": "all",
+   "id": "openai-lender-demands",
+   "label": "OpenAI lender demands",
+   "last_updated": "2026-12-20",
+   "outlets_today": 2,
+   "reports": [],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "OpenAI lender demands",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-20T05:40:56+00:00"
+ "updated": "2026-12-20T12:56:40+00:00"
 }
