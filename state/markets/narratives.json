@@ -805,22 +805,22 @@
   {
    "articles": 214,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 2,
+   "calls": 2,
+   "candidates": 3,
    "continuing": 0,
    "corroborated": 0,
    "date": "2026-12-20",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 188,
-   "in_stories": 4,
-   "kept": 1,
+   "in_stories": 6,
+   "kept": 3,
    "merged": 0,
-   "new": 2,
+   "new": 3,
    "rejected": 1,
    "reported_by_2": 2,
-   "runs": 3,
-   "sent": 2,
+   "runs": 4,
+   "sent": 3,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-20T12:56:24+00:00"
+  "all": "2026-12-20T19:39:56+00:00"
  },
  "narratives": [
   {
@@ -8469,9 +8469,79 @@
    "status": "new",
    "title": "OpenAI lender demands",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-20",
+     "id": "8b8ab7fcecabaaf7",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-20T13:41:47+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Freshly-Ousted Netanyahu Vows to Fight On as Right-Wing Protest Rocks Tel Aviv",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video"
+    },
+    {
+     "added": "2026-12-20",
+     "id": "99d5ed86926da3a2",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-20T07:59:03+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-20",
+   "group": "all",
+   "id": "benjamin-netanyahu-protests-and-government-collaps",
+   "label": "Benjamin Netanyahu protests and government collapse",
+   "last_reported": "2026-12-20",
+   "last_updated": "2026-12-20",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "99d5ed86926da3a2"
+     ],
+     "date": "2026-12-20",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-20T07:59:03+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/20/netanyahu-calls-for-toppling-of-eisenkots-government-amid-protests.html) reported that Benjamin Netanyahu called for the toppling of Eisenkot's government as protests in Tel Aviv turned violent."
+    },
+    {
+     "articles": [
+      "8b8ab7fcecabaaf7"
+     ],
+     "date": "2026-12-20",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-20T13:41:47+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-20/netanyahu-vows-to-fight-on-as-protest-rocks-tel-aviv-video) reported that thousands of right-wing protesters, including ousted members of Benjamin Netanyahu's former government, faced off with riot police and shut down a Tel Aviv road."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Benjamin Netanyahu protests and government collapse",
+   "topic": "politics"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-20T12:56:40+00:00"
+ "updated": "2026-12-20T19:40:12+00:00"
 }
