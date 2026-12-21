@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 137,
+   "articles": 263,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 1,
+   "calls": 2,
+   "candidates": 8,
+   "continuing": 4,
    "corroborated": 0,
    "date": "2026-12-21",
-   "dropped": 0,
+   "dropped": 2,
    "failed_calls": 0,
-   "groups": 130,
-   "in_stories": 1,
-   "kept": 0,
+   "groups": 250,
+   "in_stories": 9,
+   "kept": 8,
    "merged": 0,
-   "new": 0,
+   "new": 2,
    "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 1,
-   "sent": 1,
+   "reported_by_2": 5,
+   "runs": 2,
+   "sent": 8,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 4,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-21T00:47:02+00:00"
+  "all": "2026-12-21T11:17:36+00:00"
  },
  "narratives": [
   {
-   "article_count": 74,
+   "article_count": 75,
    "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "9e1b5b98bfb16cbd",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-21T02:05:39+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms"
+    },
     {
      "added": "2026-12-18",
      "id": "2721423e09fa6eeb",
@@ -1652,29 +1665,16 @@
      "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
      "type": "international",
      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html"
-    },
-    {
-     "added": "2026-11-30",
-     "id": "70aa4e4bd9ee0aaa",
-     "lang": "en",
-     "outlet": "WSJ Markets",
-     "published": "2026-11-30T08:41:00+00:00",
-     "publisher": "Wall Street Journal",
-     "region": null,
-     "section": "news",
-     "title": "Oil Prices Rise as Traders Assess OPEC+ Decision, Supply Outlook",
-     "type": "international",
-     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-as-traders-assess-opec-decision-supply-outlook-778ed06c?mod=rss_markets_main"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
-   "last_reported": "2026-12-18",
-   "last_updated": "2026-12-18",
-   "outlets_today": 0,
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 1,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1687,6 +1687,18 @@
     "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium"
    ],
    "reports": [
+    {
+     "articles": [
+      "9e1b5b98bfb16cbd"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-21T02:05:39+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-rise-on-supply-worries-stoked-by-middle-east-attacks/articleshow/136908211.cms) reported that oil prices climbed on Monday as attacks on regional energy infrastructure and tankers intensified concerns over supply and shipping, with Brent rising 0.53% to $90.50."
+    },
     {
      "articles": [
       "6483944e92f372ec",
@@ -2168,23 +2180,11 @@
      ],
      "published": "2026-11-23T15:51:00+00:00",
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Slides-Nearly-4-as-Returning-Supply-Outweighs-Gulf-Attacks.html) reported that crude prices deepened their slide on Monday even as Wall Street rallied on Nvidia's reinstatement of chief executive Jensen Huang."
-    },
-    {
-     "articles": [
-      "f97fa4a6db87cc36"
-     ],
-     "date": "2026-11-23",
-     "group": "all",
-     "outlets": [
-      "Wall Street Journal"
-     ],
-     "published": "2026-11-23T09:09:00+00:00",
-     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-prices-edge-lower-as-traders-weigh-supply-surplus-gulf-attacks-6861119f?mod=pls_whats_news_us_business_f) reported that oil prices edged lower as traders weighed supply surplus and Gulf attacks."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
    "title_from": {
     "backing": 3,
@@ -2196,8 +2196,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 50,
+   "article_count": 51,
    "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "ed8f60e9b720fe39",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-21T04:16:17+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold, silver pare gains, slip up to 0.5%; US inflation data, Fed rate outlook in focus: Gold Silver Rates Live Updates",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms"
+    },
     {
      "added": "2026-12-19",
      "id": "239675c82ec1c20a",
@@ -2704,36 +2717,35 @@
      "title": "Gold slides to 14-mth low, set for weekly drop amid Fed hike bets",
      "type": "specialist",
      "url": "https://www.investing.com/news/commodities-news/gold-slides-to-14mth-low-set-for-weekly-drop-amid-fed-hike-bets-5040648"
-    },
-    {
-     "added": "2026-11-20",
-     "id": "3fc29715cb73e0d6",
-     "lang": "en",
-     "outlet": "ET Markets",
-     "published": "2026-11-20T03:27:40+00:00",
-     "publisher": "ET Markets",
-     "region": null,
-     "section": "news",
-     "title": "Gold Rate Today Live: Gold slides 4%, silver tumbles 5% on MCX as dollar strengthens, Fed rate hike bets rise",
-     "type": "regional",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-20th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136011549.cms"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
    "label": "US dollar and gold markets",
-   "last_reported": "2026-12-19",
-   "last_updated": "2026-12-19",
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes"
    ],
    "reports": [
+    {
+     "articles": [
+      "ed8f60e9b720fe39"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-21T04:16:17+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-21-december-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136910117.cms) reported that gold and silver pared gains, slipping up to 0.5% with US inflation data and the Fed rate outlook in focus."
+    },
     {
      "articles": [
       "239675c82ec1c20a"
@@ -3008,9 +3020,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-13/dollar-poised-for-best-week-in-over-a-month-on-fed-hike-bets) reported that the dollar wrapped its best week in over a month and extended a rally fueled by expectations that the Federal Reserve will increase interest rates."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets",
    "title_from": {
     "backing": 2,
@@ -4625,8 +4637,34 @@
    "topic": "justice"
   },
   {
-   "article_count": 6,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "950b3410a6be12f2",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-21T10:04:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Altria, Japan Tobacco Raise Imperial Brands Bid to Roughly $37 Billion",
+     "type": "international",
+     "url": "https://www.wsj.com/business/altria-japan-tobacco-raise-imperial-brands-bid-to-roughly-37-billion-d76f156f?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-21",
+     "id": "9d24fdc65d891336",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-21T07:47:50+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Altria, Japan Tobacco Submit New Bid for Imperial",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video"
+    },
     {
      "added": "2026-12-17",
      "id": "a723dde9fc6fae0a",
@@ -4706,15 +4744,39 @@
      "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "imperial-brands-takeover-bid",
    "label": "Imperial Brands takeover bid",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 0,
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "9d24fdc65d891336"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-21T07:47:50+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video) reported that Altria Group and Japan Tobacco sweetened their bid to buy British tobacco company Imperial Brands for a fourth time, raising their offer to nearly £29 billion."
+    },
+    {
+     "articles": [
+      "950b3410a6be12f2"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-21T10:04:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/altria-japan-tobacco-raise-imperial-brands-bid-to-roughly-37-billion-d76f156f?mod=pls_whats_news_us_business_f) reported that the suitors raised their offer price to $49.18 a share, a 27% premium to Imperial’s last closing price before interest in a takeover became public."
+    },
     {
      "articles": [
       "a723dde9fc6fae0a"
@@ -4768,7 +4830,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
    "title_from": {
     "backing": 2,
@@ -7792,9 +7854,149 @@
    "status": "unchanged",
    "title": "Benjamin Netanyahu protests and government collapse",
    "topic": "politics"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "967806bb17a7930f",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-21T07:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html"
+    },
+    {
+     "added": "2026-12-21",
+     "id": "c9057e01eb51ecec",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-20T20:36:26+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Two Tankers Hit Off Iraq as Attacks on Mideast Ships Intensify",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "tankers-attacked-off-iraq",
+   "label": "Tankers attacked off Iraq",
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "c9057e01eb51ecec"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-20T20:36:26+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify) reported that two tankers were struck in a drone attack in Iraq’s territorial waters on Sunday."
+    },
+    {
+     "articles": [
+      "967806bb17a7930f"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-21T07:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html) reported that drones attacked two tankers off the Iraqi coast on Sunday, damaging both."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Tankers attacked off Iraq",
+   "topic": "markets-strategic"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "273768332a8ef406",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-21T00:49:54+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Global Market Today: Asian stocks open higher following Wall Street gains",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms"
+    },
+    {
+     "added": "2026-12-21",
+     "id": "dedbf71077dc5218",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-20T22:04:44+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Asia Stocks Open Higher Following Wall Street Gain: Markets Wrap",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "asian-stocks-open-higher",
+   "label": "Asian stocks open higher",
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "dedbf71077dc5218"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-20T22:04:44+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates) reported that Asian stocks rose, following gains on Wall Street, as largely positive updates on artificial intelligence projects last week boosted sentiment."
+    },
+    {
+     "articles": [
+      "273768332a8ef406"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-21T00:49:54+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-open-higher-following-wall-street-gains/articleshow/136907602.cms) reported that Asian equities climbed after Wall Street advanced, with positive artificial intelligence news lifting regional sentiment."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Asian stocks open higher",
+   "topic": "markets"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-21T00:47:17+00:00"
+ "updated": "2026-12-21T11:17:54+00:00"
 }

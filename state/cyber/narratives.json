@@ -803,24 +803,24 @@
  ],
  "coverage": [
   {
-   "articles": 50,
+   "articles": 94,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
+   "calls": 1,
+   "candidates": 3,
    "continuing": 0,
    "corroborated": 0,
    "date": "2026-12-21",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 49,
-   "in_stories": 0,
-   "kept": 0,
+   "groups": 92,
+   "in_stories": 3,
+   "kept": 2,
    "merged": 0,
-   "new": 0,
+   "new": 2,
    "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 1,
-   "sent": 0,
+   "reported_by_2": 1,
+   "runs": 2,
+   "sent": 3,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-21T00:43:53+00:00"
+  "all": "2026-12-21T11:12:17+00:00"
  },
  "narratives": [
   {
@@ -7550,9 +7550,114 @@
    "status": "unchanged",
    "title": "GitHub Actions campaign",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "0ce289b9fa49492e",
+     "lang": "en",
+     "outlet": "shattered.io",
+     "published": "2026-12-21T03:58:21+00:00",
+     "publisher": "shattered.io",
+     "region": null,
+     "section": "aviation",
+     "title": "Ben Gurion Airport Security Breach: 1 Man Reached Gate",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDlwbGd4WUdtcjBZSDJUbW5yNnRaaEY3ekFkN0JhMDB1dktIVXV5b3ZNdjE5TTN2bXo5bFUtajFGaXdvUkZVcWRQTWoxaTVNTXhDSmVYc25IMHkxc2tpQktUVDVVVjc4WnpzQk5MV21Gb3JCZ3ZGcjR0WWxFUXZscWNxN0VrSjZnM0ZrZ1Bpc00?oc=5"
+    },
+    {
+     "added": "2026-12-21",
+     "id": "05869ae6d926757a",
+     "lang": "en",
+     "outlet": "Ynetnews",
+     "published": "2026-12-20T22:33:46+00:00",
+     "publisher": "Ynetnews",
+     "region": null,
+     "section": "aviation",
+     "title": "Major security breach at Ben Gurion Airport: All flights halted after man reaches gate undetected",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnNFo2cm9RSE0wZkh6aGVOeVdvM0kxOFU1eWhtcFRWVG9BSXpGX2VPVS1yVDl2Ymc1aGZHcXhvekNFd3dOZGJnMDYtMHRsN0NJMzBuRFVB?oc=5"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "ben-gurion-airport-security-breach",
+   "label": "Ben Gurion Airport security breach",
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "05869ae6d926757a",
+      "0ce289b9fa49492e"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "Ynetnews",
+      "shattered.io"
+     ],
+     "published": "2026-12-20T22:33:46+00:00",
+     "text": "[Ynetnews](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnNFo2cm9RSE0wZkh6aGVOeVdvM0kxOFU1eWhtcFRWVG9BSXpGX2VPVS1yVDl2Ymc1aGZHcXhvekNFd3dOZGJnMDYtMHRsN0NJMzBuRFVB?oc=5), [shattered.io](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDlwbGd4WUdtcjBZSDJUbW5yNnRaaEY3ekFkN0JhMDB1dktIVXV5b3ZNdjE5TTN2bXo5bFUtajFGaXdvUkZVcWRQTWoxaTVNTXhDSmVYc25IMHkxc2tpQktUVDVVVjc4WnpzQk5MV21Gb3JCZ3ZGcjR0WWxFUXZscWNxN0VrSjZnM0ZrZ1Bpc00?oc=5) reported that a man reached the gate undetected, causing all flights to be halted due to a security breach at Ben Gurion Airport."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Ben Gurion Airport security breach",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "6b5e22f8f63c4e48",
+     "lang": "en",
+     "outlet": "OpenSourceMalware",
+     "published": "2026-12-21T11:10:28+00:00",
+     "publisher": "OpenSourceMalware",
+     "region": null,
+     "section": "intel",
+     "title": "Vercel and Netlify Preview Builds Ran Attacker Code Without a Merge",
+     "type": null,
+     "url": "https://opensourcemalware.com/blog/github-attack-google-supabase"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "vercel-and-netlify-preview-builds-malware",
+   "label": "Vercel and Netlify preview builds malware campaign",
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "6b5e22f8f63c4e48"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "OpenSourceMalware"
+     ],
+     "published": "2026-12-21T11:10:28+00:00",
+     "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/github-attack-google-supabase) reported that malicious pull requests targeted 20 projects through their CI builds and ran code in Gemini CLI and Supabase."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Vercel and Netlify preview builds malware campaign",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-21T00:43:53+00:00"
+ "updated": "2026-12-21T11:12:41+00:00"
 }
