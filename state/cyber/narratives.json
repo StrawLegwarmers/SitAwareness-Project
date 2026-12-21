@@ -803,6 +803,30 @@
  ],
  "coverage": [
   {
+   "articles": 50,
+   "attached_by_code": 0,
+   "calls": 0,
+   "candidates": 0,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-21",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 49,
+   "in_stories": 0,
+   "kept": 0,
+   "merged": 0,
+   "new": 0,
+   "rejected": 0,
+   "reported_by_2": 0,
+   "runs": 1,
+   "sent": 0,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
+  {
    "articles": 74,
    "attached_by_code": 0,
    "calls": 2,
@@ -1113,34 +1137,10 @@
    "split_calls": 0,
    "updated": 2,
    "waiting": 0
-  },
-  {
-   "articles": 168,
-   "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 9,
-   "continuing": 4,
-   "corroborated": 1,
-   "date": "2026-12-07",
-   "dropped": 2,
-   "failed_calls": 0,
-   "groups": 160,
-   "in_stories": 11,
-   "kept": 6,
-   "merged": 0,
-   "new": 3,
-   "rejected": 0,
-   "reported_by_2": 6,
-   "runs": 2,
-   "sent": 9,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 2,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-20T19:35:36+00:00"
+  "all": "2026-12-21T00:43:53+00:00"
  },
  "narratives": [
   {
@@ -7454,14 +7454,14 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-19",
    "group": "all",
    "id": "hackers-exploit-two-acronis-backup-plugin",
    "label": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
    "last_reported": "2026-12-20",
    "last_updated": "2026-12-20",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7500,9 +7500,9 @@
      "text": "[SecurityWeek](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/) reported that Acronis warned that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
    "topic": "cyber"
   },
@@ -7523,14 +7523,14 @@
      "url": "https://opensourcemalware.com/blog/80-second-kraken"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-20",
    "group": "all",
    "id": "github-actions-campaign",
    "label": "GitHub Actions campaign",
    "last_reported": "2026-12-20",
    "last_updated": "2026-12-20",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7545,14 +7545,14 @@
      "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/80-second-kraken) reported that the '80-Second Kraken' campaign plants shell commands in GitHub issues and pull requests so vulnerable Actions workflows run them and print their own secrets into public logs."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "GitHub Actions campaign",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-20T19:35:53+00:00"
+ "updated": "2026-12-21T00:43:53+00:00"
 }
