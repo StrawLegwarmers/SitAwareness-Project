@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 94,
+   "articles": 147,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 3,
-   "continuing": 0,
+   "calls": 2,
+   "candidates": 10,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-21",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 92,
-   "in_stories": 3,
-   "kept": 2,
+   "groups": 141,
+   "in_stories": 10,
+   "kept": 8,
    "merged": 0,
-   "new": 2,
+   "new": 4,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 2,
-   "sent": 3,
+   "reported_by_2": 2,
+   "runs": 3,
+   "sent": 10,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 2,
    "waiting": 0
   },
   {
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-21T11:12:17+00:00"
+  "all": "2026-12-21T21:18:55+00:00"
  },
  "narratives": [
   {
@@ -3267,8 +3267,37 @@
    "topic": "security"
   },
   {
-   "article_count": 4,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-21",
+     "dates": [
+      "2026-12-21"
+     ],
+     "id": "2dea8a35b68db09d",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-21T14:54:20+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Flood skills.sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer",
+     "type": null,
+     "url": "https://cybersecuritynews.com/skills-sh-malicious-ai-skills/"
+    },
+    {
+     "added": "2026-12-21",
+     "id": "5147f646371e805c",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-21T12:29:54+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
     {
      "added": "2026-12-15",
      "id": "53974e3076d50c07",
@@ -3322,15 +3351,39 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "hackers-flood-github-with-fake-windows",
    "label": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "last_reported": "2026-12-15",
-   "last_updated": "2026-12-15",
-   "outlets_today": 0,
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "5147f646371e805c"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-21T12:29:54+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html) reported that software supply chain security company JFrog stated that nearly 5,000 fake skills for AI coding agents have flooded skills.sh to spread a Windows infostealer."
+    },
+    {
+     "articles": [
+      "2dea8a35b68db09d"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-21T14:54:20+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/skills-sh-malicious-ai-skills/) reported that hackers pushed roughly 4,000+ suspected malicious AI coding skills into the skills.sh directory, using its Hot leaderboard to promote add-ons designed to deliver a Windows infostealer."
+    },
     {
      "articles": [
       "53974e3076d50c07"
@@ -3382,7 +3435,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "topic": "cyber"
   },
@@ -5569,8 +5622,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 1,
+   "article_count": 2,
    "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "6d55d199df378b82",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-21T17:56:57+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
+    },
     {
      "added": "2026-12-15",
      "id": "c083b66167798ddc",
@@ -5585,15 +5651,27 @@
      "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-15",
    "group": "all",
    "id": "tracking-silver-fox-in-belarus-from",
    "label": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-   "last_reported": "2026-12-15",
-   "last_updated": "2026-12-15",
-   "outlets_today": 0,
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "6d55d199df378b82"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-21T17:56:57+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html) reported that suspected Silver Fox hackers have been observed targeting Belarus with ValleyRAT in Telegram phishing attacks."
+    },
     {
      "articles": [
       "c083b66167798ddc"
@@ -5607,9 +5685,9 @@
      "text": "[Kaspersky](https://securelist.com/tr/valleyrat-targets-belarus/122281/) reported a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
    "topic": "cyber"
   },
@@ -7552,8 +7630,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "5b5f280571dbab1c",
+     "lang": "en",
+     "outlet": "i24NEWS",
+     "published": "2026-12-21T07:47:00+00:00",
+     "publisher": "i24NEWS",
+     "region": null,
+     "section": "aviation",
+     "title": "Security Breach At Ben Gurion Airport As Man Boards Aircraft Undetected",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWNOejFNaFJ1VWhqc2RzZDk1aF9CR09ZN3ZldVBNc1VWdmZEa0VyUFNnSWN0c1FhYTZ1NVpfUGgxUlNRU0Z3OUhRTzJON3libEFjREliT0libU9oc2J3NV9aMjhEMGJqREk5YmVTbTl5d0RidnBDa0FBVFZJZ1RMbjFQOUZoMlZWSzh2YmM4ZnU3VFpkNlM0QjRDT2tQTlNOSVBIRGhxTlo4a1U1MG9Xc2dmT080dEtyUHBmaVByaw?oc=5"
+    },
     {
      "added": "2026-12-21",
      "id": "0ce289b9fa49492e",
@@ -7581,14 +7672,14 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnNFo2cm9RSE0wZkh6aGVOeVdvM0kxOFU1eWhtcFRWVG9BSXpGX2VPVS1yVDl2Ymc1aGZHcXhvekNFd3dOZGJnMDYtMHRsN0NJMzBuRFVB?oc=5"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-21",
    "group": "all",
    "id": "ben-gurion-airport-security-breach",
    "label": "Ben Gurion Airport security breach",
    "last_reported": "2026-12-21",
    "last_updated": "2026-12-21",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -7608,7 +7699,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Ben Gurion Airport security breach",
+   "title": "Security Breach At Ben Gurion Airport As Man Boards Aircraft Undetected",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-21",
+    "of": 2,
+    "outlet": "i24NEWS",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWNOejFNaFJ1VWhqc2RzZDk1aF9CR09ZN3ZldVBNc1VWdmZEa0VyUFNnSWN0c1FhYTZ1NVpfUGgxUlNRU0Z3OUhRTzJON3libEFjREliT0libU9oc2J3NV9aMjhEMGJqREk5YmVTbTl5d0RidnBDa0FBVFZJZ1RMbjFQOUZoMlZWSzh2YmM4ZnU3VFpkNlM0QjRDT2tQTlNOSVBIRGhxTlo4a1U1MG9Xc2dmT080dEtyUHBmaVByaw?oc=5"
+   },
    "topic": "security"
   },
   {
@@ -7655,9 +7753,124 @@
    "status": "new",
    "title": "Vercel and Netlify preview builds malware campaign",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "5ac7ef475480545c",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-21T18:33:29+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
+    },
+    {
+     "added": "2026-12-21",
+     "id": "7ae8b5d5853ce3b4",
+     "lang": "en",
+     "outlet": "WIRED Security",
+     "published": "2026-12-21T16:23:31+00:00",
+     "publisher": "WIRED Security",
+     "region": null,
+     "section": "news",
+     "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+     "type": null,
+     "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "accused-shinyhunters-hacker-allegedly-tried-to",
+   "label": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "7ae8b5d5853ce3b4"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "WIRED Security"
+     ],
+     "published": "2026-12-21T16:23:31+00:00",
+     "text": "[WIRED Security](https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/) reported that Dutch prosecutors filed court documents alleging that an accused ShinyHunters hacker paid someone to murder Google researcher Austin Larsen."
+    },
+    {
+     "articles": [
+      "5ac7ef475480545c"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-21T18:33:29+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html) reported that Dutch prosecutors said in court that a suspected ShinyHunters hacker tried to have two people killed, including a researcher who investigated the data theft group at Google and an ex-group member."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+   "topic": "crime"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-21",
+     "id": "ff646a6da27041b6",
+     "lang": "en",
+     "outlet": "OpenSourceMalware",
+     "published": "2026-12-21T21:16:57+00:00",
+     "publisher": "OpenSourceMalware",
+     "region": null,
+     "section": "intel",
+     "title": "iCloud Hide My Email Helps Threat Actors Slip Past Sign-Up Checks",
+     "type": null,
+     "url": "https://opensourcemalware.com/blog/icloud-apple-hide-my-email-abuse"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "icloud-hide-my-email-abuse-in",
+   "label": "iCloud Hide My Email abuse in threat campaigns",
+   "last_reported": "2026-12-21",
+   "last_updated": "2026-12-21",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "ff646a6da27041b6"
+     ],
+     "date": "2026-12-21",
+     "group": "all",
+     "outlets": [
+      "OpenSourceMalware"
+     ],
+     "published": "2026-12-21T21:16:57+00:00",
+     "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/icloud-apple-hide-my-email-abuse) reported that bulk-made Apple iCloud Hide My Email relays pass as real users, supplying fake accounts for fraud and malware campaigns."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "iCloud Hide My Email abuse in threat campaigns",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-21T11:12:41+00:00"
+ "updated": "2026-12-21T21:19:17+00:00"
 }
