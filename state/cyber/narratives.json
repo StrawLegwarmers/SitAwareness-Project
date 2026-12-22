@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 163,
+   "articles": 209,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 3,
-   "continuing": 0,
+   "calls": 2,
+   "candidates": 10,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-22",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 148,
-   "in_stories": 7,
-   "kept": 7,
+   "groups": 190,
+   "in_stories": 14,
+   "kept": 12,
    "merged": 0,
-   "new": 3,
-   "rejected": 0,
+   "new": 6,
+   "rejected": 3,
    "reported_by_2": 3,
-   "runs": 1,
-   "sent": 3,
-   "skipped": 0,
+   "runs": 2,
+   "sent": 10,
+   "skipped": 1,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-22T02:53:34+00:00"
+  "all": "2026-12-22T10:46:36+00:00"
  },
  "narratives": [
   {
@@ -3166,7 +3166,7 @@
    }
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
     {
      "added": "2026-12-21",
@@ -3196,6 +3196,19 @@
      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
      "type": null,
      "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+    },
+    {
+     "added": "2026-12-22",
+     "id": "fffc8cb84b03aab2",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-21T10:30:05+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Hide Password-Stealing Malware in Fake AI Coding Skills, Hijack 20 GitHub Repos",
+     "type": null,
+     "url": "https://cybersecuritynews.com/password-stealing-malware-fake/"
     },
     {
      "added": "2026-12-15",
@@ -3250,15 +3263,27 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "hackers-flood-github-with-fake-windows",
    "label": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "last_reported": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "fffc8cb84b03aab2"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-21T10:30:05+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/password-stealing-malware-fake/) reported that hackers disguised password-stealing Windows malware as AI coding skills and used a stolen GitHub token to push malicious changes."
+    },
     {
      "articles": [
       "5147f646371e805c"
@@ -3332,9 +3357,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/fake-windows-apps/) reported that hackers used inflated star counts to make the fake listings look trustworthy."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "topic": "cyber"
   },
@@ -5797,8 +5822,21 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "021ab1ac1885fdb9",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-21T07:27:23+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+    },
     {
      "added": "2026-12-18",
      "id": "f5646c85f9c7f5df",
@@ -5826,15 +5864,27 @@
      "url": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "north-korean-crypto-targeting-via-fake",
    "label": "North Korean crypto targeting via fake company",
-   "last_reported": "2026-12-18",
-   "last_updated": "2026-12-18",
-   "outlets_today": 0,
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "021ab1ac1885fdb9"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-21T07:27:23+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html) reported that the FBI issued a warning regarding a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor group."
+    },
     {
      "articles": [
       "86eac23267ddb295"
@@ -5860,9 +5910,9 @@
      "text": "[The Record](https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front) reported that the FBI issued an alert stating that North Korean hacking group TraderTraitor operated a fake company named CITA Lab to lure targets into fraudulent employment interviews."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "North Korean crypto targeting via fake company",
    "topic": "security"
   },
@@ -6170,8 +6220,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "49a98f108a5e0b87",
+     "lang": "en",
+     "outlet": "MiGFlug",
+     "published": "2026-12-22T09:08:59+00:00",
+     "publisher": "MiGFlug",
+     "region": null,
+     "section": "aviation",
+     "title": "Ben Gurion Security Breach: Man Boards Parked Plane, Found by Cleaners",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUw1Y2V5d3BUZW9zNGIzVjBBeEVucVlSaG5BaGRBWVNJY2c4bnZNZG40NmRPNmVUdE5HZVAwc1NBb3kxd3hyaWJyRzFDZkhtdXk3OUkxRWdUUkJ1RWxzMDE0NzBVLXZtZU5mVURIWVo1dm9rMlUtVGJwbzl0UktVeHlyT3FOMWVmUmZWWEVZOFlELXlIZXpKXzdXM0xESDdQM2dNcXg1ekhuUmww?oc=5"
+    },
     {
      "added": "2026-12-21",
      "id": "5b5f280571dbab1c",
@@ -6212,15 +6275,27 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnNFo2cm9RSE0wZkh6aGVOeVdvM0kxOFU1eWhtcFRWVG9BSXpGX2VPVS1yVDl2Ymc1aGZHcXhvekNFd3dOZGJnMDYtMHRsN0NJMzBuRFVB?oc=5"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-21",
    "group": "all",
    "id": "ben-gurion-airport-security-breach",
    "label": "Ben Gurion Airport security breach",
-   "last_reported": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "49a98f108a5e0b87"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "MiGFlug"
+     ],
+     "published": "2026-12-22T09:08:59+00:00",
+     "text": "[MiGFlug](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUw1Y2V5d3BUZW9zNGIzVjBBeEVucVlSaG5BaGRBWVNJY2c4bnZNZG40NmRPNmVUdE5HZVAwc1NBb3kxd3hyaWJyRzFDZkhtdXk3OUkxRWdUUkJ1RWxzMDE0NzBVLXZtZU5mVURIWVo1dm9rMlUtVGJwbzl0UktVeHlyT3FOMWVmUmZWWEVZOFlELXlIZXpKXzdXM0xESDdQM2dNcXg1ekhuUmww?oc=5) reported that during the Ben Gurion security breach, a man boarded a parked plane and was subsequently found by cleaners."
+    },
     {
      "articles": [
       "05869ae6d926757a",
@@ -6236,9 +6311,9 @@
      "text": "[Ynetnews](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnNFo2cm9RSE0wZkh6aGVOeVdvM0kxOFU1eWhtcFRWVG9BSXpGX2VPVS1yVDl2Ymc1aGZHcXhvekNFd3dOZGJnMDYtMHRsN0NJMzBuRFVB?oc=5), [shattered.io](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDlwbGd4WUdtcjBZSDJUbW5yNnRaaEY3ekFkN0JhMDB1dktIVXV5b3ZNdjE5TTN2bXo5bFUtajFGaXdvUkZVcWRQTWoxaTVNTXhDSmVYc25IMHkxc2tpQktUVDVVVjc4WnpzQk5MV21Gb3JCZ3ZGcjR0WWxFUXZscWNxN0VrSjZnM0ZrZ1Bpc00?oc=5) reported that a man reached the gate undetected, causing all flights to be halted due to a security breach at Ben Gurion Airport."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Security Breach At Ben Gurion Airport As Man Boards Aircraft Undetected",
    "title_from": {
     "backing": 2,
@@ -6646,9 +6721,143 @@
    "status": "new",
    "title": "Ivanti cloud ITSM service suspension",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "9e800cae68d8ffe0",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-22T08:04:56+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Google Messages Zero-Click Flaw Could Let Strangers Execute Native Code Through RCS Attachments",
+     "type": null,
+     "url": "https://cybersecuritynews.com/google-messages-zero-click-flaw/"
+    },
+    {
+     "added": "2026-12-22",
+     "id": "d97144a390193031",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-21T18:09:44+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "google-messages-zero-click-vulnerability",
+   "label": "Google Messages zero-click vulnerability",
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "9e800cae68d8ffe0"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-22T08:04:56+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/google-messages-zero-click-flaw/) reported that a zero-click flaw in Google Messages permitted malicious RCS attachments to exploit multiple flaws and execute native code without recipient action."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Google Messages zero-click vulnerability",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "4c6cfae2d808fb0e",
+     "lang": "en",
+     "outlet": "ESET WeLiveSecurity",
+     "published": "2026-12-21T15:07:49+00:00",
+     "publisher": "ESET WeLiveSecurity",
+     "region": null,
+     "section": "intel",
+     "title": "AI, quantum computers and your encryption: What changed and what to do now",
+     "type": null,
+     "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "ai-quantum-computers-and-your-encryption",
+   "label": "AI, quantum computers and your encryption: What changed and what to do now",
+   "last_updated": "2026-12-22",
+   "outlets_today": 1,
+   "reports": [],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "AI, quantum computers and your encryption: What changed and what to do now",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "8432f0fcc03b12e0",
+     "lang": "en",
+     "outlet": "Kaspersky Securelist",
+     "published": "2026-12-22T08:00:17+00:00",
+     "publisher": "Kaspersky",
+     "region": null,
+     "section": "intel",
+     "title": "How I taught a fly to detect vishing emails",
+     "type": null,
+     "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "how-i-taught-a-fly-to",
+   "label": "How I taught a fly to detect vishing emails",
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "8432f0fcc03b12e0"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Kaspersky"
+     ],
+     "published": "2026-12-22T08:00:17+00:00",
+     "text": "[Kaspersky](https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/) reported that a Kaspersky expert developed an algorithm using the Drosophila connectome to detect TOAD attacks."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "How I taught a fly to detect vishing emails",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-22T02:53:51+00:00"
+ "updated": "2026-12-22T10:47:10+00:00"
 }
