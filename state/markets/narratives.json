@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 486,
+   "articles": 494,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 16,
-   "continuing": 9,
+   "calls": 3,
+   "candidates": 26,
+   "continuing": 12,
    "corroborated": 0,
    "date": "2026-12-22",
-   "dropped": 0,
+   "dropped": 2,
    "failed_calls": 0,
-   "groups": 444,
-   "in_stories": 26,
-   "kept": 21,
+   "groups": 450,
+   "in_stories": 37,
+   "kept": 29,
    "merged": 0,
-   "new": 7,
-   "rejected": 0,
-   "reported_by_2": 6,
-   "runs": 2,
-   "sent": 16,
-   "skipped": 0,
+   "new": 11,
+   "rejected": 1,
+   "reported_by_2": 7,
+   "runs": 3,
+   "sent": 26,
+   "skipped": 1,
    "split_calls": 0,
-   "updated": 6,
+   "updated": 9,
    "waiting": 0
   },
   {
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-22T11:03:25+00:00"
+  "all": "2026-12-22T19:47:54+00:00"
  },
  "narratives": [
   {
@@ -3060,8 +3060,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 63,
+   "article_count": 64,
    "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "ea933e4f39b191bd",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-22T13:24:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Jensen Huang Says He’s ‘100% Back,’ Commits to Prevent Chip Smuggling",
+     "type": "international",
+     "url": "https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-22",
      "id": "e4c716344a19774c",
@@ -3571,22 +3584,9 @@
      "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
      "type": "international",
      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html"
-    },
-    {
-     "added": "2026-12-03",
-     "id": "69e6d625064d77f4",
-     "lang": "en",
-     "outlet": "ET Markets",
-     "published": "2026-12-03T00:30:00+00:00",
-     "publisher": "ET Markets",
-     "region": null,
-     "section": "news",
-     "title": "Nvidia CEO Jensen Huang admits AI chip smuggling to China",
-     "type": "regional",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/nvidia-ceo-jensen-huang-admits-ai-chip-smuggling-to-china/articleshow/136396219.cms"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-30",
    "group": "all",
    "id": "three-questions-facing-nvidia-s-jensen",
@@ -3601,13 +3601,25 @@
     "nvidia-capitol-hill-hearings",
     "trump-says-he-saw-nothing-criminal"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Jensen Huang Says He Didn’t Give Sensitive Nvidia Information to Alice Huang",
     "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
     "What’s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday"
    ],
    "reports": [
+    {
+     "articles": [
+      "ea933e4f39b191bd"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-22T13:24:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=pls_whats_news_us_business_f) reported that Nvidia CEO Jensen Huang stated in a podcast appearance that the company will take on an elevated sense of responsibility and commit to preventing chip smuggling."
+    },
     {
      "articles": [
       "e4c716344a19774c"
@@ -4097,7 +4109,7 @@
      "text": "[The Guardian](https://www.theguardian.com/technology/2026/nov/30/nvidia-jensen-huang-house-panels) reported that Nvidia CEO Jensen Huang will answer questions from three House panels regarding chip smuggling to China."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Jensen Huang Contradicted by Top Nvidia Lawyer, US Lawmakers Say",
@@ -4717,8 +4729,21 @@
    "topic": "politics"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "499020d80dcbcdf5",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-22T14:27:30+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Eurozone bond yields climb amid ECB rate hike expectations",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/eurozone-bond-yields-climb-amid-ecb-rate-hike-expectations-5100010"
+    },
     {
      "added": "2026-12-21",
      "id": "20e426c2da3cd3b0",
@@ -4772,14 +4797,14 @@
      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "treasury-european-bond-yields-rise-ahead",
    "label": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
    "last_reported": "2026-12-17",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
+   "last_updated": "2026-12-22",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -4806,9 +4831,9 @@
      "text": "[Investing.com](https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795) reported that European shares rose as the ECB raised rates and the BoE sprang a hold."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
    "topic": "economy"
   },
@@ -6389,8 +6414,21 @@
    "topic": "politics"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "e47ca4ba28270b0c",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-22T14:42:45+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Several tankers hit off Iraq and UAE in latest Gulf escalation",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation-5100526"
+    },
     {
      "added": "2026-12-21",
      "id": "967806bb17a7930f",
@@ -6418,15 +6456,27 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-21",
    "group": "all",
    "id": "tankers-attacked-off-iraq",
    "label": "Tankers attacked off Iraq",
-   "last_reported": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "e47ca4ba28270b0c"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-22T14:42:45+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/several-tankers-hit-off-iraq-and-uae-in-latest-gulf-escalation-5100526) reported that several tankers were hit off Iraq and the UAE in the latest Gulf escalation."
+    },
     {
      "articles": [
       "c9057e01eb51ecec"
@@ -6452,9 +6502,9 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Drones-Hit-Two-Oil-Tankers-Off-Iraq-as-Gulf-Attacks-Intensify.html) reported that drones attacked two tankers off the Iraqi coast on Sunday, damaging both."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Tankers attacked off Iraq",
    "topic": "markets-strategic"
   },
@@ -7225,9 +7275,265 @@
    "status": "new",
    "title": "US chip export restrictions",
    "topic": "technology-policy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "792d663e1ae20771",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-22T12:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "QatarEnergy Signs LNG Supply Deal with South Korea’s KOGAS",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/QatarEnergy-Signs-LNG-Supply-Deal-with-South-Koreas-KOGAS.html"
+    },
+    {
+     "added": "2026-12-22",
+     "id": "acd6c86838f95dee",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-22T10:25:37+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "QatarEnergy Inks New Deal to Supply LNG to South Korea",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/qatarenergy_inks_new_deal_to_supply_lng_to_south_korea-22-dec-2026-185370-article/?rss=true"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "qatarenergy-lng-supply-deal",
+   "label": "QatarEnergy LNG supply deal",
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "acd6c86838f95dee"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Rigzone"
+     ],
+     "published": "2026-12-22T10:25:37+00:00",
+     "text": "[Rigzone](https://www.rigzone.com/news/qatarenergy_inks_new_deal_to_supply_lng_to_south_korea-22-dec-2026-185370-article/?rss=true) reported that QatarEnergy agreed to supply KOGAS up to two million metric tons per annum of liquefied natural gas for three years starting from 2028."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "QatarEnergy LNG supply deal",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "713641e411e7f6b9",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-22T15:46:19+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html"
+    },
+    {
+     "added": "2026-12-22",
+     "id": "4e2a92b8435474d8",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-22T14:29:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Access Industries to Buy Brian Roberts’s Stake in Versant Media",
+     "type": "international",
+     "url": "https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "access-industries-versant-media-stake-acquisition",
+   "label": "Access Industries Versant Media stake acquisition",
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "4e2a92b8435474d8"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-22T14:29:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/deals/access-industries-to-buy-brian-robertss-stake-in-versant-media-0e7d7353?mod=rss_markets_main) reported that Access Industries, founded by billionaire Leonard Blavatnik, agreed to buy Brian Roberts's stake in Versant Media Group."
+    },
+    {
+     "articles": [
+      "713641e411e7f6b9"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-22T15:46:19+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html) reported that Len Blavatnik's AI Media Investments will own a 33.3% share of voting power in the media company."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Access Industries Versant Media stake acquisition",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "84c44c171c1d30d3",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-22T18:36:52+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Chile files criminal complaint against Anglo American executives for environmental damage",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/chile-files-criminal-complaint-against-anglo-american-for-environmental-damage-5100525"
+    },
+    {
+     "added": "2026-12-22",
+     "id": "8d6c5518ec441876",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-22T16:19:53+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Chile files criminal complaint against Anglo staff over water pollution crisis",
+     "type": "international",
+     "url": "https://www.ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "chile-criminal-complaint-against-anglo-staff",
+   "label": "Chile criminal complaint against Anglo staff",
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8d6c5518ec441876"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-22T16:19:53+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/5d6399e7-f6b4-470f-8e94-94e1d90380b3?syn-25a6b1a6=1) reported that Chile filed a criminal complaint against Anglo staff over a water pollution crisis involving spills from the Los Bronces mine."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Chile criminal complaint against Anglo staff",
+   "topic": "justice"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "159423a107ab0245",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-22T19:25:16+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Empowered Democrats Summon Hegseth Before Congress Over Iran War",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/empowered-democrats-summon-hegseth-before-congress-over-iran-war"
+    },
+    {
+     "added": "2026-12-22",
+     "id": "864e7631c6bab469",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-22T18:44:50+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "us-senate-hearing-on-iran-war",
+   "label": "US Senate hearing on Iran war",
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "864e7631c6bab469"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-22T18:44:50+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html) reported that Sen. Jack Reed called Defense Secretary Pete Hegseth to testify before Congress in January on the Iran war."
+    },
+    {
+     "articles": [
+      "159423a107ab0245"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-22T19:25:16+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-22/empowered-democrats-summon-hegseth-before-congress-over-iran-war) reported that Democratic lawmakers summoned Defense Secretary Pete Hegseth before Congress for extensive hearings over the Iran war."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US Senate hearing on Iran war",
+   "topic": "politics"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-22T11:04:33+00:00"
+ "updated": "2026-12-22T19:48:14+00:00"
 }

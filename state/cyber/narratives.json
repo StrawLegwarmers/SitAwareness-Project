@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 209,
+   "articles": 238,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 10,
-   "continuing": 3,
+   "calls": 3,
+   "candidates": 17,
+   "continuing": 5,
    "corroborated": 0,
    "date": "2026-12-22",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 190,
-   "in_stories": 14,
-   "kept": 12,
-   "merged": 0,
-   "new": 6,
-   "rejected": 3,
+   "groups": 216,
+   "in_stories": 21,
+   "kept": 20,
+   "merged": 1,
+   "new": 8,
+   "rejected": 4,
    "reported_by_2": 3,
-   "runs": 2,
-   "sent": 10,
-   "skipped": 1,
+   "runs": 3,
+   "sent": 17,
+   "skipped": 3,
    "split_calls": 0,
-   "updated": 3,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-22T10:46:36+00:00"
+  "all": "2026-12-22T19:40:06+00:00"
  },
  "narratives": [
   {
@@ -3166,8 +3166,21 @@
    }
   },
   {
-   "article_count": 7,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "9eecc05e485b7705",
+     "lang": "en",
+     "outlet": "Infosecurity Magazine",
+     "published": "2026-12-22T14:00:00+00:00",
+     "publisher": "Infosecurity Magazine",
+     "region": null,
+     "section": "news",
+     "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
+     "type": null,
+     "url": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/"
+    },
     {
      "added": "2026-12-21",
      "dates": [
@@ -3263,15 +3276,27 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "hackers-flood-github-with-fake-windows",
    "label": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "last_reported": "2026-12-22",
    "last_updated": "2026-12-22",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "9eecc05e485b7705"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Infosecurity Magazine"
+     ],
+     "published": "2026-12-22T14:00:00+00:00",
+     "text": "[Infosecurity Magazine](https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/) reported that fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer."
+    },
     {
      "articles": [
       "fffc8cb84b03aab2"
@@ -3357,15 +3382,41 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/fake-windows-apps/) reported that hackers used inflated star counts to make the fake listings look trustworthy."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
    "topic": "cyber"
   },
   {
-   "article_count": 19,
+   "article_count": 21,
    "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "1122b4396e05cacd",
+     "lang": "en",
+     "outlet": "CyberScoop",
+     "published": "2026-12-22T17:06:17+00:00",
+     "publisher": "CyberScoop",
+     "region": null,
+     "section": "news",
+     "title": "Apple patches iPhone flaws, including one suspected in targeted attacks",
+     "type": null,
+     "url": "https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/"
+    },
+    {
+     "added": "2026-12-22",
+     "id": "ba322d6217d9f8b7",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-22T02:39:40+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+    },
     {
      "added": "2026-12-16",
      "id": "7dbfa4469c81f322",
@@ -3617,21 +3668,47 @@
      "url": "https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-10",
    "group": "all",
    "id": "nemesiis-asp-net-remote-code-execution",
    "label": "NemesIIS ASP.NET remote code execution vulnerability",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
    "merged": [
     "microsoft-iis-flaw-us-agency-breaches"
    ],
-   "outlets_today": 0,
+   "outlets_today": 2,
    "previous_titles": [
     "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
    ],
    "reports": [
+    {
+     "articles": [
+      "1122b4396e05cacd",
+      "ba322d6217d9f8b7"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "The Hacker News",
+      "CyberScoop"
+     ],
+     "published": "2026-12-22T02:39:40+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html), [CyberScoop](https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/) reported that Apple released a new version of iOS and iPadOS to address a security flaw that may have been exploited in targeted attacks."
+    },
+    {
+     "articles": [
+      "1122b4396e05cacd"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "CyberScoop"
+     ],
+     "published": "2026-12-22T17:06:17+00:00",
+     "text": "[CyberScoop](https://cyberscoop.com/apple-patches-ios-27-3-1-zero-day-cve-2026-145459-mobilebackup/) reported that the MobileBackup zero-day may have been used in targeted attacks that leveraged spyware."
+    },
     {
      "articles": [
       "14539fa690775f3b"
@@ -3839,7 +3916,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
    "title_from": {
     "backing": 3,
@@ -6650,8 +6727,21 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "7ec3da2e410d6a9c",
+     "lang": "en",
+     "outlet": "CyberScoop",
+     "published": "2026-12-22T15:46:05+00:00",
+     "publisher": "CyberScoop",
+     "region": null,
+     "section": "news",
+     "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+     "type": null,
+     "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+    },
     {
      "added": "2026-12-22",
      "dates": [
@@ -6682,15 +6772,27 @@
      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-22",
    "group": "all",
    "id": "ivanti-cloud-itsm-service-suspension",
    "label": "Ivanti cloud ITSM service suspension",
    "last_reported": "2026-12-22",
    "last_updated": "2026-12-22",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "7ec3da2e410d6a9c"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "CyberScoop"
+     ],
+     "published": "2026-12-22T15:46:05+00:00",
+     "text": "[CyberScoop](https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/) reported that intruders relied on automated tooling that abused the platform's legitimate functions rather than a known flaw, and Ivanti has not set a date to restore service."
+    },
     {
      "articles": [
       "4de56ca511cad781"
@@ -6719,7 +6821,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Ivanti cloud ITSM service suspension",
+   "title": "Ivanti takes ITSM cloud offline after automated attack using AI tools",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-22",
+    "of": 2,
+    "outlet": "CyberScoop",
+    "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+   },
    "topic": "security"
   },
   {
@@ -6855,9 +6964,138 @@
    "status": "new",
    "title": "How I taught a fly to detect vishing emails",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "e8cc90cc0f1991f1",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-22T14:48:47+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Archetyp dark web drug market founder sentenced to nine years in prison",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/"
+    },
+    {
+     "added": "2026-12-22",
+     "id": "db208beb642f1af0",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-22T12:17:34+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Archetyp dark web marketplace admin gets nine years in prison",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "archetyp-dark-web-marketplace-sentencing",
+   "label": "Archetyp dark web marketplace sentencing",
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "db208beb642f1af0",
+      "e8cc90cc0f1991f1"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer",
+      "Help Net Security"
+     ],
+     "published": "2026-12-22T12:17:34+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/), [Help Net Security](https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/) reported that the founder of the Archetyp dark web marketplace was sentenced to nine years in prison in Germany."
+    },
+    {
+     "articles": [
+      "db208beb642f1af0"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-22T12:17:34+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/) reported that Archetyp Market was the world's largest dark web drug marketplace before its shutdown in June 2025."
+    },
+    {
+     "articles": [
+      "e8cc90cc0f1991f1"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-22T14:48:47+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/22/archetyp-market-founder-sentenced-nine-years-prison/) reported that the dark web drug market took more than two million orders in under three years."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Archetyp dark web marketplace sentencing",
+   "topic": "crime"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-22",
+     "id": "be4e97a9152a2789",
+     "lang": "en",
+     "outlet": "Sophos X-Ops",
+     "published": "2026-12-22T00:00:00+00:00",
+     "publisher": "Sophos X-Ops",
+     "region": null,
+     "section": "intel",
+     "title": "Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy",
+     "type": null,
+     "url": "https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "sophos-ai-threats-taxonomy",
+   "label": "Sophos AI Threats Taxonomy",
+   "last_reported": "2026-12-22",
+   "last_updated": "2026-12-22",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "be4e97a9152a2789"
+     ],
+     "date": "2026-12-22",
+     "group": "all",
+     "outlets": [
+      "Sophos X-Ops"
+     ],
+     "published": "2026-12-22T00:00:00+00:00",
+     "text": "[Sophos X-Ops](https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy) reported that Sophos X-Ops presented updates to its AI Threats Taxonomy based on casework and developments in the threat landscape."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Sophos AI Threats Taxonomy",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-22T10:47:10+00:00"
+ "updated": "2026-12-22T19:40:24+00:00"
 }

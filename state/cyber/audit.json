@@ -121,11 +121,19 @@
  },
  {
   "date": "2026-12-22",
-  "kind": "rejected",
+  "kind": "merged",
   "group": "all",
-  "story": "Google Messages zero-click vulnerability",
-  "text": "[1] reported that a vulnerability in Google Messages could allow an attacker to execute code inside the application on an Android device via RCS messages without user interaction.",
-  "reason": "wording not from cited articles: vulnerability, allow, execute, application, device, via"
+  "story": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
+  "text": "Apple zero-day vulnerability",
+  "reason": "duplicate story merged into an existing one"
+ },
+ {
+  "date": "2026-12-22",
+  "kind": "skipped",
+  "group": "all",
+  "story": "OpenAI GPT-6.2 Cyber",
+  "text": "",
+  "reason": "off-topic for this site (topic: technology): not created"
  },
  {
   "date": "2026-12-22",
@@ -133,38 +141,14 @@
   "group": "all",
   "story": "Hackers flood GitHub with fake Windows apps to spread infostealers",
   "text": "",
-  "reason": "not added to this story (headline doesn't match it): We analyzed 900,000 AI skills. 3,000 were malicious"
+  "reason": "not added to this story (headline doesn't match it): Skills.sh Registry Manipulated By Threat Actors To Push Malware"
  },
  {
   "date": "2026-12-22",
   "kind": "rejected",
   "group": "all",
   "story": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-  "text": "[4] reported that an analysis of 900,000 AI skills found 3,000 were malicious.",
+  "text": "[8] reported that the Skill.sh registry, owned by Vercel, is being manipulated by threat actors to publish malware and fake download statistics.",
   "reason": "cites an article that doesn't belong to this story"
- },
- {
-  "date": "2026-12-22",
-  "kind": "title",
-  "group": "all",
-  "story": "AI, quantum computers and your encryption: What changed and what to do now",
-  "text": "Encryption security and AI research",
-  "reason": "title replaced by a headline: wording not from cited articles: security, research"
- },
- {
-  "date": "2026-12-22",
-  "kind": "rejected",
-  "group": "all",
-  "story": "AI, quantum computers and your encryption: What changed and what to do now",
-  "text": "[6] reported that AI models discovered new flaws in the mathematics behind encryption, prompting governments to advise organizations to act quickly and major technology companies to accelerate deadlines.",
-  "reason": "wording not from cited articles: discovered, flaws, mathematics, prompting, advise, act"
- },
- {
-  "date": "2026-12-22",
-  "kind": "title",
-  "group": "all",
-  "story": "How I taught a fly to detect vishing emails",
-  "text": "Kaspersky vishing detection research",
-  "reason": "title replaced by a headline: wording not from cited articles: detection, research"
  }
 ]
