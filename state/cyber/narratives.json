@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 178,
+   "articles": 218,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 12,
-   "continuing": 4,
+   "calls": 3,
+   "candidates": 17,
+   "continuing": 6,
    "corroborated": 0,
    "date": "2026-12-23",
-   "dropped": 0,
+   "dropped": 1,
    "failed_calls": 0,
-   "groups": 159,
-   "in_stories": 15,
-   "kept": 13,
+   "groups": 195,
+   "in_stories": 21,
+   "kept": 18,
    "merged": 1,
-   "new": 6,
+   "new": 8,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 2,
-   "sent": 12,
+   "runs": 3,
+   "sent": 17,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 7,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-23T10:54:31+00:00"
+  "all": "2026-12-23T19:18:49+00:00"
  },
  "narratives": [
   {
-   "article_count": 76,
+   "article_count": 77,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "b52c99af04a43d8c",
+     "lang": "en",
+     "outlet": "CISA Alerts",
+     "published": "2026-12-23T12:00:00+00:00",
+     "publisher": "CISA",
+     "region": null,
+     "section": "intel",
+     "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+     "type": null,
+     "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+    },
     {
      "added": "2026-12-23",
      "id": "d1e04b8ae42ff51a",
@@ -1661,22 +1674,9 @@
      "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
      "type": null,
      "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html"
-    },
-    {
-     "added": "2026-12-03",
-     "id": "89a6ea27db13745c",
-     "lang": "en",
-     "outlet": "CISA Alerts",
-     "published": "2026-12-03T12:00:00+00:00",
-     "publisher": "CISA",
-     "region": null,
-     "section": "intel",
-     "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-     "type": null,
-     "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -2120,8 +2120,24 @@
    }
   },
   {
-   "article_count": 49,
+   "article_count": 50,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "dates": [
+      "2026-12-22"
+     ],
+     "id": "102dd0b0930061a7",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-23T15:43:25+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+    },
     {
      "added": "2026-12-23",
      "dates": [
@@ -2649,29 +2665,16 @@
      "title": "Hackers Actively Exploit Critical Apache Roller RCE Flaw to Execute Code Without Authentication",
      "type": null,
      "url": "https://cybersecuritynews.com/apache-roller-rce-exploitation/"
-    },
-    {
-     "added": "2026-11-18",
-     "id": "cc4bcedbe32d3d80",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-11-18T20:11:35+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "Apache Roller RCE Flaw CVE-2026-129448 Under Active Attack",
-     "type": null,
-     "url": "https://securityaffairs.com/203419/security/apache-roller-rce-flaw-cve-2026-129448-under-active-attack.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
@@ -2679,6 +2682,18 @@
     "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
    ],
    "reports": [
+    {
+     "articles": [
+      "102dd0b0930061a7"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-23T15:43:25+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/grafana-patches-critical-sql.html) reported that Grafana Labs patched a critical vulnerability in Grafana monitoring and dashboard software that could crash a server and execute arbitrary code."
+    },
     {
      "articles": [
       "895aa24392fb8304"
@@ -3149,20 +3164,9 @@
       "Cybersecurity News"
      ],
      "text": "[Cybersecurity News](https://cybersecuritynews.com/palo-alto-networks-pan-os-rce-vulnerability/) reported that Palo Alto Networks disclosed a remote code execution vulnerability in PAN-OS software running on Panorama, tracked as CVE-2026-0330."
-    },
-    {
-     "articles": [
-      "03ed25e6ec9126d9"
-     ],
-     "date": "2026-11-12",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/apache-patches-critical-http-2-flaw/) reported that Apache fixed a critical bug in its HTTP/2 module, tracked as CVE-2026-119618, that could let a remote attacker run code on a web server."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
@@ -6662,9 +6666,152 @@
    "status": "new",
    "title": "Verus-Ethereum bridge security incident",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "a55433a362e41689",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-22T17:31:22+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
+     "type": null,
+     "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "68148a65caff93d1",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-22T16:32:08+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "vercel-malicious-ai-skills-campaign",
+   "label": "Vercel malicious AI skills campaign",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "68148a65caff93d1"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-22T16:32:08+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/) reported that Vercel removed 9,100 malicious AI skills from skills.sh rankings that were designed to deliver Windows malware stealing browser credentials."
+    },
+    {
+     "articles": [
+      "a55433a362e41689"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-22T17:31:22+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/malicious-ai-coding-skills/) reported that Vercel issued an urgent warning after approximately 10,000 malicious AI coding skills appeared on the skills.sh directory targeting Windows passwords and crypto wallets."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Vercel malicious AI skills campaign",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "dates": [
+      "2026-12-21"
+     ],
+     "id": "f5da6d693011851e",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-23T12:08:42+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Meta to Roll Out WhatsApp Post-Quantum Encryption to Protect Chats From Future Quantum Attacks",
+     "type": null,
+     "url": "https://cybersecuritynews.com/whatsapp-post-quantum-encryption/"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "8f1bfc78b396b94d",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-23T08:21:46+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "whatsapp-post-quantum-encryption-rollout",
+   "label": "WhatsApp post-quantum encryption rollout",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8f1bfc78b396b94d"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-23T08:21:46+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html) reported that WhatsApp began rolling out hybrid post-quantum protection for end-to-end encryption of one-on-one chats on mobile and the web."
+    },
+    {
+     "articles": [
+      "f5da6d693011851e"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-23T12:08:42+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/whatsapp-post-quantum-encryption/) reported that Meta stated the upgrade aims to protect private messages from future quantum attacks."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "WhatsApp post-quantum encryption rollout",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-23T10:54:48+00:00"
+ "updated": "2026-12-23T19:19:06+00:00"
 }

@@ -803,27 +803,27 @@
  ],
  "coverage": [
   {
-   "articles": 422,
+   "articles": 502,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 11,
-   "continuing": 4,
+   "calls": 3,
+   "candidates": 24,
+   "continuing": 7,
    "corroborated": 1,
    "date": "2026-12-23",
-   "dropped": 0,
+   "dropped": 1,
    "failed_calls": 0,
-   "groups": 382,
-   "in_stories": 18,
-   "kept": 12,
+   "groups": 450,
+   "in_stories": 44,
+   "kept": 35,
    "merged": 0,
-   "new": 7,
-   "rejected": 3,
-   "reported_by_2": 5,
-   "runs": 2,
-   "sent": 11,
+   "new": 16,
+   "rejected": 5,
+   "reported_by_2": 12,
+   "runs": 3,
+   "sent": 24,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-23T11:06:06+00:00"
+  "all": "2026-12-23T19:27:21+00:00"
  },
  "narratives": [
   {
@@ -4123,8 +4123,47 @@
    "topic": "business-strategic"
   },
   {
-   "article_count": 9,
+   "article_count": 12,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "bf4ed95d419133db",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-23T14:30:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
+     "type": "international",
+     "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "f560850fd9d30024",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-23T13:37:25+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Altria and Japan Tobacco make final bid to buy Imperial Brands",
+     "type": "international",
+     "url": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "dc1dc3794295f1c4",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-23T13:31:43+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Altria, JT Lift Imperial Offer to £30 Billion in ‘Final’ Bid",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final"
+    },
     {
      "added": "2026-12-21",
      "id": "74267edae38c383d",
@@ -4243,18 +4282,55 @@
      "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 3,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "imperial-brands-takeover-bid",
    "label": "Imperial Brands takeover bid",
-   "last_reported": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 3,
    "previous_titles": [
-    "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report"
+    "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
+    "Altria, Japan Tobacco Raise Imperial Brands Bid to Roughly $37 Billion"
    ],
    "reports": [
+    {
+     "articles": [
+      "dc1dc3794295f1c4"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-23T13:31:43+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final) reported that Altria Group Inc. and Japan Tobacco Inc. raised their offer for Imperial Brands Plc to about £30 billion, seeking to clinch a deal for the British company."
+    },
+    {
+     "articles": [
+      "f560850fd9d30024"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-23T13:37:25+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49) reported that the takeover proposal of £40 a share for the London-listed company comes after four previous proposals were rebuffed."
+    },
+    {
+     "articles": [
+      "bf4ed95d419133db"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-23T14:30:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942?mod=pls_whats_news_us_business_f) reported that Marlboro maker Altria Group and consortium partner Japan Tobacco raised their proposed offer to $38.58 billion, calling it their final proposal."
+    },
     {
      "articles": [
       "74267edae38c383d"
@@ -4344,20 +4420,33 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Altria, Japan Tobacco Raise Imperial Brands Bid to Roughly $37 Billion",
+   "status": "updated",
+   "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
    "title_from": {
     "backing": 2,
-    "date": "2026-12-21",
+    "date": "2026-12-23",
     "of": 2,
     "outlet": "Wall Street Journal",
-    "url": "https://www.wsj.com/business/altria-japan-tobacco-raise-imperial-brands-bid-to-roughly-37-billion-d76f156f?mod=pls_whats_news_us_business_f"
+    "url": "https://www.wsj.com/business/altria-japan-tobacco-make-final-38-6-billion-proposal-to-buy-imperial-brands-8f892942?mod=pls_whats_news_us_business_f"
    },
    "topic": "business"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "88370cc768c01771",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-23T15:03:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Treasury, European Bond Yields Climb After U.S. PCE Data",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_socialeconomyfeed"
+    },
     {
      "added": "2026-12-23",
      "id": "68a6ac8958d632f8",
@@ -4437,7 +4526,7 @@
      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "treasury-european-bond-yields-rise-ahead",
@@ -4446,6 +4535,18 @@
    "last_updated": "2026-12-23",
    "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "88370cc768c01771"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-23T15:03:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_socialeconomyfeed) reported that ten-year Treasury yields rose to 5.032% after U.S. PCE data before retreating, and ten-year German Bund yields rose to 3.260% from 3.252% beforehand."
+    },
     {
      "articles": [
       "68a6ac8958d632f8"
@@ -7100,8 +7201,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "61fd0d85a4de0a41",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-23T14:22:17+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Oil price falls after Trump says no immediate plans for strikes on Iran",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+    },
     {
      "added": "2026-12-23",
      "id": "615ec8b24a7ea4cb",
@@ -7127,17 +7241,54 @@
      "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
      "type": "specialist",
      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "7769a4e5684d2a3a",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-23T03:11:07+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump says 'no immediate plan' for new military action against Iran",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "crude-oil-prices-and-iran-strikes",
    "label": "Crude oil prices and Iran strikes",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 2,
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "7769a4e5684d2a3a"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-23T03:11:07+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html) reported that Donald Trump spoke after his first meeting with Israeli Prime Minister Gadi Eisenkot, hours after Benjamin Netanyahu urged new strikes on Iran."
+    },
+    {
+     "articles": [
+      "61fd0d85a4de0a41"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-23T14:22:17+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran) reported that Brent crude slipped about 3% to $91.01 a barrel, bringing a five-day run of rising prices to an end after Donald Trump said there were no immediate plans for strikes on Iran."
+    },
     {
      "also": [
       {
@@ -7162,7 +7313,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Crude oil prices and Iran strikes",
+   "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-23",
+    "of": 3,
+    "outlet": "Oilprice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+   },
    "topic": "energy"
   },
   {
@@ -7234,9 +7392,653 @@
    "status": "new",
    "title": "China offshore wealth tax notices",
    "topic": "economy"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "0a7f26c53f92ec73",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-23T18:42:43+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Exclusive-China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "647352af956feaa4",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-23T15:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "5b00672b4e2e1b0d",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-23T09:42:25+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Rare earth stocks rally on U.S. chip curbs as China retaliation fears grow",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/asia-rare-earth-stocks-jump-as-china-retaliation-fears-grow-over-us-chip-curbs-5101952"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "184e9b9bd2e8712b",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-23T08:59:08+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "China weighs rare earth export ban in retaliation for U.S. chip bill - report",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "china-rare-earth-export-curbs",
+   "label": "China rare earth export curbs",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "647352af956feaa4"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-23T15:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html) reported that China is weighing broad new rare earth export curbs, including an outright ban, to retaliate against U.S. chip legislation that Congress approved on Monday."
+    },
+    {
+     "articles": [
+      "0a7f26c53f92ec73"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-23T18:42:43+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/exclusivechina-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say-5102036) reported that sources said China is weighing broader rare earth export curbs in a showdown over the U.S. chip bill."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "China rare earth export curbs",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "4f89b5c55f660bb4",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-23T14:49:23+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Shell to Exit Silicon Ranch, Completes Sprng Energy Sale",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/shell_to_exit_silicon_ranch_completes_sprng_energy_sale-23-dec-2026-185391-article/?rss=true"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "1bf08efbf94b0df5",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-22T13:35:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Shell to Sell Stake in Silicon Ranch to Apollo for $1.46 Billion",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d?mod=pls_whats_news_us_business_f"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "shell-stake-sale-in-silicon-ranch",
+   "label": "Shell stake sale in Silicon Ranch",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "1bf08efbf94b0df5"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-22T13:35:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/shell-to-sell-stake-in-silicon-ranch-to-apollo-for-1-46-billion-4a69f35d?mod=pls_whats_news_us_business_f) reported that Shell said the move to sell its stake in Silicon Ranch to Apollo for $1.46 billion is part of its efforts to shift investments toward areas where it expects bigger returns."
+    },
+    {
+     "articles": [
+      "4f89b5c55f660bb4"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Rigzone"
+     ],
+     "published": "2026-12-23T14:49:23+00:00",
+     "text": "[Rigzone](https://www.rigzone.com/news/shell_to_exit_silicon_ranch_completes_sprng_energy_sale-23-dec-2026-185391-article/?rss=true) reported that Shell said it had completed the divestment of Indian renewables platform Solenergi, which includes the Sprng Energy group of companies."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Shell stake sale in Silicon Ranch",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "35e52e21820a9042",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-22T21:13:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns",
+     "type": "international",
+     "url": "https://www.wsj.com/health/healthcare/sharkninja-led-masks-face-fda-evaluation-over-safety-concerns-49f11778?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "83fc4e438fe35d70",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-22T19:21:19+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "SharkNinja shares drop after FDA flags LED mask safety concerns",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/sharkninja-shares-drop-after-fda-flags-led-mask-safety-concerns-5100863"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "sharkninja-led-face-masks-fda-evaluation",
+   "label": "SharkNinja LED face masks FDA evaluation",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "35e52e21820a9042"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-22T21:13:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/health/healthcare/sharkninja-led-masks-face-fda-evaluation-over-safety-concerns-49f11778?mod=pls_whats_news_us_business_f) reported that the Shark CryoGlow and Shark CryoGlow Plus LED face masks are facing FDA evaluation over safety concerns."
+    },
+    {
+     "articles": [
+      "83fc4e438fe35d70"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-22T19:21:19+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/sharkninja-shares-drop-after-fda-flags-led-mask-safety-concerns-5100863) reported that SharkNinja shares dropped after the FDA flagged LED mask safety concerns."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "SharkNinja LED face masks FDA evaluation",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "e2c24160f9f6785a",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-23T16:00:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Shell Joins BP in the Push to Develop Venezuela’s Offshore Gas Wealth",
+     "type": "specialist",
+     "url": "https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "e1881a139f7f65f0",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-22T21:59:22+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Venezuela Grants Shell Exploration License for Offshore Field",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "shell-venezuela-offshore-gas-license",
+   "label": "Shell Venezuela offshore gas license",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "e1881a139f7f65f0"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-22T21:59:22+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field) reported that Venezuela granted Shell Plc exploration rights to a large offshore natural gas field."
+    },
+    {
+     "articles": [
+      "e2c24160f9f6785a"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-23T16:00:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html) reported that Shell has secured a new offshore natural gas exploration and production license in Venezuela."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Shell Venezuela offshore gas license",
+   "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "48974393c879c7ec",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-23T05:12:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Japan’s Takaichi Tees Up Record Budget to Tackle Living Costs, Boost Growth",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/central-banking/japans-takaichi-tees-up-record-budget-to-tackle-living-costs-boost-growth-69d55e21?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "b17b0319b8a0388b",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-23T04:14:50+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Takaichi Unveils Record Japan Budget, Keeps Borrowing in Check",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "japan-record-budget",
+   "label": "Japan record budget",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b17b0319b8a0388b"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-23T04:14:50+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan) reported that Prime Minister Sanae Takaichi said Japan’s initial budget for the next fiscal year will go beyond ¥150 trillion, unveiling a record spending plan."
+    },
+    {
+     "articles": [
+      "48974393c879c7ec"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-23T05:12:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/central-banking/japans-takaichi-tees-up-record-budget-to-tackle-living-costs-boost-growth-69d55e21?mod=rss_socialeconomyfeed) reported that the record $939 billion budget reflects the administration’s efforts to move away from the country’s chronic reliance on large, midyear supplementary budgets."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Japan record budget",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "a8aa724e5cbeadbc",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-23T16:07:23+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Toyota and Nissan reportedly in talks on engine cooperation",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "9b0021bbcc1442a5",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-23T10:12:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Toyota, Nissan in talks on engine supply, capital tie-up, Nikkei says",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "toyota-and-nissan-engine-cooperation-talks",
+   "label": "Toyota and Nissan engine cooperation talks",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a8aa724e5cbeadbc"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-23T16:07:23+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/23/toyota-and-nissan-reportedly-in-talks-on-engine-cooperation.html) reported that Toyota has approached Nissan about cooperating on engines and offered to supply it with hybrid technology."
+    },
+    {
+     "articles": [
+      "9b0021bbcc1442a5"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-23T10:12:22+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041) reported that according to Nikkei, Toyota and Nissan are in talks on engine supply and a capital tie-up."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Toyota and Nissan engine cooperation talks",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "80ccfc591b736efa",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-23T17:54:37+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "aae5b64fc17ebd43",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-23T11:18:20+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump to sign first farm bill since 2018 at Mar-a-Lago",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "trump-farm-bill-signing",
+   "label": "Trump farm bill signing",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "80ccfc591b736efa"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-23T17:54:37+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/23/trump-farm-bill.html) reported that winners in the first farm bill since 2018 include ethanol, U.S. beef producers, and SNAP food assistance recipients."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Trump farm bill signing",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "752f5f25b1e632e3",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-23T17:37:48+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "d2a79777807e0b1f",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-23T16:40:33+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "uae-crypto-stake-exit",
+   "label": "UAE crypto stake exit",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "d2a79777807e0b1f"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-23T16:40:33+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html) reported that a UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Democrats take over Congress."
+    },
+    {
+     "articles": [
+      "752f5f25b1e632e3"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-23T17:37:48+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover) reported that a large foreign investment in U.S. President Donald Trump’s business empire is coming to an end just as congressional Democrats gain the power to investigate it."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "UAE crypto stake exit",
+   "topic": "politics"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "c955ad29a07f4136",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-23T19:04:38+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US durable goods manufacturing grew in 49 states in past year",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/us-durable-goods-manufacturing-grew-in-49-states-in-past-year-5102760"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "b64b103ca3b670d1",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-23T18:43:19+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Durable Goods Manufacturing Is Now Expanding in 49 States",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/us-durable-goods-manufacturing-is-now-expanding-in-49-states"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "us-durable-goods-manufacturing-expansion",
+   "label": "US durable goods manufacturing expansion",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b64b103ca3b670d1"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-23T18:43:19+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-23/us-durable-goods-manufacturing-is-now-expanding-in-49-states) reported that the upswing in U.S. durable goods manufacturing extended to almost every state over the past year."
+    },
+    {
+     "articles": [
+      "c955ad29a07f4136"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-23T19:04:38+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/us-durable-goods-manufacturing-grew-in-49-states-in-past-year-5102760) reported that U.S. durable goods manufacturing grew in 49 states in the past year."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US durable goods manufacturing expansion",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-23T11:06:42+00:00"
+ "updated": "2026-12-23T19:28:30+00:00"
 }
