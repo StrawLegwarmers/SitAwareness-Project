@@ -805,25 +805,25 @@
   {
    "articles": 178,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 5,
-   "continuing": 2,
+   "calls": 2,
+   "candidates": 12,
+   "continuing": 4,
    "corroborated": 0,
    "date": "2026-12-23",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 159,
-   "in_stories": 7,
-   "kept": 6,
+   "in_stories": 15,
+   "kept": 13,
    "merged": 1,
-   "new": 2,
+   "new": 6,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 1,
-   "sent": 5,
+   "runs": 2,
+   "sent": 12,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 3,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-23T01:46:24+00:00"
+  "all": "2026-12-23T10:54:31+00:00"
  },
  "narratives": [
   {
-   "article_count": 75,
+   "article_count": 76,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "d1e04b8ae42ff51a",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-23T07:59:58+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds ServiceNow and Apple flaws to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/206230/hacking/u-s-cisa-adds-servicenow-and-apple-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
     {
      "added": "2026-12-23",
      "id": "9187dfb3bd2de4a9",
@@ -1661,25 +1674,9 @@
      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
      "type": null,
      "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
-    },
-    {
-     "added": "2026-12-03",
-     "dates": [
-      "2026-11-19"
-     ],
-     "id": "9cbbe69d2b0fc788",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-03T09:33:45+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1691,7 +1688,7 @@
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -2110,7 +2107,7 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "covered",
    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -4644,8 +4641,21 @@
    "topic": "technology-policy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "207044b1ef96555d",
+     "lang": "en",
+     "outlet": "Microsoft Threat Intelligence",
+     "published": "2026-12-23T02:43:08+00:00",
+     "publisher": "Microsoft",
+     "region": null,
+     "section": "intel",
+     "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+     "type": null,
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/"
+    },
     {
      "added": "2026-12-18",
      "id": "fabe39ed1654bb0a",
@@ -4673,15 +4683,27 @@
      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "node-js-json-parse-vulnerability",
    "label": "Node.js JSON.parse vulnerability",
-   "last_reported": "2026-12-18",
-   "last_updated": "2026-12-18",
-   "outlets_today": 0,
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "207044b1ef96555d"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Microsoft"
+     ],
+     "published": "2026-12-23T02:43:08+00:00",
+     "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/) reported that CVE-2026-143945 allows unauthenticated attackers to crash Node.js applications and, under specific conditions, run code."
+    },
     {
      "articles": [
       "900e8b08d89f2468"
@@ -4707,9 +4729,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/) reported that the Node.js project disclosed a critical memory corruption vulnerability in JSON.parse() that can allow an unauthenticated attacker to crash a server."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Node.js JSON.parse vulnerability",
    "topic": "cyber"
   },
@@ -6410,9 +6432,239 @@
    "status": "new",
    "title": "DNSSEC cache flaws research",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "349f6db851d9c93d",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-23T09:18:19+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "b4d95a33054305ed",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-22T11:11:31+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "ivanti-itsm-cloud-services-cyberattack",
+   "label": "Ivanti ITSM cloud services cyberattack",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b4d95a33054305ed"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-22T11:11:31+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/) reported that Ivanti suspended all IT Service Management cloud environments on Monday to respond to an AI-powered cyberattack."
+    },
+    {
+     "articles": [
+      "349f6db851d9c93d"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Help Net Security"
+     ],
+     "published": "2026-12-23T09:18:19+00:00",
+     "text": "[Help Net Security](https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/) reported that an AI-driven attack gave intruders access to a database on the platform."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Ivanti ITSM cloud services cyberattack",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "7a72cd9238c1418e",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-23T09:42:19+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
+     "type": null,
+     "url": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "9dbccf42978eacfb",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-22T18:50:58+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "German police investigate teen behind AI-built Prime Market drug platform",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "german-prime-market-darkweb-platform-investigation",
+   "label": "German Prime Market darkweb platform investigation",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "9dbccf42978eacfb"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-22T18:50:58+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/) reported that German authorities identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents."
+    },
+    {
+     "articles": [
+      "7a72cd9238c1418e"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-23T09:42:19+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html) reported that German police targeted a teenager accused of running an AI-assisted darknet drug market with 11,000 customers and nearly €600,000 in sales."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "German Prime Market darkweb platform investigation",
+   "topic": "crime"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "2a4a7f2a50fb7f1d",
+     "lang": "en",
+     "outlet": "Microsoft Threat Intelligence",
+     "published": "2026-12-23T03:35:12+00:00",
+     "publisher": "Microsoft",
+     "region": null,
+     "section": "intel",
+     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+     "type": null,
+     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "storm-3429-ivanti-integration-credentials-campaign",
+   "label": "Storm-3429 Ivanti integration credentials campaign",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "2a4a7f2a50fb7f1d"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Microsoft"
+     ],
+     "published": "2026-12-23T03:35:12+00:00",
+     "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) reported that Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Storm-3429 Ivanti integration credentials campaign",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "3f7d3e8c2303e358",
+     "lang": "en",
+     "outlet": "Kaspersky Securelist",
+     "published": "2026-12-23T10:00:34+00:00",
+     "publisher": "Kaspersky",
+     "region": null,
+     "section": "intel",
+     "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
+     "type": null,
+     "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "verus-ethereum-bridge-security-incident",
+   "label": "Verus-Ethereum bridge security incident",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "3f7d3e8c2303e358"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Kaspersky"
+     ],
+     "published": "2026-12-23T10:00:34+00:00",
+     "text": "[Kaspersky](https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/) reported that valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to a Web3 incident."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Verus-Ethereum bridge security incident",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-23T01:46:43+00:00"
+ "updated": "2026-12-23T10:54:48+00:00"
 }

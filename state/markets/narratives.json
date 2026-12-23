@@ -805,25 +805,25 @@
   {
    "articles": 422,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 3,
-   "continuing": 1,
-   "corroborated": 0,
+   "calls": 2,
+   "candidates": 11,
+   "continuing": 4,
+   "corroborated": 1,
    "date": "2026-12-23",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 382,
-   "in_stories": 5,
-   "kept": 2,
+   "in_stories": 18,
+   "kept": 12,
    "merged": 0,
-   "new": 2,
-   "rejected": 1,
-   "reported_by_2": 2,
-   "runs": 1,
-   "sent": 3,
+   "new": 7,
+   "rejected": 3,
+   "reported_by_2": 5,
+   "runs": 2,
+   "sent": 11,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 4,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-23T01:52:21+00:00"
+  "all": "2026-12-23T11:06:06+00:00"
  },
  "narratives": [
   {
-   "article_count": 79,
+   "article_count": 80,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "02a5649d64a95118",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-23T10:00:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html"
+    },
     {
      "added": "2026-12-22",
      "id": "2f2eb6bd4663859d",
@@ -1652,29 +1665,16 @@
      "title": "Oil Prices Rise as Middle East Supply Disruption Concerns Persist",
      "type": "international",
      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"
-    },
-    {
-     "added": "2026-12-01",
-     "id": "af2dafcb44621a6e",
-     "lang": "en",
-     "outlet": "ET Markets",
-     "published": "2026-12-01T02:08:52+00:00",
-     "publisher": "ET Markets",
-     "region": null,
-     "section": "news",
-     "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
-     "type": "regional",
-     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/articleshow/136311322.cms"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "crude-oil-weekly-price-movement",
    "label": "Crude oil weekly price movement",
-   "last_reported": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "outlets_today": 0,
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 1,
    "previous_titles": [
     "Oil Prices Rebound as Houthi Attacks Reignite Middle East Supply Fears",
     "Oil Prices Mixed as Traders Weigh Middle East Supply Risks, OPEC+ Meeting",
@@ -1687,6 +1687,18 @@
     "Oil heads for 5% weekly gain as Middle East tanker attacks reboot risk premium"
    ],
    "reports": [
+    {
+     "articles": [
+      "02a5649d64a95118"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-23T10:00:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html) reported that an oil tanker caught fire after hitting a naval mine in the Strait of Hormuz in an area restricted by Iran for navigation, according to the Iranian Navy."
+    },
     {
      "articles": [
       "2f2eb6bd4663859d"
@@ -2169,23 +2181,11 @@
      ],
      "published": "2026-11-25T07:18:00+00:00",
      "text": "[Wall Street Journal](https://www.wsj.com/world/middle-east/oil-prices-fall-as-traders-weigh-supply-outlook-renewed-middle-east-tensions-182b1198?mod=pls_whats_news_us_business_f) reported that oil prices fell sharply as traders weighed expectations of a global supply surplus ahead of an OPEC+ meeting."
-    },
-    {
-     "articles": [
-      "ca686cd84ed6f145"
-     ],
-     "date": "2026-11-25",
-     "group": "all",
-     "outlets": [
-      "Investing.com"
-     ],
-     "published": "2026-11-25T02:00:39+00:00",
-     "text": "[Investing.com](https://www.investing.com/news/commodities-news/oil-prices-fall-as-supply-glut-concerns-offset-middle-east-disruption-fears-5049537) reported that oil prices fell as supply glut concerns offset Middle East disruption fears."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks",
    "title_from": {
     "backing": 3,
@@ -2197,8 +2197,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 54,
+   "article_count": 55,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "8affceedf45c59a2",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-23T05:58:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Gold prices mixed as stronger dollar, Fed rate outlook weigh on bullion",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/gold-prices-hold-near-recent-lows-as-oil-surge-fuels-inflation-fed-rate-concerns-5101887"
+    },
     {
      "added": "2026-12-22",
      "id": "12f526e6539e573c",
@@ -2705,32 +2718,19 @@
      "title": "Dollar climbs as renewed AI euphoria fuels Fed hike bets",
      "type": "regional",
      "url": "https://economictimes.indiatimes.com/markets/forex/dollar-climbs-as-renewed-ai-euphoria-fuels-fed-hike-bets/articleshow/136118031.cms"
-    },
-    {
-     "added": "2026-11-23",
-     "id": "275589c3f74cae8f",
-     "lang": "en",
-     "outlet": "ET Markets",
-     "published": "2026-11-23T03:38:19+00:00",
-     "publisher": "ET Markets",
-     "region": null,
-     "section": "news",
-     "title": "Gold Silver Rates Live Updates: Gold rebounds from 14-month low as US inflation data, Fed rate outlook take centre stage",
-     "type": "regional",
-     "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-19th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136088467.cms"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-13",
    "group": "all",
    "id": "us-dollar-and-gold-markets",
    "label": "US dollar and gold markets",
    "last_reported": "2026-12-22",
-   "last_updated": "2026-12-22",
+   "last_updated": "2026-12-23",
    "merged": [
     "gold-steadies-near-14-month-low"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes",
     "Gold Extends Drop as Strong US Jobs Data Bolster Rate-Hike Bets"
@@ -3046,9 +3046,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-13/dollar-poised-for-best-week-in-over-a-month-on-fed-hike-bets) reported that the dollar wrapped its best week in over a month and extended a rally fueled by expectations that the Federal Reserve will increase interest rates."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Gold prices hold losses as rising oil prices fuel inflation, Fed rate hike concern",
    "title_from": {
     "backing": 2,
@@ -4356,8 +4356,21 @@
    "topic": "business"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "68a6ac8958d632f8",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-23T08:38:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main"
+    },
     {
      "added": "2026-12-22",
      "id": "499020d80dcbcdf5",
@@ -4424,15 +4437,27 @@
      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "treasury-european-bond-yields-rise-ahead",
    "label": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-22",
-   "outlets_today": 0,
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "68a6ac8958d632f8"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-23T08:38:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/economy/trade/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data-367be91a?mod=rss_markets_main) reported that Treasury yields were little changed while European counterparts mostly edged higher as investors looked ahead to U.S. PCE data."
+    },
     {
      "articles": [
       "ea4f9e463645ccdb"
@@ -4458,9 +4483,9 @@
      "text": "[Investing.com](https://www.investing.com/news/stock-market-news/european-shares-jump-to-snap-5day-slide-as-countdown-begins-to-ecb-boe-hikes-5091795) reported that European shares rose as the ECB raised rates and the BoE sprang a hold."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Treasury, European Bond Yields Rise Ahead of BOE, ECB Rate Decisions",
    "topic": "economy"
   },
@@ -6875,9 +6900,343 @@
    "status": "new",
    "title": "U.S. AI chip export control bill",
    "topic": "technology-policy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "3ef7a0dbcb8366b3",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-22T21:16:16+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Nike May Cut Ties With NBA Star LeBron James",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "7da3d81f5a101057",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-22T17:03:30+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "nike-and-nba-star-contracts",
+   "label": "Nike and NBA star contracts",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "7da3d81f5a101057"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-22T17:03:30+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html) reported that Nike did not give a reason for ending Kevin Durant's lifetime contract."
+    },
+    {
+     "articles": [
+      "3ef7a0dbcb8366b3"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-22T21:16:16+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video) reported that Nike Inc. has held discussions about cutting ties with NBA star LeBron James over his involvement in the Futures Basketball League."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Nike and NBA star contracts",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "659d7fd7b9389aaf",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-23T09:24:17+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Dollar holds near 21-month high ahead of final US inflation reading of the year",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "08707fe376e57b9d",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-23T02:09:35+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Dollar steadies near 21-month high as US inflation test looms",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-steadies-near-21-month-high-as-us-inflation-test-looms/articleshow/136967023.cms"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "dollar-steadies-near-21-month-high",
+   "label": "Dollar steadies near 21-month high as US inflation test looms",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "08707fe376e57b9d"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-23T02:09:35+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-steadies-near-21-month-high-as-us-inflation-test-looms/articleshow/136967023.cms) reported that the dollar held near a 21-month peak as markets looked ahead to US inflation figures and Federal Reserve clues, with November headline inflation expected."
+    },
+    {
+     "articles": [
+      "659d7fd7b9389aaf"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-23T09:24:17+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/dollar-steadies-near-21month-high-as-us-inflation-test-looms-5101801) reported that the dollar holds near a 21-month high ahead of the final US inflation reading of the year."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Dollar steadies near 21-month high as US inflation test looms",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "c245011c5e04852b",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-23T08:40:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "IEA Chief Warns Iran War Will Reshape Global Energy for 25 Years",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "3ab36a8b92286287",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-23T05:00:12+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+     "type": "international",
+     "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "iran-war-energy-supply-impact",
+   "label": "Iran war energy supply impact",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "c245011c5e04852b"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-23T08:40:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html) reported that the IEA chief said the war between the United States and Israel with Iran has created a new energy world that will continue to affect the global energy system in 2027."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Iran war energy supply impact",
+   "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "615ec8b24a7ea4cb",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-23T09:30:25+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices fall after Trump says no immediate plan on Iran",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "1517ef4659000a7f",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-23T05:38:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "crude-oil-prices-and-iran-strikes",
+   "label": "Crude oil prices and Iran strikes",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "also": [
+      {
+       "date": "2026-12-23",
+       "outlet": "Investing.com",
+       "published": "2026-12-23T09:30:25+00:00",
+       "url": "https://www.investing.com/news/commodities-news/oil-prices-fall-slightly-after-trump-says-no-iran-attack-plan-5101838"
+      }
+     ],
+     "articles": [
+      "1517ef4659000a7f"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-23T05:38:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html) reported that crude oil prices moved lower after President Trump said there were no immediate plans to resume strikes on Iran."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Crude oil prices and Iran strikes",
+   "topic": "energy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-23",
+     "id": "887c1bafd6e475a8",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-23T10:43:31+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "China Orders Property Tycoon to Pay Taxes on Her Offshore Wealth",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-23/china-orders-property-tycoon-to-pay-taxes-on-her-offshore-wealth"
+    },
+    {
+     "added": "2026-12-23",
+     "id": "718a8e04f3c8ba28",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2026-12-23T10:30:38+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "Beijing tax authorities publicly name property tycoon Pan Shiyi’s wife over offshore trust",
+     "type": "regional",
+     "url": "https://www.scmp.com/economy/policy/article/3379140/beijing-tax-authorities-publicly-name-property-tycoon-pan-shiyis-wife-over-offshore-trust"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "china-offshore-wealth-tax-notices",
+   "label": "China offshore wealth tax notices",
+   "last_reported": "2026-12-23",
+   "last_updated": "2026-12-23",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "887c1bafd6e475a8"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-23T10:43:31+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-23/china-orders-property-tycoon-to-pay-taxes-on-her-offshore-wealth) reported that China named one of the country's wealthiest real estate tycoons in a public notice ordering five rich individuals to pay taxes on offshore wealth."
+    },
+    {
+     "articles": [
+      "718a8e04f3c8ba28"
+     ],
+     "date": "2026-12-23",
+     "group": "all",
+     "outlets": [
+      "South China Morning Post"
+     ],
+     "published": "2026-12-23T10:30:38+00:00",
+     "text": "[South China Morning Post](https://www.scmp.com/economy/policy/article/3379140/beijing-tax-authorities-publicly-name-property-tycoon-pan-shiyis-wife-over-offshore-trust) reported that Beijing tax authorities issued notices on their website publicly reminding five individuals, including property tycoon Pan Shiyi's wife Pan Zhang Xin Marita, regarding offshore trust taxes."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "China offshore wealth tax notices",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-23T01:52:40+00:00"
+ "updated": "2026-12-23T11:06:42+00:00"
 }
