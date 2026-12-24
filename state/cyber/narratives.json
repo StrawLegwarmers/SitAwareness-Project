@@ -1,6 +1,38 @@
 {
  "archived": [
   {
+   "article_count": 2,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "germany-bsi-keenadu-malware-alerts",
+   "last_updated": "2026-12-17",
+   "title": "Germany BSI Keenadu malware alerts"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-12-17",
+   "group": "all",
+   "id": "oauth-threats-and-ai-agent-security",
+   "last_updated": "2026-12-17",
+   "title": "OAuth Threats and AI Agent Security"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "hashwhisker-windows-rat-discovery",
+   "last_updated": "2026-12-17",
+   "title": "HashWhisker Windows RAT discovery"
+  },
+  {
+   "article_count": 3,
+   "first_seen": "2026-12-16",
+   "group": "all",
+   "id": "cisco-secure-firewall-asa-and-ftd",
+   "last_updated": "2026-12-17",
+   "title": "Cisco Secure Firewall ASA and FTD vulnerability"
+  },
+  {
    "article_count": 1,
    "first_seen": "2026-12-16",
    "group": "all",
@@ -767,41 +799,33 @@
    "id": "artex-financial-campaign",
    "last_updated": "2026-12-02",
    "title": "ARTEX financial campaign"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-02",
-   "group": "all",
-   "id": "cyberstrikeai-isp-attacks",
-   "last_updated": "2026-12-02",
-   "title": "CyberStrikeAI ISP attacks"
-  },
-  {
-   "article_count": 4,
-   "first_seen": "2026-12-01",
-   "group": "all",
-   "id": "tzrat-android-malware",
-   "last_updated": "2026-12-02",
-   "title": "TZRat Android malware"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-12-01",
-   "group": "all",
-   "id": "crowdstrike-session-token-theft-research",
-   "last_updated": "2026-12-01",
-   "title": "CrowdStrike session token theft research"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-12-01",
-   "group": "all",
-   "id": "unit-42-edr-tampering-research",
-   "last_updated": "2026-12-01",
-   "title": "Unit 42 EDR tampering research"
   }
  ],
  "coverage": [
+  {
+   "articles": 140,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 3,
+   "continuing": 1,
+   "corroborated": 0,
+   "date": "2026-12-24",
+   "dropped": 1,
+   "failed_calls": 0,
+   "groups": 129,
+   "in_stories": 1,
+   "kept": 0,
+   "merged": 0,
+   "new": 0,
+   "rejected": 0,
+   "reported_by_2": 1,
+   "runs": 1,
+   "sent": 3,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 1,
+   "waiting": 0
+  },
   {
    "articles": 218,
    "attached_by_code": 0,
@@ -1113,34 +1137,10 @@
    "split_calls": 0,
    "updated": 4,
    "waiting": 0
-  },
-  {
-   "articles": 277,
-   "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 29,
-   "continuing": 5,
-   "corroborated": 1,
-   "date": "2026-12-10",
-   "dropped": 1,
-   "failed_calls": 0,
-   "groups": 249,
-   "in_stories": 39,
-   "kept": 30,
-   "merged": 4,
-   "new": 12,
-   "rejected": 1,
-   "reported_by_2": 9,
-   "runs": 2,
-   "sent": 29,
-   "skipped": 2,
-   "split_calls": 0,
-   "updated": 8,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-23T19:18:49+00:00"
+  "all": "2026-12-24T01:53:25+00:00"
  },
  "narratives": [
   {
@@ -1676,7 +1676,7 @@
      "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
@@ -1688,7 +1688,7 @@
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 2,
+   "outlets_today": 0,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -2109,7 +2109,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
    "title_from": {
     "backing": 2,
@@ -2667,14 +2667,14 @@
      "url": "https://cybersecuritynews.com/apache-roller-rce-exploitation/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
@@ -3168,7 +3168,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
    "title_from": {
     "backing": 2,
@@ -4106,207 +4106,6 @@
    "topic": "technology-policy"
   },
   {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-12-17",
-     "id": "27d294288ab81f5f",
-     "lang": "en",
-     "outlet": "Help Net Security",
-     "published": "2026-12-17T12:30:04+00:00",
-     "publisher": "Help Net Security",
-     "region": null,
-     "section": "news",
-     "title": "Maximum-severity RCE flaw in Cisco firewalls under active attack (CVE-2026-131524)",
-     "type": null,
-     "url": "https://www.helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos/"
-    },
-    {
-     "added": "2026-12-16",
-     "id": "1450974df11ba1da",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-16T19:04:36+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
-    },
-    {
-     "added": "2026-12-16",
-     "dates": [
-      "2026-12-15"
-     ],
-     "id": "3fb4ea348ce06ccc",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-16T18:49:03+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-16",
-   "group": "all",
-   "id": "cisco-secure-firewall-asa-and-ftd",
-   "label": "Cisco Secure Firewall ASA and FTD vulnerability",
-   "last_reported": "2026-12-16",
-   "last_updated": "2026-12-17",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "3fb4ea348ce06ccc"
-     ],
-     "date": "2026-12-16",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-16T18:49:03+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html) reported that Cisco disclosed a critical flaw tracked as CVE-2026-131524 in Cisco Secure Firewall ASA and FTD software that has been exploited in the wild."
-    },
-    {
-     "articles": [
-      "1450974df11ba1da"
-     ],
-     "date": "2026-12-16",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-12-16T19:04:36+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/) reported that Cisco warned of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Cisco Secure Firewall ASA and FTD vulnerability",
-   "topic": "security"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-17",
-     "id": "26b2d967d018b780",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-17T14:53:41+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "New HashWhisker Windows RAT Uses 22 Commands for Keylogging, Screen Capture and File Theft",
-     "type": null,
-     "url": "https://cybersecuritynews.com/new-hashwhisker-windows-rat/"
-    },
-    {
-     "added": "2026-12-16",
-     "id": "9b58dff1b8e2f1d2",
-     "lang": "en",
-     "outlet": "Recorded Future Research",
-     "published": "2026-12-16T00:00:00+00:00",
-     "publisher": "Recorded Future Research",
-     "region": null,
-     "section": "intel",
-     "title": "HashWhisker: A New Windows RAT with 22 Commands",
-     "type": null,
-     "url": "https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-16",
-   "group": "all",
-   "id": "hashwhisker-windows-rat-discovery",
-   "label": "HashWhisker Windows RAT discovery",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "26b2d967d018b780"
-     ],
-     "date": "2026-12-17",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-17T14:53:41+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/new-hashwhisker-windows-rat/) reported that a previously undocumented Windows remote access trojan called HashWhisker can record keystrokes, capture screenshots and steal files from a compromised computer using 22 commands."
-    },
-    {
-     "articles": [
-      "9b58dff1b8e2f1d2"
-     ],
-     "date": "2026-12-16",
-     "group": "all",
-     "outlets": [
-      "Recorded Future Research"
-     ],
-     "published": "2026-12-16T00:00:00+00:00",
-     "text": "[Recorded Future Research](https://www.recordedfuture.com/research/hashwhisker-windows-rat-analysis) reported that Insikt Group identified a new Windows remote-access implant named HashWhisker featuring 22 commands in an open directory that also held agents for the Ligolo-mp tunneling framework."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "HashWhisker Windows RAT discovery",
-   "topic": "security"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-17",
-     "id": "cf3fb1bf13af22de",
-     "lang": "en",
-     "outlet": "Unit 42 (Palo Alto)",
-     "published": "2026-12-16T23:00:45+00:00",
-     "publisher": "Unit 42 (Palo Alto)",
-     "region": null,
-     "section": "intel",
-     "title": "The Future of OAuth Threats",
-     "type": null,
-     "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-17",
-   "group": "all",
-   "id": "oauth-threats-and-ai-agent-security",
-   "label": "OAuth Threats and AI Agent Security",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "cf3fb1bf13af22de"
-     ],
-     "date": "2026-12-17",
-     "group": "all",
-     "outlets": [
-      "Unit 42 (Palo Alto)"
-     ],
-     "published": "2026-12-16T23:00:45+00:00",
-     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/future-of-oauth-threats/) reported that static OAuth tokens leave AI agents vulnerable to prompt injection hijacks."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "OAuth Threats and AI Agent Security",
-   "topic": "cyber"
-  },
-  {
    "article_count": 6,
    "articles": [
     {
@@ -4484,72 +4283,6 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-17",
-     "id": "2e4aae24c3941008",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-17T17:32:37+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Germany sends Android device alerts to Keenadu malware victims",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-    },
-    {
-     "added": "2026-12-17",
-     "id": "f2cbb9d268de2efa",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-16T17:00:55+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-17",
-   "group": "all",
-   "id": "germany-bsi-keenadu-malware-alerts",
-   "label": "Germany BSI Keenadu malware alerts",
-   "last_reported": "2026-12-17",
-   "last_updated": "2026-12-17",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "also": [
-      {
-       "date": "2026-12-17",
-       "outlet": "BleepingComputer",
-       "published": "2026-12-17T17:32:37+00:00",
-       "url": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
-      }
-     ],
-     "articles": [
-      "f2cbb9d268de2efa"
-     ],
-     "date": "2026-12-17",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-16T17:00:55+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html) reported that Germany's Federal Office for Information Security (BSI) began displaying a warning on the screens of Android devices infected with Keenadu using the backdoor itself."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Germany BSI Keenadu malware alerts",
-   "topic": "security"
-  },
-  {
    "article_count": 3,
    "articles": [
     {
@@ -4687,14 +4420,14 @@
      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "node-js-json-parse-vulnerability",
    "label": "Node.js JSON.parse vulnerability",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -4733,9 +4466,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/node-js-memory-corruption-vulnerability/) reported that the Node.js project disclosed a critical memory corruption vulnerability in JSON.parse() that can allow an unauthenticated attacker to crash a server."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Node.js JSON.parse vulnerability",
    "topic": "cyber"
   },
@@ -5734,8 +5467,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "cc56d90531a27aad",
+     "lang": "en",
+     "outlet": "Help Net Security",
+     "published": "2026-12-23T09:58:27+00:00",
+     "publisher": "Help Net Security",
+     "region": null,
+     "section": "news",
+     "title": "Alleged ShinyHunters members accused of hacking over 60 companies, founding BreachForums",
+     "type": null,
+     "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/"
+    },
     {
      "added": "2026-12-23",
      "id": "80dcbce06314b3b6",
@@ -5805,14 +5551,14 @@
      "url": "https://therecord.media/shinyhunters-breachforums-suspects-us-indictment-unsealed"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 1,
    "first_seen": "2026-12-22",
    "group": "all",
    "id": "shinyhunters-cybercrime-indictment",
    "label": "ShinyHunters cybercrime indictment",
    "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 2,
+   "last_updated": "2026-12-24",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -5875,9 +5621,9 @@
      "text": "[Krebs on Security](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) reported that the Department of Justice unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "covered",
    "title": "ShinyHunters cybercrime indictment",
    "topic": "crime"
   },
@@ -6352,14 +6098,14 @@
      "url": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "pymilvus-supply-chain-attack",
    "label": "PyMilvus supply chain attack",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6388,7 +6134,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "PyMilvus supply chain attack",
    "topic": "security"
   },
@@ -6409,14 +6155,14 @@
      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "dnssec-cache-flaws-research",
    "label": "DNSSEC cache flaws research",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6431,9 +6177,9 @@
      "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/) reported that analyzing DNSSEC RFCs reveals hidden cache flaws allowing attackers to forge validated DNS answers."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "DNSSEC cache flaws research",
    "topic": "security"
   },
@@ -6467,14 +6213,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "ivanti-itsm-cloud-services-cyberattack",
    "label": "Ivanti ITSM cloud services cyberattack",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6503,7 +6249,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Ivanti ITSM cloud services cyberattack",
    "topic": "cyber"
   },
@@ -6537,14 +6283,14 @@
      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "german-prime-market-darkweb-platform-investigation",
    "label": "German Prime Market darkweb platform investigation",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6573,7 +6319,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "German Prime Market darkweb platform investigation",
    "topic": "crime"
   },
@@ -6594,14 +6340,14 @@
      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "storm-3429-ivanti-integration-credentials-campaign",
    "label": "Storm-3429 Ivanti integration credentials campaign",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6616,9 +6362,9 @@
      "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) reported that Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Storm-3429 Ivanti integration credentials campaign",
    "topic": "cyber"
   },
@@ -6639,14 +6385,14 @@
      "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "verus-ethereum-bridge-security-incident",
    "label": "Verus-Ethereum bridge security incident",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6661,9 +6407,9 @@
      "text": "[Kaspersky](https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/) reported that valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to a Web3 incident."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Verus-Ethereum bridge security incident",
    "topic": "cyber"
   },
@@ -6697,14 +6443,14 @@
      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "vercel-malicious-ai-skills-campaign",
    "label": "Vercel malicious AI skills campaign",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6733,7 +6479,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Vercel malicious AI skills campaign",
    "topic": "security"
   },
@@ -6770,14 +6516,14 @@
      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "whatsapp-post-quantum-encryption-rollout",
    "label": "WhatsApp post-quantum encryption rollout",
    "last_reported": "2026-12-23",
    "last_updated": "2026-12-23",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6806,12 +6552,12 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "WhatsApp post-quantum encryption rollout",
    "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-23T19:19:06+00:00"
+ "updated": "2026-12-24T01:53:57+00:00"
 }
