@@ -805,25 +805,25 @@
   {
    "articles": 352,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 9,
-   "continuing": 3,
+   "calls": 2,
+   "candidates": 17,
+   "continuing": 8,
    "corroborated": 0,
    "date": "2026-12-24",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 304,
-   "in_stories": 19,
-   "kept": 6,
-   "merged": 2,
-   "new": 3,
+   "in_stories": 30,
+   "kept": 13,
+   "merged": 3,
+   "new": 5,
    "rejected": 2,
    "reported_by_2": 7,
-   "runs": 1,
-   "sent": 9,
+   "runs": 2,
+   "sent": 17,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 10,
    "waiting": 0
   },
   {
@@ -1140,7 +1140,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-24T01:58:37+00:00"
+  "all": "2026-12-24T11:06:14+00:00"
  },
  "narratives": [
   {
@@ -4137,8 +4137,21 @@
    "topic": "business-strategic"
   },
   {
-   "article_count": 12,
+   "article_count": 13,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "5f44b7fe8766702d",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-24T10:44:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+     "type": "international",
+     "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main"
+    },
     {
      "added": "2026-12-23",
      "id": "bf4ed95d419133db",
@@ -4296,19 +4309,31 @@
      "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "imperial-brands-takeover-bid",
    "label": "Imperial Brands takeover bid",
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 1,
    "previous_titles": [
     "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
     "Altria, Japan Tobacco Raise Imperial Brands Bid to Roughly $37 Billion"
    ],
    "reports": [
+    {
+     "articles": [
+      "5f44b7fe8766702d"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-24T10:44:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main) reported that Imperial Brands shares rose 5% after the U.K. company said it was prepared to recommend Altria and Japan Tobacco's latest proposal should a formal offer be made."
+    },
     {
      "articles": [
       "dc1dc3794295f1c4"
@@ -4432,9 +4457,9 @@
      "text": "[Wall Street Journal](https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=rss_markets_main) reported that Imperial Brands shares hit multiyear highs following a report that the board rejected an initial takeover offer proposal."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
    "title_from": {
     "backing": 2,
@@ -6518,8 +6543,34 @@
    "topic": "energy"
   },
   {
-   "article_count": 4,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "bb90922aa5fc1bd0",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-24T09:12:23+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil falls as Trump rules out immediate Iran action",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "e72176baa266eae6",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-24T02:11:31+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms"
+    },
     {
      "added": "2026-12-23",
      "id": "61fd0d85a4de0a41",
@@ -6573,15 +6624,41 @@
      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "crude-oil-prices-and-iran-strikes",
    "label": "Crude oil prices and Iran strikes",
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "bb90922aa5fc1bd0",
+      "e72176baa266eae6"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "ET Markets",
+      "Investing.com"
+     ],
+     "published": "2026-12-24T02:11:31+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms), [Investing.com](https://www.investing.com/news/commodities-news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action-5103601) reported that oil prices fell after Trump ruled out immediate action against Iran, which eased supply fears."
+    },
+    {
+     "articles": [
+      "e72176baa266eae6"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-24T02:11:31+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms) reported that Brent fell 31 cents to $90.34 a barrel and WTI slipped 11 cents."
+    },
     {
      "articles": [
       "7769a4e5684d2a3a"
@@ -6629,7 +6706,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
    "title_from": {
     "backing": 3,
@@ -6711,8 +6788,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 7,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "6e493f5cc7edd7a0",
+     "lang": "en",
+     "outlet": "The Guardian Economics",
+     "published": "2026-12-24T10:20:14+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Santa rally drives London stock market towards record high; Imperial Brands takeover offer is ‘thin gruel’ – business live",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/live/2026/dec/24/santa-rally-stock-markets-us-china-trade-truce-imperial-brands-takeover-latest-news-updates"
+    },
     {
      "added": "2026-12-24",
      "id": "b69efe25eb5e8ab3",
@@ -6805,7 +6895,7 @@
      "url": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "china-rare-earth-export-curbs",
@@ -7133,8 +7223,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "846ab7ade082f198",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-24T05:01:03+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Nissan shares surge 15% on Toyota tie-up talks: 5 things to know",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms"
+    },
     {
      "added": "2026-12-24",
      "id": "68c09b8c47bb9c90",
@@ -7175,15 +7278,27 @@
      "url": "https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "toyota-and-nissan-engine-cooperation-talks",
    "label": "Toyota and Nissan engine cooperation talks",
-   "last_reported": "2026-12-23",
+   "last_reported": "2026-12-24",
    "last_updated": "2026-12-24",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "846ab7ade082f198"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-24T05:01:03+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/nissan-shares-surge-15-on-toyota-tie-up-talks-5-things-to-know/slideshow/137003572.cms) reported that Nissan shares surged nearly 15% following reports of potential cooperation with Toyota on engine procurement and hybrid technology."
+    },
     {
      "articles": [
       "a8aa724e5cbeadbc"
@@ -7209,15 +7324,28 @@
      "text": "[Investing.com](https://www.investing.com/news/stock-market-news/toyota-nissan-in-talks-on-engine-supply-capital-tieup-nikkei-says-5102041) reported that according to Nikkei, Toyota and Nissan are in talks on engine supply and a capital tie-up."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "updated",
    "title": "Toyota and Nissan engine cooperation talks",
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "5fae0005e33d6469",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-23T18:08:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
+    },
     {
      "added": "2026-12-23",
      "id": "80ccfc591b736efa",
@@ -7245,14 +7373,14 @@
      "url": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "trump-farm-bill-signing",
    "label": "Trump farm bill signing",
    "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
+   "last_updated": "2026-12-24",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -7267,15 +7395,28 @@
      "text": "[CNBC](https://www.cnbc.com/2026/12/23/trump-farm-bill.html) reported that winners in the first farm bill since 2018 include ethanol, U.S. beef producers, and SNAP food assistance recipients."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "Trump farm bill signing",
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "7f37dbb1f44e6e1c",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-24T07:05:37+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US and China Extend Trade Truce, UAE Exits Trump-Linked Crypto Investment",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-24/horizons-middle-east-africa-12-24-2026-video"
+    },
     {
      "added": "2026-12-23",
      "id": "752f5f25b1e632e3",
@@ -7303,14 +7444,14 @@
      "url": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "uae-crypto-stake-exit",
    "label": "UAE crypto stake exit",
    "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
+   "last_updated": "2026-12-24",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -7337,9 +7478,9 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover) reported that a large foreign investment in U.S. President Donald Trump’s business empire is coming to an end just as congressional Democrats gain the power to investigate it."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "UAE crypto stake exit",
    "topic": "politics"
   },
@@ -7669,9 +7810,139 @@
    "status": "new",
    "title": "SK Hynix semiconductor and AI investment",
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "d609d1c71389c1d6",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-24T05:37:38+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Japan bond yields steady as government plans unchanged debt issuance",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "d6daae7082985129",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-24T02:18:09+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "japan-government-bond-sales",
+   "label": "Japan government bond sales",
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "d6daae7082985129"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-24T02:18:09+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html) reported that Japan's finance ministry plans to sell $1.04 trillion in government bonds in the fiscal year starting next April."
+    },
+    {
+     "articles": [
+      "d609d1c71389c1d6"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-24T05:37:38+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms) reported that Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Japan government bond sales",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "3ae156ccf7941b61",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-24T04:54:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "BOJ Governor Sees AI as Key Factor in Policymaking",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/central-banking/boj-governor-sees-ai-as-key-factor-in-policymaking-98739029?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "0097558b5fefac92",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-24T04:17:28+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Ueda Sees AI as Key Factor for Timing, Pace of Rate Hikes",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "bank-of-japan-rate-hike-timing",
+   "label": "Bank of Japan rate hike timing",
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0097558b5fefac92",
+      "3ae156ccf7941b61"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-24T04:17:28+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-24/boj-s-ueda-sees-ai-as-key-factor-for-timing-pace-of-rate-hikes), [Wall Street Journal](https://www.wsj.com/economy/central-banking/boj-governor-sees-ai-as-key-factor-in-policymaking-98739029?mod=rss_socialeconomyfeed) reported that Bank of Japan Governor Kazuo Ueda identified the global artificial intelligence boom as a key factor for deciding the timing and pace of further rate hikes."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Bank of Japan rate hike timing",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-24T01:58:55+00:00"
+ "updated": "2026-12-24T11:06:32+00:00"
 }

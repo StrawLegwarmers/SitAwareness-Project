@@ -805,25 +805,25 @@
   {
    "articles": 140,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 3,
-   "continuing": 1,
+   "calls": 2,
+   "candidates": 10,
+   "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-24",
-   "dropped": 1,
+   "dropped": 2,
    "failed_calls": 0,
    "groups": 129,
-   "in_stories": 1,
-   "kept": 0,
-   "merged": 0,
-   "new": 0,
+   "in_stories": 8,
+   "kept": 6,
+   "merged": 1,
+   "new": 2,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 1,
-   "sent": 3,
+   "reported_by_2": 5,
+   "runs": 2,
+   "sent": 10,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1140,12 +1140,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-24T01:53:25+00:00"
+  "all": "2026-12-24T10:55:38+00:00"
  },
  "narratives": [
   {
-   "article_count": 77,
+   "article_count": 78,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "0b138e5aa19f8a21",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-24T08:32:27+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "U.S. CISA adds Quantum CatDV Server and Six Apart Movable Type flaws to its Known Exploited Vulnerabilities catalog",
+     "type": null,
+     "url": "https://securityaffairs.com/206312/security/u-s-cisa-adds-quantum-catdv-server-and-six-apart-movable-type-flaws-to-its-known-exploited-vulnerabilities-catalog.html"
+    },
     {
      "added": "2026-12-23",
      "id": "b52c99af04a43d8c",
@@ -1661,34 +1674,21 @@
      "title": "Critical vBulletin flaw lets attackers run commands without logging in",
      "type": null,
      "url": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
-    },
-    {
-     "added": "2026-12-03",
-     "id": "ad211d682f278b22",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-03T14:46:13+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "Critical vBulletin Flaw Allows Remote Code Execution Without Login",
-     "type": null,
-     "url": "https://securityaffairs.com/204603/hacking/critical-vbulletin-flaw-allows-remote-code-execution-without-login.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-09",
    "group": "all",
    "id": "sonicwall-sonicos-ssl-vpn-flaw-under",
    "label": "SonicWall SonicOS SSL-VPN Flaw Under Active Exploitation",
    "last_reported": "2026-12-18",
-   "last_updated": "2026-12-23",
+   "last_updated": "2026-12-24",
    "merged": [
     "danfoss-refrigeration-controllers-vulnerability",
     "cisa-azure-and-pingidm-vulnerabilities-exploitatio",
     "palo-alto-networks-pan-os-saml"
    ],
-   "outlets_today": 0,
+   "outlets_today": 1,
    "previous_titles": [
     "U.S. CISA adds N-able MailAssure and Project MONAI flaws to its Known Exploited Vulnerabilities catalog",
     "U.S. CISA adds Drupal Core, Idunno AntiCsrf, and Optimizely Web Experimentation flaws to its Known Exploited Vulnerabilities catalog",
@@ -2107,9 +2107,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/11/cisa-flags-sonicwall-sonicos-mfa-bypass.html) reported that CISA added a high-severity vulnerability impacting SonicWall SonicOS to its Known Exploited Vulnerabilities catalog amid reports of possible exploitation."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "covered",
    "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
    "title_from": {
     "backing": 2,
@@ -2120,8 +2120,37 @@
    }
   },
   {
-   "article_count": 50,
+   "article_count": 52,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "ace72c10de511d67",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-24T09:49:51+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "MongoDB warns of critical flaw enabling admin password resets",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+    },
+    {
+     "added": "2026-12-24",
+     "dates": [
+      "2026-12-22"
+     ],
+     "id": "5f79b3a8ed7c243a",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-23T16:09:00+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+    },
     {
      "added": "2026-12-23",
      "dates": [
@@ -2636,45 +2665,16 @@
      "title": "Critical VMware vCenter Flaws Let Hackers Bypass Authentication and Access Servers",
      "type": null,
      "url": "https://cybersecuritynews.com/vmware-vcenter-authentication-bypass/"
-    },
-    {
-     "added": "2026-11-19",
-     "id": "bc951438aa1a5507",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-11-19T15:11:06+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Critical VMware vCenter Flaw (CVSS 9.8) Lets Network Attackers Bypass Authentication",
-     "type": null,
-     "url": "https://thehackernews.com/2026/11/critical-vmware-vcenter-flaw-cvss-98.html"
-    },
-    {
-     "added": "2026-11-19",
-     "dates": [
-      "2026-11-17"
-     ],
-     "id": "5eb544fda1304c02",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-11-19T05:15:41+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Hackers Actively Exploit Critical Apache Roller RCE Flaw to Execute Code Without Authentication",
-     "type": null,
-     "url": "https://cybersecuritynews.com/apache-roller-rce-exploitation/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-12",
    "group": "all",
    "id": "apache-http-2-and-palo-alto",
    "label": "Apache HTTP/2 and Palo Alto vulnerabilities",
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
    "previous_titles": [
     "Critical Apache Roller RCE Flaw Under Active Exploitation, No Authentication Required",
     "Newly Patched VMware vCenter Flaw Exploited as Zero-Day by Chinese APT",
@@ -2682,6 +2682,30 @@
     "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
    ],
    "reports": [
+    {
+     "articles": [
+      "5f79b3a8ed7c243a"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-23T16:09:00+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html) reported that a critical flaw in MongoDB Ops Manager lets an unauthenticated attacker reset local user account passwords including the Global Owner."
+    },
+    {
+     "articles": [
+      "ace72c10de511d67"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-24T09:49:51+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/) stated that MongoDB warned of a vulnerability enabling admin password resets and full admin privileges."
+    },
     {
      "articles": [
       "102dd0b0930061a7"
@@ -3141,34 +3165,11 @@
      ],
      "published": "2026-11-12T15:38:31+00:00",
      "text": "[SecurityWeek](https://www.securityweek.com/apache-patches-critical-http-server-rce-found-by-anthropic-google/) reported that the mod_http2 race condition, CVE-2026-119618, was found by Anthropic and Google."
-    },
-    {
-     "articles": [
-      "aed8b98e3d5b6c63"
-     ],
-     "date": "2026-11-13",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-11-12T19:12:55+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-http-server-patches-critical-http-2-remote-code-execution-flaw/) reported that a critical vulnerability in the HTTP/2 module of Apache HTTP Server could be exploited by an unauthenticated attacker to obtain remote code execution."
-    },
-    {
-     "articles": [
-      "26e1904512fa2efe"
-     ],
-     "date": "2026-11-12",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/palo-alto-networks-pan-os-rce-vulnerability/) reported that Palo Alto Networks disclosed a remote code execution vulnerability in PAN-OS software running on Panorama, tracked as CVE-2026-0330."
     }
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
+   "status": "updated",
    "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
    "title_from": {
     "backing": 2,
@@ -6555,9 +6556,158 @@
    "status": "unchanged",
    "title": "WhatsApp post-quantum encryption rollout",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "dates": [
+      "2026-12-22"
+     ],
+     "id": "e714b0920a0e5bad",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-24T02:53:01+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "1.35 Million Casio Customers Exposed in Third-Party Yotpo Data Breach",
+     "type": null,
+     "url": "https://cybersecuritynews.com/casio-yotpo-data-breach/"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "8f3e67ea607cf14a",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-23T20:56:29+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "casio-yotpo-data-breach",
+   "label": "Casio Yotpo Data Breach",
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8f3e67ea607cf14a"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-23T20:56:29+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/) reported that Casio confirmed a data breach at third-party service provider Yotpo exposed 1.35 million customer records."
+    },
+    {
+     "articles": [
+      "e714b0920a0e5bad"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-24T02:53:01+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/casio-yotpo-data-breach/) said Casio Computer Co. stated that 1,350,867 customer records may have been exposed after unauthorized access to servers operated by vendor Yotpo."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Casio Yotpo Data Breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "dates": [
+      "2026-12-23"
+     ],
+     "id": "b35d76cfed1f7554",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-24T09:26:42+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
+     "type": null,
+     "url": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/"
+    },
+    {
+     "added": "2026-12-24",
+     "dates": [
+      "2026-12-23"
+     ],
+     "id": "c57868857bbc3a90",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-24T06:32:03+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "microsoft-windows-smb-flaw",
+   "label": "Microsoft Windows SMB Flaw",
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "c57868857bbc3a90"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-24T06:32:03+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html) reported that Microsoft warned of an unpatched flaw in Windows 11 and Windows Server SMB signing that defeats protection against traffic tampering."
+    },
+    {
+     "articles": [
+      "b35d76cfed1f7554"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-24T09:26:42+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/windows-11-smb-security-vulnerability/) stated that Microsoft warned of a weakness in the SMB 3.1.1 file-sharing protocol letting attackers forge traffic accepted as legitimate by Windows."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Microsoft Windows SMB Flaw",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-24T01:53:57+00:00"
+ "updated": "2026-12-24T10:55:55+00:00"
 }
