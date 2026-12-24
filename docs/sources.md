@@ -1,7 +1,7 @@
 # Sources
 
-Each site reads the feeds listed in `config/<site>/sources.yaml`: about 255 for Geopolitical and 75
-for Cyber. A source is one line:
+Each site reads the feeds listed in `config/<site>/sources.yaml`: about 250 for Geopolitical, 190
+for Cyber and 50 for Markets. A source is one line:
 
 ```yaml
   - {name: Example News, feed: "https://example.com/feed/", region: europe, type: regional, lang: en}

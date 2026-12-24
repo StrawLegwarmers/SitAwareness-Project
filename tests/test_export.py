@@ -1,5 +1,3 @@
-import json
-
 import export
 
 
@@ -30,13 +28,9 @@ def test_story_for_site_counts_reach_and_corroboration():
     assert out["mix"] == {"wire": 1} and out["dates"] == [{"date": "2026-11-11", "outlets": 1}]
 
 
-def test_removed_sentences_are_counted_by_kind(tmp_path, monkeypatch):
-    (tmp_path / "state" / "geo").mkdir(parents=True)
-    (tmp_path / "state" / "geo" / "audit.json").write_text(json.dumps([
-        {"date": "2026-11-12", "kind": "rejected", "text": "x", "reason": "number not in cited articles: 7"},
-        {"date": "2026-11-12", "kind": "merged", "text": "y", "reason": "duplicate story merged into an existing one"},
-        {"date": "2026-11-12", "text": "z", "reason": "duplicate story merged into an existing one"},     # older format
-        {"date": "2026-11-12", "text": "w", "reason": "analysis word not used by the source: 'amid'"},     # older format
-        {"date": "2026-11-01", "kind": "rejected", "text": "old", "reason": "no citation"}]))
-    monkeypatch.setattr(export, "ROOT", tmp_path)
-    assert export.guardrail_stats("geo", "2026-11-12") == {"removed": 2}
+def test_run_statistics_add_up_over_a_day_but_waiting_groups_do_not():
+    state = {"coverage": [{"date": "2026-11-11", "articles": 100, "rejected": 5, "waiting": 40},
+                          {"date": "2026-11-12", "articles": 50, "rejected": 2, "waiting": 3, "errors": ["HTTP 503"]}]}
+    out = export.coverage(state, "2026-11-11", "2026-11-12")
+    assert (out["articles"], out["rejected"], out["waiting"], out["errors"]) == (150, 7, 3, ["HTTP 503"])
+    assert export.coverage(state, "2026-11-13", "2026-11-13") is None

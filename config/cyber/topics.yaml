@@ -1,0 +1,95 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Topics of the Cyber site: the "Threats by Topic" page.
+#
+# Each topic picks headlines from the cyber news, research and government sources by word lists, like the
+# industries (industries.yaml), and shows the stories and headlines that match. Plain code, no AI. An item
+# can belong to several topics. Add a topic by copying a block.
+#   words    in the HEADLINE is enough
+#   exclude  phrases that contain a word but mean something else
+# Words in ALL CAPITALS (APT, DDoS is not) match only in capitals; the rest ignores case. "hack*" also
+# matches hacker, hacked, hacking.
+# ─────────────────────────────────────────────────────────────────────────────
+
+topics:
+  - id: exploited
+    name: Exploited vulnerabilities and zero-days
+    words: [zero-day*, 0-day*, zero day, actively exploited, exploited in, exploitation, exploits flaw, exploit flaw, exploit*, KEV, emergency patch*, out-of-band,
+            critical flaw*, critical vulnerabilit*, authentication bypass, auth bypass, RCE, remote code execution, Patch Tuesday, proof-of-concept, PoC,
+            patch now, patches, faille*, Sicherheitslücke*, Schwachstelle*]
+
+  - id: ransomware
+    name: Ransomware and extortion
+    words: [ransom*, extortion*, extort*, leak site, encryptor*, LockBit, Qilin, Akira, SafePay, DragonForce, ShinyHunters, double extortion, rançon*, Erpress*]
+
+  - id: breaches
+    name: Data breaches and leaks
+    words: [data breach*, breach*, data leak*, leaked, leaks, stolen data, data theft, customer data, personal data, patient data, exposed data*, exposes data,
+            records exposed, stole data, steal data, data stolen, database exposed, fuite de données, Datenleck*, Datenklau]
+
+  - id: espionage
+    name: State-linked activity and espionage
+    words: [espionage, spy, spies, spying, state-sponsored, state-backed, state-linked, nation-state, China-linked, Chinese hackers, China-nexus, Russia-linked, Russian hackers,
+            North Korean, North Korea-linked, Iran-linked, Iranian hackers, Iran-nexus, APT, Lazarus, Kimsuky, Sandworm, Turla, Volt Typhoon, Salt Typhoon,
+            Storm-*, UNC*, intelligence agency, influence operation*, disinformation, hybrid warfare, cyberwar*, cyber warfare]
+    exclude: [uncover*, uncertain*, unclear, unchanged, uncensored, unconventional, uncovered, spyware]
+
+  - id: infrastructure
+    name: Industrial systems and critical infrastructure
+    words: [ICS, OT, SCADA, PLC, PLCs, HMI, industrial control, operational technology, critical infrastructure, water utilit*, water treatment, water system*, power grid,
+            electric grid, energy sector, power plant*, pipeline*, utilities, utility, hospital*, health system*, air traffic, airport*, rail, railway*, port, ports, undersea cable*,
+            subsea cable*, telecom*, satellite*, GPS, medical device*]
+    exclude: [open port*, CI/CD pipeline*, data pipeline*, port scan*, ports scan*]
+
+  - id: supplychain
+    name: Software supply chain
+    words: [supply chain, supply-chain, npm, PyPI, RubyGems, NuGet, crates.io, Docker Hub, malicious package*, malicious extension*, browser extension*, VS Code, open source package*,
+            GitHub Actions, GitHub repositor*, typosquat*, dependency confusion, compromised package*, Hugging Face, malicious npm, WordPress plugin*, AI skill*, agent skill*]
+
+  - id: identity
+    name: Cloud, SaaS and identity
+    words: [AWS, Azure, Microsoft 365, Entra, Okta, SSO, MFA, 2FA, OAuth, SaaS, Salesforce, Snowflake, Kubernetes, Google Cloud, Google Workspace, cloud, access token*, session token*,
+            identity, credential*, password*, passkey*, device code, Active Directory, infostealer*]
+    exclude: [CloudSEK]
+
+  - id: mobile
+    name: Phones and spyware
+    words: [spyware, Pegasus, NSO Group, Intellexa, Paragon, Cellebrite, zero-click, iPhone*, iOS, iPad*, Android, mobile malware, SIM swap*, SIM-swap*, banking trojan*, smishing, WhatsApp, Signal,
+            stalkerware]
+    exclude: [Cisco IOS]
+
+  - id: ai
+    name: Artificial intelligence, used and attacked
+    words: [AI agent*, agentic, prompt injection, deepfake*, LLM*, AI-generated, AI-powered, AI-assisted, AI-driven, AI tool*, AI model*, AI hack*, with AI, uses AI, using AI, ChatGPT, Copilot,
+            Claude, Gemini, OpenAI, Anthropic, MCP, jailbreak*, vibe coding, KI-Agent*]
+
+  - id: fraud
+    name: Phishing, fraud and scams
+    words: [phish*, vishing, scam*, fraud*, BEC, business email compromise, pig butchering, crypto theft, crypto heist*, wallet drainer*, fake job*, fake app*, fake site*, ClickFix, quishing, QR code*,
+            impersonat*, social engineering, money laundering, launder*, cash-cleaning, arnaque*, Betrug*]
+
+  - id: botnets
+    name: Botnets, DDoS and criminal infrastructure
+    words: [DDoS, botnet*, residential prox*, proxy network*, bulletproof, denial of service, denial-of-service, hacktivis*, DDoS-for-hire, booter*, infostealer*, loader*, malware-as-a-service,
+            phishing-as-a-service, cybercrime forum*, dark web, BreachForums]
+
+  - id: justice
+    name: Arrests, takedowns and sanctions
+    words: [arrest*, extradit*, indict*, sentence*, pleads guilty, pleaded guilty, convicted, jailed, prison, charged, prosecut*, seize*, seizure*, takedown, take down, taken down, dismantl*, disrupted,
+            Europol, Interpol, FBI, Justice Department, DOJ, sanction*, Treasury, Operation Endgame, police, bounty, lawsuit*, sues, sued]
+    exclude: [bug bounty]
+
+  - id: policy
+    name: Policy and regulation
+    words: [regulat*, legislation, bill, law, executive order, NIS2, Cyber Resilience Act, GDPR, fined, fines, data protection, watchdog, cyber strategy, Cyber Command, encryption, age verification,
+            FCC, FTC, SEC, Congress, Senate, House, Parliament, White House, Pentagon, NCSC, ENISA, CISA, ANSSI, BSI, CVE program, national security, ministry, minister, government*]
+    exclude: [CISA adds, CISA warns, CISA orders, CISA Sets]
+
+  - id: outages
+    name: Outages
+    words: [outage*, downtime, service disruption*, knocked offline, goes down, went down, goes dark, offline, faulty update, BGP, DNS outage, disrupt*]
+
+# Words that make a headline or summary a security one: for sources marked "about: security" in sources.yaml
+# (general technology outlets), everything else is left out when the feed is read.
+security: [cyber*, hack*, breach*, ransom*, malware, spyware, phish*, vulnerabilit*, zero-day*, exploit*, botnet*, DDoS, data leak*, leaked, infosec, security flaw*, security bug*, encryption, surveillance,
+           espionage, spy, spies, scam*, fraud*, outage*, CISA, NSA, FBI, CVE-*, backdoor*, stolen data, stole*, password*, credential*, extortion, disinformation, deepfake*, GPS jamming,
+           electronic warfare, information warfare, privacy]

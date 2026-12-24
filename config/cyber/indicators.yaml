@@ -1,0 +1,61 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# What is NOT an indicator of compromise, however it is written in a report.
+#
+# pipeline/indicators.py takes the values that researchers defanged ("evil[.]com"). But reports also
+# defang the ordinary services an attacker used, file names and examples. Those must never reach a
+# blocklist: in December 2026 the feeds listed github.com, dropbox.com and proton.me as malicious.
+# Applied when a report is read and again to everything already stored, so a new line here also
+# takes old values out of the website, the CSV and the STIX bundle on the next run.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Services everyone uses: never an indicator, nor is any address under them (api.github.com).
+# A full URL on one of them (hxxps://pastebin[.]com/raw/x1) is still kept: that IS specific.
+services: [github.com, githubusercontent.com, gitlab.com, bitbucket.org, gitee.com, sourceforge.net, npmjs.com, npmjs.org,
+           pypi.org, pythonhosted.org, docker.com, docker.io, crates.io, rubygems.org, packagist.org, nuget.org,
+           google.com, googleapis.com, gstatic.com, gmail.com, youtube.com, goo.gl, microsoft.com, windows.com, office.com,
+           office365.com, live.com, outlook.com, hotmail.com, microsoftonline.com, onedrive.com, skype.com,
+           visualstudio.com, bing.com, apple.com, icloud.com, amazon.com, facebook.com, instagram.com, whatsapp.com, whatsapp.net,
+           twitter.com, x.com, linkedin.com, reddit.com, tiktok.com, discord.com, discordapp.com, discord.gg, slack.com, zoom.us,
+           telegram.org, t.me, telegram.me, signal.org, dropbox.com, dropboxusercontent.com, box.com, mega.nz, mediafire.com,
+           wetransfer.com, notion.so, trello.com, atlassian.com, atlassian.net, adobe.com, adobelogin.com, salesforce.com, oracle.com,
+           cloudflare.com, cloudflare-dns.com, akamai.net, fastly.net, digicert.com, letsencrypt.org, verisign.com, godaddy.com,
+           proton.me, protonmail.com, protonmail.ch, tutanota.com, tuta.io, yahoo.com, aol.com, mail.ru, yandex.ru, yandex.com, qq.com,
+           163.com, 126.com, baidu.com, huggingface.co, openai.com, chatgpt.com, anthropic.com, claude.ai, openrouter.ai, z.ai, deepseek.com,
+           pastebin.com, paste.ee, hastebin.com, rentry.co, webhook.site, requestbin.com, ntfy.sh, pipedream.net, interact.sh,
+           ngrok.com, manybot.io, catbox.moe, 2ip.io, 2ip.ru, ip-api.com, ipinfo.io, ipify.org, ifconfig.me, icanhazip.com, checkip.amazonaws.com, ident.me,
+           virustotal.com, hybrid-analysis.com, any.run, joesandbox.com, abuse.ch, shodan.io, censys.io, urlscan.io, mitre.org,
+           nist.gov, cisa.gov, cve.org, first.org, wikipedia.org, archive.org, w3.org, mozilla.org, apache.org, python.org, nodejs.org,
+           php.net, wordpress.org, wordpress.com, debian.org, ubuntu.com, redhat.com, kernel.org, stackoverflow.com, medium.com,
+           paypal.com, stripe.com, binance.com, coinbase.com, etherscan.io, bscscan.com, trongrid.io, infura.io, alchemy.com,
+           bit.ly, tinyurl.com, t.co, is.gd, cutt.ly, apereo.github.io]
+
+# Hosting where anyone can open an address: the bare name isn't an indicator, a name under it is (evil.vercel.app).
+platforms: [github.io, gitlab.io, vercel.app, netlify.app, netlify.com, pages.dev, workers.dev, r2.dev, trycloudflare.com, web.app,
+            firebaseapp.com, firebaseio.com, appspot.com, run.app, herokuapp.com, onrender.com, fly.dev, railway.app, glitch.me,
+            replit.dev, repl.co, azurewebsites.net, azureedge.net, azurefd.net, cloudapp.net, cloudapp.azure.com, blob.core.windows.net,
+            amazonaws.com, cloudfront.net, awsapprunner.com, digitaloceanspaces.com, ondigitalocean.app, backblazeb2.com,
+            sharepoint.com, sendgrid.net, blogspot.com, weebly.com, wixsite.com, wix.com, myshopify.com, squarespace.com, webflow.io, godaddysites.com, square.site,
+            ngrok.io, ngrok.app, ngrok-free.app, ngrok.dev, serveo.net, loca.lt, localhost.run, duckdns.org, ddns.net, no-ip.org,
+            no-ip.com, hopto.org, zapto.org, sytes.net, myftp.org, dynu.net, freeddns.org, supabase.co, surge.sh, ipfs.io, dweb.link, bitbucket.io]
+
+# Made-up addresses in explanations. "your*", "example*"... match the start of the name.
+placeholders: [example*, your-*, yourdomain*, yoursite*, yourserver*, yourcompany*, attacker*, victim*, target.com, evil.com, evil.example, malicious.com, malicious-domain*, domain.com,
+               test.com, site.com, website.com, company.com, corp.com, contoso.com, fabrikam.com, acme.com, c2.com, c2server*, localhost*]
+
+# Endings that are file names or cut-off addresses, not domains: "7zr[.]exe", "win[.]ini", "x[.]vercel".
+not_domains: [exe, dll, sys, bin, dat, tmp, log, ini, cfg, conf, bak, old, lnk, scr, pif, msi, msix, cpl, ocx, drv, bat, cmd, ps1, psm1, vbs, vbe,
+              js, jse, mjs, wsf, wsh, hta, php, asp, aspx, jsp, jspx, ashx, cgi, htm, html, shtml, xhtml, css, json, xml, yaml, yml, toml,
+              txt, rtf, doc, docx, docm, xls, xlsx, xlsm, ppt, pptx, pptm, pdf, csv, sql, db, sqlite, png, jpg, jpeg, gif, bmp, ico, svg, webp,
+              mp3, mp4, avi, wav, rar, tar, gz, tgz, bz2, xz, iso, img, vhd, vhdx, dmg, pkg, deb, rpm, apk, ipa, jar, war, class, dex, elf, ko,
+              pyc, pyd, rb, go, cpp, java, swift, vb, cs, inf, reg, pdb, plist, service, sock, pem, key, crt, cer, pfx, ovpn, eml, msg,
+              local, lan, internal, corp, home, invalid, test, example, onion_, vercel, github, gitlab, netlify, herokuapp, workers,
+              azurewebsites, cloudfront, amazonaws, trycloudflare, duckdns, blogspot, firebaseapp, googleapis]
+
+# Endings that are both a country or generic domain and a file type. "loader[.]sh" is a script, "transfer[.]sh" a website:
+# with one of these endings, a name that starts with one of the words below is taken as a file.
+file_or_domain: [sh, py, pl, rs, md, so, ps, zip, mov, app, com, cc, do, cab]
+file_words: [install, installer, setup, update, updater, main, index, run, start, stop, init, script, build, test, loader, payload,
+             config, readme, changelog, manage, utils, server, client, agent, backup, shell, exploit, poc, sample, libc, lib, command]
+
+# ThreatFox gives each indicator a confidence (0-100). Less than this is left out.
+threatfox_min_confidence: 50

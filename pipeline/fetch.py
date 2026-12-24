@@ -26,8 +26,9 @@ from urllib.parse import urlsplit
 import store
 from config import load_sources, sites
 from feeds import fetch, parse_feed_bytes, short_error
-from normalize import normalize_entry
+from normalize import has_date, normalize_entry
 
+WORKERS = 32      # feeds downloaded side by side: most of the time is spent waiting for slow servers
 WINDOW_DAYS = 3   # ignore items older than this. Some feeds hold months of archive (Atlantic Council: 100 items).
 
 
@@ -60,7 +61,7 @@ def run(site_filter: str | None = None) -> dict:
     print(f"Fetching {len(sources)} feeds...")
 
     # Step 2: network in parallel
-    with ThreadPoolExecutor(max_workers=16) as pool:
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
         results = list(pool.map(lambda s: download(s, states.get(s["feed"])), sources))
 
     # Steps 3-5: database work, one feed at a time, in this (main) thread
@@ -72,14 +73,24 @@ def run(site_filter: str | None = None) -> dict:
         counts = {"new": 0, "seen": 0, "dupe": 0, "old": 0}
 
         if status == "ok":
+            # An item without a date counts as published when first seen. The first time a feed is read that
+            # would make its whole archive "new" (one lab's feed: 381 posts), so those are only remembered.
+            first_read = not (states.get(src["feed"]) or {}).get("last_ok")
             for entry in res["entries"]:
                 art = normalize_entry(entry, src, res["host"], now)
                 if art is None:
                     continue
+                if first_read and not has_date(entry):
+                    store.forget(conn, art["id"], run_at)
+                    counts["old"] += 1
+                    continue
                 if datetime.fromisoformat(art["published"]) < too_old:
                     counts["old"] += 1
                     continue
-                counts[store.insert_article(conn, art)] += 1
+                outcome = store.insert_article(conn, art)
+                counts[outcome] += 1
+                if outcome == "seen" and art["section"] == "status":
+                    store.refresh(conn, art)
             store.save_feed_state(conn, src["feed"], True, run_at, res.get("etag"), res.get("modified"))
         elif status == "unchanged":
             store.save_feed_state(conn, src["feed"], True, run_at,

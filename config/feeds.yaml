@@ -5,7 +5,7 @@
 # can PULL them on a schedule. Nothing here needs a key, and the website holds no keys:
 # your OpenCTI instance fetches from the site, the site never connects to OpenCTI.
 #
-#   site/feeds/geo.xml, cyber.xml   RSS: one item per story per day it had new reporting
+#   site/feeds/geo.xml, cyber.xml   RSS: each day's most reported stories, one item per story per day
 #                                   (OpenCTI: RSS Feed -> each item becomes a Report)
 #   site/feeds/iocs.csv             indicators from the last few days, REFANGED (real values)
 #                                   (OpenCTI: CSV Feed + a CSV mapper, see docs/feeds-and-opencti.md)
@@ -19,6 +19,7 @@
 
 rss: true
 rss_days: 3              # stories with new reporting in the last N days
+rss_per_day: 60          # at most this many a day per site, the most reported first (each becomes a Report in OpenCTI)
 
 iocs_csv: true
 ioc_days: 3              # indicators first seen in the last N days

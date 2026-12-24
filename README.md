@@ -1,7 +1,7 @@
 # Situational Awareness Project
 
-An open-source collection tool for geopolitical and cyber threat analysts. Every 3 hours it reads
-about 330 public RSS feeds, groups the articles into running **stories**, and publishes a daily brief
+An open-source collection tool for geopolitical and cyber threat analysts. About every 3 hours it reads
+about 490 public RSS feeds, groups the articles into running **stories**, and publishes a daily brief
 as a static website, plus feeds that threat-intelligence platforms such as OpenCTI can ingest.
 
 It reports what outlets **reported**, nothing more. Code groups the headlines that report the same
@@ -22,9 +22,11 @@ belongs to.
 - **Markets**: market and company stories, official rates and prices (Treasury, New York Fed, ECB,
   EIA), the next 7 days (central bank decisions, US data releases, Treasury auctions), SEC 8-K
   filings by listed companies, central bank releases and labelled analysis. Not investment advice.
-- **Cyber**: the daily brief, industry intelligence for ten sectors, exploited vulnerabilities
-  (CISA KEV and CVEs in the news), indicators of compromise from vendor research, vendor research
-  and cyber news headlines.
+- **Cyber**: the daily brief; fourteen topics (ransomware, espionage, supply chain, cloud, OT, law
+  enforcement, policy...); ransomware claims and breaches; threat actors and malware named in the
+  news, linked to MITRE ATT&CK; exploited vulnerabilities with CVSS, EPSS and CISA's assessment;
+  indicators of compromise; ten industries; government and CERT advisories from many countries;
+  vendor research and bulletins; and the status of large cloud and internet services.
 - **Reference**: an OSINT toolkit, the health of every source (with add and change requests from the
   browser), and instructions for connecting OpenCTI.
 - **Any period**: pick one day, or combine up to 14 days into a single view; search the last 30 days.
@@ -54,6 +56,7 @@ pip install -r requirements.txt
 python pipeline/check_sources.py                 # test every feed
 python pipeline/fetch.py                         # download the latest articles
 python pipeline/indicators.py                    # CISA KEV and indicators of compromise
+python pipeline/cyber_data.py                    # CVE scores, breaches, ransomware claims
 python pipeline/markets_data.py                  # official rates, calendar, SEC filings (Markets)
 AI_PROVIDER=mock python pipeline/narratives.py   # group stories without an AI key (test mode)
 python pipeline/export.py                        # write the website's data and feeds
@@ -90,7 +93,9 @@ They also run on GitHub on every push.
 | `config/<site>/site.yaml` | AI focus, story groups, headline lists, sidebar pages, retention |
 | `config/geo/countries.yaml`, `country_names.yaml` | Countries, regions, tiers, names in other languages |
 | `config/geo/corrections.yaml` | Manual fixes when grouping goes wrong |
-| `config/cyber/industries.yaml` | Industry keyword lists |
+| `config/cyber/industries.yaml`, `topics.yaml` | Industry and topic keyword lists |
+| `config/cyber/actors.yaml`, `attack.json` | Names of threat groups and malware (from MITRE ATT&CK, plus your own) |
+| `config/cyber/indicators.yaml` | Addresses that are never indicators |
 | `config/markets/calendar.yaml` | Central bank decision dates for the Markets calendar |
 | `config/content_types.yaml` | How opinion, analysis and off-topic sections are recognised |
 | `config/geo/entities.yaml` | Cities, institutions, people and companies that point to a country |

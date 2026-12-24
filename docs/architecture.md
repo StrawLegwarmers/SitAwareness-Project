@@ -8,8 +8,9 @@ service and no API key in the website.
 
 | Step | Script | What it does | Writes |
 |---|---|---|---|
-| 1 | `fetch.py` | Downloads every enabled feed (16 at a time), cleans each item, labels it news, opinion or analysis, skips duplicates | `data/sitaware.db` |
+| 1 | `fetch.py` | Downloads every enabled feed (32 at a time), cleans each item, labels it news, opinion, analysis or round-up, skips duplicates | `data/sitaware.db` |
 | 2 | `indicators.py` | Downloads the CISA Known Exploited Vulnerabilities catalog and collects indicators of compromise | `data/sitaware.db` |
+| 2b | `cyber_data.py`, `markets_data.py` | Scores of the CVEs in the news, breaches and ransomware claims; official rates, calendar and filings | `data/` |
 | 3 | `narratives.py` | Groups the last 24 hours of news headlines by event in code (`cluster.py`), sends the groups to the AI, which checks them and writes attributed one-sentence reports; code checks every sentence, dates it and records corroboration | `state/<site>/narratives.json`, `state/<site>/audit.json` |
 | 4 | `export.py` | Builds the day's brief for the website: placement by country, rankings, industries, vulnerabilities, indicators, opinion pieces, the Sources page; then the machine feeds | `site/data/`, `site/feeds/` |
 | 5 | GitHub Actions | Commits `state/` (and each finished day of `site/data/` once), then publishes `site/` to GitHub Pages | |
@@ -27,6 +28,7 @@ service and no API key in the website.
 | `state/ai-usage.json` | AI requests made today (resets at midnight Pacific time), for the daily budget | Yes |
 | `tests/` | Automated tests, run on every push by `.github/workflows/tests.yml` | Yes |
 | `site/data/<site>/<date>.json` | One day's brief, as its last run published it | Yes, once the day is over (last 12 months); between runs in the Actions cache |
+| `site/data/<site>/more/<date>.json` | The earlier reporting of that day's stories, loaded when a card is opened (kept 14 days) | No: in the Actions cache |
 | `site/data/<site>/headlines/<date>.json` | Per-country headlines for that day | Yes (last 12 months) |
 | `site/data/cyber/iocs-<date>.csv` | That day's indicators, defanged | Yes (last 12 months) |
 | `site/data/index.json`, `sources.json`, `toolkit.json` | Available dates, source health, toolkit links | Yes |
@@ -45,8 +47,12 @@ into `site/data/`. A daily file contains:
 | `pages` | The sidebar for that site, and which blocks each page shows |
 | `countries`, `headlines` | Per-country counts, tiers and hotspots, and the file holding their headlines |
 | `commentary` | Opinion and analysis pieces, labelled |
-| `lists`, `industries`, `vulns`, `iocs` | Headline lists, industry matches, exploited vulnerabilities, indicators |
+| `lists`, `industries`, `topics`, `actors`, `incidents`, `vulns`, `iocs` | Headline lists, industry and topic matches, threat actors named, breaches and ransomware claims, exploited vulnerabilities, indicators |
 | `stats`, `window` | Sources read, reports written, sentences removed, collection numbers (`coverage`); the period the brief covers |
+
+A daily file holds what is new that day. A story with nothing new is one line in it, and the earlier
+reporting of the others is in `more/`: until December 2026 every file repeated all of it (11 to 13 MB
+a day, of which 65 to 85% was unchanged), and the website was weeks from GitHub Pages' 1 GB limit.
 
 Each daily file is a snapshot: the next run writes a new file and leaves it alone, so any past day
 can be shown exactly as it was, and several days can be merged in the browser.

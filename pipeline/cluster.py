@@ -24,17 +24,45 @@ How two headlines are compared:
     "Airstrike on hospital leaves six dead" would match on their common words alone.
   - if both name countries and none in common, they are never the same event.
 Each new headline joins the most similar group, or starts its own.
+
+Rarity is measured on a BACKGROUND of a site's latest headlines (narratives.py), not only on the
+headlines being grouped: the thresholds below were tuned on a day of about 6,000, and on a site with
+200 headlines a day no two of them could ever score enough.
+
+
+WHICH TRACKED STORY A GROUP CONTINUES is a second question, with its own test (similarity, Stories).
+A story is compared by its CORE: its wider-story name and the headlines it STARTED with, never its
+newest ones. Until December 2026 the newest 12 headlines decided, and that is how stories drifted:
+one misfiled article became a "newest headline" that attracted the next, until a US army bomb
+disposal story held an ankle-monitor trial. The fit is how alike their rare words are (cosine
+similarity) once the strongest shared word is taken away: one name in common, however rare, never
+makes a match. Judged by hand on 884 cases (pipeline/evaluate_continuations.py):
+    0.20 and up    93% right    accepted (FIT_SURE)
+    0.07 to 0.20   56% right    the AI is asked; if it can't be, code accepts from 0.14 (FIT_MIN)
+    under 0.07     10% right    refused
+
+A site can name its EVERYDAY WORDS (everyday_words in site.yaml): words that say what kind of event it
+is, not which one. Security headlines are written to a pattern ("Critical X Flaw Could Let Attackers
+Execute Code Remotely"), and six such words together outweighed the one that matters, X: 27 different
+vulnerabilities were filed under one Apache flaw. Here they count a quarter (EVERYDAY_WEIGHT), and are
+never all that a group and a story share. On 334 judged Cyber cases, what the rule accepts by itself
+went from 67% right to 97%. The Geopolitical site has none: the same idea changed nothing there. Within
+one day the same words do belong together (44 of 45 groups they held together were one event), so
+grouping counts them in full.
 """
 from __future__ import annotations
 
 import argparse
+import copy
 import math
 import re
 from collections import Counter, defaultdict
 from datetime import datetime, timedelta, timezone
+from functools import lru_cache
 
 import countries as gazetteer
 import guardrails
+from config import CONFIG, load_site
 
 # Tuned on a labelled day (pipeline/evaluate_grouping.py, tests/data/grouping_day.json.gz):
 # precision 0.968, recall 0.563 (the earlier 14/24 scored 0.957 and 0.561). Lower scores grouped
@@ -45,15 +73,21 @@ MIN_SHARED = 3      # rare title words two headlines must share...
 MIN_SCORE = 16.0    # ...worth at least this much together, one of them a name
 STRONG = 20.0       # ...or this much, names or not (headlines in Title Case, scripts without capitals)
 SUMMARY_WEIGHT = 0.5
+EVERYDAY_WEIGHT = 0.25    # what an everyday word counts in a story's fit (a half separated right from wrong less well)
 LANG_COMMON = 0.12  # in a language with LANG_MIN_DOCS+ headlines, a word in this share of them is common
 LANG_MIN_DOCS = 150
-MERGE_SCORE = 18.0  # merging two tracked stories (merge_duplicates) needs this much: nothing checks it after
-# Looser test for "does this article belong to that tracked story?" (follow-ups use new words)
+# Does this headline back that one as a title? (lead_headline): looser than grouping, since outlets word things
+# differently, but the shared name must be DISTINCTIVE: not a country or capital (countries.yaml), and not in
+# more than 2% of the headlines (Trump, Gaza).
 RELATED_SHARED, RELATED_SCORE = 2, 9.0
-# Telling code "this group continues story X" needs a DISTINCTIVE shared name: not a country or
-# capital (countries.yaml), and not a name in more than 2% of the run's headlines (Trump, Gaza).
-# "Guerre en Ukraine: ... Poutine" and "Guerre en Ukraine: ... Starshield" share only those.
 DISTINCT_SHARE = 0.02
+
+# Does this group continue that story? (see "WHICH TRACKED STORY" above)
+CORE_HEADS = 8      # headlines a story started with that make up its core (6 to 12 made no difference)
+FIT_SURE = 0.20     # this similar to the core: it continues the story
+FIT_MIN = 0.14      # without the AI's answer, this decides
+FIT_ASK = 0.07      # less than this: a different story, not worth asking about
+FIT_MERGE = 0.30    # two stories this similar are the same one (21 of 22 judged merges, the other arguable)
 
 # Little words of the other languages in the feeds. Without them, "los" or "след" look "rare" on a
 # day when most headlines are in English, and unrelated headlines in that language match.
@@ -135,10 +169,11 @@ def names(text: str) -> set[str]:
 
 
 class Index:
-    """Rarity (IDF) of every word in a batch of articles, and the words common in each language."""
+    """Rarity (IDF) of every word in a batch of articles, the words common in each language, and the site's everyday words."""
 
-    def __init__(self, docs: list[set[str]], langs: list[str | None] | None = None):
+    def __init__(self, docs: list[set[str]], langs: list[str | None] | None = None, everyday: set[str] | frozenset = frozenset()):
         n = max(len(docs), 1)
+        self.everyday = everyday
         df = Counter(w for d in docs for w in d)
         self.idf = {w: math.log(n / (1 + k)) for w, k in df.items()}
         self.unknown = math.log(n)          # a word never seen in the batch is as rare as it gets
@@ -152,6 +187,18 @@ class Index:
             if len(ds) >= LANG_MIN_DOCS:
                 dfl = Counter(w for d in ds for w in d)
                 self.common[lang] = {w for w, k in dfl.items() if k >= LANG_COMMON * len(ds)}
+        self.known: dict[tuple, tuple] = {}       # features() of headlines already read (each is compared many times)
+
+    def worth(self, w: str) -> float:
+        """What a word counts in a story's fit: its rarity, or a quarter of it for an everyday word."""
+        return self.idf.get(w, self.unknown) * (EVERYDAY_WEIGHT if w in self.everyday else 1)
+
+    def across_days(self) -> "Index":
+        """The same index for grouping articles that are days or weeks apart, where everyday words tie flaws together."""
+        other = copy.copy(self)
+        other.idf = {w: self.worth(w) for w in self.idf} | {w: self.unknown * EVERYDAY_WEIGHT for w in self.everyday if w not in self.idf}
+        other.known = {}
+        return other
 
     def rare(self, words: set[str], lang: str | None = None) -> set[str]:
         common = self.common.get(lang or "en", set())
@@ -179,7 +226,7 @@ class Index:
         common_names = (a & b) & (a_names | b_names)
         if distinct:
             common_names = {w for w in common_names
-                            if w not in place_tokens() and self.idf.get(w, self.unknown) >= self.distinct_idf}
+                            if w not in place_tokens() and w not in self.everyday and self.idf.get(w, self.unknown) >= self.distinct_idf}
         if pts >= STRONG or common_names:
             return pts
         return 0.0
@@ -201,16 +248,26 @@ def _countries(g, text: str) -> set[str]:
     return {c for c, w in g.find(text).items() if w >= 0.5} if g else set()
 
 
-def index_for(articles: list[dict]) -> Index:
-    """Word rarity measured on these articles (headline and start of summary)."""
+@lru_cache(maxsize=None)
+def everyday_words(site: str | None) -> frozenset[str]:
+    """The site's everyday words (site.yaml), as headlines are read."""
+    words = load_site(site).get("everyday_words") if site and (CONFIG / site / "site.yaml").exists() else None
+    return frozenset(w for x in words or [] for w in tokens(str(x)))
+
+
+def index_for(articles: list[dict], site: str | None = None) -> Index:
+    """Word rarity measured on these articles (headline and start of summary), for this site."""
     return Index([tokens(a["title"]) | tokens((a.get("summary") or "")[:300]) for a in articles],
-                 [a.get("lang") for a in articles])
+                 [a.get("lang") for a in articles], everyday_words(site))
 
 
 def features(idx: Index, title: str, lang: str | None = None) -> tuple[set[str], set[str]]:
-    """(rare words, rare names) of one headline."""
-    t = idx.rare(tokens(title), lang)
-    return t, names(title) & t
+    """(rare words, rare names) of one headline. Remembered: don't change the sets it returns."""
+    hit = idx.known.get((title, lang))
+    if hit is None:
+        t = idx.rare(tokens(title), lang)
+        hit = idx.known[(title, lang)] = (t, names(title) & t)
+    return hit
 
 
 def cluster(articles: list[dict], site: str = "geo", idx: Index | None = None) -> list[list[dict]]:
@@ -220,7 +277,7 @@ def cluster(articles: list[dict], site: str = "geo", idx: Index | None = None) -
     """
     g = gazetteer.load(site)
     arts = sorted(articles, key=lambda a: a.get("published") or "")
-    idx = idx or index_for(arts)
+    idx = idx or index_for(arts, site)
     groups: list[dict] = []
     by_word: dict[str, set[int]] = {}         # word -> groups that match on it (so we only compare those)
     for a in arts:
@@ -268,19 +325,151 @@ def close(idx: Index, a: dict, b: dict) -> bool:
     return idx.passes(*features(idx, a["title"], a.get("lang")), *features(idx, b["title"], b.get("lang"))) > 0
 
 
-def story_heads(story: dict, n: int = 12) -> list[tuple[str, str | None]]:
-    """(headline, language) for a tracked story: its title and wider-story name (English), and its newest headlines."""
-    heads = [(story["title"], "en")]
-    if story.get("label") and story["label"] != story["title"]:
-        heads.append((story["label"], "en"))
-    return heads + [(a["title"], a.get("lang")) for a in story.get("articles", [])[:n]]
+# ── Does this belong to that story? ───────────────────────────────────────────
+
+def founding(story: dict) -> list[dict]:
+    """The articles a story started with: the first CORE_HEADS of those collected on the day it was first seen."""
+    first = [a for a in story.get("articles", []) if (a.get("added") or "") <= story.get("first_seen", "")]
+    return sorted(first, key=lambda a: a.get("published") or "")[:CORE_HEADS]
 
 
-# Headlines that make poor titles: live blogs, explainers, questions, video pages.
+def vector(idx: Index, texts: list[tuple[str, str | None]], name: str | None = None) -> dict[str, float]:
+    """
+    Headlines [(text, language)] as weighted words: how many of them use a word, times how rare it is,
+    scaled so that two vectors can be compared whatever their size. A story's `name` counts as much as
+    all of its headlines together: it says what the story is about.
+    """
+    seen = Counter(w for t, lang in texts for w in features(idx, t, lang)[0])
+    for w in features(idx, name, "en")[0] if name else ():
+        seen[w] += max(1, len(texts))
+    v = {w: k * idx.worth(w) for w, k in seen.items()}
+    size = math.sqrt(sum(x * x for x in v.values()))
+    return {w: x / size for w, x in v.items()} if size else {}
+
+
+def similarity(a: dict[str, float], b: dict[str, float]) -> float:
+    """
+    How alike two vectors are, 0 to 1, leaving out the strongest word they share. "Kushner" alone made
+    his warning to Israel a chapter of a prisoner swap; a real follow-up shares more than one name.
+    """
+    if len(b) < len(a):
+        a, b = b, a
+    parts = [x * b[w] for w, x in a.items() if w in b]
+    return sum(parts) - max(parts) if parts else 0.0
+
+
+def alike(vectors: dict[str, dict[str, float]], at_least: float) -> list[tuple[float, str, str]]:
+    """
+    Every pair of these vectors that is at least this similar, most alike first: [(similarity, id, id)].
+    Only pairs that share a word are ever compared, so 1,500 stories take a second, not a minute.
+    """
+    by_word: dict[str, list[tuple[str, float]]] = defaultdict(list)
+    for key, v in vectors.items():
+        for w, x in v.items():
+            by_word[w].append((key, x))
+    total: dict[tuple[str, str], float] = defaultdict(float)
+    strongest: dict[tuple[str, str], float] = defaultdict(float)
+    for holders in by_word.values():
+        for i, (a, x) in enumerate(holders):
+            for b, y in holders[i + 1:]:
+                part = x * y
+                total[(a, b)] += part
+                if part > strongest[(a, b)]:
+                    strongest[(a, b)] = part
+    found = ((f - strongest[pair], *pair) for pair, f in total.items() if f - strongest[pair] >= at_least)
+    return sorted(found, key=lambda p: (-p[0], p[1], p[2]))
+
+
+def core(idx: Index, story: dict) -> dict[str, float]:
+    """What a story is about: its wider-story name and the headlines it started with."""
+    return vector(idx, [(a["title"], a.get("lang")) for a in founding(story)], story.get("label") or story["title"])
+
+
+class Stories:
+    """
+    Tracked stories, ready to be compared with today's groups by their cores. match() finds the best
+    fit, fit() measures one story. Never a match when both name countries and none in common, or when all
+    they share is a country or everyday words: every story about Poland "fits" every other.
+    """
+
+    def __init__(self, stories: list[dict], idx: Index, site: str = "geo"):
+        self.idx, self.g = idx, gazetteer.load(site)
+        self.items: dict[str, tuple[dict, dict, set]] = {}      # story id -> (story, core, its countries)
+        self.by_word: dict[str, set[str]] = defaultdict(set)      # word -> ids of the stories whose core has it
+        for n in stories:
+            self.add(n)
+
+    def add(self, n: dict):
+        v = core(self.idx, n)
+        where = set().union(*(_countries(self.g, t) for t in [n.get("label") or n["title"], *(a["title"] for a in founding(n))]))
+        self.items[n["id"]] = (n, v, where)
+        for w in v:
+            self.by_word[w].add(n["id"])
+
+    def clash(self, a: str, b: str) -> bool:
+        """Do two tracked stories name countries, and none in common?"""
+        ca, cb = self.items[a][2], self.items[b][2]
+        return bool(ca and cb and not ca & cb)
+
+    def _group(self, items: list[dict]) -> tuple[dict, set]:
+        some = items[:CORE_HEADS]
+        return (vector(self.idx, [(a["title"], a.get("lang")) for a in some]),
+                set().union(*(_countries(self.g, a["title"]) for a in some)) if some else set())
+
+    def _fit(self, group: dict, where: set, sid: str) -> float:
+        _, story, countries = self.items[sid]
+        if where and countries and not where & countries:
+            return 0.0
+        if not any(w in story for w in group if w not in place_tokens() and w not in self.idx.everyday):
+            return 0.0
+        return similarity(group, story)
+
+    def fit(self, items: list[dict], sid: str) -> float:
+        """How well these articles fit one tracked story, 0 to 1."""
+        return self._fit(*self._group(items), sid) if sid in self.items else 0.0
+
+    def match(self, items: list[dict]) -> tuple[dict | None, float]:
+        """(the tracked story these articles fit best, how well), or (None, 0.0) when none reaches FIT_ASK."""
+        group, where = self._group(items)
+        best, best_fit = None, 0.0
+        for sid in sorted({sid for w in group for sid in self.by_word.get(w, ())}):     # in a fixed order: ties are stable
+            f = self._fit(group, where, sid)
+            if f > best_fit:
+                best, best_fit = sid, f
+        return (self.items[best][0], best_fit) if best is not None and best_fit >= FIT_ASK else (None, 0.0)
+
+
+def fit(idx: Index, articles: list[dict], story: dict, site: str = "geo") -> float:
+    """How well these articles fit one story, 0 to 1 (for one-off questions; Stories is quicker for many)."""
+    return Stories([story], idx, site).fit(articles, story["id"])
+
+
+# ── Titles ────────────────────────────────────────────────────────────────────
+
+# Headlines that make poor titles: live blogs, explainers, questions, replays, podcasts, video pages.
 NOT_A_TITLE = re.compile(r"\b(live|live updates|as it happened|what we know|what to know|explained|explainer|"
-                         r"podcast|newsletter|watch|video|photos|in pictures|opinion|analysis)\b|\?\s*$", re.I)
+                         r"podcast|newsletter|watch|replay|video|photos|in pictures|opinion|analysis|editorial|"
+                         r"fact.?check|quiz|cartoon|recap|round-?up|at a glance)\b|\?\s*$", re.I)
+# What an agency puts in front of a headline: "(URGENT) ...", "(2nd LEAD) ...", "BREAKING: ...", "UPDATE 2-..."
+WIRE_TAG = re.compile(r"^\s*(?:\((?:urgent|lead|\d\w\w lead|yonhap[^)]*)\)|"
+                      r"(?:breaking(?: news)?|exclusive|urgent|just in|alert|update(?:\s*\d+)?)\s*[:|–-])\s*", re.I)
 LEAD_MIN_ARTICLES = 3   # a day needs this many articles in a story before a headline can become its title
 LEAD_SUPPORT = 0.4      # ...and the headline must match this share of the day's other outlets (at least 2)
+NAME_SUPPORT = 0.25     # a wider-story name is shown while it fits this share of the day's headlines
+NAME_COUNTRIES = 5      # ...and from this many headlines on, while the countries it names are among theirs
+
+
+def headline_text(a: dict) -> str:
+    """A headline as a title: without the agency's tag in front ("(URGENT) ", "BREAKING: ")."""
+    text = WIRE_TAG.sub("", a["title"]).strip()
+    return text[:1].upper() + text[1:] if text else a["title"]
+
+
+def title_candidates(articles: list[dict]) -> list[dict]:
+    """English headlines that would make a proper title; state media's only when there is nothing else."""
+    good = [a for a in articles if (a.get("lang") or "en") == "en" and not NOT_A_TITLE.search(a["title"])
+            and 20 <= len(a["title"]) <= 150]
+    return [a for a in good if a.get("type") != "state-media"] or good
 
 
 def lead_headline(idx: Index, articles: list[dict], site: str = "geo") -> tuple[dict | None, int, int]:
@@ -297,11 +486,7 @@ def lead_headline(idx: Index, articles: list[dict], site: str = "geo") -> tuple[
         return None, 0, 0
     g = gazetteer.load(site)
     pubs = {publisher_of(a) for a in articles}
-
-    def usable(a):
-        return (a.get("lang") or "en") == "en" and not NOT_A_TITLE.search(a["title"]) and 20 <= len(a["title"]) <= 150
-    candidates = [a for a in articles if usable(a) and a.get("type") != "state-media"] \
-        or [a for a in articles if usable(a)]
+    candidates = title_candidates(articles)
     best, best_key, best_backing = None, None, 0
     for a in candidates:
         backing = {publisher_of(b) for b in articles if b is not a and publisher_of(b) != publisher_of(a)
@@ -325,7 +510,7 @@ def story_support(idx: Index, text: str, articles: list[dict], site: str = "geo"
     if len(english) < 3:
         return None
     g = gazetteer.load(site)
-    words = idx.rare(tokens(text), "en") - place_tokens()
+    words = idx.rare(tokens(text), "en") - place_tokens() - idx.everyday
     where = _countries(g, text)
 
     def fits(a):
@@ -334,41 +519,35 @@ def story_support(idx: Index, text: str, articles: list[dict], site: str = "geo"
     return sum(1 for a in english if fits(a)) / len(english)
 
 
-def same_story_share(idx: Index, a_heads: list[tuple[str, str | None]], b_heads: list[tuple[str, str | None]]) -> float:
+def fitting_headline(idx: Index, story: dict, articles: list[dict]) -> dict | None:
     """
-    Share of one story's headlines that pass the grouping test against a headline of the other
-    (the higher of the two directions). Measured on real stories: true duplicates 0.6-1.0,
-    different stories up to 0.5 (and those differed in country, which is checked separately).
+    For a day too thin for lead_headline: the headline closest to what the story is about and to the
+    day's other headlines. None when no usable one shares anything with either.
     """
-    A = [features(idx, t, lang) for t, lang in a_heads if t]
-    B = [features(idx, t, lang) for t, lang in b_heads if t]
+    aim = [core(idx, story), vector(idx, [(a["title"], a.get("lang")) for a in articles]) if len(articles) > 1 else {}]
+    best, best_key = None, None
+    for a in title_candidates(articles):
+        v = vector(idx, [(a["title"], a.get("lang"))])
+        key = (sum(similarity(v, x) for x in aim), a.get("type") in ("wire", "international"), a.get("published") or "", a["title"])
+        if key[0] > 0 and (best_key is None or key > best_key):
+            best, best_key = a, key
+    return best
 
-    # Stricter than grouping (no AI checks a merge): more points and a distinctive name.
-    def share(X, Y):
-        hits = sum(1 for x in X if any(idx.passes(*x, *y, min_score=MERGE_SCORE, distinct=True) for y in Y))
-        return hits / len(X) if X else 0.0
-    return max(share(A, B), share(B, A))
 
-
-def related(idx: Index, articles: list[dict], story: dict, site: str = "geo") -> bool:
+def name_fits(idx: Index, name: str, headlines: list[tuple[str, str | None]], site: str = "geo") -> bool:
     """
-    Does at least one of these articles plausibly belong to this tracked story? A looser test than
-    grouping (two rare words in common, one of them a name), because follow-ups use new words;
-    and never across countries. Used to check the AI's "this continues story X" when code didn't
-    suggest it: it catches unrelated news from the same country glued onto an old story.
+    Is this wider-story name still worth showing above these headlines? A NAME_SUPPORT share of them
+    must have a rare word of it that isn't a place, and with NAME_COUNTRIES headlines or more, each country
+    it names must be in one of them ("Ukraine and Nigeria armed attacks" stood above 33 headlines about
+    Ukraine). A name that says nothing about today's news misleads more than it helps, so the website then
+    shows the headline alone.
     """
-    g = gazetteer.load(site)
-    heads = story_heads(story)
-    theirs = [features(idx, t, lang) for t, lang in heads]
-    where = set().union(*(_countries(g, t) for t, _ in heads)) if g else set()
-    for a in articles:
-        mine = _countries(g, a["title"]) if g else set()
-        if mine and where and not mine & where:
-            continue
-        f = features(idx, a["title"], a.get("lang"))
-        if any(idx.passes(*f, *t, min_shared=RELATED_SHARED, min_score=RELATED_SCORE, distinct=True) for t in theirs):
-            return True
-    return False
+    if len(headlines) >= NAME_COUNTRIES:
+        g = gazetteer.load(site)
+        if _countries(g, name) - set().union(*(_countries(g, t) for t, _ in headlines)):
+            return False
+    words = features(idx, name, "en")[0] - place_tokens() - idx.everyday
+    return bool(headlines) and sum(1 for t, lang in headlines if words & features(idx, t, lang)[0]) >= NAME_SUPPORT * len(headlines)
 
 
 def pair_related(idx: Index, a: dict, b: dict, g=None) -> bool:
@@ -381,94 +560,8 @@ def pair_related(idx: Index, a: dict, b: dict, g=None) -> bool:
                       min_shared=RELATED_SHARED, min_score=RELATED_SCORE, distinct=True) > 0
 
 
-def loose_link(idx: Index, a: dict, b: dict, g=None) -> bool:
-    """
-    The loosest sign two articles belong to one story, used to find articles that have NOTHING to do
-    with the story they were filed under: a country in common (in any language, so translations
-    count), or two rare words in common, or one rare name. Never when their countries differ.
-    """
-    ca = _countries(g, a["title"]) if g else set()
-    cb = _countries(g, b["title"]) if g else set()
-    if ca and cb:
-        return bool(ca & cb)
-    ta, na = features(idx, a["title"], a.get("lang"))
-    tb, nb = features(idx, b["title"], b.get("lang"))
-    common = ta & tb
-    return len(common) >= 2 or bool(common & (na | nb))
-
-
-def connected(idx: Index, core: list[dict], others: list[dict], site: str = "geo") -> tuple[list[dict], list[dict]]:
-    """
-    Which of `others` are connected to the core of a story, directly or through each other
-    (loose_link): a story can move on (talks -> prisoner swap -> envoys' visit) as long as each
-    step shares something with an earlier one. Returns (connected, not connected).
-    """
-    g = gazetteer.load(site)
-    kept, rest = list(core), list(others)
-    changed = True
-    while changed and rest:
-        changed = False
-        for a in list(rest):
-            if any(loose_link(idx, a, k, g) for k in kept):
-                kept.append(a)
-                rest.remove(a)
-                changed = True
-    return kept[len(core):], rest
-
-
-def title_support(idx: Index, title: str, articles: list[dict]) -> float | None:
-    """
-    Share of these (English) headlines that still match the story's title. None if there are too
-    few English headlines to judge (titles are written in English).
-    """
-    english = [a for a in articles if (a.get("lang") or "en") == "en"]
-    if len(english) < 3:
-        return None
-    # A headline supports the title when they share a rare word that isn't just a place: "GitHub",
-    # "Colom", "floods". "Gaza" alone doesn't make an airstrike story fit a floods title.
-    t = idx.rare(tokens(title), "en") - place_tokens()
-    hits = sum(1 for a in english if t & idx.rare(tokens(a["title"]), "en"))
-    return hits / len(english)
-
-
 def publisher_of(a: dict) -> str:
     return a.get("publisher") or a.get("outlet") or a.get("source") or ""
-
-
-class Stories:
-    """
-    Tracked stories, ready to be matched against today's groups. A group continues a story when
-    at least a third of its headlines (and at least one) pass the grouping test against the
-    story's title or one of its recent headlines, and their countries don't clash.
-    """
-
-    def __init__(self, stories: list[dict], idx: Index, site: str = "geo"):
-        self.idx, self.g = idx, gazetteer.load(site)
-        self.items = []
-        for n in stories:
-            heads = story_heads(n)
-            where = set().union(*(_countries(self.g, t) for t, _ in heads))
-            self.items.append((n, [features(idx, t, lang) for t, lang in heads], where))
-        self.by_word: dict[str, set[int]] = {}
-        for i, (_, heads, _) in enumerate(self.items):
-            for h, _ in heads:
-                for w in h:
-                    self.by_word.setdefault(w, set()).add(i)
-
-    def match(self, items: list[dict]) -> tuple[dict | None, int]:
-        """(story, number of the group's headlines that matched it), or (None, 0)."""
-        heads = [features(self.idx, a["title"], a.get("lang")) for a in items[:8]]
-        where = set().union(*(_countries(self.g, a["title"]) for a in items[:8])) if items else set()
-        near = {i for h, _ in heads for w in h for i in self.by_word.get(w, ())}
-        best, best_hits = None, 0
-        for i in sorted(near):
-            n, theirs, countries = self.items[i]
-            if where and countries and not where & countries:
-                continue
-            hits = sum(1 for h in heads if any(self.idx.passes(*h, *t, distinct=True) for t in theirs))
-            if hits and hits * 3 >= len(heads) and hits > best_hits:
-                best, best_hits = n, hits
-        return best, best_hits
 
 
 def _demo(site: str, hours: int, show: int):

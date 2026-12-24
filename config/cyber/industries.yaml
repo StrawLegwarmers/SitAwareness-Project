@@ -11,12 +11,22 @@
 # Rules (plain code, no AI):
 #   - Cyber news and research:   a topic word anywhere is enough (they're already about security)
 #   - Everything else:           a topic word IN THE HEADLINE, and a concern word anywhere
-#   - Vendor advisories are left out (thousands of one-line bulletins, already on the
+#   - Vendor bulletins and status pages are left out (thousands of one-line bulletins, already on the
 #     IOCs and vulnerabilities page)
 # Words in ALL CAPITALS (FAA, NHS) only match in capitals; everything else ignores case.
 # Add an industry by copying a block: it appears on the Industry intelligence page with its own
 # heading and button. An item can belong to several industries (a hospital's software supplier).
 # ─────────────────────────────────────────────────────────────────────────────
+
+# Items from the other sites whose headline has one of these words are cyber news too: the page lists those
+# with the cyber sources' own, and folds the rest (strikes, fires, sanctions) under them. "hack*" = any ending.
+cyber: [cyber*, hack*, ransom*, malware, phish*, data breach*, breach*, data leak*, DDoS, spyware, vulnerabilit*, zero-day*, IT outage*, IT failure*,
+        system failure*, computer system*]
+# ...but not in these phrases.
+not_cyber: [airspace breach*, breach of airspace, breaches airspace, breached airspace, breaching airspace]
+
+# Phrases that mean something else, for every industry (an industry's own "exclude" is added to these).
+exclude: [breach of trust, breach of contract, breach of duty, breach of privilege, breach of the peace]
 
 # The concern words every industry shares.
 concern: [cyber, cyberattack, cyberattacks, cyber attack, hack, hacked, hacker, hackers, ransomware, breach,

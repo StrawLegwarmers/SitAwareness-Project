@@ -28,7 +28,9 @@ not_countries: [Latin America, Latin American, Latin Americans, South America, S
                 French Open, Irish Sea, Persian Gulf, Arabian Sea, Arab League, Arab world, Georgia Tech, New Guinea Highlands,
                 Gulf of Mexico, Gulf of America, Panama Papers, Brazil nut, Swiss cheese, Chinese New Year, Dutch auction,
                 Jordan Bardella, Jordan Peterson, Washington Post, South China Morning Post, Paris Agreement,
-                Paris climate, Paris Saint-Germain, Paris Club, Rome Statute, Indian National Congress, Real Madrid, Atletico Madrid]
+                Paris climate, Paris Saint-Germain, Paris Club, Rome Statute, Indian National Congress, Real Madrid, Atletico Madrid,
+                Tom Holland, Agnieszka Holland, Siniša Mali, Sinisa Mali, Jimmy Wales, Fernanda Montenegro, Augusto Lima, Karoline Lima,
+                Jordan Hawkins, Jordan Peele, Paris Hilton, Paris Jackson, Guinea Insurance, Francesca Albanese]
 
 # Cities that often HOST talks about other countries ("Russia-Ukraine talks in Abu Dhabi").
 # A match here counts a quarter, so the venue doesn't outweigh the countries being discussed.
@@ -142,7 +144,7 @@ countries:
   - {id: western-sahara, name: Western Sahara, region: mena, also: [Sahrawi, Polisario]}
 
   # ── Sub-Saharan Africa ───────────────────────────────────────────────────
-  - {id: nigeria,   name: Nigeria,        region: africa, global: 2, regional: 1, also: [Nigerian, Nigerians, Abuja, Lagos]}
+  - {id: nigeria,   name: Nigeria,        region: africa, global: 2, regional: 1, also: [Nigerian, Nigerians, Abuja, Lagos, Niger Delta, Niger State, Niger governor, Niger Governor]}
   - {id: south-africa, name: South Africa, region: africa, global: 2, regional: 1, also: [South African, South Africans, Pretoria, Johannesburg, Cape Town]}
   - {id: sudan,     name: Sudan,          region: africa, global: 2, regional: 1, also: [Sudanese, Khartoum, Darfur, El Fasher, Port Sudan]}
   - {id: ethiopia,  name: Ethiopia,       region: africa, global: 2, regional: 1, also: [Ethiopian, Ethiopians, Addis Ababa, Tigray, Amhara]}

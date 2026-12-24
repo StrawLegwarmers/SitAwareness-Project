@@ -181,7 +181,6 @@ def test_a_new_wider_story_name_must_fit_the_story(art, monkeypatch):
     saved = {}
     monkeypatch.setattr(maintenance, "save_state", lambda site, state: saved.update(st=state))
     monkeypatch.setattr(maintenance, "save_audit", lambda site, entries, today: saved.update(audit=entries))
-    monkeypatch.setattr(maintenance, "_old_audit_today", lambda site, today: [])
     monkeypatch.setattr(maintenance, "ask_json", lambda *a: {"stories": [{"id": "fairford", "label": "Stavropol shopping mall plot"}]})
     lines = maintenance.labels("geo", apply=True, today=TODAY)
     assert s["label"] == "RAF Fairford attack plot" and "rejected" in lines[0]

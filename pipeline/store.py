@@ -42,7 +42,7 @@ CREATE TABLE IF NOT EXISTS articles (
     topics        TEXT,
     lang          TEXT,
     type          TEXT,
-    kind          TEXT DEFAULT 'news' -- news | opinion | analysis (see content.py)
+    kind          TEXT DEFAULT 'news' -- news | opinion | analysis | roundup | offtopic (see content.py)
 );
 CREATE INDEX IF NOT EXISTS idx_articles_site_published ON articles(site, published);
 CREATE INDEX IF NOT EXISTS idx_articles_title_key ON articles(site, title_key);
@@ -60,6 +60,13 @@ CREATE TABLE IF NOT EXISTS feed_state (
 CREATE TABLE IF NOT EXISTS kev (
     cve TEXT PRIMARY KEY, vendor TEXT, product TEXT, name TEXT, description TEXT,
     date_added TEXT, due_date TEXT, ransomware TEXT
+);
+
+-- What the CVE record (cve.org) and FIRST's EPSS say about each vulnerability in the news (cyber_data.py)
+CREATE TABLE IF NOT EXISTS cves (
+    cve TEXT PRIMARY KEY, title TEXT, vendor TEXT, product TEXT, published TEXT,
+    cvss REAL, severity TEXT, cvss_version TEXT, exploitation TEXT,   -- exploitation: CISA's own word: none | poc | active
+    epss REAL, percentile REAL, epss_date TEXT, checked_at TEXT
 );
 
 -- Indicators of compromise. 'value' is always stored DEFANGED (example[.]com).
@@ -105,7 +112,7 @@ def connect() -> sqlite3.Connection:
     return conn
 
 
-SCHEMA_VERSION = 2      # bump when the labels below change, so stored articles get relabelled
+SCHEMA_VERSION = 3      # bump when the labels below change, so stored articles get relabelled
 
 
 def upgrade(conn):
@@ -122,9 +129,9 @@ def upgrade(conn):
         conn.executemany("UPDATE articles SET kind=? WHERE id=?", [(kind_of(dict(r)), r["id"]) for r in rows])
         conn.commit()
         print(f"Database upgraded: labelled {len(rows)} stored articles as news / opinion / analysis")
-    if version < 2:
-        # Version 2 added "offtopic" (sport, entertainment...). Only articles labelled news are
-        # re-checked, so labels that came from RSS categories at download time are kept.
+    if version < SCHEMA_VERSION:
+        # Version 2 added "offtopic" (sport, entertainment...), version 3 "roundup". Only articles labelled
+        # news are re-checked, so labels that came from RSS categories at download time are kept.
         from content import kind_of
         rows = conn.execute("SELECT id, site, source, url, title FROM articles WHERE COALESCE(kind, 'news') = 'news'").fetchall()
         changed = [(k, r["id"]) for r in rows if (k := kind_of(dict(r))) != "news"]
@@ -132,7 +139,7 @@ def upgrade(conn):
         conn.execute(f"PRAGMA user_version = {SCHEMA_VERSION}")
         conn.commit()
         if changed:
-            print(f"Database upgraded: {len(changed)} stored articles relabelled (off-topic, opinion or analysis)")
+            print(f"Database upgraded: {len(changed)} stored articles relabelled (round-up, off-topic, opinion or analysis)")
 
 
 def feed_states(conn) -> dict[str, dict]:
@@ -179,6 +186,16 @@ def insert_article(conn, art: dict) -> str:
     cols = ",".join(art)
     conn.execute(f"INSERT INTO articles({cols}) VALUES ({','.join('?' * len(art))})", tuple(art.values()))
     return "new"
+
+
+def refresh(conn, art: dict):
+    """A status page keeps adding to an incident's entry ("Investigating", then "Resolved"): keep the latest text."""
+    conn.execute("UPDATE articles SET title=?, summary=?, published=? WHERE id=?", (art["title"], art["summary"], art["published"], art["id"]))
+
+
+def forget(conn, article_id: str, now: str):
+    """Remember an item without storing it, so it never counts as new (see insert_article)."""
+    conn.execute("INSERT OR IGNORE INTO forgotten(id, pruned_at) VALUES (?, ?)", (article_id, now))
 
 
 def log_fetch(conn, **row):

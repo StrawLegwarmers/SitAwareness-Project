@@ -11,8 +11,10 @@
 provider: gemini
 model: gemini-3.5-flash-lite       # free tier. For better writing try gemini-3.8-flash
                                    # (anthropic example: claude-haiku-5-5)
+fallback_model: gemini-3.1-flash-lite   # asked when the model above is overloaded (HTTP 503) or unreachable.
+                                   # Also free tier. Its calls count towards the same limits. Delete to switch off.
 
-pause_seconds: 15        # wait between AI calls, to stay under free-tier rate limits
+parallel_calls: 3        # AI calls side by side. Most of a call is waiting for the model; the limits below hold.
 
 # Your project's limits for this model (Google AI Studio -> Usage -> rate limits). The pipeline uses
 # at most `share` of each: it waits when a minute is full, and stops calling (the rest waits for the
@@ -27,8 +29,11 @@ max_output_tokens: 16384 # longest answer allowed. An answer cut off at this lim
 # What each run collects. Code groups the headlines first (pipeline/cluster.py); only groups
 # reported by 2+ outlets, or continuing a tracked story, go to the AI, about 40 per call.
 max_per_source: 60       # newest N articles per source per run (some outlets post 150+ a day)
-max_per_run: 4000        # all articles per run; if exceeded, every source is trimmed evenly
+max_per_run: 12000       # all articles per run; if exceeded, every source is trimmed evenly. (At 4,000, half of
+                         # the 8,200 a day the feeds bring was never compared: raised in December 2026.)
 batch_groups: 40         # groups per AI call
 batch_articles: 300      # articles per AI call (each group shows at most group_articles)
 group_articles: 10       # articles of one group the AI sees; the rest are added by code if they match
-max_calls: 8             # AI calls per site per run. Groups that don't fit wait for the next run.
+max_calls: 14            # AI calls per site per run. Groups that don't fit wait for the next run. (Up to 4 more
+                         # answer yes-or-no questions: does this continue that story, are these two the same?)
+                         # 8 runs x (14 geo + 5 cyber + 3 markets + 12) = 272 a day at most, of 400 allowed.

@@ -8,13 +8,19 @@ Usage:
 This is the "contract" between the pipeline and the website. The website never touches the
 database or the state files; it only reads what this script writes into site/data/:
 
-  site/data/index.json              which sites exist and which dates are available
-  site/data/<site>/<date>.json      one day's brief for one site
+  site/data/index.json              which sites and pages exist, and which dates are available
+  site/data/<site>/<date>.json      one day's brief for one site: what was reported that day
+  site/data/<site>/more/<date>.json the same stories' earlier reports and articles, downloaded only
+                                    when a visitor opens a story (kept for MORE_DAYS days)
   site/data/toolkit.json            the Toolkit page links
   site/feeds/                       RSS and CSV for other tools such as OpenCTI (machine_feeds.py)
 
 Each daily file is a snapshot: tomorrow's run writes a new file and leaves this one alone,
 so the date picker on the site can show any previous day exactly as it was.
+
+A daily file holds only its own day. Until December 2026 it repeated every tracked story with all of
+its history, changed or not: 11 MB a day, downloaded on every page, and a website that would have
+outgrown GitHub Pages' limit (1 GB) by February 2027. Now a day is about 1.3 MB.
 
 Nothing in here is written by AI. BLUF lines are taken from reports that already passed
 the guardrails, and ranking is by how many outlets reported a story.
@@ -29,13 +35,19 @@ import re
 from collections import Counter
 from datetime import datetime, timedelta, timezone
 
+import actors
 import content
 import countries as gazetteer
 import store
 from config import CONFIG, ROOT, load_site, load_sources, load_yaml, sites
-from industries import Industry, load_industries
+from cyber_data import NEWS as CYBER_NEWS
+from cyber_data import OUT as CYBER_DATA
+from cyber_data import cves_in
+from industries import Industry, load_industries, load_topics, matcher
 from machine_feeds import cell
 from narratives import load_state, overlap, publisher, status_of, strip_links, words
+
+LINK = re.compile(r"\[[^\]]+\]\([^)]+\)")
 
 SITE = ROOT / "site"
 DATA = SITE / "data"
@@ -44,6 +56,9 @@ BLUF_N = 5         # bullets in the BLUF
 WORLDWIDE_N = 12   # Global page: stories reported in the most regions
 WORLDWIDE_MIN = 3  # ...by outlets from at least this many regions
 HEADLINES_N = 40   # per headline list on the cyber page
+FORMAT = 2         # of the daily file: 2 = the day's own reporting, with the rest in more/
+MORE_DAYS = 14     # daily "more" files kept (older days: the earlier reporting is in the earlier days' files)
+SITE_MB = 800      # when all the website's data is bigger than this, the oldest days go (GitHub Pages allows 1 GB)
 
 # Headline lists (Cyber page) are configured in config/<site>/site.yaml under "lists:".
 
@@ -105,10 +120,11 @@ def story_for_site(n: dict, start: str, kinds: dict[str, str], info: dict[str, d
     arts = [a for a in n.get("articles", []) if (a.get("added") or "") >= start]
     reps = [r for r in n.get("reports", []) if r["date"] >= start]
     also = [x for r in n.get("reports", []) for x in r.get("also", []) if (x.get("date") or "") >= start]
+    more = [day for d, day in (n.get("more") or {}).items() if d >= start]      # articles no longer listed (narratives.trim)
     outlets = {a.get("publisher") or publisher(a["outlet"]) for a in arts} | {o for r in reps for o in r.get("outlets", [])} \
-        | {x["outlet"] for x in also}
+        | {x["outlet"] for x in also} | {o for day in more for o in day["outlets"]}
     window = arts or n["articles"]
-    regions = sorted({a["region"] for a in window if a.get("region")})
+    regions = sorted({a["region"] for a in window if a.get("region")} | {r for day in more for r in day["regions"]})
     mix = Counter(a.get("type") if a.get("type") in ("wire", "state-media") else "other" for a in window)
     mentioned: dict[str, set] = {}
     for a in n["articles"]:
@@ -116,14 +132,14 @@ def story_for_site(n: dict, start: str, kinds: dict[str, str], info: dict[str, d
             mentioned.setdefault(d, set()).add(a.get("publisher") or publisher(a["outlet"]))
     published = {a["id"]: a.get("published") for a in n["articles"] if a.get("id")}
     out = {k: n.get(k) for k in ("id", "group", "title", "first_seen", "last_updated", "article_count")}
-    if n.get("label") and n["label"] != n["title"]:
+    if n.get("label") and n["label"] != n["title"] and n.get("label_fits", True):
         out["label"] = n["label"]                # the wider story; "title" is the latest lead headline
     if n.get("title_from"):
         out["title_from"] = {k: n["title_from"].get(k) for k in ("outlet", "url", "date")}
     out.update(
         status=status_of(n, start),
         outlets_period=len(outlets),
-        articles_period=len(arts),
+        articles_period=len(arts) + sum(len(day["ids"]) for day in more),
         reach=len(regions),                  # how many source regions' outlets reported it (geo)
         regions=regions,
         mix={k: v for k, v in mix.items() if k != "other"},
@@ -174,13 +190,17 @@ def worldwide(stories: list[dict], site: str) -> list[str]:
 
 
 def coverage(state: dict, start: str, date: str) -> dict | None:
-    """Collection statistics for the window (narratives.py save_coverage), summed over its days."""
+    """
+    Collection statistics for the window (narratives.py save_coverage), summed over its days; "waiting"
+    is how many groups the latest run left for the next one, which doesn't add up.
+    """
     days = [d for d in state.get("coverage", []) if start <= d["date"] <= date]
     if not days:
         return None
     out = Counter()
     for d in days:
         out.update({k: v for k, v in d.items() if isinstance(v, (int, float))})
+    out["waiting"] = max(days, key=lambda d: d["date"]).get("waiting", 0)
     errors = [e for d in days for e in d.get("errors", [])][-3:]       # why AI calls failed, if they did
     return dict(out) | ({"errors": errors} if errors else {})
 
@@ -188,14 +208,17 @@ def coverage(state: dict, start: str, date: str) -> dict | None:
 def bluf(stories: list[dict], start: str) -> list[dict]:
     """
     Bottom line up front, assembled, not written: for the most reported stories today, take
-    the first report that passed the guardrails. If a story has no checked report, use a real
-    headline instead. No new AI text is created here.
+    the report that passed the guardrails and says most of what the title says (then the one most
+    outlets confirmed, then the newest: the newest alone was often a side detail). If a story has no
+    checked report, use a real headline instead. No new AI text is created here.
     """
     lines = []
     for s in stories[:BLUF_N]:
         todays = [r for r in s["reports"] if r["date"] >= start]   # newest first
         if todays:
-            lines.append({"story": s["id"], "title": s["title"], "text": todays[0]["text"], "kind": "report"})
+            title = words(s["title"])
+            best = max(todays, key=lambda r: (len(title & words(r["text"])), len(r["outlets"]) + len(r["also"])))
+            lines.append({"story": s["id"], "title": s["title"], "text": best["text"], "kind": "report"})
         elif s["articles"]:
             a = s["articles"][0]
             lines.append({"story": s["id"], "title": s["title"], "kind": "headline",
@@ -203,32 +226,62 @@ def bluf(stories: list[dict], start: str) -> list[dict]:
     return lines
 
 
+STAGE = re.compile(r"\b(resolved|completed|monitoring|identified|investigating|postmortem)\b", re.I)
+
+
+def stage_of(title: str, summary: str) -> str | None:
+    """How far a provider says an incident is: the first such word in its status entry (the latest update comes first)."""
+    m = STAGE.search(title or "") or STAGE.search(summary or "")
+    return m.group(1).lower() if m else None
+
+
 def headline_lists(conn, site: str, cfg: dict, date: str, window: int = 1) -> list[dict]:
-    """Plain headline lists per section, straight from the feeds (no AI at all). Set in site.yaml."""
+    """
+    Plain headline lists per section, straight from the feeds (no AI at all). Set in site.yaml:
+    "match: <industry>" keeps only what industries.yaml calls a security or disruption item of that
+    industry, "hide: [words]" leaves out headlines with those words (product news).
+    """
     out = []
     for lst in cfg.get("lists", []):
         days, limit = max(lst.get("days", 2), window), lst.get("limit", HEADLINES_N)
         since = (datetime.fromisoformat(date) - timedelta(days=days - 1)).isoformat()
-        rows = conn.execute(
-            """SELECT title, outlet, url, published, type, kind FROM articles
-               WHERE site=? AND section=? AND published >= ? ORDER BY published DESC LIMIT ?""",
-            (site, lst["section"], since, limit)).fetchall()
-        out.append({"id": lst["section"], "name": lst["name"], "days": days, "items": [dict(r) for r in rows]})
+        rows = [dict(r) for r in conn.execute(
+            """SELECT title, summary, outlet, url, published, type, kind FROM articles
+               WHERE site=? AND section=? AND published >= ? ORDER BY published DESC""", (site, lst["section"], since))]
+        if lst.get("match"):
+            ind = next(Industry(x) for x in load_industries(site) if x["id"] == lst["match"])
+            rows = [r for r in rows if ind.matches(r["title"], r["summary"], False)]
+        if lst.get("hide"):
+            hide = matcher(lst["hide"])
+            rows = [r for r in rows if not hide(r["title"])]
+        if lst["section"] == "status":
+            rows = [r | {"stage": stage_of(r["title"], r["summary"])} for r in rows]
+        out.append({"id": lst["section"], "name": lst["name"], "days": days, "total": len(rows),
+                    "items": [{k: v for k, v in r.items() if k != "summary"} for r in rows[:limit]]})
     return out
 
 
-# Audit entries written before entries had a "kind": these reasons were never removed sentences
-NOT_REMOVALS = ("duplicate story merged", "title replaced", "cited only opinion", "manual correction",
-                "new story with fewer", "story returned without")
+QUIET = ("id", "title", "status", "region", "group", "countries", "lead", "first_seen", "last_updated", "last_reported")
 
 
-def guardrail_stats(site: str, start: str) -> dict:
-    """How many AI-written sentences the guardrails removed in the window (not merges, titles or notes)."""
-    path = ROOT / "state" / site / "audit.json"
-    entries = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
-    removed = [e for e in entries if e["date"] >= start and (
-        e.get("kind") == "rejected" or ("kind" not in e and e.get("text") and not e["reason"].startswith(NOT_REMOVALS)))]
-    return {"removed": len(removed)}
+def for_day(s: dict, start: str) -> tuple[dict, dict | None]:
+    """
+    One story as (what the daily file says, what the "more" file adds). A story with no new reporting is
+    one line in a list, so a few fields will do; its reporting is in the file of the day it was last
+    reported. The others bring the window's reports and articles, and leave their earlier ones to "more".
+    (A story that only got more coverage keeps its latest report: the card shows it.)
+    """
+    if s["status"] == "unchanged":
+        return {k: s[k] for k in QUIET if s.get(k)}, None
+    old_reports = [r for r in s["reports"] if r["date"] < start and not any((x.get("date") or "") >= start for x in r.get("also") or [])]
+    if len(old_reports) == len(s["reports"]):
+        old_reports = old_reports[1:]
+    old_articles = [a for a in s["articles"] if (a.get("added") or "") < start]
+    keep = {id(x) for x in old_reports} | {id(x) for x in old_articles}
+    out = s | {"reports": [r for r in s["reports"] if id(r) not in keep], "articles": [a for a in s["articles"] if id(a) not in keep]}
+    if not old_reports and not old_articles:
+        return out, None
+    return out | {"earlier": {"reports": len(old_reports), "articles": len(old_articles)}}, {"reports": old_reports, "articles": old_articles}
 
 
 def export_site(site: str, conn, date: str) -> str:
@@ -240,11 +293,18 @@ def export_site(site: str, conn, date: str) -> str:
     info = article_info(conn, all_articles)
     stories = [story_for_site(n, start, kinds, info) for n in state["narratives"]]
     place_stories(site, stories)
+    if site == "cyber":
+        for s in stories:
+            s["names"] = named_in([a["title"] for a in s["articles"]] + [strip_links(r["text"]) for r in s["reports"]])
     stories.sort(key=rank_key)
     active = [s for s in stories if s["status"] in ("new", "updated")]      # new reporting, not just more coverage
     sources = load_sources(site)
     countries, headlines = country_summary(conn, site, stories, start, date)
+    cov = coverage(state, start, date)
+    split = [(s["id"], *for_day(s, start)) for s in stories]
+    more = {sid: rest for sid, _, rest in split if rest}
     day = {
+        "v": FORMAT,
         "site": site,
         "name": cfg["name"],
         "date": date,
@@ -255,12 +315,16 @@ def export_site(site: str, conn, date: str) -> str:
         "bluf": bluf(active, start),
         "top": [s["id"] for s in active[:TOP_N]],
         "worldwide": worldwide(stories, site),
-        "stories": stories,
+        "stories": [s for _, s, _ in split],
+        "more": f"data/{site}/more/{date}.json",
         "lists": headline_lists(conn, site, cfg, date, days),
         # Headline-type sections look back one extra day: the brief runs in the morning, so
         # "since midnight" would only be a few hours (and CISA usually adds to KEV in the US afternoon).
         "industries": industry_sections(conn, site, stories, start, recent),
+        "topics": topic_sections(conn, site, stories, recent),
         "vulns": vulnerabilities(conn, recent) if site == "cyber" else None,
+        "actors": named_actors(conn, recent) if site == "cyber" else None,
+        "incidents": cyber_extras(date) if site == "cyber" else None,
         "iocs": indicators(conn, date, start) if site == "cyber" else None,
         "sec_incidents": sec_incidents() if site == "cyber" else None,
         "markets": markets_extras(cfg, date) if site == "markets" else None,
@@ -270,11 +334,12 @@ def export_site(site: str, conn, date: str) -> str:
         "stats": {"sources": len(sources),
                   "reports": sum(1 for s in stories for r in s["reports"] if r["date"] >= start),
                   "corroborations": sum(1 for s in stories for r in s["reports"] for x in r["also"] if (x.get("date") or "") >= start),
-                  "coverage": coverage(state, start, date),
-                  **guardrail_stats(site, start)},
+                  "removed": (cov or {}).get("rejected", 0),        # AI sentences the guardrails rejected, all runs
+                  "coverage": cov},
     }
     path = DATA / site / f"{date}.json"
     write_json(path, day)
+    write_json(DATA / site / "more" / f"{date}.json", more)
     span = f" (catch-up: {days} days from {start})" if days > 1 else ""
     return f"{path.relative_to(ROOT)}: {len(stories)} stories, {len(day['bluf'])} BLUF lines{span}"
 
@@ -338,7 +403,7 @@ def sec_incidents() -> dict | None:
 
 # What a page can show, top to bottom (set per page in config/<site>/site.yaml under "pages:")
 BLOCKS = {"bluf", "top", "worldwide", "stories", "regions", "countries", "commentary", "industries", "vulns", "iocs", "quality",
-          "disclaimer", "rates", "calendar", "filings", "geolinks", "secincidents"}
+          "disclaimer", "rates", "calendar", "filings", "geolinks", "secincidents", "topics", "actors", "claims", "breaches", "bulletins"}
 COMMENTARY_N = 30        # opinion and analysis pieces listed per group
 
 
@@ -380,7 +445,7 @@ def commentary(conn, site: str, cfg: dict, state: dict, kinds: dict[str, str], s
     # Pieces that sat inside a story from before opinion was separated
     for n in state["narratives"]:
         for a in n["articles"]:
-            if kinds.get(a.get("id"), "news") != "news" and (a.get("added") or "") >= since:
+            if kinds.get(a.get("id"), "news") in content.COMMENTARY and (a.get("added") or "") >= since:
                 rows.append(a | {"kind": kinds[a["id"]], "region": n["group"]})
     out, seen, per_group = [], set(), {}
     for r in sorted(rows, key=lambda r: r.get("published") or "", reverse=True):
@@ -428,7 +493,8 @@ def place_stories(site: str, stories: list[dict]):
     if not g:
         return
     for s in stories:
-        texts = [strip_links(r["text"]) for r in s["reports"][:10]] + [a["title"] for a in s["articles"]]
+        # What was reported, not who reported it: "[Dawn (Pakistan)](...) reported" placed Norwegian airline news in Pakistan
+        texts = [LINK.sub(" ", r["text"]) for r in s["reports"][:10]] + [a["title"] for a in s["articles"]]
         sources = Counter(a["region"] for a in s["articles"] if a.get("region"))
         name = s.get("label") or s["title"]       # the wider story places it, so it doesn't move daily
         s.update(g.place(g.score(texts, name), s["group"], name, s.get("subject"), sources))
@@ -526,39 +592,118 @@ def subject_region(site: str, title: str, fallback: str) -> tuple[str, list[str]
 
 # ── Cyber extras ───────────────────────────────────────────────────────────
 
-CVE_RE = re.compile(r"\bCVE-\d{4}-\d{4,7}\b", re.I)
 IOC_ITEMS_SHOWN = 300     # per report on the page; the CSV download has all of them
+SAME_HEADLINE = 0.6       # headlines that share this much of their words are listed once
+
+
+def collapse(hits: list[dict], limit: int) -> list[dict]:
+    """Newest first, with near-identical headlines (four outlets, one airspace incursion) on one line: "and 3 similar"."""
+    groups = []
+    for a in sorted(hits, key=lambda a: a["published"], reverse=True):
+        w = words(a["title"])
+        same = next((g for g in groups if overlap(w, g["w"]) >= SAME_HEADLINE), None)
+        if same:
+            same["similar"] += 1
+        else:
+            groups.append({"w": w, "item": a, "similar": 0})
+    keep = ("title", "outlet", "url", "published", "type", "kind", "cyber")
+    return [{k: g["item"][k] for k in keep if k in g["item"]} | {"similar": g["similar"]} for g in groups][:limit]
 
 
 def industry_sections(conn, site: str, stories: list[dict], start: str, recent: str) -> list[dict]:
-    """Items about each industry (config/<site>/industries.yaml) from EVERY source, matched by keywords."""
-    out = []
+    """
+    Items about each industry (config/<site>/industries.yaml) from EVERY source, matched by keywords.
+    "cyber": the item comes from a cyber source or its headline is about a cyber incident; the page
+    lists those first and folds the rest (strikes, fires, sanctions) under them.
+    """
+    industries = load_industries(site)
+    if not industries:
+        return []
     rows = [dict(r) for r in conn.execute(
         """SELECT site, section, outlet, title, summary, url, published, type, kind FROM articles
-           WHERE published >= ? AND NOT (site = 'cyber' AND section = 'advisories')
+           WHERE published >= ? AND NOT (site = 'cyber' AND section IN ('advisories', 'status'))
              AND COALESCE(kind, 'news') != 'offtopic'""", (recent,))]   # bulletins have their own page
-    for cfg in load_industries(site):
+    out = []
+    for cfg in industries:
         ind = Industry(cfg)
-        hits = [r for r in rows if ind.matches(r["title"], r["summary"], r["site"] == "cyber" and r["section"] in ("news", "intel"))]
-        groups = []   # collapse near-identical headlines (four outlets, one airspace incursion) into one line
-        for a in sorted(hits, key=lambda a: a["published"], reverse=True):
-            w = words(a["title"])
-            same = next((g for g in groups if overlap(w, g["w"]) >= 0.6), None)
-            if same:
-                same["similar"] += 1
-            else:
-                groups.append({"w": w, "item": a, "similar": 0})
-        items = [{k: g["item"][k] for k in ("title", "outlet", "url", "published", "type", "kind")} | {"similar": g["similar"]}
-                 for g in groups][:60]
+        hits = []
+        for r in rows:
+            ours = r["site"] == "cyber" and r["section"] in CYBER_NEWS
+            if ind.matches(r["title"], r["summary"], ours):
+                hits.append(r | {"cyber": ours or ind.is_cyber(r["title"])})
         ids = [s["id"] for s in stories if s["status"] != "unchanged" and ind.matches(
             s["title"], " ".join([strip_links(r["text"]) for r in s["reports"] if r["date"] >= start]
                                  + [a["title"] for a in s["articles"]]), True)]
-        out.append({"id": ind.id, "name": ind.name, "stories": ids, "items": items})
+        out.append({"id": ind.id, "name": ind.name, "stories": ids, "items": collapse([r for r in hits if r["cyber"]], 60)
+                    + collapse([r for r in hits if not r["cyber"]], 40)})
     return out
 
 
+def topic_sections(conn, site: str, stories: list[dict], recent: str) -> list[dict]:
+    """The site's topics (config/<site>/topics.yaml): the stories and headlines whose HEADLINE has one of a topic's words."""
+    topics, _ = load_topics(site)
+    if not topics:
+        return []
+    rows = [dict(r) for r in conn.execute(
+        f"""SELECT outlet, title, url, published, type, kind FROM articles WHERE site = ? AND published >= ?
+            AND section IN ({','.join('?' * len(CYBER_NEWS))}) AND COALESCE(kind, 'news') != 'offtopic'""", (site, recent, *CYBER_NEWS))]
+    out = []
+    for cfg in topics:
+        t = Industry({**cfg, "topic": cfg["words"]})
+        hits = [r for r in rows if t.topic(t.exclude_phrases(r["title"]))]
+        ids = [s["id"] for s in stories if s["status"] != "unchanged" and t.topic(t.exclude_phrases(s["title"]))]
+        out.append({"id": t.id, "name": t.name, "stories": ids, "total": len(hits), "items": collapse(hits, 40)})
+    return out
+
+
+def named_in(texts: list[str]) -> list[dict]:
+    """The threat groups, malware and CVEs a story's headlines and reports name (actors.py), for its card: found by code."""
+    names, cves = {}, {}
+    for t in texts:
+        for e in actors.load().find(t):
+            names.setdefault(e["name"], {"name": e["name"], "kind": actors.KINDS[e["kind"]], "url": actors.page_of(e)})
+        for c in cves_in(t):
+            cves.setdefault(c, {"name": c, "kind": "CVE", "url": f"https://nvd.nist.gov/vuln/detail/{c}"})
+    return [*names.values(), *cves.values()][:8]
+
+
+ACTORS_N = 60
+
+
+def named_actors(conn, start: str) -> list[dict]:
+    """
+    Threat groups and malware named in the cyber news, research and government sources in this window:
+    how many outlets named each, and their newest headlines. Counted by code, nothing concluded.
+    """
+    found: dict[str, dict] = {}
+    for r in conn.execute(f"""SELECT title, summary, url, outlet, published FROM articles WHERE site='cyber' AND published >= ?
+                              AND section IN ({','.join('?' * len(CYBER_NEWS))}) ORDER BY published DESC""", (start, *CYBER_NEWS)):
+        for e in actors.load().find(f"{r['title']}. {r['summary'] or ''}"):
+            f = found.setdefault(e["name"], {"name": e["name"], "kind": actors.KINDS[e["kind"]], "url": actors.page_of(e), "outlets": set(), "articles": []})
+            f["outlets"].add(publisher(r["outlet"]))
+            f["articles"].append({"title": r["title"], "url": r["url"], "outlet": r["outlet"]})
+    ranked = sorted(found.values(), key=lambda f: (-len(f["outlets"]), -len(f["articles"]), f["name"]))[:ACTORS_N]
+    return [f | {"outlets": len(f["outlets"]), "total": len(f["articles"]), "articles": f["articles"][:4]} for f in ranked]
+
+
+def cyber_extras(date: str) -> dict:
+    """Breaches and ransomware claims, as cyber_data.py fetched them in this run (None: not fetched, with the reason)."""
+    try:
+        data = json.loads(CYBER_DATA.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"breaches": None, "claims": None}
+    return {k: data.get(k) for k in ("generated", "breaches", "breaches_error", "claims", "claims_error") if k in data}
+
+
+VULNS_N = 60
+
+
 def vulnerabilities(conn, start: str) -> dict:
-    """Newly added to CISA KEV in this window, and CVE numbers mentioned in the cyber news."""
+    """
+    Newly added to CISA KEV in this window, and CVE numbers in the cyber news, research and government
+    sources. Not those in vendors' bulletins: on 22 December 2026 they were 37 of the 40 shown. "info" is
+    what the CVE record and EPSS say (cyber_data.py).
+    """
     cols = "cve, vendor, product, name, description, date_added, due_date, ransomware"
 
     def short(row):
@@ -568,18 +713,27 @@ def vulnerabilities(conn, start: str) -> dict:
         return d
     kev_new = [short(r) for r in conn.execute(f"SELECT {cols} FROM kev WHERE date_added >= ? ORDER BY date_added DESC, cve", (start,))]
     mentions: dict[str, list[dict]] = {}
-    for r in conn.execute("SELECT title, summary, url, outlet, published FROM articles WHERE site='cyber' AND published >= ?", (start,)):
-        for cve in {m.upper() for m in CVE_RE.findall(f"{r['title']} {r['summary'] or ''}")}:
-            mentions.setdefault(cve, []).append(dict(r))
-    kev = {}
-    if mentions:
-        marks = ",".join("?" * len(mentions))
-        kev = {r["cve"]: short(r) for r in conn.execute(f"SELECT {cols} FROM kev WHERE cve IN ({marks})", list(mentions))}
+    bulletins = set()
+    for r in conn.execute("SELECT title, summary, url, outlet, published, section FROM articles WHERE site='cyber' AND published >= ?", (start,)):
+        for cve in cves_in(f"{r['title']} {r['summary'] or ''}"):
+            if r["section"] in CYBER_NEWS:
+                mentions.setdefault(cve, []).append(dict(r))
+            else:
+                bulletins.add(cve)
+    known = list({*mentions, *(k["cve"] for k in kev_new)})
+    kev, info = {}, {}
+    for i in range(0, len(known), 500):
+        some, marks = known[i:i + 500], ",".join("?" * len(known[i:i + 500]))
+        kev.update({r["cve"]: short(r) for r in conn.execute(f"SELECT {cols} FROM kev WHERE cve IN ({marks})", some)})
+        info.update({r["cve"]: {k: r[k] for k in r.keys() if k not in ("cve", "checked_at") and r[k] is not None}
+                     for r in conn.execute(f"SELECT * FROM cves WHERE cve IN ({marks})", some)})
+    for k in kev_new:
+        k["info"] = info.get(k["cve"])
     in_news = [{"cve": cve, "outlets": len({publisher(a["outlet"]) for a in arts}),
                 "articles": [{k: a[k] for k in ("title", "url", "outlet")} for a in sorted(arts, key=lambda a: a["published"], reverse=True)[:3]],
-                "kev": kev.get(cve)} for cve, arts in mentions.items()]
-    in_news.sort(key=lambda c: (-c["outlets"], c["kev"] is None, c["cve"]))
-    return {"kev_new": kev_new, "in_news": in_news[:40]}
+                "kev": kev.get(cve), "info": info.get(cve)} for cve, arts in mentions.items()]
+    in_news.sort(key=lambda c: (-c["outlets"], c["kev"] is None, -((c["info"] or {}).get("epss") or 0), c["cve"]))
+    return {"kev_new": kev_new, "in_news": in_news[:VULNS_N], "in_bulletins": len(bulletins - set(mentions))}
 
 
 def indicators(conn, date: str, start: str) -> dict:
@@ -608,21 +762,73 @@ def indicators(conn, date: str, start: str) -> dict:
 def prune_old(site: str, today: str) -> int:
     """
     Keep only the last keep_days of daily files on the website (site.yaml, default 365).
-    Older briefs, their headlines files and IOC CSVs are deleted. Git still remembers them (every
-    commit is kept), so nothing is truly lost: "git log -- site/data/geo/2026-01-05.json" finds one.
+    Older briefs, their headlines files and IOC CSVs are deleted; "more" files go after MORE_DAYS. Git
+    still remembers them (every commit is kept), so nothing is truly lost:
+    "git log -- site/data/geo/2026-01-05.json" finds one.
     """
-    keep = int(load_site(site).get("keep_days", 365))
-    cutoff = (datetime.fromisoformat(today) - timedelta(days=keep)).date().isoformat()
-    gone = 0
-    for path in [*(DATA / site).glob("20*.json"), *(DATA / site / "headlines").glob("20*.json"), *(DATA / site).glob("iocs-20*.csv")]:
-        day = re.search(r"(\d{4}-\d{2}-\d{2})", path.name)
-        if day and day.group(1) < cutoff:
+    def cutoff(days):
+        return (datetime.fromisoformat(today) - timedelta(days=days)).date().isoformat()
+    keep, gone = cutoff(int(load_site(site).get("keep_days", 365))), 0
+    for path, oldest in [*((p, keep) for p in day_files(site)), *((p, cutoff(MORE_DAYS)) for p in (DATA / site / "more").glob("20*.json"))]:
+        if DAY_IN_NAME.search(path.name).group(1) < oldest:
             path.unlink()
             gone += 1
     return gone
 
 
+def compact(site: str, path) -> tuple[int, int] | None:
+    """
+    Rewrite a daily file from before FORMAT 2 the way they are written now (for_day). Returns its size
+    before and after, or None if it is in today's format already. The full version stays in Git's history.
+    """
+    text = path.read_text(encoding="utf-8")
+    day = json.loads(text)
+    if day.get("v", 1) >= FORMAT:
+        return None
+    start = (day.get("window") or {}).get("start", day["date"])
+    split = [(s["id"], *for_day(s, start)) for s in day["stories"]]
+    day["v"], day["stories"] = FORMAT, [s for _, s, _ in split]
+    more = {sid: rest for sid, _, rest in split if rest}
+    recent = sorted((p.stem for p in (DATA / site).glob("20*.json")), reverse=True)[:MORE_DAYS]
+    if path.stem in recent:                                       # older days: no "more" file is kept
+        day["more"] = f"data/{site}/more/{path.stem}.json"
+        write_json(DATA / site / "more" / path.name, more)
+    write_json(path, day)
+    return len(text.encode()), path.stat().st_size
+
+
+DAY_IN_NAME = re.compile(r"(\d{4}-\d{2}-\d{2})")
+
+
+def day_files(site: str) -> list:
+    """Every file that belongs to one day of a site: the brief, its headlines, its IOC list."""
+    return [p for pattern in ("20*.json", "headlines/20*.json", "iocs-20*.csv") for p in (DATA / site).glob(pattern)
+            if DAY_IN_NAME.search(p.name)]
+
+
+def fit_the_limit(limit_mb: int = SITE_MB) -> int:
+    """
+    GitHub Pages refuses a website over 1 GB: publishing would simply stop. So if the data outgrows
+    limit_mb, whole days go, oldest first, whatever keep_days says. Returns how many files went.
+    """
+    size = sum(p.stat().st_size for p in DATA.rglob("*") if p.is_file())
+    by_day: dict[str, list] = {}
+    for site in sites():
+        for p in day_files(site):
+            by_day.setdefault(DAY_IN_NAME.search(p.name).group(1), []).append(p)
+    gone = 0
+    for day in sorted(by_day)[:-MORE_DAYS]:                # never the latest two weeks
+        if size <= limit_mb * 1_000_000:
+            break
+        for p in by_day[day]:
+            size -= p.stat().st_size
+            p.unlink()
+            gone += 1
+    return gone
+
+
 SEARCH_DAYS = 30
+SEARCH_TEXT = 250      # characters of each story's reports in the index
 
 
 def write_search_index(site: str):
@@ -645,7 +851,7 @@ def write_search_index(site: str):
             reps = [strip_links(r["text"]) for r in s.get("reports", []) if r["date"] >= start][:2]
             out.append({"d": day["date"], "id": s["id"], "t": s["title"], "s": s.get("status"),
                         "g": s.get("region") or s.get("group"), "o": s.get("outlets_period", 0),
-                        "x": " ".join(reps)[:400]} | ({"l": s["label"]} if s.get("label") else {}))
+                        "x": " ".join(reps)[:SEARCH_TEXT]} | ({"l": s["label"]} if s.get("label") else {}))
     write_json(DATA / site / "search-index.json", {"dates": dates, "stories": out})
     return len(out)
 
@@ -659,7 +865,9 @@ def write_index(extra: dict | None = None):
     for site in sites():
         dates = sorted((p.stem for p in (DATA / site).glob("20*.json")), reverse=True)
         if dates:
-            index["sites"][site] = {"label": labels.get(site, load_site(site)["name"]), "dates": dates}
+            cfg = load_site(site)
+            # "pages" draws the sidebar, so a page downloads only its own site's brief, not all three
+            index["sites"][site] = {"label": labels.get(site, cfg["name"]), "dates": dates, "pages": pages_for(cfg)}
     write_json(DATA / "index.json", index | (extra or {}))
 
 
@@ -710,6 +918,8 @@ if __name__ == "__main__":
     srcs = write_sources(conn)
     conn.close()
     bad = sum(1 for x in srcs if x["status"] == "failing")
+    if (n := fit_the_limit()):
+        print(f"Removed the oldest days ({n} files): the website's data was over {SITE_MB} MB (GitHub Pages allows 1 GB)")
     write_index({"sources_failing": bad})
     write_toolkit()
     print(f"Wrote site/data/index.json, toolkit.json and sources.json ({len(srcs)} sources, {bad} failing)")

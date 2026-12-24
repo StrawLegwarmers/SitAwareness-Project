@@ -11,9 +11,11 @@ import hashlib
 import html
 import re
 from datetime import datetime, timezone
+from functools import lru_cache
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
 from content import classify
+from industries import load_topics, matcher
 
 # Query parameters that only exist for tracking. Real examples from our feeds:
 #   aljazeera.com/...?traffic_source=rss     dw.com/...?maca=en-rss-en-all-1573-rdf
@@ -58,6 +60,11 @@ def title_key(title: str) -> str:
     return re.sub(r"[^a-z0-9]+", "", title.lower())[:120]
 
 
+def has_date(entry) -> bool:
+    """Does the feed say when this item was published?"""
+    return bool(entry.get("published_parsed") or entry.get("updated_parsed"))
+
+
 def entry_date(entry, now: datetime) -> datetime:
     """
     When was this published? Use the feed's date if it has one; otherwise 'now'
@@ -73,6 +80,24 @@ def entry_date(entry, now: datetime) -> datetime:
 def article_id(site: str, canon: str) -> str:
     """A short stable ID: the same site + URL always gives the same ID."""
     return hashlib.sha1(f"{site}|{canon}".encode()).hexdigest()[:16]
+
+
+@lru_cache(maxsize=256)
+def _words(words: tuple[str, ...]):
+    return matcher(list(words))
+
+
+def wanted(source: dict, title: str, summary: str) -> bool:
+    """
+    A source's own filter (sources.yaml): "skip" lists words whose items are ignored ("Stormcast", scheduled
+    maintenance), and "about: security" keeps only what its site's topics.yaml calls a security headline.
+    """
+    text = f"{title} {summary}"
+    if source.get("skip") and _words(tuple(source["skip"]))(text):
+        return False
+    if source.get("about") == "security":
+        return bool(_words(tuple(load_topics(source["site"])[1]))(text))
+    return True
 
 
 def normalize_entry(entry, source: dict, feed_host: str, now: datetime) -> dict | None:
@@ -93,8 +118,11 @@ def normalize_entry(entry, source: dict, feed_host: str, now: datetime) -> dict 
             outlet = src["title"]
             if title.endswith(" - " + outlet):
                 title = title[: -len(" - " + outlet)]
+            outlet = re.sub(r"^https?://(www\.)?|/$", "", outlet)          # Google sometimes gives an address: "https://explain.co.za/"
         summary = ""  # Google's "summary" just repeats the headline as links
 
+    if not wanted(source, title, summary):
+        return None
     canon = canonical_url(link)
     published = entry_date(entry, now)
     # News, opinion or analysis, from the outlet's own labels (config/content_types.yaml)

@@ -53,6 +53,14 @@ device starts empty.
   everywhere carry a marker. A word matches at the start of a word: "Iran" finds "Iranian" but not
   "Tirana".
 
+## Links to one story
+
+Each line of the bottom line up front jumps to its story, and a story has an address of its own
+(`#/geo/2026-12-23/europe/s-<id>`), so it can be sent to a colleague.
+
+If the last run is late, or a past day's last run was early (GitHub sometimes skips runs), the page
+says so at the top: a quiet page then isn't mistaken for a quiet day.
+
 ## Dates and ranges
 
 The date button opens a calendar; days with a brief can be picked.
@@ -67,8 +75,8 @@ The date button opens a calendar; days with a brief can be picked.
 
 The address records the page and period, for example `#/geo/2026-11-07..2026-11-11/europe` or
 `#/geo/europe/c-poland` (scrolled to Poland), so views can be bookmarked and shared. The 14-day limit
-(`max_range_days` in `export.py`) keeps downloads reasonable: each geopolitical day is about half a
-megabyte.
+(`max_range_days` in `export.py`) keeps downloads reasonable: each geopolitical day is about 1.5
+megabytes (0.3 compressed).
 
 ## Search and folding
 

@@ -1,7 +1,30 @@
 # Cyber
 
-Besides its stories, the Cyber site has three collections built with plain code and no AI:
-exploited vulnerabilities, indicators of compromise, and industry intelligence.
+Besides its stories, the Cyber site has collections built with plain code and no AI. Its pages:
+
+| Page | Shows | From |
+|---|---|---|
+| Daily brief | The stories | AI-checked, like the other sites |
+| Topics | Ransomware, breaches, vulnerabilities, espionage, supply chain, cloud and identity, OT and critical infrastructure, mobile, law enforcement, policy and more | `config/cyber/topics.yaml` |
+| Ransomware and breaches | How often each group posted on its leak site; breaches newly listed; SEC incident filings | RansomLook, Have I Been Pwned, SEC |
+| Threat actors | Groups and malware named in the news, by number of outlets | `pipeline/actors.py`, MITRE ATT&CK |
+| IoCs and vulnerabilities | KEV, CVEs in the news with their scores, vendor bulletins, indicators | Below |
+| Industry intelligence | Ten industries | `config/cyber/industries.yaml` |
+| Government and CERTs | Alerts and news from national agencies | `section: gov` in `sources.yaml` |
+| Vendor and global intelligence | Research and news headlines | `intel`, `news` |
+| Service status | Incidents at large cloud, internet and software providers, with the provider's own word for how far they are | `section: status` |
+
+## Topics, threat actors, ransomware claims and breaches
+
+- **Topics** are keyword lists, matched in headlines only. Add or change one in `topics.yaml`.
+- **Threat actors.** `config/cyber/attack.json` holds the group and malware names of MITRE ATT&CK
+  (`python pipeline/actors.py --update` refreshes it); `actors.yaml` adds names ATT&CK doesn't have and
+  leaves out names that are everyday words ("Play", "Lion"), unless a word like "ransomware" stands
+  beside them. The page counts mentions. It doesn't say who is behind an attack.
+- **Ransomware claims** are counts per group. The victims criminals name are left out on purpose:
+  the claims are unverified, and publishing names is part of the extortion. ransomware.live isn't used: its
+  free service is for personal use only.
+- **Breaches** are those Have I Been Pwned added in the last 30 days: name, size, kinds of data.
 
 ## What counts as a Cyber story
 
@@ -35,6 +58,10 @@ vulnerabilities** page shows:
   where CISA records known ransomware use.
 - **CVEs in the news**: every CVE number in a cyber headline or summary, how many outlets mentioned
   it, and whether it is in KEV. A CVE that is both in the news and in KEV is the one to look at first.
+  Vendors' bulletins don't count here (37 of 40 lines used to be Linux updates): they have their own block.
+- **Scores**, from `pipeline/cyber_data.py`: CVSS and CISA's assessment of exploitation from the CVE record,
+  and EPSS, FIRST's estimate of the chance of exploitation in the next 30 days. They are others' published
+  numbers, shown with their source; the site ranks nothing by them.
 
 These sections look back one extra day, because the brief runs in the European morning and CISA
 usually updates in the US afternoon. CVE numbers link to the US National Vulnerability Database.
@@ -55,6 +82,9 @@ days) is downloaded once and scanned:
 - **IP addresses, domains and URLs** are taken **only when the report defanged them**
   (`example[.]com`, `hxxp://`). Researchers defang exactly what they mean as indicators, so the
   page's ordinary links are never mistaken for them. Private and reserved IP ranges are dropped.
+- **What isn't an indicator** is in `config/cyber/indicators.yaml`: services everyone uses (github.com),
+  hosting platforms as a whole, file names, examples, networks, and the publisher's own site. In 30 days,
+  49 of 666 addresses were one of these. Read the list before blocking anything automatically anyway.
 
 **Always defanged.** Indicators are stored and displayed defanged, as plain text: nothing on the
 website is a working link. Each day's full list is downloadable as CSV. Real (refanged) values exist
@@ -90,8 +120,10 @@ geopolitical and cyber, using keyword lists in `config/cyber/industries.yaml`:
   (attack, outage, breach, strike, sanctions…) anywhere.
 - **Exclusions** remove look-alikes before matching: "West Bank" isn't a bank, "web shell" isn't an
   energy company, "died in hospital" isn't about the health system.
-- **Advisory bulletins are left out**: vendor bulletin feeds name products in every line and have
-  their own page.
+- **Bulletins and status pages are left out**: vendor bulletins name products in every line and have
+  their own block.
+- Items from general outlets with a cyber word (`cyber:`) are listed with the cyber news; strikes, fires
+  and sanctions are folded under them.
 - Words in CAPITALS (`FAA`, `NHS`) match only in capitals; everything else ignores case.
 
 All industries share one list of concern words (`concern:` at the top of the file) and can add their

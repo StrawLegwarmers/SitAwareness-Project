@@ -21,6 +21,12 @@ on anything.
 - **CISA Known Exploited Vulnerabilities catalog**, published by the US Cybersecurity and
   Infrastructure Security Agency.
 - **Feodo Tracker** and **ThreatFox**, published by abuse.ch, used under their terms of use.
+- **MITRE ATT&CK®** group and software names (`config/cyber/attack.json`): © The MITRE Corporation. This
+  work is reproduced and distributed with the permission of The MITRE Corporation.
+- **CVE records** (CVE Program) with CISA's assessments, and **EPSS** scores (FIRST, https://www.first.org/epss/).
+- **Have I Been Pwned** breach list (https://haveibeenpwned.com/), Creative Commons Attribution 4.0.
+- **RansomLook** (https://www.ransomlook.io/), Creative Commons Attribution 4.0: posts are counted per
+  group; names of victims are not used.
 - **Google News search feeds**, used to follow outlets that have no feed of their own.
 - Indicators of compromise extracted from vendors' public research reports, each linked to its report.
 - **Markets data**: US Treasury daily par yield curve rates; New York Fed reference rates (SOFR,

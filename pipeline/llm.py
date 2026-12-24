@@ -15,7 +15,9 @@ from __future__ import annotations
 
 import json
 import os
+import random
 import re
+import threading
 import time
 from pathlib import Path
 
@@ -30,12 +32,13 @@ class LLMError(RuntimeError):
     """
     An AI call failed. `smaller` is True when a smaller request might succeed: the answer was
     cut off at the output limit, wasn't valid JSON, or was blocked. narratives.py then splits
-    the call in two and tries each half.
+    the call in two and tries each half. `busy` is True when the model was overloaded or
+    unreachable: another model may well answer (ask_json, fallback_model).
     """
 
-    def __init__(self, message: str, smaller: bool = False):
+    def __init__(self, message: str, smaller: bool = False, busy: bool = False):
         super().__init__(message)
-        self.smaller = smaller
+        self.smaller, self.busy = smaller, busy
 
 
 def _key(name: str) -> str:
@@ -56,6 +59,7 @@ def _key(name: str) -> str:
 
 
 RETRY_WAITS = [15, 30, 60]   # seconds between attempts: "exponential backoff"
+FIRST_WAITS = [15]           # ...on the main model when there is a fallback: one more try, then the other model
 
 
 # ── Staying inside the provider's limits ──────────────────────────────────────
@@ -65,8 +69,10 @@ RETRY_WAITS = [15, 30, 60]   # seconds between attempts: "exponential backoff"
 # count is kept in state/ai-usage.json, so a run knows what the earlier runs that day used. It
 # resets at midnight Pacific time, like Google's. A call that would go over the daily budget fails
 # like any other: its articles wait for the next run.
+# Calls may run side by side (ai.yaml: parallel_calls), so the counting happens under a lock.
 USAGE = Path(os.environ.get("SITAWARE_AI_USAGE") or ROOT / "state" / "ai-usage.json")   # the tests use a temporary file
 _recent: list[tuple[float, int]] = []     # (time, estimated input tokens) of this process's requests
+_lock = threading.Lock()
 
 
 def estimate_tokens(*texts: str) -> int:
@@ -94,24 +100,29 @@ def _count_request():
 
 
 def _wait_for_room(tokens: int):
-    """Wait until one more request of about `tokens` input tokens fits the limits; refuse if the day's budget is spent."""
+    """
+    Wait until one more request of about `tokens` input tokens fits the limits, and count it; refuse
+    if the day's budget is spent.
+    """
     lim = load_ai().get("limits") or {}
     share = float(lim.get("share", 0.8))
     rpm, tpm, rpd = (int(lim.get(k) or 0) for k in ("requests_per_minute", "input_tokens_per_minute", "requests_per_day"))
-    if rpd and usage_today() + 1 > rpd * share:
-        raise LLMError(f"daily AI budget used up ({usage_today()} of {rpd} requests today, keeping "
-                       f"{round((1 - share) * 100)}% spare): the rest waits for the next run")
     while True:
-        now = time.time()
-        _recent[:] = [(t, k) for t, k in _recent if now - t < 60]
-        too_many = rpm and len(_recent) + 1 > rpm * share
-        too_big = tpm and _recent and sum(k for _, k in _recent) + tokens > tpm * share
-        if not (too_many or too_big):
-            break
-        wait = max(1.0, 60 - (now - _recent[0][0]) + 1)
+        with _lock:
+            if rpd and usage_today() + 1 > rpd * share:
+                raise LLMError(f"daily AI budget used up ({usage_today()} of {rpd} requests today, keeping "
+                               f"{round((1 - share) * 100)}% spare): the rest waits for the next run")
+            now = time.time()
+            _recent[:] = [(t, k) for t, k in _recent if now - t < 60]
+            too_many = rpm and len(_recent) + 1 > rpm * share
+            too_big = tpm and _recent and sum(k for _, k in _recent) + tokens > tpm * share
+            if not (too_many or too_big):
+                _recent.append((now, tokens))
+                _count_request()
+                return
+            wait = max(1.0, 60 - (now - _recent[0][0]) + 1)
         print(f"    pacing: waiting {wait:.0f}s to stay under the per-minute limits")
         time.sleep(wait)
-    _recent.append((time.time(), tokens))
 
 
 def scrub(text: str) -> str:
@@ -127,22 +138,23 @@ def scrub(text: str) -> str:
     return re.sub(r"\b\d{7,}\b", "[number removed]", text)
 
 
-def _post_with_retries(url: str, headers: dict, body: dict, tokens: int = 0) -> dict:
+def _post_with_retries(url: str, headers: dict, body: dict, tokens: int = 0, waits: list[int] | None = None) -> dict:
     """
     POST, retrying on 'too many requests' (429), temporary server errors (5xx) and network
     problems (timeouts, dropped connections). Each retry waits longer than the last (15s, 30s,
-    60s), or as long as the server asks (Retry-After, up to 2 minutes). Free tiers have
-    per-minute limits, so waiting is usually all it takes.
+    60s, a little more or less so that parallel calls don't all come back at once), or as long as
+    the server asks (Retry-After, up to 2 minutes). Free tiers have per-minute limits, so waiting
+    is usually all it takes.
     Never puts the key in an error message: keys travel in headers, which are never printed.
     """
-    for wait in [*RETRY_WAITS, None]:
+    for wait in [*(RETRY_WAITS if waits is None else waits), None]:
+        wait = wait and round(wait * random.uniform(0.8, 1.2))
         _wait_for_room(tokens)
-        _count_request()
         try:
             r = requests.post(url, headers=headers, json=body, timeout=TIMEOUT)
         except (requests.Timeout, requests.ConnectionError) as ex:
             if not wait:
-                raise LLMError(f"network error: {type(ex).__name__}") from None
+                raise LLMError(f"network error: {type(ex).__name__}", busy=True) from None
             print(f"    network problem ({type(ex).__name__}), retrying in {wait}s...")
             time.sleep(wait)
             continue
@@ -162,8 +174,8 @@ def _post_with_retries(url: str, headers: dict, body: dict, tokens: int = 0) -> 
             detail = r.json()["error"]["message"]
         except Exception:
             detail = r.text[:300]
-        raise LLMError(f"HTTP {r.status_code}: {scrub(str(detail)[:300])}")
-    raise LLMError("gave up after retries")
+        raise LLMError(f"HTTP {r.status_code}: {scrub(str(detail)[:300])}", busy=retryable)
+    raise LLMError("gave up after retries", busy=True)
 
 
 def _parse_json(text: str) -> dict:
@@ -194,7 +206,7 @@ GEMINI_STOPS = {
 
 # ── Providers ────────────────────────────────────────────────────────────────
 
-def _gemini(system: str, prompt: str, schema: dict, model: str) -> dict:
+def _gemini(system: str, prompt: str, schema: dict, model: str, waits: list[int] | None = None) -> dict:
     # Google's stable generateContent API. responseJsonSchema makes the model reply in
     # exactly our JSON shape ("structured output").
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
@@ -207,7 +219,7 @@ def _gemini(system: str, prompt: str, schema: dict, model: str) -> dict:
             "maxOutputTokens": int(load_ai().get("max_output_tokens", 16384)),
         },
     }
-    data = _post_with_retries(url, {"x-goog-api-key": _key("GEMINI_API_KEY")}, body, estimate_tokens(system, prompt))
+    data = _post_with_retries(url, {"x-goog-api-key": _key("GEMINI_API_KEY")}, body, estimate_tokens(system, prompt), waits)
     usage = data.get("usageMetadata", {})
     print(f"    tokens: {usage.get('promptTokenCount', '?')} in, {usage.get('candidatesTokenCount', '?')} out"
           + (f", {usage['thoughtsTokenCount']} thinking" if usage.get("thoughtsTokenCount") else ""))
@@ -225,7 +237,7 @@ def _gemini(system: str, prompt: str, schema: dict, model: str) -> dict:
     return _parse_json(text)
 
 
-def _anthropic(system: str, prompt: str, schema: dict, model: str) -> dict:
+def _anthropic(system: str, prompt: str, schema: dict, model: str, waits: list[int] | None = None) -> dict:
     # Claude's Messages API. We describe the JSON shape in the prompt and parse the reply.
     body = {
         "model": model,
@@ -235,7 +247,7 @@ def _anthropic(system: str, prompt: str, schema: dict, model: str) -> dict:
                       + json.dumps(schema)}],
     }
     headers = {"x-api-key": _key("ANTHROPIC_API_KEY"), "anthropic-version": "2023-06-01"}
-    data = _post_with_retries("https://api.anthropic.com/v1/messages", headers, body, estimate_tokens(system, prompt))
+    data = _post_with_retries("https://api.anthropic.com/v1/messages", headers, body, estimate_tokens(system, prompt), waits)
     u = data.get("usage", {})
     print(f"    tokens: {u.get('input_tokens', '?')} in, {u.get('output_tokens', '?')} out")
     if data.get("stop_reason") == "max_tokens":
@@ -244,7 +256,7 @@ def _anthropic(system: str, prompt: str, schema: dict, model: str) -> dict:
     return _parse_json(text)
 
 
-def _mock(system: str, prompt: str, schema: dict, model: str) -> dict:
+def _mock(system: str, prompt: str, schema: dict, model: str, waits: list[int] | None = None) -> dict:
     """
     No AI at all: pretend. Lets you test everything else offline, for free. It turns every group
     in the prompt into a story (continuing the suggested one when there is a suggestion), and in
@@ -297,10 +309,22 @@ PROVIDERS = {"gemini": _gemini, "anthropic": _anthropic, "mock": _mock}
 
 
 def ask_json(system: str, prompt: str, schema: dict) -> dict:
-    """Send a prompt to whichever model config/ai.yaml chooses, and return its JSON answer."""
+    """
+    Send a prompt to whichever model config/ai.yaml chooses, and return its JSON answer. If that model
+    is overloaded (HTTP 503 was behind every failed call in December 2026), its fallback_model is tried.
+    """
     cfg = load_ai()
     # AI_PROVIDER=mock python pipeline/narratives.py   overrides the config for one run
     provider = os.environ.get("AI_PROVIDER") or cfg.get("provider", "gemini")
     if provider not in PROVIDERS:
         raise LLMError(f"unknown provider '{provider}' in config/ai.yaml; use one of {list(PROVIDERS)}")
-    return PROVIDERS[provider](system, prompt, schema, cfg.get("model", ""))
+    ask, model, spare = PROVIDERS[provider], cfg.get("model", ""), cfg.get("fallback_model")
+    if not spare or spare == model:
+        return ask(system, prompt, schema, model)
+    try:
+        return ask(system, prompt, schema, model, FIRST_WAITS)
+    except LLMError as ex:
+        if not ex.busy:
+            raise
+        print(f"    {model} is not answering ({ex}): asking {spare}")
+    return ask(system, prompt, schema, spare)

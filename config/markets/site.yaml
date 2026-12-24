@@ -22,6 +22,11 @@ ignore: >-
 topics: [economy, markets, business, energy, markets-strategic, business-strategic, technology-policy,
          technology, justice, infrastructure, politics, diplomacy]
 
+# Everyday words of market headlines (see config/cyber/site.yaml): when, and which institution, rather than
+# what happened. "For First Time Since 2021" and "US Senate Passes" made one story of unrelated news.
+everyday_words: [first, time, since, next, last, second, third, day, week, weekly, month, monthly, year, ahead, amid, despite, after, before, today, live, updates,
+                 senate, congress, house, bill, pass, passes, law, central, bank, firm, company, companies, data, center, centre, plan]
+
 # Fewer AI calls than the other sites: the news here is concentrated in fewer, bigger stories.
 ai: {max_calls: 3}
 

@@ -90,6 +90,7 @@ class Gazetteer:
         # (a phrase listed as an entity, like "New Mexico", is a name, not a false match)
         nots = sorted((str(n) for n in cfg.get("not_countries") or [] if str(n) not in self.terms), key=len, reverse=True)
         self.nots = re.compile(rf"(?<!\w)(?:{'|'.join(re.escape(n) for n in nots)})(?!\w)") if nots else None
+        self.known: dict[str, dict[str, float]] = {}      # find() of texts already read: headlines are looked at many times
 
     def lookup(self, text: str) -> str | None:
         """Which country a matched word means: an exact name, or the longest stem it starts with."""
@@ -102,14 +103,22 @@ class Gazetteer:
         {country id: weight} for one piece of text, in the order the countries first appear.
         A country counts once per text: 1, or 0.25 as a venue, or its entity weight (companies 0.5).
         """
+        text = text or ""
+        if text not in self.known:
+            if len(self.known) > 200_000:                 # plenty for a run; never grows without end
+                self.known.clear()
+            self.known[text] = self._find(text)
+        return dict(self.known[text])
+
+    def _find(self, text: str) -> dict[str, float]:
         if self.nots:
-            text = self.nots.sub(" ", text or "")
+            text = self.nots.sub(" ", text)
         found: dict[str, float] = {}
-        hits = [(m.start(1), m.group(1)) for m in self.pattern.finditer(text or "")]
+        hits = [(m.start(1), m.group(1)) for m in self.pattern.finditer(text)]
         if self.cjk_pattern:
-            hits += [(m.start(), m.group(0)) for m in self.cjk_pattern.finditer(text or "")]
+            hits += [(m.start(), m.group(0)) for m in self.cjk_pattern.finditer(text)]
         if self.ar_pattern:
-            hits += [(m.start(1), m.group(1)) for m in self.ar_pattern.finditer(text or "")]
+            hits += [(m.start(1), m.group(1)) for m in self.ar_pattern.finditer(text)]
         for _, word in sorted(hits):
             cid = self.lookup(word)
             if cid:
@@ -212,9 +221,8 @@ def _demo(text: str):
 
 
 def _stories():
-    from datetime import date
     from narratives import load_state, strip_links
-    g, state, today = load("geo"), load_state("geo"), date.today().isoformat()
+    g, state = load("geo"), load_state("geo")
     moved = 0
     for n in sorted(state["narratives"], key=lambda n: n["group"]):
         texts = [strip_links(r["text"]) for r in n["reports"][:10]] + [a["title"] for a in n["articles"]]

@@ -29,9 +29,14 @@ AI_PROVIDER=mock python pipeline/narratives.py           # test mode: no key, de
    the run's own articles, so "Abu Dhabi" or "Hegseth" count and "says" or "government" don't.
    Words that are common in their own language never count (each language's little words are
    listed in `cluster.py`, and in a language with 150+ headlines, any word in 12% of them).
-   Each group is also compared with the stories already tracked: when a third of its headlines
-   match a story's headlines, sharing a *distinctive* name (not a country, and not a name in more
-   than 2% of the day's headlines, like "Trump" or "Gaza"), code suggests "continues: <story>".
+   Rarity is measured on the site's latest 6,000 headlines, so a site with 200 a day works as well
+   as one with 8,000.
+   Each group is also compared with the stories already tracked. A story is described by its **core**:
+   its wider-story name and the first 8 headlines it began with, never by what joined later, so it
+   can't drift. The group fits by how many rare words they share, weighed by rarity, *leaving out the
+   strongest one*: sharing one name ("Sara Duterte") is not enough. From 0.20 code suggests "continues:
+   <story>"; from 0.07 to 0.20 the AI is asked yes or no (`config/prompts/continues.md`); below, never.
+   On Cyber and Markets, `everyday_words` ("critical flaw lets attackers execute code") count a quarter.
 3. **Choose what goes to the AI**: every group reported by two or more outlets, every group
    (even one article) that continues a tracked story, and on Cyber, research from the labs and
    agencies listed in `single_source_stories` (see [cyber](cyber.md#single-source-research)). Biggest first, about 40 groups per call
@@ -49,7 +54,7 @@ AI_PROVIDER=mock python pipeline/narratives.py           # test mode: no key, de
    that the AI didn't see are added to the same story by code, if each one passes the grouping
    test against an article the AI placed there. They are listed as coverage, never used for a report.
 6. **Merge** stories that turn out to be the same event (the AI started one in two different calls):
-   when half the headlines of one match the other's, in the same countries.
+   by code only when their cores are nearly the same words; otherwise the AI is asked.
 
 Measured on one day: 3,664 articles formed about 3,000 groups, 211 of them reported by two or more
 outlets; with the stories they continue, about 300 groups went to the AI in 8 calls. Before code
@@ -75,10 +80,25 @@ groups that share one rare name raised recall to 0.7 but dropped precision to 0.
 adopted. The tests fail if precision falls below 0.95 or recall below 0.5. `--mistakes` lists the
 worst merges and splits; labels are judgment calls and can be edited in the file.
 
+### How accurate the continuations are
+
+`tests/data/continuations.json.gz` holds 884 cases from November and December 2026, judged by hand:
+does this group continue that story? `python pipeline/evaluate_continuations.py` scores the rule:
+
+| Fit | Right | What happens |
+|---|---|---|
+| 0.20 and up | 93% | Accepted |
+| 0.07 to 0.20 | 56% | The AI is asked; if it can't be, code accepts from 0.14 |
+| Under 0.07 | 10% | Refused |
+
+The rule before December 2026 accepted a group that shared one distinctive name with a third of a
+story's headlines. On the site, 59% of what it accepted was right (arguable cases aside), and the older
+the story, the worse: a wrong article became part of what later ones were compared with.
+
 ### When a call fails
 
-- **Network problems, rate limits, busy servers**: retried three times, waiting 15, 30 and 60
-  seconds (or as long as the service asks).
+- **Network problems, rate limits, busy servers**: retried after short waits; if the model stays
+  overloaded, `fallback_model` is asked, with waits of up to a minute.
 - **An answer cut off at the output limit** (`max_output_tokens`), unreadable, or blocked by the
   model's filters: the call is split in two halves and each half is tried once. A smaller answer
   usually fits.
@@ -93,7 +113,7 @@ The reason for each failure is kept in the state file and shown on the website, 
 
 | The AI says | Code checks |
 |---|---|
-| "These articles continue story X" | Checked group by group: each of code's groups in the answer must be one code suggested for X, or have a headline sharing two rare words, including a distinctive name, with the story's title or headlines. A group that fails is left out (and any report citing it is refused), so one unrelated headline can't ride along with a correct group. If every group fails, the articles start a new story |
+| "These articles continue story X" | Checked group by group: code must have suggested X for that group (step 2). A group that fails is left out (and any report citing it is refused). If every group fails, the articles start a new story |
 | "This is a new story" | It has at least two articles (one is enough for research from a source in `single_source_stories`, unless the headline is product news); it isn't a story already tracked (see Duplicates); it isn't entertainment or sport (`story_terms` in `content_types.yaml`); and its **topic** is one the site keeps (see Topics) |
 | A title for a tracked story | Ignored: titles of running stories come from code (see Titles) |
 | A report | The guardrails below |
@@ -130,8 +150,9 @@ A story has two names:
   headlines that day, wires and international outlets first on a tie, never a live blog, explainer
   or question, and never a state outlet's headline when another qualifies. It needs at least three
   articles that day and backing from at least 40% of the day's other outlets (two at least);
-  otherwise the title stays as it was. So a single unrelated headline filed under the story can
-  never become its title. Earlier titles are kept in `previous_titles`.
+  otherwise the title is the headline that fits the story best among the day's, so a title is never
+  older than the news under it. A single unrelated headline filed under the story can't
+  become its title: it wouldn't fit. Earlier titles are kept in `previous_titles`.
 
 The website shows the title first and, for a story running since before the period, its wider
 story in a small box above it, which opens the earlier reporting. The AI never renames a story.
@@ -200,7 +221,7 @@ examples.
 | Situation | What happens |
 |---|---|
 | The AI proposes a "new" story that matches one already tracked | Merged into the existing one, if both have at least 6 meaningful words, share at least 3, overlap by at least 50%, and have at least one country in common |
-| Two tracked stories turn out to be one event | Merged after the run, when half the headlines of one pass the grouping test against the other's, in the same countries |
+| Two tracked stories turn out to be one event | Merged after the run by code when their cores are nearly the same (0.30), in the same countries |
 | Two stories the word test can't link (other languages, a big day when every headline says "Microsoft") | Code lists pairs updated today, one of them new, whose core names overlap (rare capitalised words in the wider-story name or in two of the day's headlines, not countries, not names found in more than 6 stories) and whose countries don't clash: at most 30 pairs. One AI call answers "same event?" for each (`config/prompts/duplicates.md`); code merges only the pairs it asked about and the AI said yes to, into the older story. A pair is asked about once a day (table `ai_pairs`) |
 | A report repeats one already in the story, from the same outlets | Skipped |
 | A report repeats facts already collected, from a new outlet | Added to the earlier report as "also reported by" |
@@ -215,14 +236,12 @@ by only a few English words, two unrelated stories can look 50% similar by accid
 `pipeline/maintenance.py`, also on the Actions tab as **Maintenance** (Run workflow; tick *apply* to
 make the changes, leave it unticked to only list them):
 
-- **clean** finds stories that mix unrelated events, from before code checked continuations
-  (a minister's resignation under a migrant-boat story). For each story with four or more
-  articles: its core is its title and the articles from its first day; every other article must
-  share something with the core, directly or through another kept article (a country in any
-  language, two rare words, or one rare name). Articles sharing nothing are suspects; the AI then
-  checks the suspects (`config/prompts/cleanup.md`), and only those both agree on are moved: two or
-  more about the same thing become their own story, with the reports that cite only them; single
-  ones leave the story. Everything moved is in the audit log (kind `cleanup`).
+- **clean** finds stories that hold something else: every article that joined after the first day is
+  compared with the story's core, as new articles are. The AI checks the suspects
+  (`config/prompts/cleanup.md`), and only those both agree on are moved: two or more about the same
+  thing become their own story, with the reports that cite them; single ones leave. Everything moved is
+  in the audit log (kind `cleanup`). The first run after the December 2026 update does this once by itself.
+- **compact** rewrites older daily files in the smaller format (see [operations](operations.md)).
 - **labels** refreshes the wider-story names of stories running more than a day. The AI proposes
   a neutral topic name covering all of a story's headlines (`config/prompts/labels.md`); code keeps
   it only if its names and numbers come from the headlines and it fits at least half of the
@@ -264,8 +283,8 @@ placement says (see [geography](geography.md)). An old rule does nothing once th
 - **Reach** (Geopolitical): how many source regions' outlets reported the story (of seven: six
   regions plus international outlets). Shown on each card as "6 regions".
 - **Most reported** and the **BLUF** (bottom line up front) are the five stories with new reports
-  that have the widest reach, then the most outlets. Each BLUF line is the newest checked report for
-  that story, or a real headline if none passed the checks. No new text is written for the BLUF.
+  that have the widest reach, then the most outlets. Each BLUF line is the checked report that says
+  most of what the story's title says, or a real headline if none passed the checks. No new text is written for the BLUF.
 - **Reported worldwide** (the Global page): up to 12 stories with coverage from at least three
   regions, widest reach first. They also stay on the page of the region they are about.
 - **Flags**: *single source* (one outlet) and *state media only* (every source is government-run).

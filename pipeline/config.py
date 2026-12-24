@@ -17,7 +17,7 @@ CONFIG = ROOT / "config"
 # Allowed values. If you add a region or type, add it here too, and the checker will accept it.
 GEO_REGIONS = {"global", "namerica", "latam", "europe", "mena", "africa", "asia"}
 GEO_TYPES = {"wire", "international", "regional", "local", "think-tank", "state-media", "specialist", "government"}
-CYBER_SECTIONS = {"news", "intel", "aviation", "advisories"}
+CYBER_SECTIONS = {"news", "intel", "gov", "aviation", "advisories", "status"}
 MARKETS_SECTIONS = {"news", "official", "analysis"}
 
 
@@ -90,6 +90,10 @@ def validate(site: str) -> list[str]:
                 problems.append(f"{label}: region '{s.get('region')}' not in {sorted(GEO_REGIONS)}")
             if s.get("type") and s["type"] not in GEO_TYPES:
                 problems.append(f"{label}: type '{s['type']}' not in {sorted(GEO_TYPES)}")
+        if s.get("about") and s["about"] != "security":
+            problems.append(f"{label}: about '{s['about']}' must be security (or leave it out)")
+        if s.get("skip") and not isinstance(s["skip"], list):
+            problems.append(f"{label}: 'skip' must be a list of words: skip: [\"Stormcast\"]")
         if s.get("kind") and s["kind"] not in ("news", "opinion", "analysis"):
             problems.append(f"{label}: kind '{s['kind']}' must be news, opinion or analysis")
         if site == "cyber" and s.get("section") not in CYBER_SECTIONS:

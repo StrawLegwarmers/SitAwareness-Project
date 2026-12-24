@@ -65,7 +65,6 @@ def test_the_ai_cannot_rename_a_story(art):
               ["Israeli strike on Nasser hospital kills six", "Strike hits Nasser medical complex in Khan Younis",
                "Six killed in strike on Nasser hospital"], art=art)
     idx = cluster.index_for(s["articles"] + FILLER)
-    assert cluster.title_support(idx, s["title"], s["articles"]) == 0
     new = art(1, "Nasser hospital strike death toll rises to six", outlet="A")
     b = {"groups": [{"items": [new], "shown": [new], "extra": [], "hint": s}], "stories": [s], "idx": idx}
     nar.build_prompt(GEO, b, TODAY)
@@ -101,7 +100,6 @@ def test_clean_up_splits_unrelated_articles(art, tmp_path, monkeypatch):
     saved = {}
     monkeypatch.setattr(maintenance, "save_state", lambda site, st: saved.update(st=st))
     monkeypatch.setattr(maintenance, "save_audit", lambda site, entries, today: saved.update(audit=entries))
-    monkeypatch.setattr(maintenance, "_old_audit_today", lambda site, today: [])
     monkeypatch.setattr(maintenance, "site_index", lambda st: cluster.index_for(core + follow + other + FILLER))
     lines = maintenance.clean("geo", apply=True, today=TODAY)          # the mock AI confirms code's suspicions
     titles = [n["title"] for n in saved["st"]["narratives"]]
@@ -130,8 +128,9 @@ def test_feeds_failing_for_a_week_are_turned_off(tmp_path, monkeypatch):
 
 def test_mass_failures_disable_nothing(tmp_path, monkeypatch):
     conn = store.connect()
-    for name in sites():
-        shutil.copy(ms.CONFIG / name / "sources.yaml", tmp_path / f"{name}.yaml")
+    for name in sites():                # copies without the live notes: this must not depend on which feeds are off today
+        text = (ms.CONFIG / name / "sources.yaml").read_text(encoding="utf-8")
+        (tmp_path / f"{name}.yaml").write_text(text.replace("Auto-disabled", "Turned off"), encoding="utf-8")
     monkeypatch.setattr(ms, "sources_path", lambda site: tmp_path / f"{site}.yaml")
     conn.execute("DELETE FROM feed_state")
     for _, item in ms.entries("geo"):

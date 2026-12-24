@@ -11,7 +11,8 @@ Usage (from the repo folder):
 
 This is a COLLECTION tool, not an analysis tool. The work is split:
   - CODE groups the headlines first (cluster.py): which articles are about the same event,
-    and which tracked story each group probably continues. Cheap, complete, repeatable.
+    and which tracked story each group continues, judged by how that story started. Where code
+    can't tell, the AI is asked one yes-or-no question per group (config/prompts/continues.md).
   - The AI checks each group and writes one-sentence REPORTS: "[12] reported that ..."
     (attributed, nothing added). It sees about 40 groups per call, so nothing gets crowded out.
 
@@ -33,9 +34,9 @@ import argparse
 import json
 import math
 import re
-import time
 import traceback
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from string import Template
 
@@ -47,31 +48,32 @@ import store
 from config import CONFIG, ROOT, load_ai, load_publishers, load_site, sites
 from llm import LLMError, ask_json
 from mentioned_dates import dates_in
+from normalize import clean_text
 
 STATE = ROOT / "state"
-KEEP_ARTICLES = 40    # per story, newest first
+STATE_VERSION = 2     # 2: stories sorted out by what they started with (maintenance.split_drifted runs once)
+KEEP_ARTICLES = 40    # listed per story: the newest, plus those it started with. The rest still count (see trim)
 KEEP_REPORTS = 40     # per story, newest first (so earlier days' reporting stays visible)
 KEEP_ARCHIVED = 100
 AUDIT_DAYS = 7
 
-# Duplicate checks. Measured on real data: two different stories shared at most
-# 32% of their words; a true duplicate shared 63%. 0.5 sits safely between the two.
-SAME_STORY = 0.5      # a "new" story this similar to an existing one is merged into it
-# A story whose headlines are mostly not in English can be described by very few English words,
-# so two unrelated stories can share "50%" of them by accident. So a merge also needs:
-MIN_WORDS = 6         # ...enough words on BOTH sides to compare
-MIN_SHARED = 3        # ...at least this many words in common
-#                     # ...and at least one country in common, when both stories name countries
 SAME_REPORT = 0.8     # a report this similar to one already in the story is skipped
 SAME_FACTS = 0.7      # ...or, from a new outlet, added to it as "also reported by" (see same_facts)
-MERGE_SHARE = 0.5     # two tracked stories are merged when this share of headlines match (cluster.py)
+MORE_DAYS = 5         # how long a story remembers articles it no longer lists (longer than the Monday catch-up)
 COVERAGE_DAYS = 14    # days of collection statistics kept in the state file
 RETRY_MAX = 1500      # articles carried over to the next run when the AI call limit is reached
+SUMMARY_CHARS = 200   # of an article's summary, what the AI sees (cut between words)
 WINDOW_HOURS = 24     # each run groups the last 24 hours of headlines, so two outlets hours apart still meet
 SEEN_HOURS = 48       # how long the database remembers which articles the AI already checked
-DUP_PAIRS = 30        # at most this many "same event?" questions in the duplicate check after the calls
+BACKGROUND = 6000     # word rarity is measured on this many of the site's latest headlines (cluster.py)
+ASK_PAIRS = 50        # yes-or-no questions in one AI call
+MAX_ASK = 100         # at most this many "does this group continue that story?" questions a run
+PAIR_DAYS = 7         # how long the answers are remembered
+DUP_PAIRS = 60        # at most this many "same event?" questions in the duplicate check after the calls
+DUP_CORE = 0.1        # two stories are worth asking about when their cores are this alike (cluster.alike)...
+DUP_TODAY = 0.2       # ...or today's headlines are
 DUP_COMMON = 6        # a name shared by more stories than this (Trump, Gaza) doesn't make two stories look alike
-DUP_OVERLAP = 0.3     # ...and their core names must overlap this much (shared / sqrt(a * b))
+DUP_OVERLAP = 0.3     # ...or their core names overlap this much (shared / sqrt(a * b))
 
 PUBLISHERS = load_publishers()
 
@@ -90,10 +92,6 @@ def overlap(a: set[str], b: set[str]) -> float:
     """Share of the smaller set's words that are also in the other (0 = nothing in common, 1 = all)."""
     return len(a & b) / min(len(a), len(b)) if a and b else 0.0
 
-
-def story_words(title: str, articles: list[dict]) -> set[str]:
-    """A story's fingerprint: its title plus its English headlines."""
-    return words(title + " " + " ".join(a["title"] for a in articles[:12] if (a.get("lang") or "en") == "en"))
 
 # What a story is about. The AI must pick one for every story (rule 13 of the prompt); each site
 # keeps only the topics listed in its site.yaml ("topics"), and code drops new stories with any other.
@@ -178,11 +176,14 @@ def note(audit: list[dict], kind: str, today: str, group: str, story: str, text:
 
 
 def save_audit(site: str, entries: list[dict], today: str):
-    """Everything the guardrails removed, kept for AUDIT_DAYS days. Read it with --audit."""
+    """
+    Everything the guardrails removed, kept for AUDIT_DAYS days. Read it with --audit. Entries are
+    ADDED to the day's earlier ones: with eight runs a day, replacing them lost 71% of the log.
+    """
     path = STATE / site / "audit.json"
     old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
     cutoff = (datetime.fromisoformat(today) - timedelta(days=AUDIT_DAYS)).date().isoformat()
-    keep = [e for e in old if e["date"] >= cutoff and e["date"] != today] + entries
+    keep = [e for e in old if e["date"] >= cutoff] + entries
     path.write_text(json.dumps(keep, indent=1, ensure_ascii=False), encoding="utf-8")
 
 
@@ -197,6 +198,31 @@ def group_of(a: dict, site_cfg: dict) -> str:
     return a.get("region") if a.get("region") in ids else ids[-1]
 
 
+def from_groups(site_cfg: dict, only_group: str | None = None) -> tuple[str, list[str]]:
+    """SQL condition (and its values) for the articles whose sources belong to this site's groups."""
+    groups = [g for g in site_cfg["groups"] if not only_group or g["id"] == only_group]
+    sections = [x for g in groups for x in g.get("sections") or []]
+    regions = [g["id"] for g in groups if not g.get("sections")]
+    where = " OR ".join(([f"section IN ({','.join('?' * len(sections))})"] if sections else []) +
+                        ([f"region IN ({','.join('?' * len(regions))})"] if regions else []))
+    return f"({where}) AND COALESCE(kind, 'news') = 'news'", [*sections, *regions]
+
+
+def background(conn, site: str, site_cfg: dict, articles: list[dict]) -> cluster.Index:
+    """
+    Word rarity for this run: measured on the site's latest BACKGROUND headlines, with this run's.
+    The grouping thresholds were tuned on a day of about 6,000 headlines. Cyber collects about 230 a day:
+    measured on those alone, the rarest word scores 5 points instead of 9, no pair of headlines reaches the
+    16 it needs, and an attack that seven outlets reported was no story (December 2026).
+    """
+    where, values = from_groups(site_cfg)
+    rows = [dict(r) for r in conn.execute(
+        f"SELECT id, title, summary, lang FROM articles WHERE site = ? AND {where} ORDER BY published DESC LIMIT ?",
+        (site, *values, BACKGROUND))]
+    have = {r["id"] for r in rows}
+    return cluster.index_for(rows + [a for a in articles if a["id"] not in have], site)
+
+
 def select_articles(conn, site: str, site_cfg: dict, since: str, ai: dict, only_group: str | None = None,
                     retry: list[str] | None = None) -> list[dict]:
     """
@@ -207,19 +233,14 @@ def select_articles(conn, site: str, site_cfg: dict, since: str, ai: dict, only_
     first, then every source's 2nd newest, and so on (ORDER BY rn). So the cap trims each source
     a little, instead of cutting off everything published before a certain hour.
     """
-    groups = [g for g in site_cfg["groups"] if not only_group or g["id"] == only_group]
-    sections = [x for g in groups for x in g.get("sections") or []]
-    regions = [g["id"] for g in groups if not g.get("sections")]
-    where = " OR ".join(([f"section IN ({','.join('?' * len(sections))})"] if sections else []) +
-                        ([f"region IN ({','.join('?' * len(regions))})"] if regions else []))
     # Only NEWS goes to the AI. Opinion and analysis (content.py) are never restated as fact.
+    where, values = from_groups(site_cfg, only_group)
     rows = conn.execute(
         f"""SELECT * FROM (
                 SELECT *, ROW_NUMBER() OVER (PARTITION BY source ORDER BY published DESC) AS rn
-                FROM articles WHERE site = ? AND first_seen > ? AND ({where})
-                  AND COALESCE(kind, 'news') = 'news'
+                FROM articles WHERE site = ? AND first_seen > ? AND {where}
             ) WHERE rn <= ? ORDER BY rn, published DESC LIMIT ?""",
-        (site, since, *sections, *regions, ai.get("max_per_source", 60), ai.get("max_per_run", ai.get("max_per_call", 4000))),
+        (site, since, *values, ai.get("max_per_source", 60), ai.get("max_per_run", 12000)),
     ).fetchall()
     out = {r["id"]: dict(r) for r in rows}
     for k in range(0, len(retry or []), 500):
@@ -264,10 +285,10 @@ def is_promo(title: str, words: list[str], source: str = "") -> bool:
 
 def make_batches(articles: list[dict], stories: list[dict], site: str, ai: dict,
                  solo: set[str] | frozenset = frozenset(), promo: list[str] | None = None,
-                 seen: set[str] | frozenset = frozenset()) -> tuple[list[dict], dict]:
+                 seen: set[str] | frozenset = frozenset(), idx: cluster.Index | None = None, ask=None) -> tuple[list[dict], dict]:
     """
-    Cluster the articles (cluster.py), find which tracked story each group probably continues,
-    and pack the groups into AI calls. Returns (batches, coverage numbers).
+    Cluster the articles (cluster.py), find which tracked story each group continues, and pack the
+    groups into AI calls. Returns (batches, coverage numbers).
 
     A group goes to the AI if two or more outlets reported it, if it continues a tracked story,
     or if it holds research from a source listed in site.yaml's single_source_stories (a major
@@ -276,8 +297,11 @@ def make_batches(articles: list[dict], stories: list[dict], site: str, ai: dict,
     Several runs a day group the same 24 hours: a group whose articles the AI has all checked
     already (`seen`) isn't sent again. One new article in it is enough to send it again, so a
     first outlet's headline at 09:00 and a second outlet's at 14:00 become a two-outlet story.
+
+    ask: called with the groups that may or may not continue a story (confirm_continuations). It
+    returns {position in that list: True or False}. Without an answer, code alone decides (FIT_MIN).
     """
-    idx = cluster.index_for(articles)
+    idx = idx or cluster.index_for(articles, site)
     groups = cluster.cluster(articles, site, idx)
     tracked = cluster.Stories(stories, idx, site)
     candidates, checked = [], 0
@@ -285,13 +309,18 @@ def make_batches(articles: list[dict], stories: list[dict], site: str, ai: dict,
         if seen and all(a["id"] in seen for a in items):
             checked += 1                                   # nothing new since the AI saw it
             continue
-        outlets = len({a["publisher"] for a in items})
-        hint, hits = tracked.match(items)
-        research = next((a for a in items if a.get("source") in solo and not is_promo(a["title"], promo or [], a["source"])),
-                        None) if outlets < 2 else None
-        if outlets >= 2 or hint or research:
-            candidates.append({"items": items, "outlets": outlets, "hint": hint,
-                               "research": research["outlet"] if research and not hint else None})
+        hint, how_well = tracked.match(items)
+        candidates.append({"items": items, "outlets": len({a["publisher"] for a in items}), "hint": hint, "fit": how_well})
+    unsure = [c for c in candidates if c["hint"] and c["fit"] < cluster.FIT_SURE]
+    answers = (ask(unsure) if ask and unsure else None) or {}
+    for k, c in enumerate(unsure):
+        if not answers.get(k, c["fit"] >= cluster.FIT_MIN):
+            c["hint"] = None                               # another story: it stands on its own, or waits for a second outlet
+    for c in candidates:
+        research = next((a for a in c["items"] if a.get("source") in solo and not is_promo(a["title"], promo or [], a["source"])),
+                        None) if c["outlets"] < 2 and not c["hint"] else None
+        c["research"] = research["outlet"] if research else None
+    candidates = [c for c in candidates if c["outlets"] >= 2 or c["hint"] or c["research"]]
     candidates.sort(key=lambda c: (-c["outlets"], -len(c["items"])))
     per_group, per_call = ai.get("group_articles", 10), ai.get("batch_articles", 300)
     max_groups, max_calls = ai.get("batch_groups", 40), ai.get("max_calls", 8)
@@ -309,11 +338,11 @@ def make_batches(articles: list[dict], stories: list[dict], site: str, ai: dict,
     out = []
     for groups_in_call in sent:
         wanted = {id(c["hint"]): c["hint"] for c in groups_in_call if c["hint"]}
-        out.append({"groups": groups_in_call, "stories": list(wanted.values()), "idx": idx})
+        out.append({"groups": groups_in_call, "stories": list(wanted.values()), "idx": idx, "tracked": tracked})
     coverage = {
         "articles": len(articles), "groups": len(groups),
         "reported_by_2": sum(1 for g in groups if len({a["publisher"] for a in g}) >= 2),
-        "candidates": len(candidates), "continuing": sum(1 for c in candidates if c["hint"]),
+        "candidates": len(candidates), "continuing": sum(1 for c in candidates if c["hint"]), "asked": len(answers),
         "sent": sum(len(b) for b in sent), "calls": len(sent),
         "waiting": sum(len(b) for b in waiting), "already_checked": checked,
     }
@@ -355,7 +384,7 @@ def build_prompt(site_cfg: dict, batch: dict, today: str):
             refs[k] = a
             c["nums"].append(k)
             kind = a.get("type") or a.get("section") or ""
-            summ = " ".join((a.get("summary") or "").split())[:160]
+            summ = clean_text(a.get("summary"), limit=SUMMARY_CHARS)
             lines.append(f"[{k}] {a['outlet']} ({kind}, {a.get('lang') or 'en'}) | {a['title']}" + (f" | {summ}" if summ else ""))
     batch["refs"] = refs
 
@@ -391,7 +420,7 @@ def cite(text: str, refs: dict[int, dict]) -> str:
 
     pattern = re.compile(r"\[\d+(?:\s*,\s*\d+)*\](?:\s*\[\d+(?:\s*,\s*\d+)*\])*")
     out = pattern.sub(repl, text or "")
-    return re.sub(r"\s{2,}", " ", re.sub(r"\s+([.,;:])", r"\1", out)).strip()
+    return re.sub(r"\s{2,}", " ", re.sub(r"\s+([.,;:])(?=\s|$)", r"\1", out)).strip()     # not before a word: "in .NET"
 
 
 def slugify(title: str, taken: set[str]) -> str:
@@ -437,20 +466,6 @@ def repair_citation(text: str, candidates: list[int], refs: dict[int, dict]) -> 
                 same = [j for j in candidates if publisher(refs[j]["outlet"]) == pub]   # all its articles here
                 return text[:m.start()] + "".join(f"[{j}]" for j in same) + text[m.end():], same
     return text, []
-
-
-def is_duplicate(title: str, arts: list[dict], existing: dict, site: str) -> bool:
-    """Is this "new" story really one we already track? Words AND places must agree."""
-    a, b = story_words(title, arts), story_words(existing["title"], existing["articles"])
-    if len(a) < MIN_WORDS or len(b) < MIN_WORDS or len(a & b) < MIN_SHARED or overlap(a, b) < SAME_STORY:
-        return False
-    g = gazetteer.load(site)
-    if g:
-        ca = set(g.score([x["title"] for x in arts], title))
-        cb = set(g.score([x["title"] for x in existing["articles"][:12]], existing["title"]))
-        if ca and cb and not ca & cb:          # no country in common: never the same story
-            return False
-    return True
 
 
 def apply_corrections(state: dict, site: str, today: str, audit: list[dict]) -> list[str]:
@@ -614,6 +629,7 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
     touched = set()
     counts = Counter()
     placed: dict[int, dict] = {}                     # article number -> story it went into
+    started: list[dict] = []                         # stories this answer started
 
     story_group = ""
 
@@ -629,7 +645,8 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
     # Which tracked story code suggested for each article number ("continues: <id>" in the prompt)
     suggested = {k: c["hint"]["id"] for c in batch["groups"] if c.get("hint") for k in c.get("nums", [])}
     group_no = {k: gi for gi, c in enumerate(batch["groups"]) for k in c.get("nums", [])}
-    idx = batch.get("idx")
+    idx = batch["idx"]
+    tracked = batch.get("tracked") or cluster.Stories(state["narratives"], idx, site)
     considered: set[int] = set()                     # every article number the AI put in any story
     keep_topics = set(site_cfg.get("topics") or [])
 
@@ -644,15 +661,15 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
         not_here: set[int] = set()                   # articles code took out of this continuation
 
         # The AI says "this continues story X". Each code group in its answer is checked on its own:
-        # a group code suggested for X is fine; any other group's headlines must back it up
-        # (cluster.related). Checking the answer as a whole let one unrelated headline ride along
+        # a group suggested for X (make_batches) is fine; any other group must fit what X is about
+        # (cluster.Stories). Checking the answer as a whole let one unrelated headline ride along
         # with a correct group ("FSB foils terror plot in Stavropol" filed under the RAF Fairford plot).
-        if n is not None and idx is not None and nums:
+        if n is not None and nums:
             by_group: dict[int, list[int]] = {}
             for k in nums:
                 by_group.setdefault(group_no.get(k, -1), []).append(k)
             for gi, ks in by_group.items():
-                if any(suggested.get(k) == n["id"] for k in ks) or cluster.related(idx, [refs[k] for k in ks], n, site):
+                if any(suggested.get(k) == n["id"] for k in ks) or tracked.fit([refs[k] for k in ks], n["id"]) >= cluster.FIT_MIN:
                     continue
                 not_here.update(ks)
             if not_here and len(not_here) < len(nums):
@@ -687,13 +704,11 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
             continue
 
         if n is None:   # the AI says "new story": first check it isn't one we already track
-            fresh = story_words(item.get("title", ""), [refs[k] for k in nums])
-            best = max(state["narratives"], default=None,
-                       key=lambda e: overlap(fresh, story_words(e["title"], e["articles"])))
-            if best and is_duplicate(item.get("title", ""), [refs[k] for k in nums], best, site):
-                n = best
+            same, how_well = tracked.match([refs[k] for k in nums])
+            if same is not None and how_well >= cluster.FIT_MERGE and same["id"] in index:
+                n = same
                 counts["merged"] += 1
-                note(audit, "merged", today, best["group"], best["title"], item.get("title", ""),
+                note(audit, "merged", today, n["group"], n["title"], item.get("title", ""),
                      "duplicate story merged into an existing one")
 
         if n is None:                                          # brand-new story
@@ -708,6 +723,7 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
             taken.add(n["id"])
             state["narratives"].append(n)
             index[n["id"]] = n
+            started.append(n)
             counts["new"] += 1
         if hint and not n.get("subject"):
             n["subject"] = hint                                # checked: named in its own headlines
@@ -765,7 +781,7 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
 
         for k in nums:
             placed[k] = n
-        known = {a["id"] for a in n["articles"]}
+        known = listed(n)
         added = [article_record(refs[k], today) for k in nums if refs[k]["id"] not in known]
         if not added and not new_reports and not corroborated:
             continue                     # nothing new for an existing story: leave it as it was
@@ -780,14 +796,14 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
     # AI placed there. Never used for reports, only listed as coverage.
     for c in batch["groups"]:
         homes = Counter(id(placed[k]) for k in c.get("nums", []) if k in placed)
-        if not homes or not c.get("extra") or not idx:
+        if not homes or not c.get("extra"):
             continue
         top, hits = homes.most_common(1)[0]
         if hits * 2 < len(c["nums"]):
             continue
         n = next(placed[k] for k in c["nums"] if k in placed and id(placed[k]) == top)
         mates = [refs[k] for k in c["nums"] if placed.get(k) is n]
-        known = {a["id"] for a in n["articles"]}
+        known = listed(n)
         extra = [article_record(a, today) for a in c["extra"]
                  if a["id"] not in known and any(cluster.close(idx, a, m) for m in mates)]
         if extra:
@@ -802,103 +818,214 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
             note(audit, "dropped", today, c["items"][0].get("group", ""), "", refs[c["nums"][0]]["title"],
                  f"the AI returned no story for this group of {c['outlets']} outlets (judged off-topic or not news)")
             counts["dropped"] += 1
+    for n in started:
+        tracked.add(n)                                 # the next answer may hold more of the same event
     counts["in stories"] += len(placed)
     counts["updated"] = sum(1 for i in touched if index[i]["first_seen"] != today)
     counts["ids"] = touched
     return counts
 
 
+def listed(n: dict) -> set[str]:
+    """Ids of every article a story has, those no longer listed included (see trim)."""
+    return {a["id"] for a in n["articles"]} | {i for day in (n.get("more") or {}).values() for i in day["ids"]}
+
+
+def trim(n: dict, today: str):
+    """
+    Keep a story's list at KEEP_ARTICLES: the articles it started with (what later ones are compared
+    with, cluster.core) and the newest. The others leave the list but still count: "more" keeps their
+    ids, outlets and regions per day for as long as a brief can look back. Without it, a story that 90
+    outlets reported showed "40 sources", and its older articles came back as new on the next run.
+    """
+    arts = sorted(n["articles"], key=lambda a: a["published"], reverse=True)
+    if len(arts) > KEEP_ARTICLES:
+        first = {id(a) for a in cluster.founding(n)}
+        room = KEEP_ARTICLES - len(first)
+        rest = [a for a in arts if id(a) not in first]
+        keep = {id(a) for a in rest[:room]} | first
+        for a in rest[room:]:
+            day = n.setdefault("more", {}).setdefault(a.get("added") or today, {"ids": [], "outlets": [], "regions": []})
+            day["ids"].append(a["id"])
+            for key, value in (("outlets", a.get("publisher") or publisher(a["outlet"])), ("regions", a.get("region"))):
+                if value and value not in day[key]:
+                    day[key].append(value)
+        arts = [a for a in arts if id(a) in keep]
+    n["articles"] = arts
+    oldest = (datetime.fromisoformat(today) - timedelta(days=MORE_DAYS)).date().isoformat()
+    n["more"] = {d: v for d, v in (n.get("more") or {}).items() if d >= oldest}
+    if not n["more"]:
+        n.pop("more")
+
+
 def add_to_story(n: dict, added: list[dict], new_reports: list[dict], today: str):
-    n["articles"] = sorted(added + n["articles"], key=lambda a: a["published"], reverse=True)[:KEEP_ARTICLES]
+    n["articles"] = added + n["articles"]
     n["article_count"] = n.get("article_count", 0) + len(added)
+    trim(n, today)
     n["reports"] = (new_reports + n["reports"])[:KEEP_REPORTS]
     n["last_updated"] = today
 
 
 def merge_duplicates(state: dict, site: str, today: str, audit: list[dict], idx) -> list[str]:
     """
-    After all calls: two tracked stories that turn out to be the same event (the AI started a
-    second one in another call) are merged into the older one. Same test as the grouping, on
-    their headlines, and never across countries.
+    After all calls: two tracked stories that are plainly the same one (the AI started a second one in
+    another call) are merged into the older. Only when their cores are nearly the same words
+    (cluster.FIT_MERGE), and never across countries; lesser likenesses are put to the AI below. Of 60
+    merges that code used to make by itself on a looser test, 14 were wrong and 14 more arguable (a drone
+    in Florida filed under Lula's complaint about Trump); of 60 that the AI confirmed, 4 and 5.
     """
-    g = gazetteer.load(site)
     recent = (datetime.fromisoformat(today) - timedelta(days=2)).date().isoformat()
-    live = [n for n in state["narratives"] if n["last_updated"] >= recent]
-    live.sort(key=lambda n: (n["first_seen"], -n.get("article_count", 0)))      # oldest first: they absorb
-    heads = {n["id"]: cluster.story_heads(n, 15) for n in live}
-    where = {n["id"]: (set(g.score([t for t, _ in heads[n["id"]][1:]], n["title"])) if g else set()) for n in live}
-    done, gone = [], set()
-    for i, keep in enumerate(live):
-        if keep["id"] in gone:
+    live = {n["id"]: n for n in state["narratives"] if n["last_updated"] >= recent}
+    tracked = cluster.Stories(list(live.values()), idx, site)
+    done, home = [], {}
+    for _, a, b in cluster.alike({i: v for i, (_, v, _) in tracked.items.items()}, cluster.FIT_MERGE):
+        a, b = root(home, a), root(home, b)
+        if a == b or tracked.clash(a, b) or today not in (live[a]["last_updated"], live[b]["last_updated"]):
             continue
-        for other in live[i + 1:]:
-            if other["id"] in gone or today not in (keep["last_updated"], other["last_updated"]):
-                continue
-            if where[keep["id"]] and where[other["id"]] and not where[keep["id"]] & where[other["id"]]:
-                continue
-            if cluster.same_story_share(idx, heads[keep["id"]], heads[other["id"]]) < MERGE_SHARE:
-                continue
-            absorb(keep, other)
-            gone.add(other["id"])
-            note(audit, "merged", today, keep["group"], keep["title"], other["title"], "duplicate story merged into an existing one")
-            done.append(f"{other['title']} -> {keep['title']}")
-    state["narratives"] = [n for n in state["narratives"] if n["id"] not in gone]
+        keep, other = older_first(live[a], live[b])
+        absorb(keep, other)
+        home[other["id"]] = keep["id"]
+        note(audit, "merged", today, keep["group"], keep["title"], other["title"], "duplicate story merged into an existing one")
+        done.append(f"{other['title']} -> {keep['title']}")
+    state["narratives"] = [n for n in state["narratives"] if n["id"] not in home]
     return done
+
+
+def older_first(a: dict, b: dict) -> list[dict]:
+    """Two stories to merge: the older keeps its id and name (the bigger, when they started the same day)."""
+    return sorted((a, b), key=lambda n: (n["first_seen"], -n.get("article_count", 0), n["id"]))
+
+
+def root(home: dict[str, str], i: str) -> str:
+    """Where a story ended up, after the merges so far ({merged story id: the story it went into})."""
+    while i in home:
+        i = home[i]
+    return i
 
 
 def absorb(keep: dict, other: dict):
     """Move another story's articles and reports into `keep` (the older story keeps its id and names)."""
-    known = {a["id"] for a in keep["articles"]}
+    known = listed(keep)
     moved = [a for a in other["articles"] if a["id"] not in known]
-    keep["articles"] = sorted(moved + keep["articles"], key=lambda a: a["published"], reverse=True)[:KEEP_ARTICLES]
+    keep["articles"] = moved + keep["articles"]
     keep["article_count"] = keep.get("article_count", 0) + len(moved)
+    for date, theirs in (other.get("more") or {}).items():
+        day = keep.setdefault("more", {}).setdefault(date, {"ids": [], "outlets": [], "regions": []})
+        new = [i for i in theirs["ids"] if i not in known]
+        day["ids"] += new
+        keep["article_count"] += len(new)
+        for key in ("outlets", "regions"):
+            day[key] += [x for x in theirs[key] if x not in day[key]]
     keep["reports"] = sorted(other["reports"] + keep["reports"], key=lambda r: r["date"], reverse=True)[:KEEP_REPORTS]
     keep["last_updated"] = max(keep["last_updated"], other["last_updated"])
     keep["last_reported"] = max(keep.get("last_reported") or "", other.get("last_reported") or "") or None
     keep.setdefault("merged", []).append(other["id"])
+    trim(keep, keep["last_updated"])
 
 
-# ── Duplicates the word test can't see: code suspects, the AI confirms ──────────
+# ── What code can't tell, the AI is asked: one yes-or-no question at a time ─────
 
-DUP_SCHEMA = {"type": "object", "properties": {"pairs": {"type": "array", "items": {"type": "object", "properties": {
+PAIRS_SCHEMA = {"type": "object", "properties": {"pairs": {"type": "array", "items": {"type": "object", "properties": {
     "pair": {"type": "integer"}, "same": {"type": "boolean"}}, "required": ["pair", "same"]}}}, "required": ["pairs"]}
+
+
+def ask_pairs(prompt_file: str, pairs: list[tuple[str, str]]) -> dict[int, bool]:
+    """
+    One AI call per ASK_PAIRS pairs: is B the same story as A? (config/prompts/<prompt_file>). Returns
+    {position: answer} for the pairs it answered; none for a call that failed.
+    """
+    template = (CONFIG / "prompts" / prompt_file).read_text(encoding="utf-8")
+    system, prompt = (part.strip() for part in template.split("# PROMPT", 1))
+    system = system.replace("# SYSTEM", "", 1).strip()
+    out: dict[int, bool] = {}
+    for start in range(0, len(pairs), ASK_PAIRS):
+        some = pairs[start:start + ASK_PAIRS]
+        text = "\n".join(f"### Pair {i}\nA: {a}B: {b}" for i, (a, b) in enumerate(some, start=1))
+        try:
+            answer = ask_json(system, Template(prompt).safe_substitute(pairs=text, count=len(some)), PAIRS_SCHEMA)
+        except LLMError as ex:
+            print(f"  yes-or-no check failed ({ex}): code decides these {len(some)}")
+            continue
+        for p in answer.get("pairs") or []:
+            if isinstance(p, dict) and isinstance(p.get("pair"), int) and 1 <= p["pair"] <= len(some) and isinstance(p.get("same"), bool):
+                out[start + p["pair"] - 1] = p["same"]
+    return out
+
+
+def pair_block(name: str, headlines: list[str]) -> str:
+    return f"{name}\n" + "".join(f"    - {h}\n" for h in headlines)
+
+
+def confirm_continuations(groups: list[dict], conn, today: str) -> dict[int, bool]:
+    """
+    "Is this news part of that story?" for each group whose words fit a tracked story only partly
+    (cluster.FIT_ASK to FIT_SURE), where code is right about half the time. The AI sees the story's name
+    and the headlines it STARTED with. Biggest groups first, at most MAX_ASK a run. Answers are remembered
+    per article, so a group isn't asked about again until something new joins it.
+    """
+    def key(c, a):
+        return f"{c['hint']['id']}<{a['id']}"
+    known = {r["pair"]: bool(r["same"]) for r in conn.execute("SELECT pair, same FROM ai_pairs WHERE pair LIKE '%<%'")}
+    out, todo = {}, []
+    for k, c in enumerate(groups):
+        before = {known.get(key(c, a)) for a in c["items"]}
+        if len(before) == 1 and None not in before:
+            out[k] = before.pop()                      # every article in it was asked about before, with one answer
+        else:
+            todo.append(k)
+    todo = sorted(todo, key=lambda k: (-groups[k]["outlets"], -len(groups[k]["items"])))[:MAX_ASK]
+    pairs = []
+    for k in todo:
+        c, n = groups[k], groups[k]["hint"]
+        shown, _ = pick_shown(c["items"], 4)
+        pairs.append((pair_block(n.get("label") or n["title"], [a["title"] for a in cluster.founding(n)[:5]]),
+                      pair_block(shown[0]["title"], [a["title"] for a in shown[1:]])))
+    answers = ask_pairs("continues.md", pairs) if pairs else {}
+    for i, same in answers.items():
+        c = groups[todo[i]]
+        out[todo[i]] = same
+        conn.executemany("INSERT OR REPLACE INTO ai_pairs(pair, same, asked_at) VALUES (?, ?, ?)",
+                         [(key(c, a), int(same), today) for a in c["items"]])
+    conn.commit()
+    if pairs:
+        print(f"  asked the AI whether {len(pairs)} groups continue a tracked story: {sum(answers.values())} yes, "
+              f"{len(answers) - sum(answers.values())} no, {len(pairs) - len(answers)} unanswered")
+    return out
 
 
 def duplicate_candidates(state: dict, site: str, today: str, idx) -> list[tuple[dict, dict]]:
     """
-    Pairs of stories updated today, at least one of them started today, whose countries don't clash
-    and whose CORE names overlap. The word test misses these on a big day: when everyone writes
-    "Microsoft", the word stops being rare, and a Spanish and a French headline share little else.
+    Pairs of stories updated today, at least one of them started since yesterday, that may be the same
+    event: their cores are somewhat alike, or today's headlines are, or their core names overlap. The
+    names catch what words miss: when everyone writes "Microsoft", the word stops being rare, and a
+    Spanish and a French headline share little else. Never when their countries clash. Most alike first.
 
     A story's core names: rare capitalised words (not countries) in its wider-story name, or in at
     least two of today's headlines. Names found in more than DUP_COMMON stories (Trump, Putin on a
-    busy day) don't count. Pairs are ranked by overlap relative to their size (shared / sqrt(a * b)),
+    busy day) don't count. They are ranked by overlap relative to their size (shared / sqrt(a * b)),
     so a long-running story with dozens of names doesn't crowd out the real duplicates.
     """
-    g = gazetteer.load(site)
-    live = [n for n in state["narratives"] if n["last_updated"] == today]
+    fresh = (datetime.fromisoformat(today) - timedelta(days=1)).date().isoformat()
+    live = {n["id"]: n for n in state["narratives"] if n["last_updated"] == today}
+    tracked = cluster.Stories(list(live.values()), idx, site)
     places = cluster.place_tokens()
-    core, where = {}, {}
-    for n in live:
+    names, now = {}, {}
+    for i, n in live.items():
         arts = [a for a in n["articles"] if a.get("added") == today][:10] or n["articles"][:8]
+        now[i] = cluster.vector(idx, [(a["title"], a.get("lang")) for a in arts])
         seen = Counter(w for a in arts for w in cluster.features(idx, a["title"], a.get("lang"))[1] - places)
         label = cluster.features(idx, n.get("label") or n["title"], "en")[1] - places
-        core[n["id"]] = label | {w for w, k in seen.items() if k >= 2 or len(arts) <= 2}
-        where[n["id"]] = set(g.score([a["title"] for a in arts], n.get("label") or n["title"])) if g else set()
-    common = {w for w, k in Counter(w for s in core.values() for w in s).items() if k > DUP_COMMON}
-    pairs = []
-    for i, a in enumerate(live):
-        for b in live[i + 1:]:
-            if today not in (a["first_seen"], b["first_seen"]):
-                continue
-            if where[a["id"]] and where[b["id"]] and not where[a["id"]] & where[b["id"]]:
-                continue
-            na, nb = core[a["id"]] - common, core[b["id"]] - common
-            shared = na & nb
-            if shared and len(shared) / math.sqrt(len(na) * len(nb)) >= DUP_OVERLAP:
-                pairs.append((len(shared) / math.sqrt(len(na) * len(nb)), a, b))
-    pairs.sort(key=lambda p: -p[0])
-    return [(a, b) for _, a, b in pairs[:DUP_PAIRS]]
+        names[i] = label | {w for w, k in seen.items() if k >= 2 or len(arts) <= 2}
+    common = {w for w, k in Counter(w for s in names.values() for w in s).items() if k > DUP_COMMON}
+    of_name = {i: {w: 1 / math.sqrt(len(s - common)) for w in s - common} for i, s in names.items()}
+    best: dict[tuple[str, str], float] = {}
+    for vectors, least in (({i: v for i, (_, v, _) in tracked.items.items()}, DUP_CORE), (now, DUP_TODAY), (of_name, DUP_OVERLAP)):
+        for f, a, b in cluster.alike(vectors, least):
+            if max(live[a]["first_seen"], live[b]["first_seen"]) >= fresh and not tracked.clash(a, b):
+                pair = tuple(sorted((a, b)))
+                best[pair] = max(best.get(pair, 0), f)
+    ranked = sorted(best, key=lambda p: (-best[p], p))[:DUP_PAIRS]
+    return [(live[a], live[b]) for a, b in ranked]
 
 
 def pair_key(a: dict, b: dict) -> str:
@@ -909,6 +1036,7 @@ def seen_ids(conn, site: str, now: datetime) -> set[str]:
     """Articles the AI has checked in the last SEEN_HOURS (older entries are forgotten)."""
     cutoff = (now - timedelta(hours=SEEN_HOURS)).isoformat()
     conn.execute("DELETE FROM ai_seen WHERE seen_at < ?", (cutoff,))
+    conn.execute("DELETE FROM ai_pairs WHERE asked_at < ?", ((now - timedelta(days=PAIR_DAYS)).date().isoformat(),))
     conn.commit()
     return {r["id"] for r in conn.execute("SELECT id FROM ai_seen WHERE site = ?", (site,))}
 
@@ -922,8 +1050,8 @@ def mark_seen(conn, site: str, ids: list[str], now: datetime):
 
 def confirm_duplicates(state: dict, site: str, today: str, audit: list[dict], idx, conn=None) -> list[str]:
     """
-    One AI call: "do these two stories report the same event?" for each suspected pair. Code merges
-    only the pairs it asked about and the AI answered yes for, into the older story.
+    "Do these two stories report the same event?" for each suspected pair. Code merges only the pairs
+    it asked about and the AI answered yes for, into the older story.
     """
     pairs = duplicate_candidates(state, site, today, idx)
     if conn is not None:          # several runs a day: don't ask about the same pair twice in a day
@@ -931,39 +1059,22 @@ def confirm_duplicates(state: dict, site: str, today: str, audit: list[dict], id
         pairs = [(a, b) for a, b in pairs if pair_key(a, b) not in asked]
     if not pairs:
         return []
-    template = (CONFIG / "prompts" / "duplicates.md").read_text(encoding="utf-8")
-    system, prompt = (part.strip() for part in template.split("# PROMPT", 1))
-    system = system.replace("# SYSTEM", "", 1).strip()
 
     def block(n):
-        heads = [a["title"] for a in n["articles"][:4]]
-        return f"{n.get('label') or n['title']}\n" + "".join(f"    - {h}\n" for h in heads)
-    text = "\n".join(f"### Pair {i}\nA: {block(a)}B: {block(b)}" for i, (a, b) in enumerate(pairs, start=1))
-    try:
-        answer = ask_json(system, Template(prompt).safe_substitute(pairs=text, count=len(pairs)), DUP_SCHEMA)
-    except LLMError as ex:
-        print(f"  duplicate check failed ({ex}): no stories merged by it")
-        return []
-    same = {p.get("pair") for p in answer.get("pairs") or [] if p.get("same") is True}
+        return pair_block(n.get("label") or n["title"], [a["title"] for a in n["articles"][:4]])
+    answers = ask_pairs("duplicates.md", [(block(a), block(b)) for a, b in pairs])
     if conn is not None:
         conn.executemany("INSERT OR REPLACE INTO ai_pairs(pair, same, asked_at) VALUES (?, ?, ?)",
-                         [(pair_key(a, b), int(k in same), today) for k, (a, b) in enumerate(pairs, start=1)])
+                         [(pair_key(*pairs[k]), int(same), today) for k, same in answers.items()])
         conn.commit()
     stories = {n["id"]: n for n in state["narratives"]}
     home: dict[str, str] = {}                        # merged story id -> the story it went into
-
-    def root(i):
-        while i in home:
-            i = home[i]
-        return i
     done = []
-    for k, (a, b) in enumerate(pairs, start=1):
-        if k not in same:
+    for k, (a, b) in enumerate(pairs):
+        ra, rb = root(home, a["id"]), root(home, b["id"])
+        if not answers.get(k) or ra == rb:
             continue
-        ra, rb = root(a["id"]), root(b["id"])
-        if ra == rb:
-            continue
-        keep, other = sorted((stories[ra], stories[rb]), key=lambda n: (n["first_seen"], -n.get("article_count", 0)))
+        keep, other = older_first(stories[ra], stories[rb])
         absorb(keep, other)
         home[other["id"]] = keep["id"]
         note(audit, "merged", today, keep["group"], keep["title"], other["title"],
@@ -1006,25 +1117,45 @@ def status_of(n: dict, start: str) -> str:
             else "covered" if n["last_updated"] >= start else "unchanged")
 
 
+def set_title(n: dict, a: dict | None, today: str, **extra):
+    """Title a story with a real headline, or (None) with its wider-story name; the old title is remembered."""
+    title = cluster.headline_text(a) if a else n.get("label") or n["title"]
+    if n["title"] not in (title, n.get("label"), *(n.get("previous_titles") or [])):
+        n["previous_titles"] = (n.get("previous_titles") or [])[-9:] + [n["title"]]
+    n["title"] = title
+    if a:
+        n["title_from"] = {"outlet": a.get("publisher") or publisher(a["outlet"]), "url": a["url"], "date": today} | extra
+    else:
+        n.pop("title_from", None)
+
+
 def lead_titles(state: dict, site: str, today: str, idx) -> int:
     """
     Each story's title becomes the day's lead headline: the real headline that matches the most
     other outlets' coverage of it today (cluster.lead_headline). Picked by code, never written by
-    the AI, and never a one-off: without enough backing, yesterday's title stays. The wider-story
-    name ("label") doesn't change, so the website can show "part of: <wider story>" above it.
+    the AI, and never a one-off. The wider-story name ("label") doesn't change, so the website can
+    show "part of: <wider story>" above it.
+
+    A title is never older than the news under it. On a day too thin for a lead headline, a running
+    story takes the day's headline that fits it best, or else its wider-story name: until December
+    2026 the last lead headline stayed instead, and a quarter of updated stories were headed by news
+    three or more days old.
     """
     changed = 0
     for n in state["narratives"]:
         todays = [a for a in n["articles"] if a.get("added") == today]
-        best, backing, others = cluster.lead_headline(idx, todays, site)
-        if not best or best["title"] == n["title"]:
+        if not todays:
             continue
-        if n["title"] not in (n.get("label"), *(n.get("previous_titles") or [])):
-            n["previous_titles"] = (n.get("previous_titles") or [])[-9:] + [n["title"]]
-        n["title"] = best["title"]
-        n["title_from"] = {"outlet": best.get("publisher") or publisher(best["outlet"]), "url": best["url"],
-                           "date": today, "backing": backing, "of": others}
-        changed += 1
+        before = n["title"]
+        best, backing, others = cluster.lead_headline(idx, todays, site)
+        if best:
+            set_title(n, best, today, backing=backing, of=others)
+        elif n["first_seen"] < today and (n.get("title_from") or {}).get("date") != today:
+            set_title(n, cluster.fitting_headline(idx, n, todays), today)
+        # is the wider-story name worth showing above today's news? (export.py leaves it out if not)
+        heads = [(n["title"], "en")] + [(a["title"], a.get("lang")) for a in todays]
+        n["label_fits"] = cluster.name_fits(idx, n.get("label") or n["title"], heads, site)
+        changed += n["title"] != before
     return changed
 
 
@@ -1040,7 +1171,9 @@ def finalize(state: dict, today: str):
         outlets = {publisher(a["outlet"]) for a in todays}   # BBC World + BBC Africa = 1 outlet
         outlets |= {o for r in n["reports"] if r["date"] == today for o in r.get("outlets", [])}
         outlets |= {x["outlet"] for r in n["reports"] for x in r.get("also", []) if x.get("date") == today}
-        n["articles_today"] = len(todays)
+        more = (n.get("more") or {}).get(today) or {"ids": [], "outlets": []}      # today's articles no longer listed (trim)
+        outlets |= set(more["outlets"])
+        n["articles_today"] = len(todays) + len(more["ids"])
         n["outlets_today"] = len(outlets)
         n["single_source_today"] = len(outlets) == 1
         n["state_media_only_today"] = bool(todays) and all(a.get("type") == "state-media" for a in todays)
@@ -1061,7 +1194,7 @@ def save_coverage(state: dict, today: str, cov: dict, totals: Counter, failed: i
     # largest count. What it DID (groups sent, calls) adds up. "waiting" is the latest run's.
     for k in ("articles", "groups", "reported_by_2"):
         day[k] = max(day.get(k, 0), cov.get(k, 0))
-    for k in ("candidates", "continuing", "sent", "calls"):
+    for k in ("candidates", "continuing", "asked", "sent", "calls"):
         day[k] = day.get(k, 0) + cov.get(k, 0)
     day["waiting"] = cov.get("waiting", 0)
     for k in ("new", "updated", "kept", "rejected", "corroborated", "attached by code", "in stories", "merged",
@@ -1092,11 +1225,11 @@ def split(batch: dict) -> list[dict]:
     halves = []
     for part in (batch["groups"][:mid], batch["groups"][mid:]):
         hints = {c["hint"]["id"]: c["hint"] for c in part if c.get("hint")}
-        halves.append({"groups": part, "stories": list(hints.values()), "idx": batch.get("idx")})
+        halves.append(batch | {"groups": part, "stories": list(hints.values())})
     return halves
 
 
-def ask_batch(site_cfg: dict, batch: dict, today: str, ai: dict, label: str, depth: int = 0):
+def ask_batch(site_cfg: dict, batch: dict, today: str, label: str, depth: int = 0):
     """
     One AI call. If the answer was cut off, unreadable or blocked (LLMError.smaller), the groups are
     split in two and each half is tried once: a smaller answer usually fits.
@@ -1111,12 +1244,20 @@ def ask_batch(site_cfg: dict, batch: dict, today: str, ai: dict, label: str, dep
             print(f"  {why} -> splitting it in two and trying each half")
             done, failed, errors = [], [], []
             for k, half in enumerate(split(batch)):
-                time.sleep(ai.get("pause_seconds", 10))
-                d, f, e = ask_batch(site_cfg, half, today, ai, f"{label}{'ab'[k]}", depth + 1)
+                d, f, e = ask_batch(site_cfg, half, today, label + "ab"[k], depth + 1)
                 done, failed, errors = done + d, failed + f, errors + e
             return done, failed, errors
         print(f"  {why}")
         return [], [batch], [why]
+
+
+def ask_all(site_cfg: dict, batches: list[dict], today: str, ai: dict) -> list[tuple]:
+    """
+    Every batch's answer, in the batches' order. A few calls run side by side (ai.yaml: parallel_calls):
+    most of a call is waiting for the model. llm.py keeps them, together, inside the provider's limits.
+    """
+    with ThreadPoolExecutor(max_workers=max(1, int(ai.get("parallel_calls", 1)))) as pool:
+        return list(pool.map(lambda x: ask_batch(site_cfg, x[1], today, f"call {x[0]}"), enumerate(batches, start=1)))
 
 
 def run_site(site: str, only_group: str | None, dry_run: bool):
@@ -1137,41 +1278,47 @@ def run_site(site: str, only_group: str | None, dry_run: bool):
     since = max(min(previous or window, window), (now - timedelta(hours=48)).isoformat())
 
     print(f"\n=== {site_cfg['name']} ({ai.get('provider')}: {ai.get('model')}) ===")
-    placed = {a["id"] for n in state["narratives"] for a in n["articles"]}
+    run_touched: set[str] = set()
+    audit: list[dict] = []
+    totals = Counter()
     window_articles = select_articles(conn, site, site_cfg, since, ai, only_group, state.get("retry"))
+    idx = background(conn, site, site_cfg, window_articles)
+    if state.get("version", 1) < STATE_VERSION and not dry_run:
+        from maintenance import split_drifted           # (it imports this module: only loaded when needed)
+        for line in split_drifted(state, site, today, audit, idx):
+            print(f"  {line}")
+        state["version"] = STATE_VERSION
+    placed = {i for n in state["narratives"] for i in listed(n)}
     articles = [a for a in window_articles if a["id"] not in placed]
     seen = seen_ids(conn, site, now)
     batches, cov = make_batches(articles, state["narratives"], site, ai, set(site_cfg.get("single_source_stories") or []),
-                                site_cfg.get("single_source_skip") or [], seen)
+                                site_cfg.get("single_source_skip") or [], seen, idx,
+                                None if dry_run else lambda unsure: confirm_continuations(unsure, conn, today))
     cov["articles"] = len(window_articles)            # the panel counts everything collected in the window
     print(f"{len(window_articles)} articles in the last {WINDOW_HOURS}h, {len(articles)} not yet in a story -> {cov['groups']} groups "
           f"({cov['reported_by_2']} reported by 2+ outlets, {cov['already_checked']} already checked); "
           f"{cov['candidates']} go to the AI ({cov['continuing']} continue a tracked story) in {len(batches)} call(s)"
           + (f"; {cov['waiting']} wait for the next run (max_calls)" if cov["waiting"] else ""))
-
-    run_touched: set[str] = set()
-    audit: list[dict] = []
-    totals = Counter()
-    failed, failed_calls, errors = [], 0, []
-    for i, batch in enumerate(batches):
-        if dry_run:
+    if dry_run:
+        for i, batch in enumerate(batches, start=1):
             system, prompt = build_prompt(site_cfg, batch, today)
-            out = ROOT / "data" / "prompts" / f"{site}-{i + 1}.txt"
+            out = ROOT / "data" / "prompts" / f"{site}-{i}.txt"
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(f"=== SYSTEM ===\n{system}\n\n=== PROMPT ===\n{prompt}", encoding="utf-8")
-            print(f"  call {i + 1}: {len(batch['groups'])} groups, {len(batch['refs'])} articles; prompt saved to "
+            print(f"  call {i}: {len(batch['groups'])} groups, {len(batch['refs'])} articles; prompt saved to "
                   f"{out.relative_to(ROOT)} (~{len(system + prompt) // 4:,} tokens)")
-            continue
-        if i > 0:
-            time.sleep(ai.get("pause_seconds", 10))
-        done, bad, why = ask_batch(site_cfg, batch, today, ai, f"call {i + 1}")
+        conn.close()
+        return
+
+    failed, failed_calls, errors = [], 0, []
+    for i, (batch, (done, bad, why)) in enumerate(zip(batches, ask_all(site_cfg, batches, today, ai)), start=1):
         totals["split calls"] += int(len(done) + len(bad) > 1)
         errors += why
         for b in bad:                                  # their articles are retried on the next run
             failed += [a["id"] for c in b["groups"] for a in c["items"]]
             failed_calls += 1
         for part, result in done:
-            label = f"call {i + 1}" + (f" ({len(part['groups'])} of its groups)" if part is not batch else "")
+            label = f"call {i}" + (f" ({len(part['groups'])} of its groups)" if part is not batch else "")
             try:
                 counts = apply_result(state, site_cfg, part, result, today, run_touched, audit)
             except Exception as ex:                    # one strange answer (or a bug) must not lose the whole run
@@ -1190,13 +1337,9 @@ def run_site(site: str, only_group: str | None, dry_run: bool):
                   + (f" ({counts['repaired']} citations added by code)" if counts["repaired"] else "")
                   + (f"; {counts['attached by code']} more articles added by code" if counts["attached by code"] else ""))
 
-    if dry_run:
-        conn.close()
-        return
-    merged = merge_duplicates(state, site, today, audit, batches[0]["idx"]) if batches else []
+    merged = merge_duplicates(state, site, today, audit, idx) if batches else []
     if batches and len(failed) < sum(len(c["items"]) for b in batches for c in b["groups"]):
-        time.sleep(ai.get("pause_seconds", 10))
-        merged += confirm_duplicates(state, site, today, audit, batches[0]["idx"], conn)
+        merged += confirm_duplicates(state, site, today, audit, idx, conn)
     totals["merged"] += len(merged)
     for line in merged:
         print(f"\nMerged duplicate story: {line}")
@@ -1206,7 +1349,7 @@ def run_site(site: str, only_group: str | None, dry_run: bool):
     if dropped:
         print(f"\nRemoved {dropped} report(s) that rested only on opinion or analysis pieces")
     if batches:
-        print(f"\n{lead_titles(state, site, today, batches[0]['idx'])} stories titled with today's lead headline")
+        print(f"\n{lead_titles(state, site, today, idx)} stories got a new title from today's headlines")
     finalize(state, today)
     gone = expire(state, site_cfg, today)
     if gone:

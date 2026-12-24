@@ -69,7 +69,8 @@ Description from column F, optionally an External reference from column K), and 
 `vulnerabilities.csv` address.
 
 Columns: A `cve`, B `why_listed`, C `vendor`, D `product`, E `name`, F `description`,
-G `kev_date_added`, H `kev_due_date`, I `known_ransomware_use`, J `outlets_in_news`, K `example_article`.
+G `kev_date_added`, H `kev_due_date`, I `known_ransomware_use`, J `outlets_in_news`, K `example_article`,
+L `cvss`, M `severity`, N `epss`, O `exploitation` (CISA's word: none, poc or active).
 
 **5. STIX bundle.** Download `cyber-stix.json` and upload it under *Data → Import*. No mapper is
 needed.
@@ -81,7 +82,8 @@ points to a proxy or firewall rule.
 
 ## Good to know
 
-- The files are rebuilt every 3 hours. Polling every hour or two is plenty.
+- The RSS files hold at most `rss_per_day` stories a day (60, the most reported first).
+- The files are rebuilt about every 3 hours. Polling every hour or two is plenty.
 - Re-ingesting is safe: observables merge by value, vulnerabilities by CVE number, RSS items have
   stable ids.
 - Stories are collection, not assessment: verify at source before relying on them.

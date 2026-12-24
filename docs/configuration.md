@@ -25,6 +25,7 @@ One line per source. See [sources](sources.md) for the fields and how to add one
 | `ai` | Optional limits for this site only, overriding `config/ai.yaml` (Markets: `{max_calls: 3}`) |
 | `geo_links` | Markets: words that bring a Geopolitical story into "From the Geopolitical brief" |
 | `single_source_stories`, `single_source_skip` | Cyber: sources whose research can be a story on its own, and headline words that mark their product news (see [cyber](cyber.md#single-source-research)) |
+| `everyday_words` | Words that say what kind of event a headline is about, not which one. They count a quarter when code decides whether news continues a tracked story (see [stories](stories.md#one-run)) |
 | `keep_days` | Daily files older than this are removed from the website (default 365) |
 
 **Blocks** a page can show:
@@ -39,7 +40,10 @@ One line per source. See [sources](sources.md) for the fields and how to add one
 | `regions` | Every region at a glance |
 | `countries` | Countries in the news, hotspots first |
 | `commentary` | Opinion and analysis pieces |
-| `industries` | Industry sections (Cyber) |
+| `industries`, `topics` | Industry and topic sections (Cyber) |
+| `actors` | Threat groups and malware named in the news |
+| `claims`, `breaches` | Ransomware groups' posts, counted; breaches listed by Have I Been Pwned |
+| `bulletins` | Vendors' own bulletins, folded by vendor |
 | `vulns` | CISA KEV additions and CVEs in the news |
 | `secincidents` | Cybersecurity incidents disclosed to the SEC (8-K Item 1.05) |
 | `disclaimer`, `rates`, `calendar`, `filings`, `geolinks` | Markets blocks (see [markets](markets.md)) |
@@ -48,7 +52,7 @@ One line per source. See [sources](sources.md) for the fields and how to add one
 | `quality` | Collection and checks: articles collected, events found, reports kept and removed, corroborations |
 
 **Icons**: `dashboard`, `world`, `europe`, `north-america`, `asia`, `mena`, `latin-america`, `africa`,
-`brief`, `briefcase`, `plane`, `fingerprint`, `flask`, `broadcast`, `tool`, `rss`, `link`, `eye`, `list`.
+`brief`, `briefcase`, `plane`, `fingerprint`, `flask`, `broadcast`, `tool`, `rss`, `link`, `eye`, `list`, `lock`, `spy`, `bank`, `pulse`.
 
 ### `geo/countries.yaml`
 

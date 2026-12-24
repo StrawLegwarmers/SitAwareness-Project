@@ -8,6 +8,7 @@
      #/geo/europe               the Europe page, latest day
      #/geo/2026-11-09/europe    the Europe page on 9 November
      #/geo/2026-11-09/europe/c-poland   ...scrolled to Poland
+     #/geo/2026-11-09/europe/s-abc      ...scrolled to the story with id "abc", and opened
      #/cyber/threats            Cyber, "IoCs and Vulnerabilities"
      #/geo/2026-11-07..2026-11-11/europe  five days combined into one view
      #/toolkit                  OSINT links
@@ -51,6 +52,9 @@ const ICONS = {
   book: '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5zM4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>',
   eye: '<path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0-4 0"/><path d="M21 12c-2.4 4-5.4 6-9 6c-3.6 0-6.6-2-9-6c2.4-4 5.4-6 9-6c3.6 0 6.6 2 9 6"/>',
   list: '<path d="M9 6h11M9 12h11M9 18h11M5 6v.01M5 12v.01M5 18v.01"/>',
+  lock: '<path d="M5 13a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2zM8 11V7a4 4 0 0 1 8 0v4M11 16a1 1 0 1 0 2 0a1 1 0 1 0-2 0"/>',
+  spy: '<path d="M3 11h18M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3M4 17a3 3 0 1 0 6 0a3 3 0 1 0-6 0M14 17a3 3 0 1 0 6 0a3 3 0 1 0-6 0M10 17h4"/>',
+  pulse: '<path d="M3 12h4l3 8 4-16 3 8h4"/>',
   cards: '<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>',
   briefcase: '<path d="M3 9a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2zM8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13a20 20 0 0 0 18 0"/>',
   "north-america": '<path d="M1.5 6 3.5 3.8 7 3 10 3.6 12 2.4 15 2.2 15.5 4.5 17 5.6 17.5 3.5 20.5 3.8 22 6 19.5 8.5 17.5 9.8 16.6 12 17.2 14.8 16 14.6 14.4 13.4 12.6 13.8 12.4 15.6 13.8 16.4 13.4 17.6 15.5 20.5 14.8 21 11.2 18.6 8.4 15 6.8 11.6 5 9 3.6 8.2 2.5 8.8Z"/>',
@@ -106,29 +110,35 @@ const ext = (url, label) => `<a href="${safeUrl(url)}" target="_blank" rel="noop
 
 const plural = (n, word) => `${esc(n)} ${n === 1 ? word : /[^aeiou]y$/.test(word) ? word.slice(0, -1) + "ies" : word + "s"}`;  // story→stories, day→days
 
-function fmtTime(iso) {
-  if (!iso) return "";
-  const d = new Date(iso);
-  if (isNaN(d)) return "";
-  return d.toLocaleString("en-GB", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit", timeZone: "UTC" }) + " UTC";
-}
-
-function fmtShort(ymd) {       // "Wed 11 Nov 2026", for the date picker
-  const d = new Date(ymd + "T12:00:00Z");
-  return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }).replace(",", "");
-}
-
-function fmtDate(ymd) {
-  const d = new Date(ymd + "T12:00:00Z");
-  return d.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
-}
-
+// Dates, always in UTC and written the British way. A page shows thousands, so each format is made once
+// (building one is slow) and each answer is remembered.
+const format = (options) => {
+  const f = new Intl.DateTimeFormat("en-GB", { ...options, timeZone: "UTC" }), known = new Map();
+  return (iso) => {
+    if (!known.has(iso)) { const d = new Date(iso); known.set(iso, isNaN(d) ? "" : f.format(d)); }
+    return known.get(iso);
+  };
+};
+const FMT = {
+  time: format({ day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }),
+  picker: format({ weekday: "short", day: "numeric", month: "short", year: "numeric" }),
+  long: format({ weekday: "long", day: "numeric", month: "long", year: "numeric" }),
+  span: format({ weekday: "long", day: "numeric", month: "long" }),
+  day: format({ weekday: "short", day: "numeric", month: "short" }),
+  short: format({ day: "numeric", month: "short" }),
+  dated: format({ day: "numeric", month: "short", year: "numeric" }),
+  weekday: format({ weekday: "long" }),
+};
+const noon = (ymd) => ymd + "T12:00:00Z";
+const fmtTime = (iso) => (iso && FMT.time(iso) ? FMT.time(iso) + " UTC" : "");
+const fmtShort = (ymd) => FMT.picker(noon(ymd)).replace(",", "");           // "Wed 11 Nov 2026", for the date picker
+const fmtDate = (ymd) => FMT.long(noon(ymd));
 // "2026-11-08" -> "Sun 8 Nov"
-const fmtDayShort = (ymd) => (DATE_RE.test(String(ymd || "").slice(0, 10)) ? new Date(String(ymd).slice(0, 10) + "T12:00:00Z")
-  .toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", timeZone: "UTC" }) : esc(ymd));
+const fmtDayShort = (ymd) => (DATE_RE.test(String(ymd || "").slice(0, 10)) ? FMT.day(noon(String(ymd).slice(0, 10))) : esc(ymd));
 const addDays = (ymd, n) => new Date(Date.parse(ymd + "T12:00:00Z") + n * 864e5).toISOString().slice(0, 10);
 const daysBetween = (a, b) => Math.round((Date.parse(b + "T12:00:00Z") - Date.parse(a + "T12:00:00Z")) / 864e5) + 1;
-const fmtDM = (ymd) => new Date(ymd + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+const fmtDM = (ymd) => FMT.short(noon(ymd));
+const fmtDMY = (ymd) => (DATE_RE.test(ymd || "") ? FMT.dated(noon(ymd)) : "");
 
 // The span a brief covers: normally just its own day; on catch-up days (Monday) Friday to Monday;
 // or any range you pick in the calendar.
@@ -140,10 +150,9 @@ function period(day) {
   }
   const w = day.window || { days: 1, start: day.date };
   if (w.days <= 1) return { start: day.date, multi: false, label: "today", since: "today", recent: "in the last day" };
-  const dow = new Date(w.start + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", timeZone: "UTC" });
-  const span = (d) => new Date(d + "T12:00:00Z").toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" });
+  const dow = FMT.weekday(noon(w.start));
   return { start: w.start, multi: true, label: `since ${dow}`, since: `since ${dow}`, recent: `since ${dow}`,
-           range: `${span(w.start)} to ${span(day.date)}`, days: w.days };
+           range: `${FMT.span(noon(w.start))} to ${FMT.span(noon(day.date))}`, days: w.days };
 }
 
 async function getJSON(url) {
@@ -206,13 +215,9 @@ S.cards = new Map();                   // story id -> [story, its day], for "Cop
 
 // Countries: names, tiers and counts come from config/geo/countries.yaml via export.py.
 const cname = (day, id) => (day.countries && day.countries[id] ? day.countries[id].name : id);
-function countryLine(s, day) {
-  if (!s.countries || !s.countries.length) return "";
-  const scope = s.scope === "domestic" ? "Domestic" : "International";
-  return `<p class="where"><span class="scope">${scope}</span> ${s.countries.map((c) => esc(cname(day, c))).join(" · ")}</p>`;
-}
 // The page that shows a region (the one whose "show" has group:<region>)
-const regionPage = (day, region) => (pagesFor(day).find((p) => p.show.includes(`group:${region}`)) || {}).id;
+const pageOf = (pages, region) => (pages.find((p) => p.show.includes(`group:${region}`)) || {}).id;
+const regionPage = (day, region) => pageOf(pagesFor(day), region);
 
 // Opinion / analysis label. The outlet's own label, never the AI's judgement.
 const kindTag = (a) => (KIND[a.kind] ? `<span class="kind ${esc(a.kind)}">${KIND[a.kind]}</span> ` : "");
@@ -239,7 +244,7 @@ const regionLabel = (day, r) => (r === "global" ? "international outlets" : grou
 
 // A story card: the wider story and the day's lead headline, the status in the corner, a thin
 // line, then up to two reports ("On 13 Nov 2026, Reuters reported that ...") and one footer line.
-// Everything else (more reports, dates mentioned, the original headlines) opens below on demand.
+// Everything else (more reports, dates mentioned, the original headlines) opens below on demand (morePanel).
 function card(s, day, showGroup) {
   S.cards.set(s.id, [s, day]);
   const P = period(day);
@@ -273,18 +278,11 @@ function card(s, day, showGroup) {
     ? `<p class="wider"><span class="wider-tag">Wider story</span> <button type="button" class="wider-link" data-wider="${esc(s.id)}"
         title="Show the earlier reporting on this story (since ${esc(fmtDayShort(s.first_seen))})">${esc(s.label)}</button></p>` : "";
   const from = s.title_from && s.title_from.outlet ? ` title="Headline from ${esc(s.title_from.outlet)}"` : "";
-  const dates = (s.dates || []).length ? `<p class="dates" title="Dates written in the articles themselves, found by code (not the AI)">Dates in the reporting: ${s.dates.map((d) =>
-    `${esc(fmtDayShort(d.date))} <span class="muted">(${plural(d.outlets, "outlet")})</span>`).join(" · ")}</p>` : "";
-  const more = [
-    dates,
-    today.length > 2 ? `<h4>All reports ${esc(P.label)}</h4><ul class="reports">${today.map((r) => reportLine(r, P)).join("")}</ul>` : "",
-    earlier.length ? `<h4>Earlier reporting</h4><ul class="reports">${earlier.map((r) => reportLine(r, { multi: true })).join("")}</ul>` : "",
-    `<h4>Original headlines</h4><ul class="heads">${s.articles.map(headlineItem).join("")}</ul>`,
-  ].join("");
-  const extra = s.reports.length - shown;
-  const toggle = `${extra > 0 ? `${plural(extra, "more report")} · ` : ""}${plural(s.articles.length, "source")}`;
+  const before = s.earlier || { reports: 0, articles: 0 };       // in the "more" file, fetched when the card is opened
+  const extra = s.reports.length + before.reports - shown;
+  const toggle = `${extra > 0 ? `${plural(extra, "more report")} · ` : ""}${plural(sourceCount(s), "source")}`;
   const when = !active ? `last reported ${esc(fmtDayShort(s.last_updated))}` : s.first_seen < P.start ? `since ${esc(fmtDayShort(s.first_seen))}` : "";
-  const g = showGroup ? day.groups.find((x) => x.id === where(s)) : null;      // EU, NA, APAC... (site.yaml "short")
+  const g = showGroup && day.groups.length > 1 ? day.groups.find((x) => x.id === where(s)) : null;      // EU, NA, APAC... (site.yaml "short")
   const place = g ? `<span class="region" title="${esc(g.name)}">${esc(g.short || g.name)}</span>` : "";
   const n = (S.moreSeq = (S.moreSeq || 0) + 1);
 
@@ -298,17 +296,55 @@ function card(s, day, showGroup) {
         ${place || when ? `<span class="since">${[place, when.replace(/ /g, "\u00a0")].filter(Boolean).join("\u00a0·\u00a0")}</span>` : ""}${flags}</div>
       <button type="button" class="copy" data-copy="${esc(s.id)}" aria-label="Copy with sources" title="Copy the reports with their sources, as plain text">${icon("copy", "ic-s")}</button>
     </div>
-    <div class="more" id="more-${n}" hidden>${more}</div>
+    <div class="more" id="more-${n}" hidden></div>
   </article>`;
 }
 
-// Open a card's "more" panel (the footer button does the same).
-function openMore(cardEl, open = true) {
+// Every article a story has, those no longer listed included (article_count).
+const sourceCount = (s) => Math.max(s.article_count || 0, s.articles.length + (s.earlier ? s.earlier.articles : 0));
+
+// What opens under a card. `past`: the story's earlier reports and articles, once downloaded.
+function morePanel(s, P, past) {
+  const today = s.reports.filter((r) => r.date >= P.start);
+  const earlier = [...s.reports.filter((r) => r.date < P.start), ...(past ? past.reports : [])];
+  const articles = [...s.articles, ...(past ? past.articles : [])], hidden = sourceCount(s) - articles.length;
+  const waiting = s.earlier && !past;
+  return [
+    (s.dates || []).length ? `<p class="dates" title="Dates written in the articles themselves, found by code (not the AI)">Dates in the reporting: ${s.dates.map((d) =>
+      `${esc(fmtDayShort(d.date))} <span class="muted">(${plural(d.outlets, "outlet")})</span>`).join(" · ")}</p>` : "",
+    (s.names || []).length ? `<p class="dates" title="Threat groups, malware and vulnerabilities named in the headlines and reports, found by code (not the AI)">Named in the reporting: ${s.names.map((n) =>
+      `${n.url ? ext(n.url, esc(n.name)) : esc(n.name)}${n.kind === "CVE" ? "" : ` <span class="muted">(${esc(n.kind.toLowerCase())})</span>`}`).join(" · ")}</p>` : "",
+    today.length > 2 ? `<h4>All reports ${esc(P.label)}</h4><ul class="reports">${today.map((r) => reportLine(r, P)).join("")}</ul>` : "",
+    earlier.length || waiting ? `<h4>Earlier reporting</h4><ul class="reports">${earlier.map((r) => reportLine(r, { multi: true })).join("")}</ul>` : "",
+    past && past.missing ? `<p class="small muted">The earlier reporting is in the earlier days' briefs, from ${esc(fmtDayShort(s.first_seen))} on.</p>` : "",
+    `<h4>Original headlines</h4><ul class="heads">${articles.map(headlineItem).join("")}</ul>`,
+    waiting ? `<p class="small muted" role="status">Loading the earlier reporting…</p>`
+      : hidden > 0 ? `<p class="small muted">And ${plural(hidden, "older article")} not listed here.</p>` : "",
+  ].join("");
+}
+
+// A story's earlier reports and articles: one file per day, downloaded the first time a card needs it.
+async function earlierOf(s, day) {
+  const file = s.more || day.more;                 // kept for two weeks
+  if (!file) return { reports: [], articles: [], missing: true };
+  try { return (await getJSON(file))[s.id] || { reports: [], articles: [], missing: true }; }
+  catch (e) { return { reports: [], articles: [], missing: true }; }      // kept for two weeks: older days don't have it
+}
+
+// Open a card's "more" panel (the footer button does the same). It is built when first opened: hundreds
+// of cards with everything in them made the busiest pages slow, and most are never opened.
+async function openMore(cardEl, open = true) {
   const btn = cardEl && cardEl.querySelector(".more-toggle");
   const panel = btn && document.getElementById(btn.getAttribute("aria-controls"));
   if (!panel) return null;
   panel.hidden = !open;
   btn.setAttribute("aria-expanded", String(open));
+  if (open && !panel.childElementCount) {
+    const [s, day] = S.cards.get(cardEl.dataset.story), P = period(day), q = S.q.trim().toLowerCase();
+    panel.innerHTML = morePanel(s, P);
+    if (s.earlier) panel.innerHTML = morePanel(s, P, await earlierOf(s, day));
+    highlight(panel, q);
+  }
   return panel;
 }
 
@@ -353,9 +389,20 @@ async function copyText(text, btn) {
   setTimeout(() => { btn.innerHTML = old; }, 1500);
 }
 
+// A provider's own word for how far an incident is; anything not over yet stands out.
+const stageTag = (a) => (!a.stage ? "" : /resolved|completed|postmortem/.test(a.stage) ? ` <span class="muted">· ${esc(a.stage)}</span>`
+  : ` <span class="flag single">${esc(a.stage)}</span>`);
+
 function listRows(items) {
   return items.map((a) => `<div class="row"><span class="src">${esc(a.outlet)}<br>${fmtTime(a.published)}</span>
-    <span>${kindTag(a)}${ext(a.url, esc(a.title))}${a.similar ? ` <span class="muted">· and ${plural(a.similar, "similar headline")}</span>` : ""}</span></div>`).join("");
+    <span>${kindTag(a)}${ext(a.url, esc(a.title))}${a.similar ? ` <span class="muted">· and ${plural(a.similar, "similar headline")}</span>` : ""}${stageTag(a)}</span></div>`).join("");
+}
+
+// A story with nothing new: one line, leading to the brief of the day it was last reported.
+function quietRow(s, day) {
+  const dates = (S.index.sites[day.site] || {}).dates || [], d = s.last_updated;
+  const title = dates.includes(d) ? `<a href="#/${esc(day.site)}/${esc(d)}/${esc(regionPage(day, where(s)) || S.page)}/s-${esc(s.id)}">${esc(s.title)}</a>` : esc(s.title);
+  return `<li>${title} <span class="muted">· last reported ${esc(fmtDayShort(d))}</span></li>`;
 }
 
 // A group of stories: the ones with new reporting as cards, the quiet ones folded away.
@@ -364,8 +411,30 @@ function storyGrid(day, stories, P, showGroup) {
   let h = active.length ? `<div class="grid${S.compact ? " compact" : ""}">${active.map((s) => card(s, day, showGroup)).join("")}</div>`
                         : `<p class="muted">No new reporting ${P.since}.</p>`;
   if (quiet.length) h += `<details class="quiet"><summary>${plural(quiet.length, "story")} still tracked, no new reporting ${P.since}</summary>
-    <div class="grid">${quiet.map((s) => card(s, day, showGroup)).join("")}</div></details>`;
+    <ul class="mini mt8">${quiet.map((s) => quietRow(s, day)).join("")}</ul></details>`;
   return h;
+}
+
+// A page of sections picked by keywords (industries, topics): a row of buttons, then for each its stories
+// and its newest headlines. Items marked cyber: false (industries) are folded under `other`.
+function sections(day, P, list, o) {
+  if (!list.length) return null;
+  const byId = Object.fromEntries(day.stories.map((s) => [s.id, s])), SHOW = 12, one = list.length === 1;
+  const main = (x) => x.items.filter((a) => a.cyber !== false), rest = (x) => x.items.filter((a) => a.cyber === false);
+  const folded = (items, title) => `<details class="quiet"><summary>${title}</summary><div class="list mt8">${listRows(items)}</div></details>`;
+  let html = one ? "" : `<nav class="jump" aria-label="${o.label}">${list.map((x) =>
+    `<button type="button" data-goto="sec-${o.id}-${esc(x.id)}">${esc(x.name)} <span class="n">${main(x).length}</span></button>`).join("")}</nav>`;
+  html += list.map((x) => {
+    const cards = x.stories.map((id) => byId[id]).filter((s) => s && live(s)), items = main(x), others = rest(x);
+    let h = `<h2 id="sec-${o.id}-${esc(x.id)}">${esc(x.name)} <span class="count">${plural(items.length, "headline")} ${o.from} ${P.recent}</span></h2>`;
+    if (cards.length) h += `<h3 class="sub">Stories</h3><div class="grid${S.compact ? " compact" : ""}">${cards.map((s) => card(s, day, false)).join("")}</div>`;
+    if (items.length) h += `<h3 class="sub">Matching headlines</h3><div class="list">${listRows(items.slice(0, SHOW))}</div>`;
+    else h += `<p class="muted">Nothing matched ${P.since}. Keywords are in <code>${o.file}</code>.</p>`;
+    if (items.length > SHOW) h += folded(items.slice(SHOW), `Show ${items.length - SHOW} more`);
+    if (others.length) h += folded(others, `${o.other} (${others.length})`);
+    return h;
+  }).join("");
+  return { id: one ? `sec-${o.id}-${list[0].id}` : `sec-${o.id}s`, label: one ? list[0].name : o.label, html: `<div id="sec-${o.id}s"></div>${html}` };
 }
 
 // ── Blocks: each returns {id, label, html}. A page is a list of blocks (config: pages → show). ──
@@ -374,7 +443,7 @@ const BLOCKS = {
   bluf(day) {
     if (!day.bluf.length) return null;
     return { html: `<section class="bluf" aria-label="Bottom line up front"><p class="bluf-label">BLUF</p><ul>${day.bluf.map((b) =>
-      `<li><strong><button type="button" class="linklike" data-jump="${esc(b.story)}" title="Show this story">${esc(b.title)}</button>:</strong> ${md(b.text)}
+      `<li><strong><a class="linklike" href="${pageHref(S.page)}/s-${esc(b.story)}" data-jump="${esc(b.story)}" title="Show this story">${esc(b.title)}</a>:</strong> ${md(b.text)}
        ${b.kind === "headline" ? `<span class="via">(headline)</span>` : ""}</li>`).join("")}</ul></section>` };
   },
 
@@ -525,44 +594,106 @@ const BLOCKS = {
       <div class="list mt10">${listRows(items)}</div></details>` };
   },
 
-  // Many industries, so the block opens with a row of industry buttons (with counts),
-  // and each industry shows its newest 12 headlines with the rest folded under "Show more".
+  // Many industries, so the block opens with a row of industry buttons (with counts), and each
+  // industry shows its newest headlines with the rest folded under "Show more".
   industries(day, P) {
-    const inds = day.industries || [];
-    if (!inds.length) return null;
-    const byId = Object.fromEntries(day.stories.map((s) => [s.id, s]));
-    const SHOW = 12;
-    let html = inds.length > 1 ? `<nav class="jump" aria-label="Industries">${inds.map((ind) =>
-      `<button type="button" data-goto="sec-ind-${esc(ind.id)}">${esc(ind.name)} <span class="n">${ind.items.length}</span></button>`).join("")}</nav>` : "";
-    html += inds.map((ind) => {
-      const cards = ind.stories.map((id) => byId[id]).filter(Boolean);
-      let h = `<h2 id="sec-ind-${esc(ind.id)}">${esc(ind.name)} <span class="count">${plural(ind.items.length, "headline")} from all sources ${P.recent}</span></h2>`;
-      if (cards.length) h += `<h3 class="sub">Stories</h3><div class="grid">${cards.map((s) => card(s, day, false)).join("")}</div>`;
-      if (!ind.items.length) return h + `<p class="muted">Nothing matched ${P.since}. Keywords are in <code>config/cyber/industries.yaml</code>.</p>`;
-      h += `<h3 class="sub">Matching headlines, from every source</h3><div class="list">${listRows(ind.items.slice(0, SHOW))}</div>`;
-      if (ind.items.length > SHOW) h += `<details class="quiet"><summary>Show ${ind.items.length - SHOW} more</summary>
-        <div class="list mt8">${listRows(ind.items.slice(SHOW))}</div></details>`;
-      return h;
-    }).join("");
-    return { id: inds.length > 1 ? "sec-industries" : `sec-ind-${inds[0].id}`, label: inds.length > 1 ? "Industries" : inds[0].name,
-             html: `<div id="sec-industries"></div>${html}` };
+    return sections(day, P, day.industries || [], { id: "ind", label: "Industries", from: "from all sources", file: "config/cyber/industries.yaml",
+      other: "Other security and disruption news in this industry" });
+  },
+
+  // Cyber: the same by topic (ransomware, espionage, supply chain...).
+  topics(day, P) {
+    return sections(day, P, day.topics || [], { id: "topic", label: "Topics", from: "from news, research and government sources", file: "config/cyber/topics.yaml" });
+  },
+
+  // Threat groups and malware named in the cyber sources: a count of outlets, and where. No conclusions.
+  actors(day, P) {
+    const list = day.actors || [];
+    if (!day.actors) return null;
+    const id = "sec-actors";
+    let h = `<h2 id="${id}">Threat actors and malware in the news <span class="count">${plural(list.length, "name")} ${P.recent}, by number of outlets</span></h2>
+      <p class="page-meta mb12">Names found by code in the headlines and summaries of the cyber sources. Links lead to MITRE ATT&amp;CK, where a name is known there;
+        its other names count as the same line. A name in an article doesn't say who is behind an attack: read the article.</p>`;
+    if (!list.length) return { id, label: "Actors", html: h + `<p class="muted">No known names ${P.since}.</p>` };
+    h += `<div class="list">${list.map((x) => `<div class="row"><span class="src"><strong>${x.url ? ext(x.url, esc(x.name)) : esc(x.name)}</strong><br>${esc(x.kind)} · ${plural(x.outlets, "outlet")}</span>
+      <span>${x.articles.map((a) => `${ext(a.url, esc(a.title))} <span class="muted">(${esc(a.outlet)})</span>`).join("<br>")}
+        ${x.total > x.articles.length ? `<br><span class="muted">and ${plural(x.total - x.articles.length, "more headline")}</span>` : ""}</span></div>`).join("")}</div>`;
+    return { id, label: "Actors", html: h };
+  },
+
+  // Posts by ransomware and extortion groups on their own sites: counts only, from RansomLook.
+  claims(day) {
+    const x = day.incidents;
+    if (!x) return null;
+    const id = "sec-claims", c = x.claims, SHOW = 15;
+    let h = `<h2 id="${id}">Ransomware and extortion claims <span class="count">${c ? `${plural(c.posts, "post")} by ${plural(c.groups.length, "group")} in ${plural(c.days, "day")}` : "posts on the groups' own sites"}</span></h2>`;
+    if (!c) return { id, label: "Ransomware claims", html: h + `<p class="muted">Not read in this run${x.claims_error ? ` (${esc(x.claims_error)})` : ""}.</p>` };
+    const most = Math.max(1, ...c.groups.map((g) => g.posts));
+    const rows = (list) => list.map((g) => `<div class="row"><span class="src">${ext(g.url, esc(g.name))}</span>
+      <span><meter min="0" max="${most}" value="${g.posts}">${g.posts}</meter> ${plural(g.posts, "post")} <span class="muted">· latest ${esc(fmtDM(g.latest))}</span></span></div>`).join("");
+    h += `<p class="page-meta mb12">How often each group posted on its own leak site, counted by ${ext("https://www.ransomlook.io/", "RansomLook")} (CC BY 4.0). These are claims by
+      criminals, unverified, and naming organisations is part of their pressure, so no names are repeated here: follow the link for a group's posts.</p>
+      <div class="list">${rows(c.groups.slice(0, SHOW))}</div>`;
+    if (c.groups.length > SHOW) h += `<details class="quiet"><summary>Show ${c.groups.length - SHOW} more</summary><div class="list mt8">${rows(c.groups.slice(SHOW))}</div></details>`;
+    return { id, label: "Ransomware claims", html: h };
+  },
+
+  // Personal-data breaches newly listed by Have I Been Pwned.
+  breaches(day) {
+    const x = day.incidents;
+    if (!x) return null;
+    const id = "sec-breaches", list = x.breaches;
+    let h = `<h2 id="${id}">Breaches listed by Have I Been Pwned <span class="count">added in the last 30 days</span></h2>`;
+    if (!list) return { id, label: "Breaches", html: h + `<p class="muted">Not read in this run${x.breaches_error ? ` (${esc(x.breaches_error)})` : ""}.</p>` };
+    h += list.length ? `<div class="list">${list.map((b) => `<div class="row"><span class="src">${esc(fmtDM(b.added))}<br>${esc(b.domain || "")}</span>
+        <span>${ext(b.url, esc(b.name))}: ${Number(b.accounts || 0).toLocaleString("en-GB")} accounts${b.verified ? "" : ` <span class="flag single">unverified</span>`}
+        <span class="small muted">Breached ${esc(fmtDMY(b.breached) || "on an unknown date")}. ${esc(b.data.join(", "))}.</span></span></div>`).join("")}</div>`
+      : `<p class="muted">None added in the last 30 days.</p>`;
+    h += `<p class="page-meta mt8">Source: ${ext("https://haveibeenpwned.com/", "Have I Been Pwned")} (CC BY 4.0). "Breached" is when it happened, as far as is known; the date on the left is when it was listed.</p>`;
+    return { id, label: "Breaches", html: h };
+  },
+
+  // Vendors' own bulletins, folded by vendor: one update of a Linux distribution can be sixty lines.
+  bulletins(day, P) {
+    const list = (day.lists || []).find((l) => l.id === "advisories");
+    if (!list) return null;
+    const id = "sec-bulletins", by = new Map();
+    for (const a of list.items) by.set(a.outlet, [...(by.get(a.outlet) || []), a]);
+    const vendors = [...by.entries()].sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+    let h = `<h2 id="${id}">Vendor bulletins <span class="count">${plural(list.total ?? list.items.length, "bulletin")} from ${plural(vendors.length, "source")}, last ${plural(list.days || 1, "day")}</span></h2>`;
+    h += vendors.length ? vendors.map(([name, items]) => `<details class="quiet"><summary>${esc(name)} (${items.length})</summary>
+      <div class="list mt8">${listRows(items)}</div></details>`).join("") : `<p class="muted">No bulletins in this period.</p>`;
+    return { id, label: "Vendor bulletins", html: h };
   },
 
   vulns(day, P) {
     const v = day.vulns;
     if (!v) return null;
     const nvd = (cve) => `https://nvd.nist.gov/vuln/detail/${encodeURIComponent(cve)}`;
+    const product = (x) => esc((x.product || "").toLowerCase().startsWith((x.vendor || "\0").toLowerCase()) ? x.product : [x.vendor, x.product].filter(Boolean).join(" "));
+    // What the CVE record and EPSS say: "CVSS 9.8 critical · EPSS 99.8% · CISA: exploitation active"
+    const pct = (x) => (x >= 0.1 ? Math.round(x * 100) : (x * 100).toFixed(1));
+    const scores = (i, known) => (!i ? "" : [
+      i.cvss != null ? `<span class="sev ${esc((i.severity || "").toLowerCase())}" title="Severity score in the CVE record (CVSS ${esc(i.cvss_version || "")})">CVSS ${esc(i.cvss.toFixed(1))} ${esc((i.severity || "").toLowerCase())}</span>` : "",
+      i.epss != null ? `<span title="FIRST's estimate of the chance that this is exploited in the next 30 days (${esc(i.epss_date || "")})">EPSS ${pct(i.epss)}%</span>` : "",
+      known ? "" : i.exploitation === "active" ? `<span class="flag state" title="CISA's assessment in the CVE record">exploitation: active</span>`
+        : i.exploitation === "poc" ? `<span class="flag single" title="CISA's assessment in the CVE record">public proof of concept</span>` : "",
+    ].filter(Boolean).join(" · "));
     let h = `<h2 id="sec-vulns">Exploited vulnerabilities <span class="count">CISA KEV and CVEs in the news</span></h2>
       <h3 class="sub">Added to CISA's Known Exploited Vulnerabilities catalog ${P.recent}</h3>`;
-    h += v.kev_new.length ? `<div class="list">${v.kev_new.map((k) => `<div class="row"><span class="src">${ext(nvd(k.cve), esc(k.cve))}<br>added ${esc(k.date_added)}</span>
-        <span><strong>${esc(k.vendor)} ${esc(k.product)}</strong>: ${esc(k.name)}${k.ransomware === "Known" ? ` <span class="flag state">known ransomware use</span>` : ""}
-        <span class="small muted">${esc(k.description)} Federal fix deadline ${esc(k.due_date)}.</span></span></div>`).join("")}</div>`
+    h += v.kev_new.length ? `<div class="list">${v.kev_new.map((k) => `<div class="row"><span class="src">${ext(nvd(k.cve), esc(k.cve))}<br>added ${esc(fmtDM(k.date_added))}</span>
+        <span><strong>${esc(k.name)}</strong>${k.ransomware === "Known" ? ` <span class="flag state">known ransomware use</span>` : ""}
+        ${k.info ? `<span class="small scores">${scores(k.info, true)}</span>` : ""}
+        <span class="small muted">${esc(k.description)} US federal agencies must fix it by ${esc(fmtDMY(k.due_date))}.</span></span></div>`).join("")}</div>`
       : `<p class="muted">Nothing added ${P.since}.</p>`;
-    h += `<h3 class="sub">CVEs mentioned in the news ${P.recent}</h3>`;
+    h += `<h3 class="sub">CVEs in the news, research and advisories ${P.recent}</h3>`;
     h += v.in_news.length ? `<div class="list">${v.in_news.map((c) => `<div class="row"><span class="src">${ext(nvd(c.cve), esc(c.cve))}<br>${plural(c.outlets, "outlet")}</span>
-        <span>${c.kev ? `<span class="flag state">exploited (KEV since ${esc(c.kev.date_added)})</span> <strong>${esc(c.kev.vendor)} ${esc(c.kev.product)}</strong><br>` : ""}
+        <span>${c.info || c.kev ? `<strong>${product(c.info && c.info.product ? c.info : c.kev || {})}</strong>${c.info && c.info.title ? `: ${esc(c.info.title)}` : ""}
+          <span class="small scores">${[c.kev ? `<span class="flag state">exploited (KEV since ${esc(fmtDM(c.kev.date_added))})</span>` : "", scores(c.info, !!c.kev)].filter(Boolean).join(" · ")}</span>` : ""}
         ${c.articles.map((a) => `${ext(a.url, esc(a.title))} <span class="muted">(${esc(a.outlet)})</span>`).join("<br>")}</span></div>`).join("")}</div>`
       : `<p class="muted">No CVE numbers in the news ${P.since}.</p>`;
+    if (v.in_bulletins) h += `<p class="page-meta mt8">Another ${plural(v.in_bulletins, "CVE")} only in vendors' bulletins, below. CVSS and CISA's assessment come from the ${ext("https://www.cve.org/", "CVE")} record,
+      EPSS from ${ext("https://www.first.org/epss/", "FIRST")}.</p>`;
     return { id: "sec-vulns", label: "Exploited vulnerabilities", html: h };
   },
 
@@ -670,8 +801,8 @@ const BLOCKS = {
   geolinks(day) {
     const g = (day.markets || {}).geo || [];
     if (!g.length) return null;
-    const geo = S.days.geo;
-    const href = (s) => (geo ? hrefFor("geo", regionPage(geo, s.region) || pagesFor(geo)[0].id) : "#/geo");
+    const pages = sitePages("geo");
+    const href = (s) => (pages.length ? `${hrefFor("geo", pageOf(pages, s.region) || pages[0].id)}/s-${esc(s.id)}` : "#/geo");
     return { id: "sec-geolinks", label: "From the Geopolitical brief", html: `<h2 id="sec-geolinks">From the Geopolitical brief
       <span class="count">${plural(g.length, "story")} mentioning energy, trade, sanctions and other market topics</span></h2>
       <ul class="mini">${g.map((s) => `<li><a href="${href(s)}">${esc(s.title)}</a> <span class="muted">· ${s.label && s.label !== s.title ? `${esc(s.label)} · ` : ""}${plural(s.outlets_period || 0, "outlet")} · ${esc((s.terms || []).join(", "))}</span></li>`).join("")}</ul>` };
@@ -694,8 +825,8 @@ const BLOCKS = {
   list(day, P, section) {
     const list = (day.lists || []).find((l) => l.id === section);
     if (!list) return null;
-    const id = `sec-list-${section}`;
-    return { id, label: list.name, html: `<h2 id="${id}">${esc(list.name)} <span class="count">${plural(list.items.length, "headline")} from the last ${plural(list.days || 1, "day")}, straight from the feeds</span></h2>
+    const id = `sec-list-${section}`, shown = list.items.length, most = list.total ?? shown;
+    return { id, label: list.name, html: `<h2 id="${id}">${esc(list.name)} <span class="count">${most > shown ? `the newest ${shown} of ` : ""}${plural(most, "headline")} from the last ${plural(list.days || 1, "day")}, straight from the feeds</span></h2>
       ${list.items.length ? `<div class="list">${listRows(list.items)}</div>` : `<p class="muted">No headlines in this period.</p>`}` };
   },
 };
@@ -709,7 +840,10 @@ function pagesFor(day) {
   return [{ id: "brief", name: "Brief", show }];
 }
 
-// A link to a page of either site, keeping the current date when that site has it.
+// A site's pages, for the sidebar: from index.json, so the other sites' briefs needn't be downloaded.
+const sitePages = (site) => (S.index.sites[site] || {}).pages || (S.days[site] ? pagesFor(S.days[site]) : []);
+
+// A link to a page of any site, keeping the current date when that site has it.
 function hrefFor(site, page) {
   const info = S.index.sites[site];
   const d = S.range ? `/${S.range.from}..${S.range.to}` : info && info.dates.includes(S.date) ? `/${S.date}` : "";
@@ -727,11 +861,11 @@ function renderBlock(day, P, name) {
 function renderSidebar() {
   let h = "";
   for (const site of SITES) {
-    const day = S.days[site];
-    if (!day) continue;
+    const pages = sitePages(site);
+    if (!pages.length) continue;
     // No counts next to pages (less clutter); the page itself says what's new.
     h += `<p class="side-label">${esc(S.index.sites[site].label)}</p>`;
-    h += pagesFor(day).map((p) => {
+    h += pages.map((p) => {
       const here = S.site === site && S.page === p.id && !S.q.trim();
       return `<a href="${hrefFor(site, p.id)}"${here ? ' aria-current="page"' : ""}>${icon(p.icon || (PAGE_ICON[site] || {})[p.id])}
         <span class="label">${esc(p.name)}</span></a>`;
@@ -743,7 +877,7 @@ function renderSidebar() {
     ["sources", "Sources", "rss", fails ? `<span class="dot bad" role="img" aria-label="${fails} failing" title="${plural(fails, "feed")} failing"></span>` : ""],
     ["opencti", "OpenCTI", "link", ""]].map(([id, name, ic, n]) =>
     `<a href="#/${id}"${S.site === id ? ' aria-current="page"' : ""}>${icon(ic)}<span class="label">${name}</span>${n}</a>`).join("");
-  const day = S.days[S.site] || S.days.geo;
+  const day = S.days[S.site];
   if (day) {
     const removed = day.stats.removed ?? day.stats.removed_today ?? 0;
     h += `<p class="side-status">Updated ${esc(fmtTime(day.generated))}<br>${plural(day.stats.sources, "source")} · ${plural(removed, "sentence")} removed by checks</p>`;
@@ -760,6 +894,7 @@ function renderPage(day, page) {
     <h1>${first ? `${esc(label)} ${P.isRange ? `· ${plural(P.days, "day")}` : P.multi ? "catch-up" : "brief"}` : esc(page.name)}</h1>
     ${P.isRange ? `<p class="catchup">This view combines <strong>${plural(day.range.files, "daily brief")}</strong> from ${esc(P.range)}. Counts and reports cover the whole period.</p>`
       : P.multi ? `<p class="catchup">Catch-up: this brief covers <strong>${esc(P.range)}</strong>, so nothing reported in between is missed.</p>` : ""}`;
+  h += timeliness(day, P);
   const meta = first ? `${plural(day.stories.filter(fresh).length, "story")} with new reporting ${P.since} · ${plural(day.stats.reports ?? day.stats.reports_today, "attributed report")}
       · ${plural(day.stats.sources, "source")} · updated ${fmtTime(day.generated)}` : `Updated ${fmtTime(day.generated)}`;
   h += `<div class="pagebar"><p class="page-meta">${meta}</p>
@@ -776,12 +911,27 @@ function renderPage(day, page) {
   h += blocks.map((b) => b.html).join("") || `<p class="empty">Nothing on this page yet.</p>`;
 
   view.innerHTML = h;
+  view.querySelector(".viewswitch").hidden = !view.querySelector(".grid");      // cards or a list: only where there are stories
   fold(view, `${day.site}:${page.id}`);
   wire();
   fillHeadlines(day);
   const removed = day.stats.removed ?? day.stats.removed_today;
   $("footer-stats").textContent = removed
     ? `${P.multi ? "In this period" : "Today"} the guardrails removed ${plural(removed, "AI-written sentence")} that failed the checks.` : "";
+}
+
+// Say so when a brief is late, or when a past day's last run came early: GitHub sometimes skips scheduled
+// runs, and a page that ends at 06:00 must not pass for the whole day.
+const LATE_HOURS = 6, DAY_ENDS = 18;
+function timeliness(day, P) {
+  const made = new Date(day.generated);
+  if (P.isRange || isNaN(made)) return "";
+  const dates = S.index.sites[day.site].dates, hours = Math.floor((Date.now() - made) / 36e5);
+  if (day.date === dates[0]) {
+    return hours >= LATE_HOURS ? `<p class="catchup">The last run was <strong>${plural(hours, "hour")} ago</strong>, at ${esc(fmtTime(day.generated))}. Runs are due every 3 hours; newer reporting isn't here yet.</p>` : "";
+  }
+  return day.generated.slice(0, 10) === day.date && made.getUTCHours() < DAY_ENDS
+    ? `<p class="catchup">The last run of this day was at <strong>${esc(fmtTime(day.generated))}</strong>: what was reported later is in the next brief.</p>` : "";
 }
 
 // ── Foldable sections ─────────────────────────────────────────────────────
@@ -865,21 +1015,29 @@ function wire() {
   // Clicking a BLUF title scrolls to its card and opens it.
   view.querySelectorAll("[data-jump]").forEach((a) => a.addEventListener("click", (e) => {
     e.preventDefault();
-    const cards = view.querySelectorAll(`[data-story="${CSS.escape(a.dataset.jump)}"]`);
-    const target = cards[cards.length - 1];
-    if (target) { reveal(target); target.scrollIntoView({ behavior: "smooth", block: "start" }); openMore(target); }
+    showStory(a.dataset.jump, "smooth");
   }));
   // A card's footer button: show or hide everything else about the story.
   view.querySelectorAll(".more-toggle").forEach((b) => b.addEventListener("click", () => {
     openMore(b.closest(".card"), b.getAttribute("aria-expanded") !== "true");
   }));
   // "Wider story": open this card's earlier reporting and bring it into view.
-  view.querySelectorAll("[data-wider]").forEach((b) => b.addEventListener("click", () => {
-    const more = openMore(b.closest(".card"));
+  view.querySelectorAll("[data-wider]").forEach((b) => b.addEventListener("click", async () => {
+    const more = await openMore(b.closest(".card"));
     if (!more) return;
     const h = [...more.querySelectorAll("h4")].find((x) => x.textContent.startsWith("Earlier")) || more;
     h.scrollIntoView({ behavior: "smooth", block: "nearest" });
   }));
+}
+
+// Scroll to a story's card and open it (the last one, when the page shows it twice). False if it isn't here.
+function showStory(id, behavior = "auto") {
+  const cards = view.querySelectorAll(`[data-story="${CSS.escape(id)}"]`), target = cards[cards.length - 1];
+  if (!target) return false;
+  reveal(target);
+  target.scrollIntoView({ behavior, block: "start" });
+  openMore(target);
+  return true;
 }
 
 // Per-country headlines come from their own file, downloaded only when a page needs them.
@@ -901,14 +1059,20 @@ async function headlinesFor(day) {
   return out;
 }
 
-async function fillHeadlines(day) {
-  const slots = view.querySelectorAll("[data-heads]");
-  if (!slots.length) return;
+// Each country's list is filled when it is opened (some start open), so the file isn't fetched for nothing.
+function fillHeadlines(day) {
   const C = day.countries || {};
-  const byCountry = (await headlinesFor(day)) || {};
-  slots.forEach((el) => {
+  const fill = async (el) => {
+    if (el.dataset.filled) return;
+    el.dataset.filled = "1";
+    const byCountry = (await headlinesFor(day)) || {};
     const items = byCountry[el.dataset.heads] || (C[el.dataset.heads] || {}).heads || [];   // older files kept them inline
     el.innerHTML = items.length ? listRows(items) : `<div class="row"><span class="muted">Couldn't load these headlines.</span></div>`;
+  };
+  view.querySelectorAll("details.heads").forEach((d) => {
+    const el = d.querySelector("[data-heads]");
+    if (d.open) fill(el);
+    d.addEventListener("toggle", () => { if (d.open) fill(el); });
   });
 }
 
@@ -919,14 +1083,15 @@ async function renderSearch(day, q) {
   const byCountry = (await headlinesFor(day)) || {};
   const seen = new Set(), heads = [];
   for (const a of [...day.stories.flatMap((s) => s.articles), ...(day.lists || []).flatMap((l) => l.items),
-                   ...(day.industries || []).flatMap((i) => i.items), ...(day.commentary || []), ...Object.values(byCountry).flat()]) {
+                   ...(day.industries || []).flatMap((i) => i.items), ...(day.topics || []).flatMap((t) => t.items), ...(day.commentary || []),
+                   ...Object.values(byCountry).flat()]) {
     if (!seen.has(a.url) && (a.title + " " + a.outlet).toLowerCase().includes(q)) { seen.add(a.url); heads.push(a); }
   }
   heads.sort((a, b) => (b.published || "").localeCompare(a.published || ""));
   let h = `<p class="kicker">${esc(label.toUpperCase())} · ${esc(fmtDate(day.date).toUpperCase())}</p>
     <h1>Search: “${esc(S.q.trim())}”</h1>
     <p class="page-meta">${plural(stories.length, "story")} and ${plural(heads.length, "headline")} across every ${esc(label)} page</p>`;
-  if (stories.length) h += `<h2>Stories</h2><div class="grid${S.compact ? " compact" : ""}">${stories.map((s) => card(s, day, true)).join("")}</div>`;
+  if (stories.length) h += `<h2>Stories</h2>${storyGrid(day, stories, period(day), true)}`;
   if (heads.length) h += `<h2>Headlines</h2><div class="list">${listRows(heads.slice(0, 150))}</div>`;
   if (!stories.length && !heads.length) h += `<p class="empty">Nothing matches on this day.</p>`;
   h += `<h2 id="sec-past">Earlier days <span class="count">stories from the last 30 daily briefs</span></h2>
@@ -973,7 +1138,7 @@ async function renderWatch() {
     const byCountry = site === "geo" ? (await headlinesFor(day)) || {} : {};
     const seen = new Set(day.stories.flatMap((s) => s.articles.map((a) => a.url))), heads = [];
     for (const a of [...(day.lists || []).flatMap((l) => l.items), ...(day.industries || []).flatMap((i) => i.items),
-                     ...(day.commentary || []), ...Object.values(byCountry).flat()]) {
+                     ...(day.topics || []).flatMap((t) => t.items), ...(day.commentary || []), ...Object.values(byCountry).flat()]) {
       if (!seen.has(a.url) && hit(a.title)) { seen.add(a.url); heads.push(a); }
     }
     heads.sort(newestFirst);
@@ -1070,7 +1235,7 @@ async function renderOpenCTI() {
   const files = (info && info.files) || {};
   const FEEDS = [
     ["cyber.xml", "Cyber stories", "One item per story per day with new reporting: attributed sentences with source links, and the original headlines", "RSS Feed → a Report per item"],
-    ["geo.xml", "Geopolitical stories", "The same for geopolitical stories, with region and countries (about 25 a day)", "RSS Feed → a Report per item"],
+    ["geo.xml", "Geopolitical stories", "The same for geopolitical stories, with region and countries (at most 60 a day)", "RSS Feed → a Report per item"],
     ["iocs.csv", "IOCs", `Indicators from the last ${info ? info.days : 3} days, real values (${esc(((info && info.ioc_types) || []).join(", ") || "hashes, IPs, domains")})`, "CSV Feed + CSV mapper → observables"],
     ["vulnerabilities.csv", "Vulnerabilities", "CVEs added to CISA KEV, and CVEs in the news", "CSV Feed + CSV mapper → Vulnerabilities"],
     ["cyber-stix.json", "STIX 2.1 bundle", "Indicators (with patterns), malware families, research reports and vulnerabilities, in the standard format", "Import as a file (no mapper needed)"],
@@ -1155,20 +1320,33 @@ const newestFirst = (a, b) => (b.published || "").localeCompare(a.published || "
 
 function mergeDays(days, from, to) {
   const last = days[days.length - 1];
-  const byId = new Map();
-  for (const d of days) for (const s of d.stories) byId.set(s.id, s);         // the newest version wins
+  // A daily file holds that day's reporting (files from before December 2026: everything up to it), so a
+  // story is put back together from the days it was in the news.
+  const versions = new Map();
+  for (const d of days) for (const s of d.stories) {
+    if (!versions.has(s.id)) versions.set(s.id, []);
+    versions.get(s.id).push([s, d]);
+  }
   const tracked = new Set(last.stories.map((s) => s.id));
-  const stories = [...byId.values()].filter((s) => tracked.has(s.id) || s.last_updated >= from).map((s) => {
-    const arts = s.articles.filter((a) => (a.added || "") >= from);
-    const reps = s.reports.filter((r) => r.date >= from);
-    const also = s.reports.flatMap((r) => (r.also || []).filter((x) => (x.date || "") >= from));
+  const stories = [...versions.values()].map((all) => {
+    const told = all.filter(([s]) => s.articles.length || s.reports.length);          // not just "still tracked"
+    if (!told.length) return all[all.length - 1][0];
+    const [s] = told[told.length - 1], [firstOne, firstDay] = told[0];
+    const reports = unionBy(told.map(([x]) => x.reports).reverse(), (r) => r.date + r.text).sort((a, b) => b.date.localeCompare(a.date));
+    const articles = unionBy(told.map(([x]) => x.articles).reverse(), (a) => a.url).sort(newestFirst);
+    const arts = articles.filter((a) => (a.added || "") >= from), reps = reports.filter((r) => r.date >= from);
+    const also = reports.flatMap((r) => (r.also || []).filter((x) => (x.date || "") >= from));
     const outlets = new Set([...arts.map((a) => a.outlet), ...reps.flatMap((r) => r.outlets || []), ...also.map((x) => x.outlet)]);
     const regions = new Set(arts.map((a) => a.region).filter(Boolean));
-    return { ...s, status: s.first_seen >= from ? "new" : reps.length ? "updated" : s.last_updated >= from ? "covered" : "unchanged",
-             outlets_period: outlets.size, articles_period: arts.length, single_source: outlets.size === 1,
+    const count = Math.max(outlets.size, ...told.filter(([x]) => live(x)).map(([x]) => x.outlets_period || 0));
+    return { ...s, reports, articles, earlier: firstOne.earlier, more: firstDay.more,
+             status: s.first_seen >= from ? "new" : reps.length ? "updated" : s.last_updated >= from ? "covered" : "unchanged",
+             outlets_period: count, articles_period: arts.length, single_source: count === 1,
              reach: regions.size || s.reach || 0, regions: regions.size ? [...regions].sort() : s.regions,
              state_media_only: arts.length > 0 && arts.every((a) => a.type === "state-media") };
-  }).sort((a, b) => (b.reach || 0) - (a.reach || 0) || b.outlets_period - a.outlets_period || b.articles_period - a.articles_period || b.article_count - a.article_count);
+  }).filter((s) => tracked.has(s.id) || s.last_updated >= from)
+    .sort((a, b) => (b.reach || 0) - (a.reach || 0) || (b.outlets_period || 0) - (a.outlets_period || 0)
+      || (b.articles_period || 0) - (a.articles_period || 0) || (b.article_count || 0) - (a.article_count || 0));
   const active = stories.filter(fresh);
   const worldwide = last.worldwide ? stories.filter((s) => live(s) && (s.reach || 0) >= 3).slice(0, 12).map((s) => s.id) : undefined;
   const bluf = active.slice(0, 5).map((s) => {
@@ -1178,13 +1356,27 @@ function mergeDays(days, from, to) {
     return a ? { story: s.id, title: s.title, kind: "headline", text: `[${a.outlet}](${a.url}): ${a.title}` } : null;
   }).filter(Boolean);
   const lists = (last.lists || []).map((l) => ({ ...l, days: daysBetween(from, to),
-    items: unionBy(days.map((d) => ((d.lists || []).find((x) => x.id === l.id) || {}).items), (x) => x.url).sort(newestFirst).slice(0, 150) }));
+    items: unionBy(days.map((d) => ((d.lists || []).find((x) => x.id === l.id) || {}).items), (x) => x.url).sort(newestFirst).slice(0, 300) }))
+    .map((l) => ({ ...l, total: l.items.length }));
   const ids = new Set(stories.filter(live).map((s) => s.id));
-  const industries = (last.industries || []).map((ind) => {
-    const all = days.map((d) => (d.industries || []).find((x) => x.id === ind.id) || { items: [], stories: [] });
-    return { ...ind, items: unionBy(all.map((x) => x.items), (x) => x.url).sort(newestFirst).slice(0, 100),
-             stories: [...new Set(all.flatMap((x) => x.stories))].filter((id) => ids.has(id)) };
+  const joined = (key) => (last[key] || []).map((x) => {                     // industries and topics
+    const all = days.map((d) => (d[key] || []).find((y) => y.id === x.id) || { items: [], stories: [] });
+    return { ...x, items: unionBy(all.map((y) => y.items), (a) => a.url).sort(newestFirst).slice(0, 100),
+             stories: [...new Set(all.flatMap((y) => y.stories))].filter((id) => ids.has(id)) };
   });
+  const industries = joined("industries"), topics = joined("topics");
+  let actors = null;
+  if (last.actors) {
+    const named = new Map();
+    for (const d of days) for (const x of d.actors || []) {
+      const m = named.get(x.name) || { ...x, outlets: 0, total: 0, articles: [] };
+      m.outlets = Math.max(m.outlets, x.outlets);
+      m.total += x.total;
+      m.articles = unionBy([x.articles, m.articles], (a) => a.url).slice(0, 6);
+      named.set(x.name, m);
+    }
+    actors = [...named.values()].sort((a, b) => b.outlets - a.outlets || b.total - a.total);
+  }
   let vulns = null;
   if (last.vulns) {
     const news = new Map();
@@ -1192,6 +1384,7 @@ function mergeDays(days, from, to) {
       const m = news.get(c.cve) || { ...c, articles: [] };
       m.outlets = Math.max(m.outlets, c.outlets);
       m.kev = m.kev || c.kev;
+      m.info = c.info || m.info;
       m.articles = unionBy([m.articles, c.articles], (a) => a.url).slice(0, 3);
       news.set(c.cve, m);
     }
@@ -1228,7 +1421,7 @@ function mergeDays(days, from, to) {
     }
   }
   return { ...last, date: to, window: { days: daysBetween(from, to), start: from }, range: { from, to, files: days.length },
-           stories, top: active.slice(0, 5).map((s) => s.id), worldwide, bluf, lists, industries, vulns, iocs, commentary, countries,
+           stories, top: active.slice(0, 5).map((s) => s.id), worldwide, bluf, lists, industries, topics, actors, vulns, iocs, commentary, countries,
            headlines: days.map((d) => d.headlines).filter(Boolean),
            stats: { sources: last.stats.sources, reports: stories.reduce((t, s) => t + s.reports.filter((r) => r.date >= from).length, 0),
                     removed: days.reduce((t, d) => t + (d.stats.removed ?? d.stats.removed_today ?? 0), 0),
@@ -1239,12 +1432,20 @@ function sumCoverage(list) {
   if (!list.length) return null;
   const out = {};
   for (const c of list) for (const [k, v] of Object.entries(c)) if (typeof v === "number") out[k] = (out[k] || 0) + v;
+  out.waiting = list[list.length - 1].waiting;          // left for the next run: doesn't add up
   return out;
 }
 
-// Load both sites' brief (the sidebar shows both): one date, or a range merged into one view.
-async function loadDays() {
-  await Promise.all(SITES.map(async (site) => {
+// One daily file. A story with nothing new has only a title and dates in it: give it empty lists.
+async function getDay(site, date) {
+  const day = await getJSON(`data/${site}/${date}.json`);
+  for (const s of day.stories) { s.reports = s.reports || []; s.articles = s.articles || []; }
+  return day;
+}
+
+// Load these sites' briefs: one date, or a range merged into one view.
+async function loadDays(sites) {
+  await Promise.all(sites.map(async (site) => {
     const info = S.index.sites[site];
     if (!info || !info.dates.length) return;
     try {
@@ -1252,13 +1453,13 @@ async function loadDays() {
         const key = `range:${site}:${S.range.from}..${S.range.to}`;
         const dates = info.dates.filter((d) => d >= S.range.from && d <= S.range.to).sort();
         if (dates.length) {
-          if (!S.cache.has(key)) S.cache.set(key, mergeDays(await Promise.all(dates.map((d) => getJSON(`data/${site}/${d}.json`))), S.range.from, S.range.to));
+          if (!S.cache.has(key)) S.cache.set(key, mergeDays(await Promise.all(dates.map((d) => getDay(site, d))), S.range.from, S.range.to));
           S.days[site] = S.cache.get(key);
           return;
         }
       }
       const d = info.dates.includes(S.date) ? S.date : info.dates[0];
-      S.days[site] = await getJSON(`data/${site}/${d}.json`);
+      S.days[site] = await getDay(site, d);
     } catch (e) { delete S.days[site]; }
   }));
 }
@@ -1396,7 +1597,9 @@ async function route() {
   }
   loading(true);
   try {
-    await loadDays();
+    // Only this page's site (the sidebar comes from index.json); the watchlist looks at all of them.
+    const known = SITES.every((x) => !S.index.sites[x] || S.index.sites[x].pages);
+    await loadDays(site === "watch" || !known ? SITES : ref ? [] : [site]);
   } finally {
     loading(false);
   }
@@ -1435,6 +1638,7 @@ async function route() {
   if (q) return renderSearch(S.day, q);
   renderPage(S.day, current);
   focusPage();
+  if (anchor.startsWith("s-") && showStory(anchor.slice(2))) return;
   const target = anchor && document.getElementById(anchor);
   if (target) { reveal(target); target.scrollIntoView({ block: "start" }); } else window.scrollTo(0, 0);
 }

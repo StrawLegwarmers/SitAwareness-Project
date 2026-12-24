@@ -6,7 +6,7 @@ re-run.
 
 ## Downloading
 
-- **Sixteen feeds at a time,** each with a 20-second timeout and a 15 MB size limit (a bigger
+- **Thirty-two feeds at a time,** each with a 20-second timeout and a 15 MB size limit (a bigger
   response is a mistake or an attack, and is stopped while downloading).
 - **Conditional requests.** Each feed's `ETag` and `Last-Modified` are remembered; an unchanged feed
   answers "not modified" and nothing is downloaded.
@@ -25,8 +25,12 @@ re-run.
   (`utm_*`, `traffic_source` and similar) and fragments removed. Only `http` and `https` links are
   accepted, so a malicious `javascript:` link can never be stored.
 - Google News search items are unwrapped to the real publisher and headline.
-- Missing dates become the time first seen; future dates are clamped to now.
-- Each item is labelled **news, opinion or analysis** (below).
+- Missing dates become the time first seen; future dates are clamped to now. The first time a feed is
+  read, its undated items are only remembered: they can be years old.
+- A source can leave out headlines (`skip: [words]`) or keep only one subject (`about: security`).
+- Each item is labelled **news, opinion, analysis or round-up** (below). Round-ups (podcasts, a week in
+  review, "CISA Adds Two Known Exploited Vulnerabilities") stay in the headline lists and are never
+  part of a story: one headline about five events would tie the five together.
 
 ## Duplicates
 

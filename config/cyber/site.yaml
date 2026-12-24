@@ -17,40 +17,76 @@ ignore: >-
 topics: [cyber, security, infrastructure, technology-policy, justice, crime, conflict, diplomacy, disaster,
          politics, business-strategic]
 
-# Cyber has one group that sees news, intel and aviation together, because the same campaign
-# is often reported by a vendor blog AND the press. "advisories" is deliberately NOT here:
-# vendor bulletins and vulnerability databases are high-volume, one-line items (Microsoft's
+# Cyber has one group that sees news, intel, gov and aviation together, because the same campaign
+# is often reported by a vendor blog, an agency AND the press. "advisories" and "status" are
+# deliberately NOT here: vendor bulletins and status pages are high-volume, one-line items (Microsoft's
 # feed alone carries thousands), so they're shown as plain lists instead of going to the AI.
 groups:
-  - {id: all, name: Cyber, sections: [news, intel, aviation]}
+  - {id: all, name: Cyber, sections: [news, intel, gov, aviation]}
+
+# Everyday words of security headlines: they say what kind of event it is, not which one. Two headlines
+# (or a headline and a story) that share only these are not about the same thing: "Critical Apache Flaw
+# Lets Hackers Execute Code" and "Critical Drupal Flaw Lets Hackers Execute Code" are two events. They count
+# a quarter when code compares headlines (pipeline/cluster.py). Endings don't matter (attack, attacks,
+# attacked), names of products, companies, people and groups don't belong here.
+everyday_words: [
+  attack, attacker, attempted, hack, hacker, breach, incident, threat, actor, campaign, gang, group, operator, victim, target, researcher,
+  cyber, cyberattack, cyber-attack, cybersecurity, security, critical, severe, severity, high-severity, max-severity, maximum-severity, cvss,
+  flaw, bug, vulnerability, vulnerabilities, weakness, zero-day, zero, 0-day, days, unpatched, patch, fix, fixes, fixed, fixing, update, emergency, urgent, urge,
+  exploit, exploitation, active, wild, abuse, compromise, compromised, bypass, authentication, authenticated, unauthenticated, login, credential, password,
+  remote, code, execution, execute, execut, arbitrary, command, run, injection, rce, memory, corruption, root, access, gain, privilege, escalation, lets, escalate, admin, administrator,
+  takeover, hijack, full, control, let, allow, enable, could, malware, ransomware, infostealer, stealer, backdoor, trojan, spyware, phishing, fake, malicious, deploy, spread, hide,
+  steal, stolen, theft, data, leak, expose, exposed, exposure, disclose, disclosed, confirm, warn, claim, add, known, catalog, customer, user, account, personal, information, record, million,
+  system, server, service, software, device, network, website, site, online, offline, app, package, tool, tied, linked, third-party, organization, organisation, company, companies, firm, impact,
+  vulnérabilité, faille, critique, cyberattaque, Schwachstelle, Sicherheitslücke, Cyberangriff, ciberataque, vulnerabilidad]
+
+# AI calls per run: the news here is far less than on the Geopolitical site.
+ai: {max_calls: 5}
 
 # Headline lists, straight from the feeds (no AI).
 #   section: which sources (the 'section' field in sources.yaml)
 #   days:    how far back to look
 #   limit:   most items to show
+#   match:   only what industries.yaml calls a security or disruption item of this industry
+#   hide:    headlines with these words are left out (product news and housekeeping)
 lists:
-  - {section: intel,      name: Vendor intelligence,        days: 7, limit: 60}   # vendor and lab research
-  - {section: news,       name: Global intelligence,        days: 2, limit: 60}   # cyber news outlets
-  - {section: aviation,   name: Aviation trade press,       days: 3, limit: 40}
-  - {section: advisories, name: Advisories and bulletins,   days: 2, limit: 60}
+  - {section: gov,        name: Government and CERTs,       days: 7, limit: 120}  # agencies, CERTs, police
+  - {section: intel,      name: Vendor intelligence,        days: 4, limit: 150,  # vendor and lab research
+     hide: [introducing, introduces, announcing, announces, now available, generally available, webinar, named a leader, Gartner, Forrester,
+            magic quadrant, partnership, new feature*, milestones, wrapped, year in review, award*, meet the, product update*, release notes, roadmap]}
+  - {section: news,       name: Global intelligence,        days: 2, limit: 150}  # cyber news outlets
+  - {section: aviation,   name: "Aviation trade press: security and safety", days: 3, limit: 60, match: aviation}
+  - {section: advisories, name: Vendor bulletins,           days: 2, limit: 300}
+  - {section: status,     name: Service status,             days: 3, limit: 80}   # outages, from the providers
 
 # The sidebar. One line per page, in order. "show" lists what the page contains,
 # top to bottom:
 #   bluf        Bottom line up front          top          Most reported (cards)
 #   stories     every story, by group         commentary   Opinion and analysis pieces
-#   industries  industry sections (industries.yaml)
-#   vulns       CISA KEV and CVEs in the news iocs         new indicators of compromise
-#   quality     collection and checks: articles collected, events found, reports kept and removed
+#   topics      stories and headlines by topic: ransomware, breaches, espionage... (topics.yaml)
+#   actors      threat groups and malware named in the news (actors.yaml and MITRE ATT&CK)
+#   claims      posts by ransomware groups on their own sites, counted (RansomLook)
+#   breaches    breaches newly listed by Have I Been Pwned
 #   secincidents  cybersecurity incidents US-listed companies disclosed to the SEC (8-K Item 1.05; Markets data)
+#   vulns       CISA KEV and CVEs in the news, with CVSS, EPSS and CISA's exploitation status
+#   bulletins   vendors' own bulletins, by vendor (the "advisories" list)
+#   iocs        new indicators of compromise
+#   industries  industry sections (industries.yaml)
+#   quality     collection and checks: articles collected, events found, reports kept and removed
 #   list:<section>  one of the headline lists above
 # "icon" is the picture in the sidebar (names: see config/geo/site.yaml).
 # Add, remove or reorder pages freely; ids may only use a-z, 0-9 and "-".
 pages:
-  - {id: brief,    name: Brief,                    icon: brief,       show: [bluf, top, stories, commentary, quality]}
-  - {id: industry, name: Industry Intelligence,    icon: briefcase,   show: [industries, list:aviation]}
-  - {id: threats,  name: IoCs and Vulnerabilities, icon: fingerprint, show: [vulns, secincidents, iocs, list:advisories]}
-  - {id: vendor,   name: Vendor Intelligence,      icon: flask,       show: [list:intel]}
-  - {id: global,   name: Global Intelligence,      icon: broadcast,   show: [list:news]}
+  - {id: brief,     name: Brief,                        icon: brief,       show: [bluf, top, stories, commentary, quality]}
+  - {id: topics,    name: Threats by Topic,             icon: list,        show: [topics]}
+  - {id: incidents, name: Ransomware and Breaches,      icon: lock,        show: [claims, breaches, secincidents]}
+  - {id: actors,    name: Threat Actors and Malware,    icon: spy,         show: [actors]}
+  - {id: threats,   name: IoCs and Vulnerabilities,     icon: fingerprint, show: [vulns, iocs, bulletins]}
+  - {id: industry,  name: Industry Intelligence,        icon: briefcase,   show: [industries, list:aviation]}
+  - {id: gov,       name: Government and CERTs,         icon: bank,        show: [list:gov]}
+  - {id: vendor,    name: Vendor Intelligence,          icon: flask,       show: [list:intel]}
+  - {id: global,    name: Global Intelligence,          icon: broadcast,   show: [list:news]}
+  - {id: status,    name: Service Status,               icon: pulse,       show: [list:status]}
 
 # Research from these sources can become a story ON ITS OWN, before any other outlet covers it:
 # a new campaign or threat-actor report from a major lab, or a government advisory, is news.
@@ -73,6 +109,30 @@ single_source_stories:
   - The DFIR Report
   - OpenSourceMalware                 # software supply-chain research
   - Google Project Zero
+  - Elastic Security Labs
+  - Zscaler ThreatLabz
+  - Volexity
+  - Huntress
+  - watchTowr Labs
+  - GreyNoise
+  - VulnCheck
+  - Socket
+  - ReversingLabs
+  - Datadog Security Labs
+  - Cloudforce One                    # Cloudflare's threat research
+  - Bitdefender Labs
+  - Sekoia
+  - Silent Push
+  - AhnLab ASEC
+  - ThreatFabric
+  - Citizen Lab
+  - Amnesty Security Lab
+  - NCSC UK
+  - CERT-EU Threat Intelligence
+  - CERT-FR Alerts
+  - CERT-FR Threat Reports
+  - JPCERT/CC Eyes
+  - FBI IC3 Cyber Advisories
   - CISA Advisories
   - CISA Analysis Reports
 # ...but not their product news: a headline with one of these words is never a story on its own.

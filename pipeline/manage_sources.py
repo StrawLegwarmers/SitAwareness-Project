@@ -40,6 +40,7 @@ WHERE = {"global": ("geo", "region", "global"), "europe": ("geo", "region", "eur
          "middle east & north africa": ("geo", "region", "mena"), "latin america & caribbean": ("geo", "region", "latam"),
          "africa": ("geo", "region", "africa"), "cyber: news": ("cyber", "section", "news"),
          "cyber: vendor research (intel)": ("cyber", "section", "intel"), "cyber: aviation": ("cyber", "section", "aviation"),
+         "cyber: government and certs": ("cyber", "section", "gov"), "cyber: service status": ("cyber", "section", "status"),
          "cyber: advisories": ("cyber", "section", "advisories")}
 WHERE.update({v[2]: v for v in list(WHERE.values())})          # the short ids work too (europe, namerica, news...)
 WHERE.update({"markets: news": ("markets", "section", "news"), "markets: official": ("markets", "section", "official"),

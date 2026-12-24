@@ -6,7 +6,10 @@ Usage:
   python pipeline/markets_data.py --show    # also print what was fetched
 
 What it collects. Each part stands alone: one failing source never stops the others, and a value
-that couldn't be fetched is shown as "not available", never as zero or as yesterday's number.
+that couldn't be fetched is shown as "not available", never as zero or as yesterday's number. A server
+that is busy is asked again, and the Treasury and the ECB each publish their numbers at a second address,
+which is read when the first fails (24 November to 23 December 2026: no Treasury yields on 4 days, no
+euro exchange rates on 4).
 
   rates     US Treasury par yields (US Treasury), SOFR and EFFR (New York Fed), the euro short-term
             rate and euro reference exchange rates (ECB), WTI, Brent and Henry Hub spot prices (EIA).
@@ -57,11 +60,33 @@ def contact() -> str | None:
     return value if EMAIL_RE.match(value) else None
 
 
+RETRY_WAITS = (2, 8)    # seconds before a second and a third try, when a server is busy or doesn't answer
+
+
 def get(url: str, contact_email: str | None = None, **kw) -> requests.Response:
     ua = f"SitAwareness-Project {contact_email}" if contact_email else UA
-    r = requests.get(url, headers={"User-Agent": ua, "Accept-Encoding": "gzip, deflate"}, timeout=TIMEOUT, **kw)
-    r.raise_for_status()
-    return r
+    for wait in (*RETRY_WAITS, None):
+        try:
+            r = requests.get(url, headers={"User-Agent": ua, "Accept-Encoding": "gzip, deflate"}, timeout=TIMEOUT, **kw)
+            if wait is None or (r.status_code != 429 and r.status_code < 500):
+                r.raise_for_status()
+                return r
+        except (requests.ConnectionError, requests.Timeout):
+            if wait is None:
+                raise
+        time.sleep(wait)
+
+
+def first_that_works(*ways):
+    """The result of the first of these functions that works and finds something. If none does, the first one's problem."""
+    problem = None
+    for way in ways:
+        try:
+            if found := way():
+                return found
+        except Exception as ex:
+            problem = problem or ex
+    raise problem or ValueError("no data")
 
 
 def why(ex: Exception) -> str:
@@ -99,22 +124,43 @@ def row(group, name, unit, obs, source, url, error=None) -> dict:
     return out
 
 
+TREASURY_DATA = "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+
+
+def treasury_csv() -> dict[str, dict[str, float]]:
+    """{date: {"10 Yr": 4.1, ...}} from the Treasury's CSV file of the year (in January, of last year too)."""
+    out = {}
+    for year in (date.today().year, date.today().year - 1):
+        text = get(f"{TREASURY_DATA}daily-treasury-rates.csv/{year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={year}&page&_format=csv").text
+        for r in csv.DictReader(io.StringIO(text)):
+            m, d, y = r["Date"].split("/")             # "11/12/2026"
+            out[f"{y}-{int(m):02d}-{int(d):02d}"] = {col: float(r[col]) for col, _ in TREASURY if r.get(col)}
+        if len(out) >= 2:
+            break
+    return out
+
+
+def treasury_xml() -> dict[str, dict[str, float]]:
+    """The same numbers from the Treasury's XML feed: this month and last."""
+    out, month = {}, date.today().replace(day=1)
+    tags = {"3 Mo": "BC_3MONTH", "2 Yr": "BC_2YEAR", "10 Yr": "BC_10YEAR", "30 Yr": "BC_30YEAR"}
+    for first in (month, (month - timedelta(days=1)).replace(day=1)):
+        text = get(f"{TREASURY_DATA}pages/xml?data=daily_treasury_yield_curve&field_tdr_date_value_month={first:%Y%m}").text
+        for entry in re.findall(r"<m:properties>(.*?)</m:properties>", text, re.S):
+            day = re.search(r"<d:NEW_DATE[^>]*>(\d{4}-\d\d-\d\d)", entry)
+            values = {col: re.search(rf"<d:{tag}\b[^>]*>([-\d.]+)<", entry) for col, tag in tags.items()}
+            if day:
+                out[day.group(1)] = {col: float(m.group(1)) for col, m in values.items() if m}
+        if len(out) >= 2:
+            break
+    return out
+
+
 def treasury_rows() -> list[dict]:
     group, src = "US Treasury yields", "US Treasury"
     try:
-        rows = []
-        for year in (date.today().year, date.today().year - 1):
-            url = ("https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/"
-                   f"{year}/all?type=daily_treasury_yield_curve&field_tdr_date_value={year}&page&_format=csv")
-            rows += list(csv.DictReader(io.StringIO(get(url).text)))
-            if len(rows) >= 2:
-                break
-        def iso(d):                                    # "11/12/2026" -> "2026-11-12"
-            m, dd, y = d.split("/")
-            return f"{y}-{int(m):02d}-{int(dd):02d}"
-        rows.sort(key=lambda r: iso(r["Date"]), reverse=True)
-        return [row(group, name, "%", [(iso(r["Date"]), float(r[col])) for r in rows[:2] if r.get(col)], src, TREASURY_URL)
-                for col, name in TREASURY]
+        days = sorted(first_that_works(treasury_csv, treasury_xml).items(), reverse=True)[:2]
+        return [row(group, name, "%", [(d, v[col]) for d, v in days if col in v], src, TREASURY_URL) for col, name in TREASURY]
     except Exception as ex:                            # one source failing must not stop the rest
         return [row(group, name, "%", [], src, TREASURY_URL, why(ex)) for _, name in TREASURY]
 
@@ -138,6 +184,21 @@ def ecb_csv(key: str) -> list[dict]:
     return list(csv.DictReader(io.StringIO(get(url).text)))
 
 
+def ecb_fx_api() -> dict[str, dict[str, float]]:
+    """{date: {"USD": 1.07, ...}} from the ECB's data service."""
+    out: dict[str, dict[str, float]] = {}
+    for r in ecb_csv("EXR/D." + "+".join(c for c, _ in ECB_FX) + ".EUR.SP00.A"):
+        out.setdefault(r["TIME_PERIOD"], {})[r["CURRENCY"]] = float(r["OBS_VALUE"])
+    return out
+
+
+def ecb_fx_file() -> dict[str, dict[str, float]]:
+    """The same rates from the file on the ECB's website that holds the last 90 days."""
+    text = get("https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml").text
+    return {day: {c: float(v) for c, v in re.findall(r'currency="([A-Z]{3})" rate="([\d.]+)"', body)}
+            for day, body in re.findall(r'<Cube time="(\d{4}-\d\d-\d\d)">(.*?)</Cube>', text, re.S)}
+
+
 def ecb_rows() -> list[dict]:
     out = []
     estr_url = "https://www.ecb.europa.eu/stats/financial_markets_and_interest_rates/euro_short-term_rate/html/index.en.html"
@@ -147,10 +208,8 @@ def ecb_rows() -> list[dict]:
     except Exception as ex:
         out.append(row("Euro area", "Euro short-term rate (€STR)", "%", [], "ECB", estr_url, why(ex)))
     try:
-        rows = ecb_csv("EXR/D." + "+".join(c for c, _ in ECB_FX) + ".EUR.SP00.A")
-        for cur, name in ECB_FX:
-            obs = sorted(((r["TIME_PERIOD"], float(r["OBS_VALUE"])) for r in rows if r["CURRENCY"] == cur), reverse=True)
-            out.append(row("ECB euro reference rates", name, cur, obs, "ECB", ECB_FX_URL))
+        days = sorted(first_that_works(ecb_fx_api, ecb_fx_file).items(), reverse=True)[:2]
+        out += [row("ECB euro reference rates", name, cur, [(d, v[cur]) for d, v in days if cur in v], "ECB", ECB_FX_URL) for cur, name in ECB_FX]
     except Exception as ex:
         out += [row("ECB euro reference rates", name, cur, [], "ECB", ECB_FX_URL, why(ex)) for cur, name in ECB_FX]
     return out
@@ -226,6 +285,14 @@ def to_eastern(ev: dict) -> tuple[str, str | None]:
     return start.isoformat(), None
 
 
+def clock(t: str) -> str:
+    """'01:00 PM' -> '13:00': the calendar sorts and shows one way of writing a time."""
+    m = re.match(r"\s*(\d{1,2}):(\d\d)\s*([AP])M\s*$", t or "", re.I)
+    if not m:
+        return (t or "").strip()
+    return f"{int(m.group(1)) % 12 + (12 if m.group(3).upper() == 'P' else 0):02d}:{m.group(2)}"
+
+
 def calendar(today: date, contact_email: str | None) -> dict:
     end = today + timedelta(days=CALENDAR_DAYS)
     events, problems = [], []
@@ -259,7 +326,7 @@ def calendar(today: date, contact_email: str | None) -> dict:
                 amount = s.get("offeringAmount")
                 size = f" (${int(amount) / 1e9:,.0f}bn offered)" if str(amount or "").isdigit() else ""
                 close = s.get("competitiveAuctionCloseTime")          # TreasuryDirect times are Eastern
-                events.append({"date": d, "time": f"{close} ET" if close else None,
+                events.append({"date": d, "time": f"{clock(close)} ET" if close else None,
                                "title": f"Treasury auction: {s.get('securityDescription') or s.get('securityTerm', '') + ' ' + s.get('securityType', '')}{size}",
                                "kind": "Treasury auction", "source": "TreasuryDirect", "url": "https://www.treasurydirect.gov/auctions/upcoming/"})
     except Exception as ex:

@@ -136,11 +136,10 @@ def test_merge_survives_stories_without_reports(art):
 
 def test_split_and_retry_when_the_answer_is_cut_off(art, monkeypatch):
     monkeypatch.setenv("MOCK_MAX_GROUPS", "1")
-    monkeypatch.setattr(nar.time, "sleep", lambda s: None)
     groups = [([art(1, "Port Elm mines one", outlet="A"), art(2, "Port Elm mines two", outlet="B")], None),
               ([art(3, "Lindau shooting one", outlet="C"), art(4, "Lindau shooting two", outlet="D")], None)]
     b = make_batch(groups)
-    done, failed, errors = nar.ask_batch(SITE, b, TODAY, {"pause_seconds": 0}, "call 1")
+    done, failed, errors = nar.ask_batch(SITE, b, TODAY, "call 1")
     assert len(done) == 2 and not failed and not errors
 
 

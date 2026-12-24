@@ -63,3 +63,65 @@ def test_error_messages_lose_project_identifiers():
     out = llm.scrub(msg)
     assert "123456789012" not in out and "owner@example.com" not in out and "Quota exceeded" in out
     assert "AIza" not in llm.scrub("key AIza" + "x" * 35)
+
+
+def test_an_overloaded_model_is_replaced_by_the_fallback(monkeypatch):
+    """HTTP 503 ("high demand") was behind every failed AI call in December 2026: six of eight in one run."""
+    monkeypatch.setattr(llm, "load_ai", lambda: {"provider": "gemini", "model": "main", "fallback_model": "spare"})
+    monkeypatch.delenv("AI_PROVIDER", raising=False)
+    asked = []
+
+    def model(system, prompt, schema, name, waits=None):
+        asked.append((name, waits))
+        if name == "main":
+            raise llm.LLMError("HTTP 503: high demand", busy=True)
+        return {"narratives": []}
+    monkeypatch.setitem(llm.PROVIDERS, "gemini", model)
+    assert llm.ask_json("s", "p", {}) == {"narratives": []}
+    assert asked == [("main", llm.FIRST_WAITS), ("spare", None)]
+
+
+def test_an_answer_that_is_too_long_is_not_sent_to_the_fallback(monkeypatch):
+    monkeypatch.setattr(llm, "load_ai", lambda: {"provider": "gemini", "model": "main", "fallback_model": "spare"})
+    monkeypatch.delenv("AI_PROVIDER", raising=False)
+    asked = []
+
+    def model(system, prompt, schema, name, waits=None):
+        asked.append(name)
+        raise llm.LLMError("cut off", smaller=True)
+    monkeypatch.setitem(llm.PROVIDERS, "gemini", model)
+    with pytest.raises(llm.LLMError) as ex:
+        llm.ask_json("s", "p", {})
+    assert ex.value.smaller and asked == ["main"]              # splitting the call helps; another model doesn't
+
+
+@pytest.mark.parametrize("status, busy", [(503, True), (429, True), (400, False)])
+def test_only_a_busy_service_counts_as_busy(monkeypatch, status, busy):
+    class R:
+        status_code, headers, text = status, {}, ""
+
+        def json(self):
+            return {"error": {"message": "no"}}
+    monkeypatch.setattr(llm.requests, "post", lambda *a, **k: R())
+    monkeypatch.setattr(llm.time, "sleep", lambda s: None)
+    with pytest.raises(llm.LLMError) as ex:
+        llm._post_with_retries("https://example.invalid", {}, {})
+    assert ex.value.busy is busy
+
+
+def test_calls_side_by_side_are_counted_one_by_one(monkeypatch, tmp_path):
+    from concurrent.futures import ThreadPoolExecutor
+    monkeypatch.setattr(llm, "USAGE", tmp_path / "usage.json")
+    monkeypatch.setattr(llm, "load_ai", lambda: {"limits": {"requests_per_day": 50, "share": 0.8}})
+    llm._recent.clear()
+
+    def one(_):
+        try:
+            llm._wait_for_room(1)
+            return True
+        except llm.LLMError:
+            return False
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        got = list(pool.map(one, range(60)))
+    assert sum(got) == 40 and llm.usage_today() == 40          # 80% of 50, never one more
+    llm._recent.clear()

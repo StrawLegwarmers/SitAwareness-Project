@@ -7,6 +7,8 @@ Usage:
   python pipeline/maintenance.py clean --no-ai    # code's suspicions only (no key needed; not for --apply)
   python pipeline/maintenance.py labels           # propose wider-story names for running stories (changes nothing)
   python pipeline/maintenance.py labels --apply   # use the proposals that pass code's checks
+  python pipeline/maintenance.py compact          # how much smaller the older daily files would be (changes nothing)
+  python pipeline/maintenance.py compact --apply  # rewrite them
 
 On GitHub: Actions tab -> "Maintenance" -> Run workflow (tick "apply" to make the changes).
 
@@ -20,38 +22,41 @@ WHY. Before code checked the AI's "this continues story X" (see narratives.py), 
 filed unrelated news under an old story about the same country: a Greek minister's resignation
 under "Greece: migrant boat sinks off Crete", hospital strikes under "Gaza: storms and floods".
 
+COMPACT. Until December 2026 each daily file repeated the full history of every tracked story, up to
+11 MB a day. "compact" rewrites those files the way export.py writes them now: the day's own reporting
+in full, quiet stories as one line. The website then loads old days and date ranges as fast as new
+ones, and the site shrinks well below GitHub Pages' 1 GB limit. The full versions stay in Git's history.
+
 HOW "clean" decides, for each story:
-  1. Its CORE: its title and the articles from the day it was first seen.
-  2. Every other article that shares something with the core, or with an article already
-     connected to it, stays (cluster.connected): a story may move on step by step, from talks to a
-     prisoner swap to an envoys' visit. "Shares something" is the loose grouping test: two rare
-     words, one of them a distinctive name (not a country, not "Trump" or "Gaza"), and no clash of
-     countries.
-  3. What's left shares nothing with the story: no country (in any language), no rare word. Code
-     can be wrong here: a headline in another script ("Орбан", "آيزنكوت") shares no letters with
-     an English story. So the AI checks code's suspects (config/prompts/cleanup.md) and only the
-     headlines BOTH consider unrelated are moved. When unsure, the AI keeps them.
-  4. The moved articles are grouped among themselves: a group of two or more becomes its own story
-     (titled with a real headline), taking the reports that cite only its articles. Single
-     leftovers leave the story, with any report that rests only on them (they still appear under
-     their country's headlines).
-Everything moved is written to the audit log (kind "cleanup"). Stories with fewer than 4 articles
-are left alone.
+  1. Its articles are grouped by event (cluster.py), and each group is compared with what the story
+     is about: its wider-story name and the headlines it started with (cluster.Stories). A group that
+     fits, or holds one of those first headlines, stays.
+  2. The rest are suspects. Code can be wrong here: a headline in another script ("Орбан",
+     "آيزنكوت") shares no letters with an English story. So the AI checks them
+     (config/prompts/cleanup.md) and only the headlines BOTH consider unrelated are moved. When
+     unsure, the AI keeps them.
+  3. A moved group of two or more becomes its own story (titled with a real headline), taking its
+     reports along. Single leftovers leave the story, with any report that rests only on them (they
+     still appear under their country's headlines).
+Everything moved is written to the audit log (kind "cleanup").
+
+The daily run did this by itself once, by code alone (split_drifted), when stories started being
+compared with how they began instead of with their newest headlines (December 2026).
 """
 from __future__ import annotations
 
 import argparse
-import re
-from datetime import datetime, timedelta, timezone
+from datetime import datetime, timezone
 from string import Template
 
 import cluster
 from config import CONFIG, load_site, sites
 from llm import LLMError, ask_json
-from narratives import (KEEP_ARTICLES, checked_title, home_group, load_state, note, save_audit, save_state,
-                        slugify)
+from narratives import (checked_title, home_group, load_state, note, publisher, save_audit, save_state, set_title, slugify,
+                        strip_links)
 
-MIN_ARTICLES = 4      # smaller stories are left alone
+MIN_ARTICLES = 4      # "labels" leaves smaller stories alone
+REPORT_FIT = 0.05     # a report whose articles are no longer listed goes with the headlines its words fit this well
 LABEL_SUPPORT = 0.5   # a new wider-story name must fit at least half of the story's English headlines
 
 
@@ -59,22 +64,7 @@ def site_index(state: dict):
     """Word rarity measured on every headline of every tracked story (no database needed)."""
     arts = [a for n in state["narratives"] for a in n["articles"]]
     filler = [{"title": n["title"], "lang": "en"} for n in state["narratives"]]
-    return cluster.index_for(arts + filler)
-
-
-def core_of(n: dict) -> tuple[list[dict], list[dict]]:
-    """(core articles, the rest). The core: what was collected on the day the story was first seen."""
-    first = [a for a in n["articles"] if (a.get("added") or "") <= n["first_seen"]]
-    if not first:                              # stories from before articles had dates: the oldest five
-        first = sorted(n["articles"], key=lambda a: a.get("published") or "")[:5]
-    ids = {id(a) for a in first}
-    return first, [a for a in n["articles"] if id(a) not in ids]
-
-
-def best_headline(arts: list[dict]) -> str:
-    """A title for a split-off story: a real headline, from a wire or international outlet and in English if possible."""
-    a = sorted(arts, key=lambda a: (a.get("type") not in ("wire", "international"), (a.get("lang") or "en") != "en"))[0]
-    return a["title"][:100]
+    return cluster.index_for(arts + filler, state.get("site"))
 
 
 SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items": {"type": "object", "properties": {
@@ -83,21 +73,21 @@ SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items":
 PER_CALL = 25           # stories per AI call
 
 
-def suspects(state: dict, idx, site: str) -> dict[str, list[dict]]:
-    """{story id: articles that share nothing with the story}, by code alone."""
-    out = {}
+def suspects(state: dict, idx, site: str) -> dict[str, list[list[dict]]]:
+    """{story id: groups of its articles that don't fit what the story is about}, by code alone."""
+    out, apart = {}, idx.across_days()
     for n in state["narratives"]:
-        if len(n["articles"]) < MIN_ARTICLES:
+        if len(n["articles"]) < 2:
             continue
-        core, others = core_of(n)
-        names = [{"title": t, "lang": "en", "id": f"name{i}"} for i, t in enumerate(dict.fromkeys([n.get("label") or n["title"], n["title"]]))]
-        _, loose = cluster.connected(idx, names + core, others, site)
+        own, first = cluster.Stories([n], idx, site), {a["id"] for a in cluster.founding(n)}
+        loose = [grp for grp in cluster.cluster(n["articles"], site, apart)
+                 if not any(a["id"] in first for a in grp) and own.fit(grp, n["id"]) < cluster.FIT_MIN]
         if loose:
             out[n["id"]] = loose
     return out
 
 
-def confirm(state: dict, found: dict[str, list[dict]]) -> dict[str, set[str]]:
+def confirm(state: dict, found: dict[str, list[list[dict]]]) -> dict[str, set[str]]:
     """
     Ask the AI which suspects really are about something else. Returns {story id: article ids}.
     A story the AI doesn't answer for keeps all its articles.
@@ -112,11 +102,10 @@ def confirm(state: dict, found: dict[str, list[dict]]) -> dict[str, set[str]]:
         blocks, numbers, k = [], {}, 0
         for sid in ids[i:i + PER_CALL]:
             n = stories[sid]
-            core, _ = core_of(n)
-            lines = [f"### Story {sid}", f"title: {n['title']}", "(A) its headlines:"]
-            lines += [f"  - {a['title']}" for a in core[:8]]
+            lines = [f"### Story {sid}", f"title: {n.get('label') or n['title']}", "(A) its headlines:"]
+            lines += [f"  - {a['title']}" for a in cluster.founding(n)]
             lines.append("(B) suspected:")
-            for a in found[sid]:
+            for a in (a for grp in found[sid] for a in grp):
                 k += 1
                 numbers[k] = (sid, a["id"])
                 lines.append(f"  [{k}] {a['title']}")
@@ -133,67 +122,95 @@ def confirm(state: dict, found: dict[str, list[dict]]) -> dict[str, set[str]]:
     return out
 
 
-def clean(site: str, apply: bool = False, today: str | None = None, use_ai: bool = True) -> list[str]:
-    state, site_cfg = load_state(site), load_site(site)
-    today = today or datetime.now(timezone.utc).date().isoformat()
-    idx = site_index(state)
+def best_headline(arts: list[dict], idx, site: str) -> dict:
+    """The headline that titles a split-off story: its lead headline, else a proper one, from a wire or international outlet if possible."""
+    lead, _, _ = cluster.lead_headline(idx, arts, site)
+    return lead or sorted(cluster.title_candidates(arts) or arts, key=lambda a: a.get("type") not in ("wire", "international"))[0]
+
+
+def split_off(state: dict, site: str, found: dict[str, list[list[dict]]], today: str, audit: list[dict], idx) -> list[str]:
+    """
+    Take these groups of articles out of their stories. A group of two or more becomes its own story,
+    single articles just leave. Each report follows the articles it cites; one whose articles are no
+    longer listed goes where its words fit. Returns one line per change.
+    """
+    site_cfg, lines = load_site(site), []
     taken = {n["id"] for n in state["narratives"]} | {n["id"] for n in state["archived"]}
-    audit, lines, new_stories = [], [], []
-    found = suspects(state, idx, site)
-    agreed = confirm(state, found) if use_ai and found else {sid: {a["id"] for a in arts} for sid, arts in found.items()}
     for n in list(state["narratives"]):
-        loose = [a for a in found.get(n["id"], []) if a["id"] in agreed.get(n["id"], set())]
-        kept_by_ai = len(found.get(n["id"], [])) - len(loose)
+        loose = found.get(n["id"])
         if not loose:
-            if kept_by_ai:
-                lines.append(f"{n['title']}: {kept_by_ai} suspected by code, all kept after the AI check")
             continue
-        loose_ids = {a["id"] for a in loose}
-        groups = cluster.cluster(loose, site, idx)
-        lines.append(f"{n['title']}  ({len(n['articles'])} articles): {len(loose)} about something else"
-                     + (f" ({kept_by_ai} more suspected, kept after the AI check)" if kept_by_ai else ""))
-        for grp in groups:
-            gids = {a["id"] for a in grp}
-            reps = [r for r in n["reports"] if r.get("articles") and set(r["articles"]) <= gids]
+        ids = [{a["id"] for a in grp} for grp in loose]
+        lines.append(f"{n['title']}  ({len(n['articles'])} articles): {sum(map(len, ids))} about something else")
+        about = [cluster.vector(idx, [(a["title"], a.get("lang")) for a in grp]) for grp in loose]
+        own, kept, moved = cluster.core(idx, n), [], [[] for _ in loose]
+        here = {a["id"] for a in n["articles"]} - set().union(*ids)
+        for r in n["reports"]:
+            cited = set(r.get("articles") or [])
+            k = max(range(len(ids)), key=lambda i: len(cited & ids[i]))
+            if not cited & ids[k] and not cited & here:           # its articles are no longer listed: go by its words
+                words = cluster.vector(idx, [(strip_links(r["text"]), "en")])
+                fit, k = max((cluster.similarity(words, v), i) for i, v in enumerate(about))
+                own_fit = cluster.similarity(words, own)
+                if max(fit, own_fit) >= REPORT_FIT:
+                    (moved[k] if fit > own_fit else kept).append(r)
+            else:                                                 # (a report citing both sides stays)
+                (kept if cited & here else moved[k]).append(r)
+        for grp, reps in zip(loose, moved):
             if len(grp) >= 2:
-                new_title = best_headline(grp)
-                lines.append(f"    -> new story ({len(grp)} articles, {len(reps)} reports): {new_title[:90]}")
-                if apply:
-                    s = {"id": slugify(new_title, taken), "title": new_title, "label": new_title, "split_from": n["id"],
-                         "group": home_group(site, site_cfg, new_title, grp, None),
-                         "first_seen": min(a.get("added") or today for a in grp),
-                         "last_updated": max(a.get("added") or today for a in grp),
-                         "last_reported": max((r["date"] for r in reps), default=None),
-                         "articles": sorted(grp, key=lambda a: a["published"], reverse=True)[:KEEP_ARTICLES],
-                         "article_count": len(grp), "reports": reps}
-                    taken.add(s["id"])
-                    new_stories.append(s)
-                    note(audit, "cleanup", today, n["group"], n["title"], new_title,
-                         f"split off as its own story ({len(grp)} articles, {len(reps)} reports): about something else")
+                lead = best_headline(grp, idx, site)
+                title = cluster.headline_text(lead)[:150]
+                lines.append(f"    -> new story ({len(grp)} articles, {len(reps)} reports): {title[:90]}")
+                s = {"id": slugify(title, taken), "title": title, "label": title, "split_from": n["id"],
+                     "group": home_group(site, site_cfg, title, grp, None),
+                     "first_seen": min(a.get("added") or today for a in grp), "last_updated": max(a.get("added") or today for a in grp),
+                     "last_reported": max((r["date"] for r in reps), default=None),
+                     "title_from": {"outlet": lead.get("publisher") or publisher(lead["outlet"]), "url": lead["url"],
+                                    "date": lead.get("added") or today},
+                     "articles": sorted(grp, key=lambda a: a["published"], reverse=True), "article_count": len(grp), "reports": reps}
+                taken.add(s["id"])
+                state["narratives"].append(s)
+                note(audit, "cleanup", today, n["group"], n["title"], title,
+                     f"split off as its own story ({len(grp)} articles, {len(reps)} reports): about something else")
             else:
                 lines.append(f"    -> removed: {grp[0]['title'][:90]}" + (f" (and {len(reps)} report)" if reps else ""))
-                if apply:
-                    note(audit, "cleanup", today, n["group"], n["title"], grp[0]["title"],
-                         "removed: about something else" + (f", with {len(reps)} report(s) citing only it" if reps else ""))
-            if apply:
-                n["reports"] = [r for r in n["reports"] if r not in reps]
-        if apply:
-            # a report citing a removed article AND a kept one stays: it still rests on this story's reporting
-            n["articles"] = [a for a in n["articles"] if a["id"] not in loose_ids]
-            n["article_count"] = max(len(n["articles"]), n.get("article_count", 0) - len(loose))
-    if apply and (new_stories or audit):
-        state["narratives"] += new_stories
-        save_state(site, state)
-        save_audit(site, audit + _old_audit_today(site, today), today)
+                note(audit, "cleanup", today, n["group"], n["title"], grp[0]["title"],
+                     "removed: about something else" + (f", with {len(reps)} report(s) citing only it" if reps else ""))
+        gone = set().union(*ids)
+        n["articles"], n["reports"] = [a for a in n["articles"] if a["id"] not in gone], kept
+        n["article_count"] = max(len(n["articles"]), n.get("article_count", 0) - len(gone))
+        if n["articles"]:
+            n["last_updated"] = max(a.get("added") or n["first_seen"] for a in n["articles"])
+            n["last_reported"] = max((r["date"] for r in kept), default=None)
+        if n["title"] not in {n.get("label")} | {t for a in n["articles"] for t in (a["title"], cluster.headline_text(a))}:
+            set_title(n, None, today)                            # its headline has left: back to the wider-story name
+    state["narratives"] = [n for n in state["narratives"] if n["articles"]]
     return lines
 
 
-def _old_audit_today(site: str, today: str) -> list[dict]:
-    """save_audit replaces today's entries; keep the ones the daily run already wrote today."""
-    import json
-    from narratives import STATE
-    path = STATE / site / "audit.json"
-    return [e for e in json.loads(path.read_text(encoding="utf-8")) if e["date"] == today] if path.exists() else []
+def split_drifted(state: dict, site: str, today: str, audit: list[dict], idx) -> list[str]:
+    """Sort out every story by code alone. The daily run does this once (narratives.STATE_VERSION)."""
+    before = len(state["narratives"])
+    lines = split_off(state, site, suspects(state, idx, site), today, audit, idx)
+    changed = sum(1 for line in lines if not line.startswith(" "))
+    return [f"Stories sorted out by what they started with: {changed} of {before} held something else; "
+            f"{len(state['narratives'])} stories now"]
+
+
+def clean(site: str, apply: bool = False, today: str | None = None, use_ai: bool = True) -> list[str]:
+    state = load_state(site)
+    today = today or datetime.now(timezone.utc).date().isoformat()
+    idx, audit = site_index(state), []
+    found = suspects(state, idx, site)
+    if use_ai and found:
+        agreed = confirm(state, found)
+        found = {sid: groups for sid, all_groups in found.items()
+                 if (groups := [g for grp in all_groups if (g := [a for a in grp if a["id"] in agreed.get(sid, set())])])}
+    lines = split_off(state, site, found, today, audit, idx)     # on the copy just loaded: only --apply saves it
+    if apply and audit:
+        save_state(site, state)
+        save_audit(site, audit, today)
+    return lines
 
 
 LABEL_SCHEMA = {"type": "object", "properties": {"stories": {"type": "array", "items": {"type": "object", "properties": {
@@ -248,13 +265,28 @@ def labels(site: str, apply: bool = False, today: str | None = None) -> list[str
             n["label"] = checked
     if apply and audit:
         save_state(site, state)
-        save_audit(site, audit + _old_audit_today(site, today), today)
+        save_audit(site, audit, today)
+    return out
+
+
+def compact(site: str, apply: bool = False) -> list[str]:
+    """Rewrite this site's older daily files in the present format (see COMPACT at the top)."""
+    import export
+    old = [p for p in sorted((export.DATA / site).glob("20*.json")) if b'"v":' not in p.read_bytes()[:20]]
+    if not apply:
+        return [f"{p.name}: {p.stat().st_size / 1e6:.1f} MB, in the old format" for p in old]
+    out = []
+    for p in old:
+        if (sizes := export.compact(site, p)):
+            out.append(f"{p.name}: {sizes[0] / 1e6:.1f} MB -> {sizes[1] / 1e6:.1f} MB")
+    if out:
+        export.write_search_index(site)
     return out
 
 
 if __name__ == "__main__":
-    ap = argparse.ArgumentParser(description="Tidy the tracked stories.")
-    ap.add_argument("action", choices=["clean", "labels"])
+    ap = argparse.ArgumentParser(description="Tidy the tracked stories and the older daily files.")
+    ap.add_argument("action", choices=["clean", "labels", "compact"])
     ap.add_argument("--site", choices=sites())
     ap.add_argument("--apply", action="store_true", help="make the changes (default: only show them)")
     ap.add_argument("--no-ai", action="store_true", help="clean: code's suspicions only, without the AI check")
@@ -262,10 +294,15 @@ if __name__ == "__main__":
     if a.apply and a.no_ai:
         raise SystemExit("--apply needs the AI check: code alone can't read headlines in other scripts.")
     for s in [a.site] if a.site else sites():
+        if a.action == "compact":
+            lines = compact(s, a.apply)
+            print(f"\n=== {load_site(s)['name']}: {'rewrote' if a.apply else 'would rewrite'} {len(lines)} daily files ===")
+            print("\n".join("  " + line for line in lines) or "  (none)")
+            continue
         lines = clean(s, a.apply, use_ai=not a.no_ai) if a.action == "clean" else labels(s, a.apply)
         verb = "Split" if a.apply else "Would split"
         renamed = sum(1 for l in lines if not l.startswith(" "))
-        head = {"clean": f"{verb} or trim {sum(1 for l in lines if not l.startswith(' ') and 'kept after' not in l.split(':')[-1][:40])} stories",
+        head = {"clean": f"{verb} or trim {renamed} stories",
                 "labels": f"{'Renamed' if a.apply else 'Would rename'} {renamed} wider stories"}[a.action]
         print(f"\n=== {load_site(s)['name']}: {head} ===")
         print("\n".join(lines) or "  (none)")

@@ -1,0 +1,81 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Names of threat groups and malware, for the "Threat Actors and Malware" page.
+#
+# Most names come from MITRE ATT&CK: config/cyber/attack.json, written by
+#   python pipeline/actors.py --update        (run it when ATT&CK has a new version, about twice a year)
+# This file adds what ATT&CK doesn't have yet, and says which names need care. Code only: it finds names
+# in headlines and summaries and counts outlets. It draws no conclusion about who did what.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Not in ATT&CK (or not under this name). kind: group | ransomware | malware | service
+extra:
+  - {name: Scattered LAPSUS$ Hunters, kind: group, also: [SLSH, Scattered Lapsus Hunters, "Scattered Lapsus$ Hunters"]}
+  - {name: The Cabal, kind: group}
+  - {name: Inception Group, kind: group}      # the extortion group of 2026, not ATT&CK's older "Inception" (ignored below)
+  - {name: LockBit, kind: ransomware, also: [LockBit 4.0, LockBit 5.0]}
+  - {name: Medusa, kind: ransomware}
+  - {name: SafePay, kind: ransomware}
+  - {name: DragonForce, kind: ransomware}
+  - {name: Everest, kind: ransomware}
+  - {name: Interlock, kind: ransomware}
+  - {name: World Leaks, kind: ransomware, also: [WorldLeaks, Hunters International]}
+  - {name: RansomHouse, kind: ransomware}
+  - {name: BrainCipher, kind: ransomware, also: [Brain Cipher]}
+  - {name: Space Bears, kind: ransomware, also: [SpaceBears]}
+  - {name: Lynx, kind: ransomware}
+  - {name: Sinobi, kind: ransomware}
+  - {name: Warlock, kind: ransomware}
+  - {name: Anubis, kind: ransomware}
+  - {name: Kraken, kind: ransomware}
+  - {name: Nova, kind: ransomware}
+  - {name: Devman, kind: ransomware}
+  - {name: NightSpire, kind: ransomware}
+  - {name: Crypto24, kind: ransomware}
+  - {name: Coinbase Cartel, kind: ransomware}
+  - {name: Settra, kind: ransomware}
+  - {name: Kazu, kind: ransomware}
+  - {name: StealC, kind: malware}
+  - {name: Rhadamanthys, kind: malware}
+  - {name: Atomic Stealer, kind: malware, also: [AMOS stealer, Atomic macOS Stealer]}
+  - {name: PureHVNC, kind: malware, also: [PureRAT, PureCrypter]}
+  - {name: ValleyRAT, kind: malware, also: [Winos 4.0]}
+  - {name: BADBOX 2.0, kind: malware, also: [BADBOX]}
+  - {name: Kimwolf, kind: malware, also: [AISURU, Aisuru]}
+  - {name: Mirai, kind: malware}
+  - {name: Havoc C2, kind: malware, also: [Havoc Demon]}
+  - {name: Pegasus, kind: malware, also: [NSO Group]}
+  - {name: Predator, kind: malware, also: [Intellexa]}
+  - {name: Graphite, kind: malware, also: [Paragon Solutions, Paragon spyware]}
+  - {name: Tycoon 2FA, kind: service, also: [Tycoon2FA]}
+  - {name: EvilProxy, kind: service}
+  - {name: Sneaky 2FA, kind: service, also: [Sneaky2FA]}
+  - {name: BreachForums, kind: service}
+
+# Codenames that follow a scheme: a new cluster is recognised the day it is named.
+patterns:
+  - {name: tracking numbers, kind: group, regex: '\b(?:UNC\d{3,5}|UAT-?\d{3,5}|UAC-\d{4}|TA\d{3,5}|Storm-\d{4}|APT-?C-\d+|APT\d+|FIN\d+|DEV-\d{4}|REF\d{4}|CL-(?:STA|CRI|UNK)-\d{4}|TGR-(?:STA|CRI|UNK)-\d{4}|TAG-\d{2,3}|GTG-\d{4}|CORAL?-\d+)\b'}
+  - {name: Microsoft weather names, kind: group, regex: '\b(?!Super|Category|Winter|Severe|Tropical)[A-Z][a-z]+ (?:Blizzard|Typhoon|Sandstorm|Sleet|Tempest|Tsunami|Hail|Cyclone)\b'}
+  - {name: CrowdStrike animals, kind: group, regex: '\b(?!The |Red |Giant |Polar |Black |Grizzly )[A-Z][A-Za-z]+ (?:PANDA|Panda|BEAR|Bear|KITTEN|Kitten|CHOLLIMA|Chollima|SPIDER|Spider|JACKAL|Jackal|LEOPARD|TIGER)\b'}
+  - {name: Unit 42 constellations, kind: group, regex: '\b[A-Z][a-z]+ (?:Taurus|Ursa|Serpens|Scorpius|Draco|Pisces|Lepus)\b'}
+
+# Names that are also everyday words ("Play", "Royal"): counted only next to a word that says what they are
+# ("Play ransomware", "the Silence group"). Found by looking for every name in 91,000 general news headlines.
+everyday: [Agenda, Akira, Anchor, Anubis, Bazar, BITTER, CALENDAR, Cannon, Carbon, Caminho, Chaos, Covenant, Crypto24, Cuba, Denis, Devman, Disco,
+           Dok, Donut, Embargo, Empire, Epic, Equation, Everest, Explosive, Ferocious, Flame, Frutas, GALLIUM, Graphite, Havoc, Hive,
+           Interlock, James, Kazu, Kevin, Kraken, Lynx, Machete, Mango, Maze, Medusa, Meteor, Milan, MiniBus, Mirage, MONSOON, Mythic, NightClub, Nova,
+           Octopus, Page, Pandora, Phosphorus, Proton, PHOTO, PLATINUM, Play, PLEAD, Pony, PowerLess, Predator, Prestige, Reaper, Responder, Rover, Royal,
+           Ruler, Scorpion, Sea Turtle, Shark, SILICON, Silence, Snake, Solar, Soldier, Spark, Tick, Trinity, Tor, Warlock, World Leaks, ZINC,
+           The Gentlemen, The Cabal, Space Bears, Nitro, Pupy, Turian, Exile, Ember, Bandook, Rising Sun, Dust Storm, Night Dragon, Honeybee, Whitefly,
+           Orbit, Raccoon, Ghost, Fog, Cactus, Nemesis, Vidar, Pegasus, Rocke, Volatile Cedar, Windshift, Patchwork, Molerats, Dragonfly, Strider,
+           Elderwood, Naikon, Moafee, Sowbug, Suckfly, Taidoor, Scarlet Mimic, Stealth Falcon, Threat Group, Contagious Interview, Water Curupira]
+
+# What must stand right after an everyday word (one word may come between: "Play's ransomware", "Silence hacking group")...
+context_after: [ransomware, malware, stealer, infostealer, botnet, trojan, RAT, backdoor, loader, gang, group, hackers, spyware, rootkit,
+                implant, worm, wiper, affiliate, affiliates, operators, extortion, threat actor, threat actors, APT, leak site]
+# ...or right before it ("the ransomware group Play", "a trojan called Anchor").
+context_before: [ransomware, malware, stealer, botnet, trojan, backdoor, loader, gang, group, groupe, grupo, gruppe, spyware, actor, called, dubbed, named, known as]
+
+# Parts of the operating system and everyday tools that ATT&CK lists because attackers use them too: never shown.
+ignore: [Net, at, cmd, Arp, Ping, Reg, route, ftp, Tasklist, Systeminfo, ipconfig, ifconfig, netstat, netsh, nbtstat, Nltest, certutil, BITSAdmin, schtasks,
+         esentutl, Expand, Forfiles, attrib, Diskpart, dsquery, cipher.exe, Wevtutil, SDelete, RawDisk, Quick Assist, ConnectWise, spwebmember, Page, James,
+         ScreenConnect, Wiper, Inception, PHOTO, CALENDAR, Dok, Milan, Kevin, Denis, Tor, ngrok, Rclone, sqlmap, Donut, PS1, ZLib, Out1, LV, RTM]

@@ -33,3 +33,11 @@ def art():
         a["group"] = a["region"]
         return a
     return make
+
+
+@pytest.fixture(autouse=True)
+def empty_minute():
+    """Each test starts with no AI calls in the last minute, so none waits for another test's."""
+    import llm
+    llm._recent.clear()
+    yield

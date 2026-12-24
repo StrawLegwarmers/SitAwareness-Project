@@ -8,14 +8,19 @@
 #
 # FIELDS
 #   name, feed, lang, enabled, note: same meaning as in geo/sources.yaml
+#   skip     words whose items are ignored: skip: [Stormcast]
+#   about    "about: security" keeps only the security items of a general outlet (words: topics.yaml, "security")
 #   section  Which page the source mainly feeds:
 #              news       -> Global intelligence (cyber news outlets)
 #              intel      -> Vendor intelligence (original research)
+#              gov        -> Government and CERTs (national agencies, police, EU)
 #              aviation   -> Industry intelligence: aviation trade press
-#              advisories -> IOCs and vulnerabilities: advisories and bulletins (a plain list; NOT sent to the AI)
-#            Narratives are built from ALL sections together.
+#              advisories -> Vulnerabilities: vendor bulletins (plain lists; NOT sent to the AI)
+#              status     -> Service status: outages, from the providers' own status pages (NOT sent to the AI)
+#            Stories are built from news, intel, gov and aviation together.
 #
-# IOC sources (CISA KEV, Feodo Tracker, ThreatFox) are not RSS: see pipeline/indicators.py.
+# Not RSS: CISA KEV, Feodo Tracker and ThreatFox (pipeline/indicators.py); CVE details, EPSS, Have I Been
+# Pwned and RansomLook (pipeline/cyber_data.py); names of groups and malware (config/cyber/attack.json).
 # ─────────────────────────────────────────────────────────────────────────────
 
 sources:
@@ -27,15 +32,15 @@ sources:
   - {name: The Register Security, feed: "https://www.theregister.com/security/headlines.atom", section: news, lang: en}
   - {name: Security Affairs,      feed: "https://securityaffairs.com/feed",                 section: news, lang: en}
   - {name: The Record,            feed: "https://therecord.media/feed",                     section: news, lang: en}
-  - {name: Dark Reading,          feed: "https://www.darkreading.com/rss.xml",              section: news, lang: en}
+  - {name: Dark Reading,          feed: "https://www.darkreading.com/rss.xml",              section: news, lang: en, skip: ["[VIRTUAL EVENT]", "[Webinar]", "[Report]"]}
   - {name: SecurityWeek,          feed: "https://www.securityweek.com/feed/",               section: news, lang: en}
   - {name: Krebs on Security,     feed: "https://krebsonsecurity.com/feed/",                section: news, lang: en}
   - {name: CyberScoop,            feed: "https://cyberscoop.com/feed/",                     section: news, lang: en}
 
-  # ── Global Intelligence (government advisories + vendor research) ─────────
+  # ── Government advisories and vendor research ─────────────────────────────
   # CISA blocks some cloud servers. If the checker shows HTTP 403, it's the network, not the URL.
-  - {name: CISA Advisories,       feed: "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml", section: intel, lang: en, note: "may 403 from cloud IPs"}
-  - {name: CISA Analysis Reports, feed: "https://www.cisa.gov/cybersecurity-advisories/analysis-reports.xml",        section: intel, lang: en, note: "may 403 from cloud IPs"}
+  - {name: CISA Advisories,       feed: "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml", section: gov, lang: en, note: "may 403 from cloud IPs"}
+  - {name: CISA Analysis Reports, feed: "https://www.cisa.gov/cybersecurity-advisories/analysis-reports.xml",        section: gov, lang: en, note: "may 403 from cloud IPs"}
   - {name: Cisco Talos,           feed: "https://blog.talosintelligence.com/rss/",          section: intel, lang: en}
   - {name: Unit 42 (Palo Alto),   feed: "https://unit42.paloaltonetworks.com/feed/",        section: intel, lang: en}
   - {name: Microsoft Threat Intelligence, feed: "https://www.microsoft.com/en-us/security/blog/topic/threat-intelligence/feed/", section: intel, lang: en}
@@ -70,14 +75,14 @@ sources:
   - {name: Security Magazine, feed: "https://www.securitymagazine.com/rss/topic/2788-cyber-security", section: news, lang: en}
   - {name: ComputerWeekly Security, feed: "https://www.computerweekly.com/rss/IT-security.xml", section: news, lang: en}
   - {name: "IT Security Guru", feed: "https://www.itsecurityguru.org/feed/", section: "news", lang: "en", enabled: false, note: "Auto-disabled 2026-12-02: failing since 2026-11-25 (56 runs, HTTP 403). Re-enable when it works again."}
-  - {name: WIRED Security, feed: "https://www.wired.com/feed/category/security/latest/rss", section: news, lang: en}
-  - {name: The Guardian Data and computer security, feed: "https://www.theguardian.com/technology/data-computer-security/rss", section: news, lang: en}
-  - {name: ZDNet Security, feed: "https://www.zdnet.com/topic/security/rss.xml", section: news, lang: en}
-  - {name: Gizmodo Security, feed: "https://gizmodo.com/tag/security/feed", section: news, lang: en}
+  - {name: WIRED Security, feed: "https://www.wired.com/feed/category/security/latest/rss", section: news, lang: en, about: security}
+  - {name: The Guardian Data and computer security, feed: "https://www.theguardian.com/technology/data-computer-security/rss", section: news, lang: en, about: security}
+  - {name: ZDNet Security, feed: "https://www.zdnet.com/topic/security/rss.xml", section: news, lang: en, about: security}
+  - {name: Gizmodo Security, feed: "https://gizmodo.com/tag/security/feed", section: news, lang: en, about: security}
   - {name: Latest Hacking News, feed: "https://latesthackingnews.com/feed/", section: news, lang: en}
   - {name: Darknet, feed: "https://www.darknet.org.uk/feed/", section: news, lang: en}
   - {name: Homeland Security Newswire, feed: "https://news.google.com/rss/search?q=site:homelandsecuritynewswire.com&hl=en-US&gl=US&ceid=US:en", section: news, lang: en, note: "via Google News"}
-  - {name: Cybersecurity News, feed: "https://cybersecuritynews.com/feed/", section: news, lang: en}
+  - {name: Cybersecurity News, feed: "https://cybersecuritynews.com/feed/", section: news, lang: en, skip: ["Top 10 Best", "Ranked & Scored"]}
   - {name: Schneier on Security, feed: "https://www.schneier.com/feed/atom/", section: news, lang: en}
   - {name: Graham Cluley, feed: "https://grahamcluley.com/feed/", section: news, lang: en}
   - {name: Troy Hunt, feed: "https://www.troyhunt.com/rss/", section: news, lang: en}
@@ -93,10 +98,10 @@ sources:
   - {name: Qualys Security Blog, feed: "https://blog.qualys.com/feed", section: intel, lang: en}
   - {name: Heimdal Security Blog, feed: "https://heimdalsecurity.com/blog/feed/", section: intel, lang: en}
   - {name: Google Project Zero, feed: "https://projectzero.google/feed.xml", section: intel, lang: en}
-  - {name: CISA ICS Advisories, feed: "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml", section: intel, lang: en}
-  - {name: CISA Alerts, feed: "https://www.cisa.gov/cybersecurity-advisories/alerts.xml", section: intel, lang: en}
-  - {name: CISA News, feed: "https://www.cisa.gov/news.xml", section: intel, lang: en}
-  - {name: SANS Internet Storm Center, feed: "https://isc.sans.edu/rssfeed_full.xml", section: intel, lang: en}
+  - {name: CISA ICS Advisories, feed: "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml", section: gov, lang: en}
+  - {name: CISA Alerts, feed: "https://www.cisa.gov/cybersecurity-advisories/alerts.xml", section: gov, lang: en}
+  - {name: CISA News, feed: "https://www.cisa.gov/news.xml", section: gov, lang: en}
+  - {name: SANS Internet Storm Center, feed: "https://isc.sans.edu/rssfeed_full.xml", section: intel, lang: en, skip: [Stormcast]}
 
   # ── Vulnerabilities and advisories (shown as lists, not sent to the AI) ──
   - {name: CERT/CC Vulnerability Notes, feed: "https://kb.cert.org/vuls/atomfeed/", section: advisories, lang: en}
@@ -117,8 +122,139 @@ sources:
   - {name: CXSecurity Vulnerabilities, feed: "https://cxsecurity.com/wlb/rss/vulnerabilities/", section: advisories, lang: en}
   - {name: CXSecurity Exploits, feed: "https://cxsecurity.com/wlb/rss/exploit/", section: advisories, lang: en}
 
+  # ════ Added 23 December 2026 (each feed tested that day with pipeline/feeds.py) ════
+
+  # ── Government and CERTs ──
+  - {name: NCSC UK, feed: "https://www.ncsc.gov.uk/api/1/services/v1/all-rss-feed.xml", section: gov, lang: en}
+  - {name: CERT-EU, feed: "https://cert.europa.eu/publications/security-advisories-rss", section: gov, lang: en}
+  - {name: CERT-EU Threat Intelligence, feed: "https://cert.europa.eu/publications/threat-intelligence-rss", section: gov, lang: en}
+  - {name: CERT-FR Alerts, feed: "https://www.cert.ssi.gouv.fr/alerte/feed/", section: gov, lang: fr}
+  - {name: CERT-FR Threat Reports, feed: "https://www.cert.ssi.gouv.fr/cti/feed/", section: gov, lang: fr}
+  - {name: Canadian Centre for Cyber Security, feed: "https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en", section: gov, lang: en, skip: ["security advisory (AV*"]}
+  - {name: JPCERT/CC, feed: "https://www.jpcert.or.jp/english/rss/jpcert-en.rdf", section: gov, lang: en}
+  - {name: JPCERT/CC Eyes, feed: "https://blogs.jpcert.or.jp/en/atom.xml", section: gov, lang: en, note: "the Japanese CERT's research blog"}
+  - {name: CERT Polska, feed: "https://cert.pl/en/rss.xml", section: gov, lang: en}
+  - {name: CERT-AgID (Italy), feed: "https://cert-agid.gov.it/feed/", section: gov, lang: it}
+  - {name: CERT-SE (Sweden), feed: "https://www.cert.se/feed.rss", section: gov, lang: sv}
+  - {name: FBI IC3 Cyber Advisories, feed: "https://www.ic3.gov/CSA/RSS", section: gov, lang: en}
+  - {name: FBI IC3 Public Announcements, feed: "https://www.ic3.gov/PSA/RSS", section: gov, lang: en}
+  - {name: Europol, feed: "https://www.europol.europa.eu/cms/api/rss/news", section: gov, lang: en, note: "undated items: dated when first seen"}
+
+  # ── Cyber news ──
+  - {name: DataBreaches.net, feed: "https://databreaches.net/feed/", section: news, lang: en}
+  - {name: The Cyber Express, feed: "https://thecyberexpress.com/feed/", section: news, lang: en}
+  - {name: HackRead, feed: "https://hackread.com/feed/", section: news, lang: en}
+  - {name: TechCrunch Security, feed: "https://techcrunch.com/category/security/feed/", section: news, lang: en}
+  - {name: Ars Technica Security, feed: "https://arstechnica.com/security/feed/", section: news, lang: en}
+  - {name: Risky Bulletin, feed: "https://news.risky.biz/rss/", section: news, lang: en}
+  - {name: Cybersecurity Dive, feed: "https://www.cybersecuritydive.com/feeds/news/", section: news, lang: en}
+  - {name: Industrial Cyber, feed: "https://industrialcyber.co/feed/", section: news, lang: en, note: "industrial control systems and critical infrastructure"}
+  - {name: CSO Online, feed: "https://www.csoonline.com/feed/", section: news, lang: en}
+  - {name: BankInfoSecurity, feed: "https://www.bankinfosecurity.com/rssFeeds.php?type=main", section: news, lang: en, note: "undated items: dated when first seen"}
+  - {name: HIPAA Journal, feed: "https://www.hipaajournal.com/feed/", section: news, lang: en, note: "health-sector breaches"}
+  - {name: 404 Media, feed: "https://www.404media.co/rss/", section: news, lang: en, about: security}
+  - {name: Nextgov Cybersecurity, feed: "https://www.nextgov.com/rss/cybersecurity/", section: news, lang: en, about: security}
+  - {name: DefenseScoop, feed: "https://defensescoop.com/feed/", section: news, lang: en, about: security}
+  - {name: The Stack, feed: "https://www.thestack.technology/rss/", section: news, lang: en, about: security}
+  - {name: TechRepublic Security, feed: "https://www.techrepublic.com/rssfeeds/topic/security/", section: news, lang: en, about: security}
+  - {name: BBC Cyber security, feed: "https://feeds.bbci.co.uk/news/topics/cz4pr2gd85qt/rss.xml", section: news, lang: en}
+  - {name: iTnews (Australia), feed: "https://www.itnews.com.au/RSS/rss.ashx?type=Category&ID=37", section: news, lang: en, about: security}
+  - {name: heise Security, feed: "https://www.heise.de/security/rss/news-atom.xml", section: news, lang: de}
+  - {name: Le Monde Informatique Sécurité, feed: "https://www.lemondeinformatique.fr/flux-rss/thematique/securite/rss.xml", section: news, lang: fr}
+  - {name: ITmedia Security, feed: "https://rss.itmedia.co.jp/rss/2.0/news_security.xml", section: news, lang: ja}
+
+  # ── Vendor and lab research ──
+  - {name: Elastic Security Labs, feed: "https://www.elastic.co/security-labs/rss/feed.xml", section: intel, lang: en}
+  - {name: Zscaler ThreatLabz, feed: "https://www.zscaler.com/blogs/feeds/security-research", section: intel, lang: en}
+  - {name: Volexity, feed: "https://www.volexity.com/feed/", section: intel, lang: en}
+  - {name: Huntress, feed: "https://www.huntress.com/blog/rss.xml", section: intel, lang: en}
+  - {name: Rapid7, feed: "https://www.rapid7.com/blog/rss/", section: intel, lang: en}
+  - {name: Tenable, feed: "https://www.tenable.com/blog/feed", section: intel, lang: en}
+  - {name: watchTowr Labs, feed: "https://labs.watchtowr.com/rss/", section: intel, lang: en}
+  - {name: GreyNoise, feed: "https://www.greynoise.io/blog/rss.xml", section: intel, lang: en}
+  - {name: VulnCheck, feed: "https://www.vulncheck.com/feed/blog/atom.xml", section: intel, lang: en}
+  - {name: Wiz, feed: "https://www.wiz.io/feed/rss.xml", section: intel, lang: en, note: "cloud security research"}
+  - {name: Datadog Security Labs, feed: "https://securitylabs.datadoghq.com/rss/feed.xml", section: intel, lang: en, note: "cloud security research"}
+  - {name: Sysdig, feed: "https://www.sysdig.com/blog/rss.xml", section: intel, lang: en}
+  - {name: Socket, feed: "https://socket.dev/api/blog/feed.atom", section: intel, lang: en, note: "malicious packages"}
+  - {name: ReversingLabs, feed: "https://www.reversinglabs.com/blog/rss.xml", section: intel, lang: en}
+  - {name: Aikido, feed: "https://www.aikido.dev/blog/rss.xml", section: intel, lang: en, note: "malicious packages"}
+  - {name: StepSecurity, feed: "https://www.stepsecurity.io/blog/rss.xml", section: intel, lang: en, note: "CI/CD and package attacks"}
+  - {name: Sonatype, feed: "https://www.sonatype.com/blog/rss.xml", section: intel, lang: en}
+  - {name: GitHub Security, feed: "https://github.blog/security/feed/", section: intel, lang: en}
+  - {name: Cloudforce One, feed: "https://blog.cloudflare.com/tag/cloudforce-one/rss", section: intel, lang: en, note: "Cloudflare's threat research"}
+  - {name: Bitdefender Labs, feed: "https://www.bitdefender.com/nuxt/api/en-us/rss/labs/", section: intel, lang: en}
+  - {name: Sekoia, feed: "https://blog.sekoia.io/feed/", section: intel, lang: en}
+  - {name: Silent Push, feed: "https://www.silentpush.com/blog/feed/", section: intel, lang: en}
+  - {name: ANY.RUN, feed: "https://any.run/cybersecurity-blog/feed/", section: intel, lang: en}
+  - {name: AhnLab ASEC, feed: "https://asec.ahnlab.com/en/feed/", section: intel, lang: en, note: "South Korea"}
+  - {name: Seqrite Labs, feed: "https://www.seqrite.com/blog/feed/", section: intel, lang: en, note: "India"}
+  - {name: Cyble, feed: "https://cyble.com/feed/", section: intel, lang: en}
+  - {name: SOCRadar, feed: "https://socradar.io/feed/", section: intel, lang: en}
+  - {name: Intel 471, feed: "https://intel471.com/blog/feed", section: intel, lang: en}
+  - {name: Halcyon, feed: "https://www.halcyon.ai/blog/rss.xml", section: intel, lang: en, note: "ransomware"}
+  - {name: GuidePoint GRIT, feed: "https://www.guidepointsecurity.com/feed/", section: intel, lang: en, note: "ransomware"}
+  - {name: Arctic Wolf, feed: "https://arcticwolf.com/resources/blog/feed/", section: intel, lang: en}
+  - {name: Darktrace, feed: "https://www.darktrace.com/blog/rss.xml", section: intel, lang: en}
+  - {name: LevelBlue SpiderLabs, feed: "https://www.levelblue.com/blogs/spiderlabs-blog/rss.xml", section: intel, lang: en}
+  - {name: Netskope, feed: "https://www.netskope.com/feed", section: intel, lang: en}
+  - {name: Cofense, feed: "https://cofense.com/feed/", section: intel, lang: en, note: "phishing"}
+  - {name: HP Wolf Security, feed: "https://threatresearch.ext.hp.com/feed/", section: intel, lang: en}
+  - {name: Zimperium, feed: "https://zimperium.com/blog/rss.xml", section: intel, lang: en, note: "mobile threats"}
+  - {name: ThreatFabric, feed: "https://www.threatfabric.com/blogs/rss.xml", section: intel, lang: en, note: "mobile banking malware"}
+  - {name: Jamf, feed: "https://www.jamf.com/blog/rss/", section: intel, lang: en, note: "Apple devices"}
+  - {name: Citizen Lab, feed: "https://citizenlab.ca/feed/", section: intel, lang: en, note: "spyware and digital repression"}
+  - {name: Amnesty Security Lab, feed: "https://securitylab.amnesty.org/feed/", section: intel, lang: en, note: "spyware and digital repression"}
+  - {name: Eclypsium, feed: "https://eclypsium.com/feed/", section: intel, lang: en, note: "firmware"}
+  - {name: Binarly, feed: "https://www.binarly.io/blog/rss.xml", section: intel, lang: en, note: "firmware"}
+  - {name: Trail of Bits, feed: "https://blog.trailofbits.com/feed/", section: intel, lang: en}
+  - {name: Wordfence, feed: "https://www.wordfence.com/feed/", section: intel, lang: en, note: "WordPress"}
+  - {name: Patchstack, feed: "https://patchstack.com/feed/", section: intel, lang: en, note: "WordPress"}
+  - {name: Chainalysis, feed: "https://www.chainalysis.com/blog/feed/", section: intel, lang: en, note: "crypto crime"}
+  - {name: TRM Labs, feed: "https://www.trmlabs.com/resources/blog/rss.xml", section: intel, lang: en, note: "crypto crime", about: security}
+  - {name: EUvsDisinfo, feed: "https://euvsdisinfo.eu/feed/", section: intel, lang: en, note: "influence operations (EU External Action Service)"}
+
+  # ── Vendor bulletins (lists only) ──
+  - {name: Zero Day Initiative, feed: "https://www.zerodayinitiative.com/rss/published/", section: advisories, lang: en}
+  - {name: Fortinet PSIRT, feed: "https://filestore.fortinet.com/fortiguard/rss/ir.xml", section: advisories, lang: en}
+  - {name: Palo Alto Networks PSIRT, feed: "https://security.paloaltonetworks.com/rss.xml", section: advisories, lang: en}
+  - {name: Ivanti Security Advisories, feed: "https://www.ivanti.com/blog/topics/security-advisory/rss", section: advisories, lang: en}
+  - {name: Siemens ProductCERT, feed: "https://cert-portal.siemens.com/productcert/rss/advisories.atom", section: advisories, lang: en, note: "industrial products"}
+  - {name: AWS Security Bulletins, feed: "https://aws.amazon.com/security/security-bulletins/rss/feed/", section: advisories, lang: en}
+  - {name: GitLab Security Releases, feed: "https://about.gitlab.com/security-releases.xml", section: advisories, lang: en}
+  - {name: Drupal Security, feed: "https://www.drupal.org/security/rss.xml", section: advisories, lang: en}
+  - {name: QNAP Security Advisories, feed: "https://www.qnap.com/en/security-advisory/feed", section: advisories, lang: en}
+  - {name: Canadian Centre vendor advisories, feed: "https://www.cyber.gc.ca/api/cccs/atom/v1/get?feed=alerts_advisories&lang=en", section: advisories, lang: en, note: "the same feed: its pointers to vendors' bulletins", skip: [alert]}
+  - {name: INCIBE-CERT (Spain), feed: "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed", section: advisories, lang: es}
+  - {name: NCSC-NL Advisories, feed: "https://advisories.ncsc.nl/rss/advisories", section: advisories, lang: nl}
+  - {name: oss-security, feed: "https://seclists.org/rss/oss-sec.rss", section: advisories, lang: en, note: "open-source vulnerability mailing list"}
+
+  # ── Service status (the providers' own pages; quiet when nothing is wrong) ──
+  - {name: AWS Status, feed: "https://status.aws.amazon.com/rss/all.rss", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Azure Status, feed: "https://rssfeed.azure.status.microsoft/en-us/status/feed/", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Microsoft 365 Status, feed: "https://status.cloud.microsoft/api/feed/mac", section: status, lang: en, note: "one entry that always exists: skipped while it only says what the page is for", skip: ["This site is updated when", scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Google Cloud Status, feed: "https://status.cloud.google.com/en/feed.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Google Workspace Status, feed: "https://www.google.com/appsstatus/dashboard/en/feed.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Oracle Cloud Status, feed: "https://ocistatus.oraclecloud.com/history.rss", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Cloudflare Status, feed: "https://www.cloudflarestatus.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Akamai Status, feed: "https://www.akamaistatus.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: GitHub Status, feed: "https://www.githubstatus.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: npm Status, feed: "https://status.npmjs.org/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Slack Status, feed: "https://slack-status.com/feed/rss", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Zoom Status, feed: "https://www.zoomstatus.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Duo Status, feed: "https://status.duo.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Twilio Status, feed: "https://status.twilio.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Datadog Status, feed: "https://status.datadoghq.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: DigitalOcean Status, feed: "https://status.digitalocean.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: OpenAI Status, feed: "https://status.openai.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+  - {name: Claude Status, feed: "https://status.claude.com/history.atom", section: status, lang: en, skip: [scheduled, maintenance, "THIS IS A SCHEDULED EVENT", no operational impact]}
+
   # ── Added but not fetched (no usable feed) ──
   - {name: Trend Micro Research, site: "https://www.trendmicro.com/en_us/research.html", site_only: true, section: intel, lang: en, enabled: false, note: "no working feed"}
+  - {name: Dragos, site: "https://www.dragos.com/blog/", site_only: true, section: intel, lang: en, enabled: false, note: "no RSS (December 2026)"}
+  - {name: Claroty Team82, site: "https://claroty.com/team82", site_only: true, section: intel, lang: en, enabled: false, note: "no RSS (December 2026)"}
+  - {name: ACSC (Australia), site: "https://www.cyber.gov.au/about-us/view-all-content/alerts-and-advisories", site_only: true, section: gov, lang: en, enabled: false, note: "feed didn't answer (timeout) when tested, December 2026"}
+  - {name: ENISA, site: "https://www.enisa.europa.eu/news", site_only: true, section: gov, lang: en, enabled: false, note: "no RSS (December 2026)"}
   - {name: Talos Vulnerability Reports, site: "https://talosintelligence.com/vulnerability_reports.rss", site_only: true, section: advisories, lang: en, enabled: false, note: "no separate feed (covered by Cisco Talos)"}
   - {name: Apple Security Updates, site: "https://support.apple.com/en-us/100100", site_only: true, section: advisories, lang: en, enabled: false, note: "no RSS"}
   - {name: Android Security Bulletins, site: "https://source.android.com/docs/security/bulletin", site_only: true, section: advisories, lang: en, enabled: false, note: "no RSS"}

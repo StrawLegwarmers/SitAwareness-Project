@@ -5,7 +5,7 @@ Usage:
   python pipeline/machine_feeds.py      # (export.py also runs this at the end)
 
 Writes site/feeds/ (settings in config/feeds.yaml):
-  geo.xml, cyber.xml     RSS 2.0: one item per story per day with new reporting
+  geo.xml, cyber.xml     RSS 2.0: the most reported stories of each day, one item per story per day
   iocs.csv               indicators, REFANGED so tools get real values
   vulnerabilities.csv    CISA KEV additions and CVEs in the news
   cyber-stix.json        the same indicators and vulnerabilities as a STIX 2.1 bundle
@@ -67,9 +67,14 @@ def site_url() -> str:
     return ""
 
 
+def latest_days(site: str, n: int) -> list[dict]:
+    """A site's last n daily files, newest first."""
+    files = sorted((DATA / site).glob("20*.json"), reverse=True)[:n]
+    return [json.loads(f.read_text(encoding="utf-8")) for f in files]
+
+
 def latest_day(site: str) -> dict | None:
-    files = sorted((DATA / site).glob("20*.json"))
-    return json.loads(files[-1].read_text(encoding="utf-8")) if files else None
+    return next(iter(latest_days(site, 1)), None)
 
 
 def md_to_html(text: str) -> str:
@@ -98,23 +103,25 @@ def also_html(r: dict) -> str:
     return f" (also reported by {', '.join(links)})" if links else ""
 
 
-def rss(site: str, days: int) -> int:
-    day = latest_day(site)
-    if not day:
+def rss(site: str, days: int, per_day: int = 60) -> int:
+    """
+    The last `days` daily briefs as RSS: each day's most reported stories (at most per_day), one item
+    per story per day. Every story with a new article used to be in it: over 1,000 items, most of them
+    one outlet's single headline, which a platform like OpenCTI would turn into 1,000 reports.
+    """
+    briefs = latest_days(site, days)
+    if not briefs:
         return 0
-    base, today = site_url(), day["date"]
-    since = (datetime.fromisoformat(today) - timedelta(days=days - 1)).date().isoformat()
-    names = {g["id"]: g["name"] for g in day["groups"]}
-    countries = day.get("countries") or {}
+    base, latest = site_url(), briefs[0]
+    names = {g["id"]: g["name"] for g in latest["groups"]}
     items = []
-    for s in day["stories"]:
-        for d in sorted({r["date"] for r in s["reports"]} | {a.get("added") for a in s["articles"] if a.get("added")}, reverse=True):
-            if not d or d < since:
-                continue
-            reps = [r for r in s["reports"] if r["date"] == d]
-            arts = [a for a in s["articles"] if a.get("added") == d]
-            if not reps and not arts:
-                continue
+    for day in briefs:
+        d, countries = day["date"], day.get("countries") or {}
+        todays = [(s, [r for r in s.get("reports") or [] if r["date"] == d], [a for a in s.get("articles") or [] if a.get("added") == d])
+                  for s in day["stories"]]                     # (a catch-up brief also holds the days before: they have their own)
+        todays = [(s, reps, arts) for s, reps, arts in todays if reps or arts]
+        todays.sort(key=lambda x: (-len({a["outlet"] for a in x[2]} | {o for r in x[1] for o in r.get("outlets") or []}), not x[1]))
+        for s, reps, arts in todays[:per_day]:
             where = [names.get(s.get("region") or s["group"], "")] + [countries.get(c, {}).get("name", c) for c in s.get("countries", [])]
             body = f"<p><b>{html.escape(' · '.join(w for w in where if w))}</b></p>"
             if reps:
@@ -123,9 +130,9 @@ def rss(site: str, days: int) -> int:
                 body += "<p><b>Original headlines:</b></p><ul>" + "".join(
                     f'<li><a href="{html.escape(a["url"])}">{html.escape(a["title"])}</a> ({html.escape(a["outlet"])})</li>' for a in arts) + "</ul>"
             body += f"<p><i>{html.escape(NOTE)}</i></p>"
-            link = f"{base}#/{site}/{d}/{page_for(day, s)}" if base else (arts or s["articles"] or [{"url": ""}])[0]["url"]
-            when = datetime.fromisoformat(day["generated"]) if d == today else datetime.fromisoformat(d + "T12:00:00+00:00")
-            cats = [w for w in where if w] + (["single source"] if s.get("single_source") and d == today else [])
+            link = f"{base}#/{site}/{d}/{page_for(day, s)}" if base else (arts or [{"url": ""}])[0]["url"]
+            when = datetime.fromisoformat(day["generated"]) if day is latest else datetime.fromisoformat(d + "T12:00:00+00:00")
+            cats = [w for w in where if w] + (["single source"] if s.get("single_source") else [])
             items.append((when, f"""  <item>
     <title>{html.escape(s['title'])}</title>
     <link>{html.escape(link)}</link>
@@ -137,10 +144,10 @@ def rss(site: str, days: int) -> int:
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">
 <channel>
-  <title>Situational Awareness Project: {html.escape(day['name'])}</title>
+  <title>Situational Awareness Project: {html.escape(latest['name'])}</title>
   <link>{html.escape(base or 'https://github.com/')}</link>
-  <description>Stories with new reporting, one item per story per day. Attributed reports and original headlines only. {html.escape(NOTE)}</description>
-  <lastBuildDate>{format_datetime(datetime.fromisoformat(day['generated']))}</lastBuildDate>
+  <description>Each day's most reported stories, one item per story per day. Attributed reports and original headlines only. {html.escape(NOTE)}</description>
+  <lastBuildDate>{format_datetime(datetime.fromisoformat(latest['generated']))}</lastBuildDate>
 {chr(10).join(x[1] for x in items)}
 </channel>
 </rss>
@@ -183,13 +190,17 @@ def vulnerabilities_csv(conn, days: int) -> int:
     with (OUT / "vulnerabilities.csv").open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["cve", "why_listed", "vendor", "product", "name", "description", "kev_date_added",
-                    "kev_due_date", "known_ransomware_use", "outlets_in_news", "example_article"])
+                    "kev_due_date", "known_ransomware_use", "outlets_in_news", "example_article", "cvss", "severity", "epss", "exploitation"])
+        scores = {r["cve"]: [r[k] if r[k] is not None else "" for k in ("cvss", "severity", "epss", "exploitation")]
+                  for r in conn.execute("SELECT * FROM cves")}
+        none = [""] * 4
         seen = set()
         for k in kev:
             mention = next((c for c in news if c["cve"] == k["cve"]), None)
             w.writerow([k["cve"], "CISA KEV" + (" + news" if mention else ""), cell(k["vendor"]), cell(k["product"]),
                         cell(k["name"]), cell(k["description"]), k["date_added"], k["due_date"], cell(k["ransomware"]),
-                        mention["outlets"] if mention else 0, cell(mention["articles"][0]["url"]) if mention else ""])
+                        mention["outlets"] if mention else 0, cell(mention["articles"][0]["url"]) if mention else "",
+                        *map(cell, scores.get(k["cve"], none))])
             seen.add(k["cve"])
         for c in news:
             if c["cve"] in seen:
@@ -197,7 +208,8 @@ def vulnerabilities_csv(conn, days: int) -> int:
             kv = c.get("kev") or {}
             w.writerow([c["cve"], "news" + (" (in KEV)" if kv else ""), cell(kv.get("vendor")), cell(kv.get("product")),
                         cell(kv.get("name")), cell(kv.get("description")), kv.get("date_added", ""), kv.get("due_date", ""),
-                        cell(kv.get("ransomware")), c["outlets"], cell(c["articles"][0]["url"]) if c["articles"] else ""])
+                        cell(kv.get("ransomware")), c["outlets"], cell(c["articles"][0]["url"]) if c["articles"] else "",
+                        *map(cell, scores.get(c["cve"], none))])
             seen.add(c["cve"])
     return len(seen)
 
@@ -296,7 +308,7 @@ def run() -> str:
     done = []
     if cfg.get("rss", True):
         for site in sites():
-            done.append(f"{site}.xml {rss(site, int(cfg.get('rss_days', 3)))} items")
+            done.append(f"{site}.xml {rss(site, int(cfg.get('rss_days', 3)), int(cfg.get('rss_per_day', 60)))} items")
     conn = store.connect()
     if cfg.get("iocs_csv", True):
         done.append(f"iocs.csv {iocs_csv(conn, int(cfg.get('ioc_days', 3)), cfg.get('ioc_types') or list(OPENCTI_TYPE))} indicators")

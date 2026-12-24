@@ -1,10 +1,12 @@
 # ─────────────────────────────────────────────────────────────────────────────
 # Opinion and analysis vs. news reporting
 #
-# Every article gets a "kind": news, opinion, analysis or offtopic.
+# Every article gets a "kind": news, opinion, analysis, roundup or offtopic.
 #   - Only NEWS goes to the AI, can be quoted in a report, and counts toward "N outlets reported this".
 #   - Opinion and analysis are still collected and shown, clearly labelled, in a separate
 #     "Opinion and analysis" block. They are never restated as fact.
+#   - Round-ups (a week in review, a podcast, a series of routine notices) hold several events, or none
+#     in particular. They stay in the headline lists, but are never part of a story.
 #   - Off-topic items (sport, entertainment, lifestyle) are stored but never sent to the AI
 #     and never shown, so they can't become stories.
 #
@@ -46,6 +48,17 @@ offtopic:
   # ...unless the phrase is one of these (a "threat actor" is not a film star)
   not_story_terms: [threat actor, threat actors, state actor, state actors, non-state actor, non-state actors,
                     bad actor, bad actors]
+
+# Several events in one headline, or a series whose headlines all look alike. In a story they pull unrelated
+# events together: from 9 November to 23 December 2026 every "CISA Adds Two Known Exploited Vulnerabilities to
+# Catalog" was filed under one SonicWall flaw. (The IoCs and Vulnerabilities page lists each addition.)
+roundup:
+  headline_starts: ["Podcast:", "In pictures:", "Press review:", "World News in Brief", "Week in review", "The week in pictures",
+                    "Morning recap", "Evening recap", "Daily quiz", "The Morning Risk Report"]
+  headline_ends: ["– podcast", "- podcast", "– in pictures", "- in pictures"]
+  headline_patterns: ['Known Exploited Vulnerabilit(y|ies)( to)? Catalog', '\bStormcast\b', '\bpodcast #?\d+', '\bnewsletter round \d+',
+                      '\b(weekly|monthly|daily) (recap|round-?up|digest|update \d+)\b', '^\W*recap:', '\bphotos of the (day|week)', '\bnews quiz\b',
+                      '\bwebinar\b', '\bthreat intelligence report$', '^[\w ]{2,20} round-?up:']     # not any "roundup": it's a weedkiller too
 
 opinion:
   # RSS category, the WHOLE category must match (so "Polls and public opinion" doesn't count)

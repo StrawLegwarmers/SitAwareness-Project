@@ -30,7 +30,7 @@ def sent(batches):
 def day_index(monkeypatch):
     """Word rarity as on a real day: the test headlines among many unrelated ones."""
     real = cluster.index_for
-    monkeypatch.setattr(cluster, "index_for", lambda arts: real(arts + FILLER))
+    monkeypatch.setattr(cluster, "index_for", lambda arts, site=None: real(arts + FILLER, site))
 
 
 def test_two_outlets_hours_apart_still_make_a_story(art, day_index):
@@ -131,8 +131,7 @@ def test_the_daily_budget_stops_calls_and_resets_each_pacific_day(monkeypatch, t
         llm._wait_for_room(10)
     usage.write_text(json.dumps({"date": "2020-01-01", "requests": 400}))
     assert llm.usage_today() == 0
-    llm._wait_for_room(10)
-    llm._count_request()
+    llm._wait_for_room(10)                   # making room counts the request, retries included
     assert llm.usage_today() == 1
     llm._recent.clear()
 
@@ -142,10 +141,13 @@ def test_the_limits_in_ai_yaml_match_the_project_dashboard():
     assert lim == {"requests_per_minute": 15, "input_tokens_per_minute": 250000, "requests_per_day": 500, "share": 0.8}
 
 
-def test_the_workflow_runs_every_3_hours_and_commits_website_data_once_a_day():
+def test_the_workflow_knocks_often_runs_when_due_and_commits_website_data_once_a_day():
     wf = (ROOT / ".github" / "workflows" / "daily.yml").read_text(encoding="utf-8")
     on = yaml.safe_load(wf)[True]
-    assert on["schedule"] == [{"cron": "37 */3 * * *"}]
-    assert "check:" not in wf and "needs: check" not in wf                # no "already built today" skip any more
+    assert on["schedule"] == [{"cron": "7,37 * * * *"}]
+    jobs = yaml.safe_load(wf)["jobs"]
+    assert jobs["build"]["needs"] == "due" and "needs.due.outputs.go == 'true'" in jobs["build"]["if"]
+    assert jobs["due"]["permissions"] == {"contents": "read"}
+    assert '"$AGE" -ge 160' in wf and '"$EVENT" != "schedule"' in wf         # every 3 hours, and always when started by hand
     assert "path: data/sitaware.db\n          key: db-" in wf               # the database cache keeps its old key
     assert "git reset -q -- site/data" in wf                               # today's data isn't committed every run

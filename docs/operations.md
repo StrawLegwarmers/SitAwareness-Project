@@ -1,6 +1,6 @@
 # Operations
 
-The tool runs on GitHub: a scheduled workflow builds the brief every 3 hours and GitHub Pages
+The tool runs on GitHub: a scheduled workflow builds the brief about every 3 hours and GitHub Pages
 publishes it. Both are free for public repositories.
 
 ## Setting up a copy
@@ -17,18 +17,18 @@ publishes it. Both are free for public repositories.
    `https://<account>.github.io/<repository>/`.
 6. **Optional**: create an issue label named `source` for source requests.
 
-## The workflow (every 3 hours)
+## The workflow (about every 3 hours)
 
 `.github/workflows/daily.yml`:
 
 | When | What |
 |---|---|
-| 00:37, 03:37, 06:37 … 21:37 UTC | A run every 3 hours (off the hour on purpose: GitHub delays or drops scheduled runs at busy times such as the top of the hour). A dropped run is caught up by the next one |
-| Any time | *Run workflow* on the Actions tab |
+| Minutes 07 and 37 of every hour | A small job (`due`) reads when the last brief was made and starts a new one if that was 2 h 40 min ago or more. GitHub drops scheduled runs at busy times: with one start every 3 hours, only 1 to 4 of 8 came through on most days of December 2026 |
+| Any time | *Run workflow* on the Actions tab. Tick *compact* once to rewrite the daily files from before December 2026 in the smaller format (460 MB becomes 185 MB; the originals stay in Git's history) |
 
 Steps: restore the last run's database and website data from the Actions cache → fetch feeds →
-turn off feeds that keep failing (below) → collect vulnerabilities and indicators (allowed to fail
-without stopping the run) → market data: rates, calendar, SEC filings (also allowed to fail) →
+turn off feeds that keep failing (below) → collect vulnerabilities and indicators, then CVE scores,
+breaches and ransomware claims (allowed to fail without stopping the run) → market data: rates, calendar, SEC filings (also allowed to fail) →
 group stories → write the website's data and feeds → save the database and website data to the
 cache → commit as `github-actions[bot]` → publish `site/` to Pages. Two runs never overlap.
 
@@ -40,7 +40,7 @@ cache → commit as `github-actions[bot]` → publish `site/` to Pages. Two runs
   [stories](stories.md#one-run)). A quiet run sends nothing to the AI at all.
 - **What gets committed.** `state/` (the stories' memory, a few tens of KB per run) every run. The
   website's data once a day: a finished day's files at the next day's first run, and today's at
-  the 21:37 run as a safety copy. Between commits, the latest files travel in the Actions cache
+  the first run after 21:00 as a safety copy. Between commits, the latest files travel in the Actions cache
   and are published to Pages each run. Committing the website data every run would grow the
   repository by about 1 GB a year; this way it is about 0.2 GB.
 - **The website** shows the day's brief so far, with the time it was last updated.
@@ -53,7 +53,8 @@ requests a day). The pipeline uses at most 80% of each (`share`): before every r
 if the last minute is full, and once the day's budget is used it stops calling, so the remaining
 groups wait for the next run after midnight Pacific time, when Google resets the count. Every
 attempt counts, retries included, as on Google's dashboard. The day's count is in
-`state/ai-usage.json`. A typical run makes 1 to 10 calls; a busy morning run, up to about 20.
+`state/ai-usage.json`. When the model is overloaded (HTTP 503), `fallback_model` is asked instead; its
+calls count towards the same limits. A typical run makes 1 to 10 calls; a busy morning run, up to about 20.
 
 ### Feeds that keep failing
 
@@ -70,7 +71,7 @@ re-uses that run's version of the code.
 ## The tests workflow
 
 `.github/workflows/tests.yml` runs the automated tests (`tests/`) on every push and pull request:
-about 110 checks of feed parsing, grouping accuracy on a labelled day, the guardrails, grouping, placement, dates, the AI-answer checks,
+about 180 checks of feed parsing, grouping accuracy on a labelled day, the guardrails, grouping, placement, dates, the AI-answer checks,
 the machine feeds, the source-request validation, and security rules (no keys or personal email
 addresses in the repository, no untrusted text pasted into workflow commands, least-privilege
 permissions, the website's security policy). It needs no key, no network and no AI (the mock is
@@ -104,7 +105,7 @@ if they pass. The tests fail if an action isn't pinned.
 ## Workflow permissions
 
 Each workflow starts with no permissions (`permissions: {}`) and each job gets only what it needs:
-the daily `check` job can only read; `build` can commit (`contents: write`) and read the Pages
+the daily `due` job can only read; `build` can commit (`contents: write`) and read the Pages
 settings; only `deploy` can publish and request the identity token Pages uses. The source-request
 job can commit and reply on issues; maintenance can commit; the tests can only read.
 
@@ -118,10 +119,10 @@ source" forms (`.github/ISSUE_TEMPLATE/`), only for the owner and collaborators.
 
 | Service | What to watch |
 |---|---|
-| AI (Gemini free tier) | Requests per minute and per day, and tokens per minute, per Google Cloud project; daily quotas reset at midnight Pacific time. Kept under 80% by the pipeline (see AI limits). One run makes up to `max_calls` calls per site, paused at least 15 seconds apart |
-| GitHub Actions | Free for public repositories. A run takes about 6 minutes; 8 a day |
+| AI (Gemini free tier) | Requests per minute and per day, and tokens per minute, per Google Cloud project; daily quotas reset at midnight Pacific time. Kept under 80% by the pipeline (see AI limits). One run makes up to `max_calls` calls per site, three side by side |
+| GitHub Actions | Free for public repositories. At most 8 runs a day, plus a check of a few seconds twice an hour |
 | Repository size | GitHub recommends under 1 GB. About 0.2 GB a year with website data committed once a day (see Several runs a day) |
-| GitHub Pages | Published sites up to about 1 GB. Daily files are kept for 12 months (`keep_days`), which stays well under it |
+| GitHub Pages | Published sites up to about 1 GB. Daily files are kept for 12 months (`keep_days`). If the data passes 800 MB, `export.py` removes the oldest days first, so publishing never stops |
 | Feeds | Some outlets block or rate-limit automated readers; see the Sources page |
 
 ## Retention
