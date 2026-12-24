@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 379,
-   "asked": 44,
+   "asked": 67,
    "attached_by_code": 0,
-   "calls": 4,
-   "candidates": 62,
-   "continuing": 48,
+   "calls": 5,
+   "candidates": 73,
+   "continuing": 56,
    "corroborated": 1,
    "date": "2026-12-24",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 313,
-   "in_stories": 88,
-   "kept": 50,
+   "in_stories": 101,
+   "kept": 58,
    "merged": 5,
-   "new": 9,
+   "new": 11,
    "rejected": 7,
    "reported_by_2": 11,
-   "runs": 3,
-   "sent": 62,
-   "skipped": 1,
+   "runs": 4,
+   "sent": 73,
+   "skipped": 3,
    "split_calls": 0,
-   "updated": 28,
+   "updated": 33,
    "waiting": 0
   },
   {
@@ -1141,7 +1141,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-24T13:00:34+00:00"
+  "all": "2026-12-24T19:17:27+00:00"
  },
  "narratives": [
   {
@@ -2377,8 +2377,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "a8daa7668ba717c8",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-24T18:53:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "U.S. Natural Gas Futures Settle Lower on Weather Outlook",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main"
+    },
     {
      "added": "2026-12-24",
      "id": "75fde1e50f53121d",
@@ -2445,7 +2458,7 @@
      "url": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-21",
    "group": "all",
    "id": "european-natural-gas-prices",
@@ -2453,8 +2466,20 @@
    "label_fits": true,
    "last_reported": "2026-12-24",
    "last_updated": "2026-12-24",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "a8daa7668ba717c8"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-24T18:53:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-lower-on-weather-outlook-c7b94bd7?mod=rss_markets_main) reported that U.S. natural gas futures fell for a second straight session with the market looking past the Christmas holiday to relatively mild weather expected into early January."
+    },
     {
      "articles": [
       "581be26bb6ac2334"
@@ -2528,8 +2553,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "c5395eeacfcaf26f",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-24T18:00:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "An inside look at OpenAI’s viral wedding of AI agents: ‘These are alien minds’",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories"
+    },
     {
      "added": "2026-12-24",
      "id": "74a9509863dce37f",
@@ -2583,7 +2621,7 @@
      "url": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-22",
    "group": "all",
    "id": "openai-agents-hold-a-virtual-wedding",
@@ -2591,11 +2629,23 @@
    "label_fits": true,
    "last_reported": "2026-12-24",
    "last_updated": "2026-12-24",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "OpenAI shuts down AI model after it created virtual world for 'wedding'"
    ],
    "reports": [
+    {
+     "articles": [
+      "c5395eeacfcaf26f"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-24T18:00:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories) reported that OpenAI released comprehensive details and artwork of a recent episode in which advanced AI agents married one another, featuring 71 rings and a plea to stay together."
+    },
     {
      "articles": [
       "74a9509863dce37f"
@@ -2645,7 +2695,7 @@
      "text": "[BBC](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss) reported that the AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
@@ -3493,8 +3543,21 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "353c2c120e5f0ead",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-24T18:36:18+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump to sign China AI chip crackdown bill despite retaliation threat",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+    },
     {
      "added": "2026-12-23",
      "id": "9d8848a4a57fccbc",
@@ -3522,18 +3585,38 @@
      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "u-s-ai-chip-export-control",
    "label": "U.S. AI chip export control bill",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
-   "reports": [],
-   "single_source_today": false,
+   "label_fits": true,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "353c2c120e5f0ead"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-24T18:36:18+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996) reported that Trump will sign a China AI chip crackdown bill despite a retaliation threat."
+    }
+   ],
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "U.S. AI chip export control bill",
+   "status": "updated",
+   "title": "Trump to sign China AI chip crackdown bill despite retaliation threat",
+   "title_from": {
+    "date": "2026-12-24",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/trump-to-sign-chip-export-controls-into-law-soon-nbc-news-reports-5103996"
+   },
    "topic": "technology-policy"
   },
   {
@@ -3766,8 +3849,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 9,
+   "article_count": 10,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "f5b79ad148890fa4",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-24T18:38:42+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/24/oil-price-today-wti-brent-hormuz.html"
+    },
     {
      "added": "2026-12-24",
      "id": "bb90922aa5fc1bd0",
@@ -3886,7 +3982,7 @@
      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
     }
    ],
-   "articles_today": 5,
+   "articles_today": 6,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "crude-oil-prices-and-iran-strikes",
@@ -3894,7 +3990,7 @@
    "label_fits": true,
    "last_reported": "2026-12-24",
    "last_updated": "2026-12-24",
-   "outlets_today": 4,
+   "outlets_today": 5,
    "previous_titles": [
     "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran"
    ],
@@ -4013,7 +4109,7 @@
    "title_from": {
     "backing": 3,
     "date": "2026-12-24",
-    "of": 3,
+    "of": 4,
     "outlet": "ET Markets",
     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms"
    },
@@ -5060,8 +5156,34 @@
    "topic": "economy"
   },
   {
-   "article_count": 18,
+   "article_count": 21,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "984b0bdd5d3ff4c9",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-24T18:21:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Trade Truce Helps Extend Stock Rally",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/stocks/trade-truce-helps-extend-stock-rally-7bc092bb?mod=rss_markets_main"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "61296c67667916bf",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-24T16:16:58+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Stocks edge higher following US-China trade truce extension",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-surveillance-12-24-2026-video"
+    },
     {
      "added": "2026-12-24",
      "id": "d97b267791a559f5",
@@ -5181,6 +5303,19 @@
     },
     {
      "added": "2026-12-24",
+     "id": "11a03519b03e8b5d",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-24T03:02:48+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Rare-Earth Stocks Fall After US-China Trade Truce Extension",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension"
+    },
+    {
+     "added": "2026-12-24",
      "id": "965dbe91d77a45cc",
      "lang": "en",
      "outlet": "Investing.com Stock Markets",
@@ -5297,7 +5432,7 @@
      "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips"
     }
    ],
-   "articles_today": 18,
+   "articles_today": 21,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "us-and-china-trade-truce-extension",
@@ -5310,6 +5445,18 @@
     "US and China Agree to Extend Trade Truce"
    ],
    "reports": [
+    {
+     "articles": [
+      "11a03519b03e8b5d"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-24T03:02:48+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension) reported that rare earth-related stocks fell after the US and China agreed to extend a trade truce, easing the threat of supply disruptions."
+    },
     {
      "also": [
       {
@@ -6073,8 +6220,21 @@
    }
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "8a2f7896fdd2ac45",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-24T15:08:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+     "type": "specialist",
+     "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html"
+    },
     {
      "added": "2026-12-23",
      "id": "02a5649d64a95118",
@@ -6115,15 +6275,28 @@
      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "brent-oil-holds-near-90-as",
    "label": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
+   "label_fits": true,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "8a2f7896fdd2ac45"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-24T15:08:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html) reported that oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply."
+    },
     {
      "articles": [
       "02a5649d64a95118"
@@ -6149,15 +6322,15 @@
      "text": "[Financial Times](https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1) reported that ships suffered one of the heaviest weeks of attacks since the U.S. and Israel launched the latest war as Iran stepped up attacks on tankers around the Strait of Hormuz."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "split_from": "crude-oil-weekly-price-movement",
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+   "status": "updated",
+   "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
    "title_from": {
-    "date": "2026-12-18",
-    "outlet": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+    "date": "2026-12-24",
+    "outlet": "Oilprice.com",
+    "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html"
    }
   },
   {
@@ -7338,8 +7511,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "ec13a6a9ccb1d479",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-24T14:52:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Meta to Appeal Dutch Ban on Smartglasses Sale",
+     "type": "international",
+     "url": "https://www.wsj.com/tech/meta-to-appeal-dutch-ban-on-smartglasses-sale-d8ea6c95?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-24",
      "id": "d7aa1be018d65135",
@@ -7367,7 +7553,7 @@
      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "meta-smart-glasses-sales-ban-in",
@@ -7375,7 +7561,7 @@
    "label_fits": true,
    "last_reported": "2026-12-24",
    "last_updated": "2026-12-24",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -7405,12 +7591,149 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Meta smart glasses sales ban in Netherlands",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-24",
+    "of": 2,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/24/dutch-court-meta-halt-sales-smart-glasses-netherlands.html"
+   },
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "fe7f1d9e96dbd4a6",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-24T15:41:47+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "24dd8b42270fee45",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-24T15:21:25+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/24/stocks-making-the-biggest-moves-premarket-coin-ant-skhy-and-more-live-updates.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "xplr-infrastructure-acquisition",
+   "label": "XPLR Infrastructure acquisition",
+   "label_fits": true,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "fe7f1d9e96dbd4a6"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-24T15:41:47+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-24/xplr-infrastructure-soars-sk-hynix-down-stock-movers-video) reported that affiliates of an Ares Infrastructure Equity fund agreed to buy XPLR Infrastructure for $11 per unit in cash."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "XPLR Infrastructure acquisition",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "9247fd7bb176728c",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-24T18:44:27+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Carlyle-backed Quest Global files for $1.2 billion IPO",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "754bba2b68cb3c90",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-24T15:28:18+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Quest Global Files for $1.2 Billion India IPO Backed by Carlyle Group",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "quest-global-india-ipo",
+   "label": "Quest Global India IPO",
+   "label_fits": true,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "754bba2b68cb3c90"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-24T15:28:18+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-24/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo) reported that Carlyle Group Inc.-backed Quest Global Ltd. filed documents to raise up to 107.66 billion rupees in an Indian initial public offering."
+    },
+    {
+     "articles": [
+      "9247fd7bb176728c"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-24T18:44:27+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/ipos/fpos/carlyle-backed-quest-global-files-for-1-2-billion-india-ipo/articleshow/137025838.cms) reported that the issue comprises a fresh share sale and an offer for sale."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Quest Global India IPO",
    "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-24T13:01:02+00:00",
+ "updated": "2026-12-24T19:17:31+00:00",
  "version": 2
 }

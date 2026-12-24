@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 290,
-   "asked": 7,
+   "articles": 347,
+   "asked": 13,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 44,
-   "continuing": 13,
+   "calls": 4,
+   "candidates": 53,
+   "continuing": 18,
    "corroborated": 0,
    "date": "2026-12-24",
    "dropped": 4,
    "failed_calls": 0,
-   "groups": 271,
-   "in_stories": 48,
-   "kept": 40,
+   "groups": 294,
+   "in_stories": 60,
+   "kept": 49,
    "merged": 2,
-   "new": 22,
+   "new": 26,
    "rejected": 2,
    "reported_by_2": 11,
-   "runs": 3,
-   "sent": 44,
+   "runs": 4,
+   "sent": 53,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 10,
+   "updated": 12,
    "waiting": 0
   },
   {
@@ -1141,12 +1141,25 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-24T12:58:28+00:00"
+  "all": "2026-12-24T19:16:14+00:00"
  },
  "narratives": [
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "d3cb772f13bc1b35",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-24T14:32:16+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
+     "type": null,
+     "url": "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/"
+    },
     {
      "added": "2026-12-21",
      "dates": [
@@ -1190,15 +1203,28 @@
      "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-08",
    "group": "all",
    "id": "hackers-flood-github-with-fake-windows",
    "label": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "last_reported": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
+   "label_fits": true,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "d3cb772f13bc1b35"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-24T14:32:16+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/) reported that hackers planted Windows executables in release downloads and targeted developer secrets stored in GitHub Actions, with the activity also reaching the Python ecosystem."
+    },
     {
      "articles": [
       "2dea8a35b68db09d"
@@ -1236,10 +1262,15 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/fake-windows-apps/) reported that hackers used inflated star counts to make the fake listings look trustworthy."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "status": "updated",
+   "title": "Hackers Turn GitHub Repositories Into Malware Traps to Steal Developer Secrets and Spread Windows Malware",
+   "title_from": {
+    "date": "2026-12-24",
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/hackers-turn-github-repositories-into-malware-traps/"
+   },
    "topic": "cyber"
   },
   {
@@ -4290,8 +4321,24 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "dates": [
+      "2026-12-21"
+     ],
+     "id": "ad9297cd5f323098",
+     "lang": "en",
+     "outlet": "SOCRadar",
+     "published": "2026-12-24T13:27:52+00:00",
+     "publisher": "SOCRadar",
+     "region": null,
+     "section": "intel",
+     "title": "WhatsApp Post-Quantum Encryption Reaches One-to-One Chats",
+     "type": null,
+     "url": "https://socradar.io/blog/whatsapp-post-quantum-encryption-one-to-one-chats/"
+    },
     {
      "added": "2026-12-23",
      "dates": [
@@ -4322,14 +4369,15 @@
      "url": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "whatsapp-post-quantum-encryption-rollout",
    "label": "WhatsApp post-quantum encryption rollout",
+   "label_fits": true,
    "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
+   "last_updated": "2026-12-24",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -4356,10 +4404,15 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/whatsapp-post-quantum-encryption/) reported that Meta stated the upgrade aims to protect private messages from future quantum attacks."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "WhatsApp post-quantum encryption rollout",
+   "status": "covered",
+   "title": "WhatsApp Post-Quantum Encryption Reaches One-to-One Chats",
+   "title_from": {
+    "date": "2026-12-24",
+    "outlet": "SOCRadar",
+    "url": "https://socradar.io/blog/whatsapp-post-quantum-encryption-one-to-one-chats/"
+   },
    "topic": "security"
   },
   {
@@ -4437,8 +4490,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "c3f05b54a4378297",
+     "lang": "en",
+     "outlet": "The Register Security",
+     "published": "2026-12-24T16:48:25+00:00",
+     "publisher": "The Register",
+     "region": null,
+     "section": "news",
+     "title": "Apply mitigations now for this unpatched Windows SMB bug",
+     "type": null,
+     "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+    },
     {
      "added": "2026-12-24",
      "id": "eea2675eea0d154e",
@@ -4485,7 +4551,7 @@
      "url": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "microsoft-windows-smb-flaw",
@@ -4493,7 +4559,7 @@
    "label_fits": true,
    "last_reported": "2026-12-24",
    "last_updated": "2026-12-24",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "reports": [
     {
      "articles": [
@@ -4537,9 +4603,9 @@
    "status": "new",
    "title": "Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files",
    "title_from": {
-    "backing": 2,
+    "backing": 3,
     "date": "2026-12-24",
-    "of": 2,
+    "of": 3,
     "outlet": "Cybersecurity News",
     "url": "https://cybersecuritynews.com/windows-11-smb-security-vulnerability/"
    },
@@ -5008,7 +5074,7 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
     {
      "added": "2026-12-24",
@@ -5035,9 +5101,22 @@
      "title": "Anthropic Says Its OSS Scanner Helped Fix More Than 21,000 Vulnerabilities",
      "type": null,
      "url": "https://securityaffairs.com/206287/ai/anthropic-says-its-oss-scanner-helped-fix-more-than-21000-vulnerabilities.html"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "2db52d224f46079f",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-23T19:36:16+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "anthropic-oss-scanner-vulnerability-reports",
@@ -5045,8 +5124,20 @@
    "label_fits": true,
    "last_reported": "2026-12-24",
    "last_updated": "2026-12-24",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "2db52d224f46079f"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-23T19:36:16+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html) reported that Anthropic released an updated version of its OSS Scanner tool and stated open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner."
+    },
     {
      "articles": [
       "4443373d393e41f4"
@@ -5075,7 +5166,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Anthropic OSS Scanner vulnerability reports",
+   "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-24",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+   },
    "topic": "cyber"
   },
   {
@@ -5815,8 +5913,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 1,
+   "article_count": 2,
    "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "0b7787574504db77",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-24T13:51:28+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Six Malicious Chrome Extensions Target Rust Players to Steal Steam Sessions and Game Items",
+     "type": null,
+     "url": "https://cybersecuritynews.com/six-malicious-chrome-extensions/"
+    },
     {
      "added": "2026-12-24",
      "id": "3b9c5bb472949312",
@@ -5831,7 +5942,7 @@
      "url": "https://socket.dev/blog/rust-steam-chrome-extensions?utm_medium=feed"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "6-malicious-chrome-extensions-pose-as",
@@ -5839,7 +5950,7 @@
    "label_fits": true,
    "last_reported": "2026-12-24",
    "last_updated": "2026-12-24",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "reports": [
     {
      "articles": [
@@ -5854,7 +5965,7 @@
      "text": "[Socket](https://socket.dev/blog/rust-steam-chrome-extensions?utm_medium=feed) reported that six malicious Chrome extensions posed as Rust game companions to steal Steam session cookies."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
    "title": "6 Malicious Chrome Extensions Pose as Rust Game Companions to Steal Steam Sessions",
@@ -5905,10 +6016,275 @@
    "status": "new",
    "title": "pyxcp Supply Chain Compromise Uncovers Widespread Malware Distribution Across GitHub",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "2c6f04403571c337",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-24T14:00:43+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+    },
+    {
+     "added": "2026-12-24",
+     "dates": [
+      "2026-12-21"
+     ],
+     "id": "7617d7a1db8862e8",
+     "lang": "en",
+     "outlet": "DataBreaches.net",
+     "published": "2026-12-23T12:29:46+00:00",
+     "publisher": "DataBreaches.net",
+     "region": null,
+     "section": "news",
+     "title": "Sompo Japan warns of potential data breach affecting 27.6 million customer records",
+     "type": null,
+     "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "sompo-japan-and-kfc-japan-data",
+   "label": "Sompo Japan and KFC Japan data breaches",
+   "label_fits": true,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "7617d7a1db8862e8"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "DataBreaches.net"
+     ],
+     "published": "2026-12-23T12:29:46+00:00",
+     "text": "[DataBreaches.net](https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/) reported that Sompo Japan Insurance is investigating the potential exposure of millions of customer records following a cybersecurity incident involving third-party service provider Scala."
+    },
+    {
+     "articles": [
+      "2c6f04403571c337"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-24T14:00:43+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/) reported that KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Sompo Japan and KFC Japan data breaches",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "f78a26453239a44d",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-24T16:03:50+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
+     "type": null,
+     "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "430977048c5e72c8",
+     "lang": "en",
+     "outlet": "The Cyber Express",
+     "published": "2026-12-24T07:15:44+00:00",
+     "publisher": "The Cyber Express",
+     "region": null,
+     "section": "news",
+     "title": "European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign",
+     "type": null,
+     "url": "https://thecyberexpress.com/corpmdm-android-spyware-pavinloader/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "european-logistics-firms-spyware-campaign",
+   "label": "European logistics firms spyware campaign",
+   "label_fits": true,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "430977048c5e72c8"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "The Cyber Express"
+     ],
+     "published": "2026-12-24T07:15:44+00:00",
+     "text": "[The Cyber Express](https://thecyberexpress.com/corpmdm-android-spyware-pavinloader/) reported that European freight and logistics companies face a campaign combining CorpMDM Android spyware, a Windows payload consistent with PavinLoader, and GGOL, a live phishing console."
+    },
+    {
+     "articles": [
+      "f78a26453239a44d"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-24T16:03:50+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-target-trucking-firms/) reported that hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "European logistics firms spyware campaign",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "id": "45d4ad81f889f999",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-24T16:20:13+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Meta Ray-Ban Glasses Face Sales Ban in the Netherlands",
+     "type": null,
+     "url": "https://securityaffairs.com/206354/security/meta-ray-ban-glasses-face-sales-ban-in-the-netherlands.html"
+    },
+    {
+     "added": "2026-12-24",
+     "id": "73f1839dc8cf351e",
+     "lang": "en",
+     "outlet": "TechCrunch Security",
+     "published": "2026-12-24T13:45:26+00:00",
+     "publisher": "TechCrunch Security",
+     "region": null,
+     "section": "news",
+     "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+     "type": null,
+     "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "netherlands-meta-smart-glasses-sales-ban",
+   "label": "Netherlands Meta smart glasses sales ban",
+   "label_fits": true,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "73f1839dc8cf351e"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "TechCrunch Security"
+     ],
+     "published": "2026-12-24T13:45:26+00:00",
+     "text": "[TechCrunch Security](https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/) reported that a Dutch court banned the sale of Meta smart glasses citing public privacy risks because internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings."
+    },
+    {
+     "articles": [
+      "45d4ad81f889f999"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-24T16:20:13+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206354/security/meta-ray-ban-glasses-face-sales-ban-in-the-netherlands.html) reported that a Dutch court banned Meta Ray-Ban glasses over privacy risks, citing the danger of people being recorded without their knowledge."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Netherlands Meta smart glasses sales ban",
+   "topic": "technology-policy"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-24",
+     "dates": [
+      "2026-12-24"
+     ],
+     "id": "a0485425794f6353",
+     "lang": "fr",
+     "outlet": "CERT-FR Alerts",
+     "published": "2026-12-24T00:00:00+00:00",
+     "publisher": "CERT-FR",
+     "region": null,
+     "section": "gov",
+     "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+     "type": null,
+     "url": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "papercut-security-update-advisory",
+   "label": "PaperCut security update advisory",
+   "label_fits": true,
+   "last_reported": "2026-12-24",
+   "last_updated": "2026-12-24",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "a0485425794f6353"
+     ],
+     "date": "2026-12-24",
+     "group": "all",
+     "outlets": [
+      "CERT-FR"
+     ],
+     "published": "2026-12-24T00:00:00+00:00",
+     "text": "[CERT-FR](https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/) reported that PaperCut published an early announcement for an important security update for PaperCut NG and MF products planned for December 29, 2026."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "PaperCut security update advisory",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-24T12:58:57+00:00",
+ "updated": "2026-12-24T19:16:18+00:00",
  "version": 2
 }
