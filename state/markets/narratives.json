@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 346,
-   "asked": 23,
+   "asked": 42,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 9,
-   "continuing": 8,
+   "calls": 2,
+   "candidates": 18,
+   "continuing": 17,
    "corroborated": 0,
    "date": "2026-12-25",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 250,
-   "in_stories": 11,
-   "kept": 6,
+   "in_stories": 20,
+   "kept": 12,
    "merged": 0,
    "new": 1,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 1,
-   "sent": 9,
+   "runs": 2,
+   "sent": 18,
    "skipped": 1,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 11,
    "waiting": 0
   },
   {
@@ -1142,7 +1142,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-25T01:47:24+00:00"
+  "all": "2026-12-25T11:05:47+00:00"
  },
  "narratives": [
   {
@@ -1218,8 +1218,34 @@
    "topic": "markets"
   },
   {
-   "article_count": 20,
+   "article_count": 22,
    "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "1a3c47474af41542",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-25T05:38:58+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "7de5d96f087ff6ce",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-25T05:32:11+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Why is Japan Tobacco stock rising today?",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/why-is-japan-tobacco-stock-rising-today-93CH-5104064"
+    },
     {
      "added": "2026-12-24",
      "id": "44ef37ce9d47dfbb",
@@ -1481,21 +1507,34 @@
      "url": "https://www.ft.com/content/07757606-68df-40fc-9aae-0c331deec4f7?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-16",
    "group": "all",
    "id": "imperial-brands-takeover-bid",
    "label": "Imperial Brands takeover bid",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "outlets_today": 1,
    "previous_titles": [
     "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
     "Altria, Japan Tobacco Raise Imperial Brands Bid to Roughly $37 Billion",
-    "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands"
+    "Altria, Japan Tobacco Make Final $38.6 Billion Proposal to Buy Imperial Brands",
+    "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears"
    ],
    "reports": [
+    {
+     "articles": [
+      "1a3c47474af41542"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-25T05:38:58+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066) reported that Japan Tobacco shares rose as Imperial Brands signaled support for a joint Altria bid."
+    },
     {
      "articles": [
       "44ef37ce9d47dfbb"
@@ -1667,16 +1706,14 @@
      "text": "[Wall Street Journal](https://www.wsj.com/business/retail/imperial-brands-shares-hit-multi-year-highs-on-altria-bid-rejection-report-6c0d6eec?mod=rss_markets_main) reported that Imperial Brands shares hit multiyear highs following a report that the board rejected an initial takeover offer proposal."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+   "status": "updated",
+   "title": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
    "title_from": {
-    "backing": 5,
-    "date": "2026-12-24",
-    "of": 5,
-    "outlet": "Wall Street Journal",
-    "url": "https://www.wsj.com/business/imperial-brands-signals-support-for-altria-japan-tobaccos-38-5-billion-bid-proposal-2cf83c7e?mod=rss_markets_main"
+    "date": "2026-12-25",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/japan-tobacco-shares-rise-as-imperial-brands-signals-support-for-joint-altria-bid-5104066"
    },
    "topic": "business"
   },
@@ -2986,8 +3023,34 @@
    "topic": "energy"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "d58c03433572da21",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-25T08:49:48+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "ee5fc626ca79407e",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-25T05:12:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "What has Trump said on bill passed by Congress to restrict China’s access to AI chips?",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips-5104063"
+    },
     {
      "added": "2026-12-22",
      "id": "55f3aee6501b87e6",
@@ -3015,15 +3078,28 @@
      "url": "https://www.investing.com/news/economy-news/nasdaq-futures-dip-congress-passes-new-chip-export-curbs--whats-moving-markets-5099735"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-22",
    "group": "all",
    "id": "us-chip-export-restrictions",
    "label": "US chip export restrictions",
-   "last_reported": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "outlets_today": 0,
+   "label_fits": true,
+   "last_reported": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "d58c03433572da21"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-25T08:49:48+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073) reported that China warned of resolute countermeasures against new U.S. chip export rules."
+    },
     {
      "articles": [
       "55f3aee6501b87e6"
@@ -3037,10 +3113,15 @@
      "text": "[Wall Street Journal](https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main) reported that Nasdaq futures fell as Congress voted to pass a suite of measures restricting the export of computing chips."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "US chip export restrictions",
+   "status": "updated",
+   "title": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
+   "title_from": {
+    "date": "2026-12-25",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073"
+   },
    "topic": "technology-policy"
   },
   {
@@ -4098,8 +4179,34 @@
    "topic": "economy"
   },
   {
-   "article_count": 11,
+   "article_count": 13,
    "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "9a1a607b12061538",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-25T05:23:17+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "bc6eeedfec3f45d5",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-25T04:24:49+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061"
+    },
     {
      "added": "2026-12-24",
      "id": "2f8b2485bf451e46",
@@ -4244,19 +4351,32 @@
      "url": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "china-rare-earth-export-curbs",
    "label": "China rare earth export curbs",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "outlets_today": 2,
    "previous_titles": [
-    "US rare earth miners rally after Reuters report on China export curbs"
+    "US rare earth miners rally after Reuters report on China export curbs",
+    "US and China Play Truce or Dare With Chips and Rare Earths"
    ],
    "reports": [
+    {
+     "articles": [
+      "9a1a607b12061538"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-25T05:23:17+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/25/china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment-.html) reported that Chinese blue chips fell, poised to lose 2% for the week, as the prospect of tighter U.S. chip curbs dampened risk appetite."
+    },
     {
      "articles": [
       "2f8b2485bf451e46",
@@ -4297,14 +4417,12 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "US and China Play Truce or Dare With Chips and Rare Earths",
+   "status": "updated",
+   "title": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
    "title_from": {
-    "backing": 3,
-    "date": "2026-12-24",
-    "of": 4,
-    "outlet": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/insight-with-haslinda-amin-12-24-2026-video"
+    "date": "2026-12-25",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061"
    },
    "topic": "economy"
   },
@@ -4519,7 +4637,7 @@
    "topic": "energy"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
     {
      "added": "2026-12-25",
@@ -4533,6 +4651,19 @@
      "title": "Japan’s Record Budget Could Deepen Fiscal Concerns",
      "type": "international",
      "url": "https://www.wsj.com/articles/japans-record-budget-could-deepen-fiscal-concerns-4a7d3db5?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "5f5fe759dd39733e",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-25T00:32:32+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Japan’s Industry Ministry to Get $44 Billion for FY27 Budget",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027"
     },
     {
      "added": "2026-12-25",
@@ -4600,7 +4731,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-23/japan-sanae-takaichi-record-budget-for-next-year-2027-debt-spending-plan"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "japan-record-budget",
@@ -4613,6 +4744,18 @@
     "Takaichi’s Record Budget Allays Bond Fears While Risks Remain"
    ],
    "reports": [
+    {
+     "articles": [
+      "5f5fe759dd39733e"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-25T00:32:32+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-25/japan-s-industry-ministry-secures-44-billion-budget-for-fy2027) reported that Japan's Industry Ministry secured an unprecedented ¥7.06 trillion in its annual budget to fund initiatives including fresh investment in artificial intelligence and semiconductors."
+    },
     {
      "articles": [
       "12c1813ce42b5266"
@@ -5150,8 +5293,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 21,
+   "article_count": 22,
    "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "c0890bc8c6cc82c3",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-25T04:08:27+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms"
+    },
     {
      "added": "2026-12-24",
      "id": "984b0bdd5d3ff4c9",
@@ -5426,19 +5582,32 @@
      "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "us-and-china-trade-truce-extension",
    "label": "US and China trade truce extension",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "outlets_today": 1,
    "previous_titles": [
-    "US and China Agree to Extend Trade Truce"
+    "US and China Agree to Extend Trade Truce",
+    "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon"
    ],
    "reports": [
+    {
+     "articles": [
+      "c0890bc8c6cc82c3"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-25T04:08:27+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms) reported that the yuan weakened as proposed US restrictions on Chinese AI chips unsettled currency markets, and China's central bank set its daily reference rate at a near four-and-a-half-year high."
+    },
     {
      "articles": [
       "11a03519b03e8b5d"
@@ -5540,16 +5709,14 @@
      "text": "[Financial Times](https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1), [Investing.com](https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947) reported that Treasury secretary Scott Bessent said the two nations agreed to move the Busan Agreement expiration to July."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon",
+   "status": "updated",
+   "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
    "title_from": {
-    "backing": 6,
-    "date": "2026-12-24",
-    "of": 6,
-    "outlet": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/videos/2026-12-24/the-opening-trade-12-24-2026-video"
+    "date": "2026-12-25",
+    "outlet": "ET Markets",
+    "url": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms"
    },
    "topic": "economy"
   },
@@ -5615,8 +5782,21 @@
    "topic": "business"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "4d9523876a2be1aa",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-25T00:22:02+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027"
+    },
     {
      "added": "2026-12-24",
      "id": "d609d1c71389c1d6",
@@ -5657,16 +5837,28 @@
      "url": "https://www.investing.com/news/economy-news/japan-to-more-than-double-retail-bond-issuance-in-fiscal-2027-bloomberg-reports-5103561"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "japan-government-bond-sales",
    "label": "Japan government bond sales",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "4d9523876a2be1aa"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-25T00:22:02+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027) reported that Japan aims to reduce issuance of two-year bonds, ramp up retail bond sales, and boost sales of discount bills under a finance ministry plan for the next fiscal year starting April."
+    },
     {
      "articles": [
       "0452dd94d65a882d"
@@ -5704,10 +5896,15 @@
      "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/japan-bond-yields-steady-as-government-plans-unchanged-debt-issuance/articleshow/137004106.cms) reported that Japanese government bond yields remained stable after the government announced plans to maintain bond issuance at 168.5 trillion yen next fiscal year."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Japan government bond sales",
+   "status": "updated",
+   "title": "Japan to Cut 2-Year Sales, Boost Retail Bonds For FY 2027",
+   "title_from": {
+    "date": "2026-12-25",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027"
+   },
    "topic": "economy"
   },
   {
@@ -7856,6 +8053,6 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-25T01:47:28+00:00",
+ "updated": "2026-12-25T11:05:52+00:00",
  "version": 2
 }

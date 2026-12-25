@@ -804,24 +804,24 @@
  "coverage": [
   {
    "articles": 300,
-   "asked": 3,
+   "asked": 7,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 2,
+   "calls": 2,
+   "candidates": 5,
    "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-25",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 244,
-   "in_stories": 2,
-   "kept": 1,
+   "in_stories": 8,
+   "kept": 7,
    "merged": 0,
-   "new": 0,
+   "new": 3,
    "rejected": 0,
-   "reported_by_2": 2,
-   "runs": 1,
-   "sent": 2,
+   "reported_by_2": 3,
+   "runs": 2,
+   "sent": 5,
    "skipped": 0,
    "split_calls": 0,
    "updated": 2,
@@ -1142,7 +1142,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-25T01:46:53+00:00"
+  "all": "2026-12-25T11:04:42+00:00"
  },
  "narratives": [
   {
@@ -5622,10 +5622,226 @@
    "status": "unchanged",
    "title": "PaperCut security update advisory",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-25",
+     "dates": [
+      "2026-12-24"
+     ],
+     "id": "b4d3d21a71df67e5",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-25T06:09:38+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "d078c3542a6f93bc",
+     "lang": "en",
+     "outlet": "StepSecurity",
+     "published": "2026-12-24T17:33:41+00:00",
+     "publisher": "StepSecurity",
+     "region": null,
+     "section": "intel",
+     "title": "Adoptium CI Incident: Two Bot Accounts Exposed Release Secrets, Reached Azure, and Re-Signed a Temurin Marketplace Listing",
+     "type": null,
+     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-25",
+   "group": "all",
+   "id": "eclipse-adoptium-release-secrets-exposure",
+   "label": "Eclipse Adoptium release secrets exposure",
+   "label_fits": true,
+   "last_reported": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "d078c3542a6f93bc"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "StepSecurity"
+     ],
+     "published": "2026-12-24T17:33:41+00:00",
+     "text": "[StepSecurity](https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin) reported that two Adoptium bot accounts pushed workflows that exposed release secrets in public GitHub Actions logs, reached Azure, and re-signed a Temurin marketplace listing."
+    },
+    {
+     "articles": [
+      "b4d3d21a71df67e5"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-25T06:09:38+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html) reported that a leaked Eclipse Adoptium key was used to sign the Temurin 17 marketplace listing with an altered download URL."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Eclipse Adoptium release secrets exposure",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "d62c144011e0192f",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-25T01:45:20+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
+     "type": null,
+     "url": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "b1fd59aa425c9371",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-24T20:35:45+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Singapore healthcare data breach impacts 1.1 million people",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-25",
+   "group": "all",
+   "id": "singapore-healthcare-data-breach",
+   "label": "Singapore healthcare data breach",
+   "label_fits": true,
+   "last_reported": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b1fd59aa425c9371"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-24T20:35:45+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) reported that Singapore's NHG Health disclosed a data breach affecting approximately 1.1 million people, with the health minister indicating that threat actors may have used AI tools in the attack."
+    },
+    {
+     "articles": [
+      "d62c144011e0192f"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-25T01:45:20+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html) reported that NHG Health confirmed unauthorized access to personal data of 1.1 million people but found no evidence of data exfiltration."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Singapore healthcare data breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "1f840d2c713e7949",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-25T05:46:28+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "73a0b43da681d651",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-25T02:41:25+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
+     "type": null,
+     "url": "https://cybersecuritynews.com/debian-anacron-backdoor/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-25",
+   "group": "all",
+   "id": "anacron-linux-utility-backdoor",
+   "label": "Anacron Linux utility backdoor",
+   "label_fits": true,
+   "last_reported": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "73a0b43da681d651"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-25T02:41:25+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/debian-anacron-backdoor/) reported that Google Security uncovered a backdoor in Anacron that executes hidden payloads as root."
+    },
+    {
+     "articles": [
+      "1f840d2c713e7949"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-25T05:46:28+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html) reported that cybersecurity researchers disclosed details of a backdoor inserted into Debian's anacron capable of running a preselected payload with root privileges."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Anacron Linux utility backdoor",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-25T01:46:55+00:00",
+ "updated": "2026-12-25T11:04:45+00:00",
  "version": 2
 }
