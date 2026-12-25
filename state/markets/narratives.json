@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 346,
-   "asked": 42,
+   "asked": 51,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 18,
-   "continuing": 17,
+   "calls": 3,
+   "candidates": 19,
+   "continuing": 18,
    "corroborated": 0,
    "date": "2026-12-25",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 250,
-   "in_stories": 20,
+   "in_stories": 21,
    "kept": 12,
    "merged": 0,
    "new": 1,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 2,
-   "sent": 18,
+   "runs": 3,
+   "sent": 19,
    "skipped": 1,
    "split_calls": 0,
-   "updated": 11,
+   "updated": 12,
    "waiting": 0
   },
   {
@@ -1142,7 +1142,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-25T11:05:47+00:00"
+  "all": "2026-12-25T19:02:07+00:00"
  },
  "narratives": [
   {
@@ -4567,8 +4567,21 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "278db1d7c76e1c69",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-25T12:00:00+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "VEN Grants Shell Exploration License for Offshore Field",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/ven_grants_shell_exploration_license_for_offshore_field-25-dec-2026-185385-article/?rss=true"
+    },
     {
      "added": "2026-12-23",
      "id": "e2c24160f9f6785a",
@@ -4596,14 +4609,15 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "shell-venezuela-offshore-gas-license",
    "label": "Shell Venezuela offshore gas license",
+   "label_fits": true,
    "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
+   "last_updated": "2026-12-25",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -4630,10 +4644,15 @@
      "text": "[Oilprice.com](https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html) reported that Shell has secured a new offshore natural gas exploration and production license in Venezuela."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Shell Venezuela offshore gas license",
+   "status": "covered",
+   "title": "VEN Grants Shell Exploration License for Offshore Field",
+   "title_from": {
+    "date": "2026-12-25",
+    "outlet": "Rigzone",
+    "url": "https://www.rigzone.com/news/wire/ven_grants_shell_exploration_license_for_offshore_field-25-dec-2026-185385-article/?rss=true"
+   },
    "topic": "energy"
   },
   {
@@ -8053,6 +8072,6 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-25T11:05:52+00:00",
+ "updated": "2026-12-25T19:02:30+00:00",
  "version": 2
 }

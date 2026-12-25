@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 300,
-   "asked": 7,
+   "asked": 11,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 5,
-   "continuing": 2,
+   "calls": 3,
+   "candidates": 9,
+   "continuing": 5,
    "corroborated": 0,
    "date": "2026-12-25",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 244,
-   "in_stories": 8,
-   "kept": 7,
+   "in_stories": 15,
+   "kept": 14,
    "merged": 0,
-   "new": 3,
+   "new": 4,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 2,
-   "sent": 5,
+   "runs": 3,
+   "sent": 9,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1142,7 +1142,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-25T11:04:42+00:00"
+  "all": "2026-12-25T19:01:27+00:00"
  },
  "narratives": [
   {
@@ -5311,8 +5311,34 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "1426f44b83922726",
+     "lang": "de",
+     "outlet": "heise Security",
+     "published": "2026-12-25T16:06:00+00:00",
+     "publisher": "heise Security",
+     "region": null,
+     "section": "news",
+     "title": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
+     "type": null,
+     "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "cbac5035144a203c",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-25T12:45:18+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "KFC Japan Data Breach Exposes Potentially Stolen Customer Details and Prepaid Card PINs",
+     "type": null,
+     "url": "https://cybersecuritynews.com/kfc-japan-data-breach/"
+    },
     {
      "added": "2026-12-25",
      "id": "a20b2117ccd1977c",
@@ -5356,7 +5382,7 @@
      "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "sompo-japan-and-kfc-japan-data",
@@ -5364,8 +5390,32 @@
    "label_fits": true,
    "last_reported": "2026-12-25",
    "last_updated": "2026-12-25",
-   "outlets_today": 1,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "cbac5035144a203c"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-25T12:45:18+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/kfc-japan-data-breach/) reported that Kentucky Fried Chicken Japan stated customer details and prepaid KFC Card PINs may have been stolen following unauthorized access to a cloud analytics service operated by an outside vendor."
+    },
+    {
+     "articles": [
+      "1426f44b83922726"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "heise Security"
+     ],
+     "published": "2026-12-25T16:06:00+00:00",
+     "text": "[heise Security](https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html) reported that attackers gained access to a server containing KFC app user data, potentially affecting up to 17.45 million customers."
+    },
     {
      "articles": [
       "a20b2117ccd1977c"
@@ -5403,7 +5453,7 @@
      "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/) reported that KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
@@ -5769,8 +5819,34 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "383498a788f0f4f3",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-25T15:21:32+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "fed7a66a03952a43",
+     "lang": "de",
+     "outlet": "heise Security",
+     "published": "2026-12-25T13:38:00+00:00",
+     "publisher": "heise Security",
+     "region": null,
+     "section": "news",
+     "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
+     "type": null,
+     "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
+    },
     {
      "added": "2026-12-25",
      "id": "1f840d2c713e7949",
@@ -5798,7 +5874,7 @@
      "url": "https://cybersecuritynews.com/debian-anacron-backdoor/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-25",
    "group": "all",
    "id": "anacron-linux-utility-backdoor",
@@ -5806,8 +5882,32 @@
    "label_fits": true,
    "last_reported": "2026-12-25",
    "last_updated": "2026-12-25",
-   "outlets_today": 2,
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "383498a788f0f4f3"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-25T15:21:32+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/) reported that Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could allow threat actors to elevate privileges to root."
+    },
+    {
+     "articles": [
+      "fed7a66a03952a43"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "heise Security"
+     ],
+     "published": "2026-12-25T13:38:00+00:00",
+     "text": "[heise Security](https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html) reported that malicious code entered Debian testing and Ubuntu 26.10 via a manipulated patch, granting attackers full system rights, and that a fix is available."
+    },
     {
      "articles": [
       "73a0b43da681d651"
@@ -5836,12 +5936,118 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Anacron Linux utility backdoor",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-25",
+    "of": 3,
+    "outlet": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+   },
    "topic": "cyber"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-25",
+     "id": "0de010253fae4e9d",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-25T13:45:20+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
+     "type": null,
+     "url": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html"
+    },
+    {
+     "added": "2026-12-25",
+     "dates": [
+      "2026-12-24"
+     ],
+     "id": "0a3381def0a7a852",
+     "lang": "en",
+     "outlet": "SOCRadar",
+     "published": "2026-12-25T11:41:35+00:00",
+     "publisher": "SOCRadar",
+     "region": null,
+     "section": "intel",
+     "title": "PaperCut NG/MF Zero-Days Hit by AI-Generated Attacks",
+     "type": null,
+     "url": "https://socradar.io/blog/papercut-ng-mf-ai-generated-attacks-zero-day/"
+    },
+    {
+     "added": "2026-12-25",
+     "id": "615eda867afa84cf",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-24T16:02:30+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-25",
+   "group": "all",
+   "id": "papercut-ng-mf-server-attacks",
+   "label": "PaperCut NG/MF server attacks",
+   "label_fits": true,
+   "last_reported": "2026-12-25",
+   "last_updated": "2026-12-25",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "615eda867afa84cf"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-24T16:02:30+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html) reported that PaperCut issued an advance warning about threat actors using artificial intelligence tools to target internet-exposed PaperCut NG/MF servers."
+    },
+    {
+     "articles": [
+      "0a3381def0a7a852"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "SOCRadar"
+     ],
+     "published": "2026-12-25T11:41:35+00:00",
+     "text": "[SOCRadar](https://socradar.io/blog/papercut-ng-mf-ai-generated-attacks-zero-day/) said that PaperCut is warning about attackers exploiting internet-facing servers in targeted attacks while the fix remains days away."
+    },
+    {
+     "articles": [
+      "0de010253fae4e9d"
+     ],
+     "date": "2026-12-25",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-25T13:45:20+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html) reported that PaperCut urged customers to disconnect internet-facing servers while preparing security fixes due on December 29."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "PaperCut NG/MF server attacks",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-25T11:04:45+00:00",
+ "updated": "2026-12-25T19:01:32+00:00",
  "version": 2
 }
