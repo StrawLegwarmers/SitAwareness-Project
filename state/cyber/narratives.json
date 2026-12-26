@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 68,
-   "asked": 3,
+   "articles": 80,
+   "asked": 6,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 0,
+   "calls": 2,
+   "candidates": 4,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-26",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 56,
-   "in_stories": 2,
-   "kept": 2,
+   "groups": 64,
+   "in_stories": 8,
+   "kept": 6,
    "merged": 0,
-   "new": 1,
+   "new": 3,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 1,
-   "sent": 1,
+   "reported_by_2": 3,
+   "runs": 2,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1143,7 +1143,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-26T01:45:32+00:00"
+  "all": "2026-12-26T10:36:32+00:00"
  },
  "narratives": [
   {
@@ -5601,8 +5601,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 4,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-26",
+     "id": "ad1e97d586cabe29",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-26T07:40:51+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
+     "type": null,
+     "url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html"
+    },
     {
      "added": "2026-12-25",
      "id": "383498a788f0f4f3",
@@ -5628,6 +5641,19 @@
      "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
      "type": null,
      "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
+    },
+    {
+     "added": "2026-12-26",
+     "id": "1b951b676f505508",
+     "lang": "en",
+     "outlet": "Tenable",
+     "published": "2026-12-25T08:58:32+00:00",
+     "publisher": "Tenable",
+     "region": null,
+     "section": "intel",
+     "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
+     "type": null,
+     "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
     },
     {
      "added": "2026-12-25",
@@ -5656,16 +5682,33 @@
      "url": "https://cybersecuritynews.com/debian-anacron-backdoor/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-25",
    "group": "all",
    "id": "anacron-linux-utility-backdoor",
    "label": "Anacron Linux utility backdoor",
    "label_fits": true,
-   "last_reported": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
+   "last_reported": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "outlets_today": 2,
+   "previous_titles": [
+    "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
+   ],
    "reports": [
+    {
+     "articles": [
+      "1b951b676f505508",
+      "ad1e97d586cabe29"
+     ],
+     "date": "2026-12-26",
+     "group": "all",
+     "outlets": [
+      "Tenable",
+      "Security Affairs"
+     ],
+     "published": "2026-12-25T08:58:32+00:00",
+     "text": "[Tenable](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor), [Security Affairs](https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html) reported that Google disclosed CVE-2026-159651 regarding a backdoor in the Linux job scheduler anacron affecting Debian, Ubuntu, and Kali Linux."
+    },
     {
      "articles": [
       "383498a788f0f4f3"
@@ -5717,14 +5760,12 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "status": "updated",
+   "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
    "title_from": {
-    "backing": 3,
-    "date": "2026-12-25",
-    "of": 3,
-    "outlet": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+    "date": "2026-12-26",
+    "outlet": "Security Affairs",
+    "url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html"
    },
    "topic": "cyber"
   },
@@ -5897,10 +5938,144 @@
    "status": "new",
    "title": "Coinbase software flaw exploit",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-26",
+     "id": "77443c1dacc536f4",
+     "lang": "en",
+     "outlet": "International Business Times",
+     "published": "2026-12-26T04:04:53+00:00",
+     "publisher": "International Business Times",
+     "region": null,
+     "section": "aviation",
+     "title": "Iberia warns of cyberattack exposing personal data of passengers with lost luggage",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDM0cxX3NEUXdnSzA2OWR5X0dTcmlLbWhpZFZnVEZIeUVvWnBoSWl4N3VDd2lmNjl3TVhtWkFweE5fbXp4ZFdKWjdLcVlxVUJBT2d4Q1ZucXJEcWNmM0hYWjY5T0c3MHI5N1Zz?oc=5"
+    },
+    {
+     "added": "2026-12-26",
+     "id": "3c11b8caa6328620",
+     "lang": "en",
+     "outlet": "Euronews.com",
+     "published": "2026-12-25T16:26:28+00:00",
+     "publisher": "Euronews.com",
+     "region": null,
+     "section": "aviation",
+     "title": "Iberia cyberattack exposes passenger data in lost luggage system breach",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-26",
+   "group": "all",
+   "id": "iberia-cyberattack-and-data-breach",
+   "label": "Iberia cyberattack and data breach",
+   "label_fits": true,
+   "last_reported": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "3c11b8caa6328620",
+      "77443c1dacc536f4"
+     ],
+     "date": "2026-12-26",
+     "group": "all",
+     "outlets": [
+      "Euronews.com",
+      "International Business Times"
+     ],
+     "published": "2026-12-25T16:26:28+00:00",
+     "text": "[Euronews.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5), [International Business Times](https://news.google.com/rss/articles/CBMia0FVX3lxTFBDM0cxX3NEUXdnSzA2OWR5X0dTcmlLbWhpZFZnVEZIeUVvWnBoSWl4N3VDd2lmNjl3TVhtWkFweE5fbXp4ZFdKWjdLcVlxVUJBT2d4Q1ZucXJEcWNmM0hYWjY5T0c3MHI5N1Zz?oc=5) reported that Iberia experienced a cyberattack exposing passenger data in a lost luggage system breach."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Iberia cyberattack and data breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-26",
+     "id": "7c7a702bafeb774b",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-26T08:47:44+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+    },
+    {
+     "added": "2026-12-26",
+     "id": "79cb7f62ebf2c979",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-25T17:35:40+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
+     "type": null,
+     "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-26",
+   "group": "all",
+   "id": "nexi-data-breach",
+   "label": "Nexi data breach",
+   "label_fits": true,
+   "last_reported": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "79cb7f62ebf2c979",
+      "7c7a702bafeb774b"
+     ],
+     "date": "2026-12-26",
+     "group": "all",
+     "outlets": [
+      "Security Affairs",
+      "The Hacker News"
+     ],
+     "published": "2026-12-25T17:35:40+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html), [The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) reported that Nexi confirmed a data breach involving payment card details and some CVVs after unauthorized access to its systems."
+    },
+    {
+     "articles": [
+      "7c7a702bafeb774b"
+     ],
+     "date": "2026-12-26",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-26T08:47:44+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) reported that the Nexi breach exposed card data from about 42,000 transactions."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Nexi data breach",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-26T01:45:34+00:00",
+ "updated": "2026-12-26T10:36:34+00:00",
  "version": 2
 }

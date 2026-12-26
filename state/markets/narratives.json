@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 89,
-   "asked": 4,
+   "articles": 133,
+   "asked": 10,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
-   "continuing": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 1,
    "corroborated": 0,
    "date": "2026-12-26",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 75,
-   "in_stories": 0,
-   "kept": 0,
+   "groups": 118,
+   "in_stories": 1,
+   "kept": 1,
    "merged": 0,
    "new": 0,
    "rejected": 0,
    "reported_by_2": 0,
-   "runs": 1,
-   "sent": 0,
+   "runs": 2,
+   "sent": 1,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1143,7 +1143,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-26T01:46:17+00:00"
+  "all": "2026-12-26T10:38:16+00:00"
  },
  "narratives": [
   {
@@ -6283,8 +6283,21 @@
    }
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-26",
+     "id": "cbf1458efae2ee3e",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-26T10:27:25+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Iran says third tanker on fire after mine strike east of Hormuz",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"
+    },
     {
      "added": "2026-12-25",
      "id": "8b33dfc3ac0c50df",
@@ -6351,19 +6364,32 @@
      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "brent-oil-holds-near-90-as",
    "label": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
    "label_fits": true,
-   "last_reported": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
+   "last_reported": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "outlets_today": 1,
    "previous_titles": [
-    "Oil Gives Back War Premium After Tanker Attacks Spark Rally"
+    "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+    "Oil Wavers as Hormuz Flows Hold Steady"
    ],
    "reports": [
+    {
+     "articles": [
+      "cbf1458efae2ee3e"
+     ],
+     "date": "2026-12-26",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-26T10:27:25+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140) reported that Iran stated a third tanker is on fire after a mine strike east of Hormuz."
+    },
     {
      "articles": [
       "8b33dfc3ac0c50df"
@@ -6413,15 +6439,15 @@
      "text": "[Financial Times](https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1) reported that ships suffered one of the heaviest weeks of attacks since the U.S. and Israel launched the latest war as Iran stepped up attacks on tankers around the Strait of Hormuz."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "split_from": "crude-oil-weekly-price-movement",
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Oil Wavers as Hormuz Flows Hold Steady",
+   "status": "updated",
+   "title": "Iran says third tanker on fire after mine strike east of Hormuz",
    "title_from": {
-    "date": "2026-12-25",
-    "outlet": "Rigzone",
-    "url": "https://www.rigzone.com/news/wire/oil_wavers_as_hormuz_flows_hold_steady-24-dec-2026-185405-article/?rss=true"
+    "date": "2026-12-26",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/iran-says-third-tanker-on-fire-after-mine-strike-east-of-hormuz-5104140"
    }
   },
   {
@@ -7886,6 +7912,6 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-26T01:46:21+00:00",
+ "updated": "2026-12-26T10:38:18+00:00",
  "version": 2
 }
