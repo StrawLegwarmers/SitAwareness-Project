@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 133,
-   "asked": 10,
+   "asked": 15,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 1,
+   "calls": 2,
+   "candidates": 5,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-26",
-   "dropped": 0,
+   "dropped": 2,
    "failed_calls": 0,
    "groups": 118,
-   "in_stories": 1,
-   "kept": 1,
+   "in_stories": 3,
+   "kept": 2,
    "merged": 0,
    "new": 0,
    "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 2,
-   "sent": 1,
+   "reported_by_2": 2,
+   "runs": 3,
+   "sent": 5,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1143,7 +1143,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-26T10:38:16+00:00"
+  "all": "2026-12-26T17:53:22+00:00"
  },
  "narratives": [
   {
@@ -4794,8 +4794,21 @@
    "topic": "business"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-26",
+     "id": "422052349f0c8b7d",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-26T11:00:00+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Trump Signs Farm Policy Package in Biofuel Boost",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true"
+    },
     {
      "added": "2026-12-24",
      "id": "5fae0005e33d6469",
@@ -4836,16 +4849,31 @@
      "url": "https://www.investing.com/news/commodities-news/trump-to-sign-first-farm-bill-since-2018-at-maralago-5102098"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "trump-farm-bill-signing",
    "label": "Trump farm bill signing",
    "label_fits": true,
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "outlets_today": 1,
+   "previous_titles": [
+    "As Trump signs farm bill into law, there’s a boost in it for grocery stocks"
+   ],
    "reports": [
+    {
+     "articles": [
+      "422052349f0c8b7d"
+     ],
+     "date": "2026-12-26",
+     "group": "all",
+     "outlets": [
+      "Rigzone"
+     ],
+     "published": "2026-12-26T11:00:00+00:00",
+     "text": "[Rigzone](https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true) reported that President Donald Trump signed into law a farm policy package allowing higher ethanol gasoline to be sold year-round."
+    },
     {
      "articles": [
       "80ccfc591b736efa"
@@ -4859,14 +4887,14 @@
      "text": "[CNBC](https://www.cnbc.com/2026/12/23/trump-farm-bill.html) reported that winners in the first farm bill since 2018 include ethanol, U.S. beef producers, and SNAP food assistance recipients."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
+   "status": "updated",
+   "title": "Trump Signs Farm Policy Package in Biofuel Boost",
    "title_from": {
-    "date": "2026-12-24",
-    "outlet": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories"
+    "date": "2026-12-26",
+    "outlet": "Rigzone",
+    "url": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true"
    },
    "topic": "economy"
   },
@@ -7849,8 +7877,21 @@
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-26",
+     "id": "7de32f664e6853fb",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-26T14:18:19+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "KPMG approves funding package for Australian business amid audit scandal",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150"
+    },
     {
      "added": "2026-12-25",
      "id": "0db2059e2bcccedb",
@@ -7878,15 +7919,15 @@
      "url": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-25",
    "group": "all",
    "id": "kpmg-australia-business-bailout",
    "label": "KPMG Australia business bailout",
    "label_fits": true,
    "last_reported": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
+   "last_updated": "2026-12-26",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -7903,15 +7944,20 @@
      "text": "[Financial Times](https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1), [Investing.com](https://www.investing.com/news/stock-market-news/kpmg-global-bosses-approve-bailout-of-australian-business-ft-reports-5104025) reported that KPMG global bosses approved a bailout of the scandal-hit Australia business designed to stem a partner exodus after revelations about the misuse of confidential audit information."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "KPMG Australia business bailout",
+   "status": "covered",
+   "title": "KPMG approves funding package for Australian business amid audit scandal",
+   "title_from": {
+    "date": "2026-12-26",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150"
+   },
    "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-26T10:38:18+00:00",
+ "updated": "2026-12-26T17:53:25+00:00",
  "version": 2
 }

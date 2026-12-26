@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 80,
-   "asked": 6,
+   "asked": 8,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 4,
-   "continuing": 1,
+   "calls": 3,
+   "candidates": 6,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-26",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 64,
-   "in_stories": 8,
-   "kept": 6,
+   "groups": 66,
+   "in_stories": 10,
+   "kept": 7,
    "merged": 0,
    "new": 3,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 2,
-   "sent": 4,
+   "runs": 3,
+   "sent": 6,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 2,
    "waiting": 0
   },
   {
@@ -1143,7 +1143,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-26T10:36:32+00:00"
+  "all": "2026-12-26T17:52:05+00:00"
  },
  "narratives": [
   {
@@ -4078,8 +4078,21 @@
    }
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-26",
+     "id": "f6baaaf2a0c00985",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-26T16:49:38+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    },
     {
      "added": "2026-12-24",
      "id": "eeec3c30d81c26e7",
@@ -4107,16 +4120,28 @@
      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "orlando-health-cyber-incident",
    "label": "Orlando Health cyber incident",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "f6baaaf2a0c00985"
+     ],
+     "date": "2026-12-26",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-26T16:49:38+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/) reported that Orlando Health confirmed its recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline."
+    },
     {
      "articles": [
       "72a7644652153685"
@@ -4142,10 +4167,15 @@
      "text": "[Cybersecurity Dive](https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/) reported that Orlando Health operates across Florida, Alabama, and Puerto Rico, and has not disclosed how many locations were affected."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Orlando Health cyber incident",
+   "status": "updated",
+   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "title_from": {
+    "date": "2026-12-26",
+    "outlet": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+   },
    "topic": "cyber"
   },
   {
@@ -6001,8 +6031,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-26",
+     "id": "64ab5dba75259a19",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-26T13:22:23+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
+     "type": null,
+     "url": "https://cybersecuritynews.com/nexi-data-breach/"
+    },
     {
      "added": "2026-12-26",
      "id": "7c7a702bafeb774b",
@@ -6030,7 +6073,7 @@
      "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-26",
    "group": "all",
    "id": "nexi-data-breach",
@@ -6038,7 +6081,7 @@
    "label_fits": true,
    "last_reported": "2026-12-26",
    "last_updated": "2026-12-26",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -6070,12 +6113,19 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Nexi data breach",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-26",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
+   },
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-26T10:36:34+00:00",
+ "updated": "2026-12-26T17:52:09+00:00",
  "version": 2
 }
