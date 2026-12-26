@@ -1,4 +1,1231 @@
 first_seen,source,report_title,report_url,type,value_defanged,malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,102.220.162[.]242:443,Cobalt Strike
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,102.220.162[.]242:8080,Cobalt Strike
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,as[.]bosjoko188[.]org,Vidar
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,vs[.]rk15[.]net,Vidar
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,hr7[.]bossmajong[.]com,Vidar
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,u[.]ps666[.]org,Vidar
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipaser[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipariaman[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipesisirbarat[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,ufe07h7e[.]aafipesisirbarat[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,f2m9rcyb[.]aafipariaman[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,m7xagovk[.]aafipaser[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,55[.]84[.]225[.]35[.]bc[.]googleusercontent[.]com,php.shin_webshell
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/w[.]sh,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,cf1e52ea6a10b720d0844f6cc8b57f095a5d82dd558df394f0e9aedb8552ca54,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/arm7,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://78[.]17[.]187[.]4:48021/static/installer/installer,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://211[.]101[.]239[.]28:8182/Mir200/map/nmdl[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://209[.]99[.]190[.]224/f/nmz[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://190[.]109[.]252[.]131:55007/Mozi[.]a,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://187[.]62[.]243[.]142:37646/Mozi[.]a,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://183[.]7[.]146[.]240:59407/Mozi[.]m,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/simpson,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://194[.]116[.]236[.]25/a/wget[.]sh,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://155[.]138[.]252[.]53:8080/x[.]sh,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://155[.]133[.]27[.]147/idi,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://85[.]155[.]15[.]243/hog,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://45[.]115[.]26[.]57/buha,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://217[.]60[.]184[.]37/robo,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://151[.]245[.]195[.]51/hog,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://45[.]9[.]156[.]209/zeros6x[.]sh,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://45[.]115[.]26[.]32:80/systemd-update-x64,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://45[.]115[.]26[.]32:80/rt_x64[.]json,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://45[.]115[.]26[.]32:80/systemd-session-x64,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://45[.]115[.]26[.]22:18080/systemd-update-x64,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://45[.]115[.]26[.]22:18080/systemd-session-x64,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://45[.]115[.]26[.]22:18080/rt_x64[.]json,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://130[.]12[.]183[.]210/76d32be0[.]sh,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://x[.]trustx[.]cc/sys/iis[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://my[.]robifirex[.]com/sys/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://x[.]trustx[.]cc/sys/dll[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://i[.]zhzy999[.]net/sys/iis[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://i[.]zhzy999[.]net/sys/dll[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://i[.]jiancai008[.]com/sys/iis[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://i[.]vietnam852[.]com/dll[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://i[.]jiancai008[.]com/sys/dll[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://ffokikll[.]cliudbet[.]com/sys/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://91[.]228[.]220[.]147/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://4[.]8[.]42[.]11/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://37[.]220[.]202[.]134/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://3[.]128[.]246[.]155/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://3[.]111[.]224[.]37/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://210[.]209[.]70[.]177/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://185[.]192[.]45[.]216/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://185[.]137[.]24[.]244/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://185[.]125[.]204[.]85/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]238[.]43[.]22/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://145[.]239[.]8[.]63/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://103[.]25[.]81[.]230/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://102[.]205[.]124[.]59/images/SyncHost[.]exe,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://102[.]135[.]110[.]21:8080/thinkphp[.]bin,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://153[.]117[.]14[.]253:59972/i,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.89[.]62:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.215.42[.]204:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.110[.]221:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.215.7[.]83:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.253.178[.]137:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,149.129.240[.]177:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,147.139.135[.]226:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,h8[.]bossmajong[.]com,Vidar
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.114.183[.]197:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.213.235[.]132:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.80.244[.]43:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.215.36[.]107:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.92[.]139:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.83[.]243:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.206[.]212:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.74[.]8:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,123.57.9[.]205:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.253.144[.]33:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.245.161[.]106:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.247[.]95:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,88.216.191[.]72:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,85.120.255[.]142:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,82.41.66[.]253:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,82.41.66[.]247:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.221.137[.]226:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.221.116[.]205:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.213.211[.]67:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.215.49[.]30:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.126[.]124:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.195[.]148:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.210[.]65:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,74.208.242[.]33:1000,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,68.164.181[.]176:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,64.83.47[.]47:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,64.83.47[.]47:8085,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,61.37.18[.]217:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,61.37.18[.]152:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,61.37.18[.]146:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,52.128.230[.]133:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.92.126[.]135:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.66[.]190:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.84.239[.]134:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.253.41[.]115:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.238.201[.]145:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.92.29[.]68:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.224.224[.]239:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.65[.]16:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.68[.]220:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.89[.]237:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.76.210[.]194:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.45.236[.]148:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,31.97.55[.]154:3003,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,31.58.210[.]247:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,3.93.73[.]224:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,31.28.30[.]119:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,23.27.201[.]135:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,23.153.36[.]228:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,217.69.174[.]99:8060,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,213.35.122[.]76:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,203.160.52[.]151:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,2.59.152[.]90:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,191.223.42[.]131:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,172.239.233[.]74:3000,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,156.9.189[.]143:8081,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.209[.]171:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.74[.]46:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,149.129.235[.]117:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,143.92.61[.]14:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,143.92.56[.]195:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,143.92.37[.]171:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,138.226.250[.]83:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,134.122.155[.]115:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,129.150.48[.]61:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,129.150.48[.]61:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,121.54.189[.]3:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,123.176.58[.]28:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,120.46.84[.]4:2009,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,118.24.47[.]78:18080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,108.165.23[.]80:9443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,106.75.2[.]31:24680,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.253.124[.]93:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.253.124[.]81:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.253.124[.]83:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.253.124[.]90:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.253.124[.]68:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.253.124[.]106:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.253.124[.]116:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.252.19[.]32:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.120[.]142:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,147.189.128[.]98:9090,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.114.180[.]26:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.118[.]28:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.36[.]80:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,149.129.221[.]200:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,9eff4f5ede19ebadc97780a5e9fb5db37ef7a79412d7dcd5b33dfd9404f639e9,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.251[.]227:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.47[.]129:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipekanbaru[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,102.220.162[.]242:8787,Cobalt Strike
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,102.220.162[.]242:22,Cobalt Strike
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,78.17.115[.]208:9724,Quasar RAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.219.115[.]123:65002,VShell
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,167.172.86[.]112:3000,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,bosspg[.]net,Vidar
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,pu[.]bosspg[.]net,Vidar
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,ninj607o[.]aafipekanbaru[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.205[.]133:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.72[.]50:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.209[.]111:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.252.73[.]136:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.117[.]196:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.253.138[.]97:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.192[.]219:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.88.103[.]20:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.83[.]201:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.57[.]163:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.37[.]242:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.67[.]201:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.93[.]127:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.80.10[.]172:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.89[.]254:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.67[.]202:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.210[.]191:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,94e7481c6ab23c240f52db1fdbdb1470bd550d64ea873f6e2c2491376e3c70e4,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.116[.]55:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.252.47[.]236:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,167.172.86[.]112:7443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,203.91.77[.]226:8689,VShell
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,lx[.]bosspg[.]net,Vidar
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.90[.]163:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.74.43[.]21:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.122[.]2:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.91[.]240:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.108[.]86:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.83[.]74:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,192.109.139[.]123:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,api[.]appcore[.]io,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,auth[.]appcore[.]io,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,media[.]appcore[.]io,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.83[.]137:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.91[.]42:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.114.186[.]247:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.81.58[.]143:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.118[.]191:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.213.193[.]82:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.73[.]198:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.49[.]12:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.253.162[.]18:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.83[.]79:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.126[.]14:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.67[.]79:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,85.137.166[.]91:443,Sliver
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,inserzioni[.]altervista[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.127[.]169:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.77.195[.]235:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.80[.]190:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.35[.]186:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.254[.]67:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,r[.]bosjoko188[.]org,Vidar
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.80.25[.]172:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://use[.]fontawesome[.]com/fd049abe37[.]js,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,lingering-cherry-56f2[.]gtoerbotir645[.]workers[.]dev,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,2f585cdd4a5553e97c046cb3b2812e7c25ed47508b1b1cfeec11e9cf7b62f5f8,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/scanner_mips,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,5a97a09a2e69bbd5339537bd06465b6af4a39c3900970353b23518b099334396,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/scanner,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,193.25.217[.]88:1999,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,md5,debf03b1c779ded2ce917eb645fc482a,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,484f30d8e1da9fc87326e5c6c2d9ad89976a1a2aa05500ccf46559cf937c6bde,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,2c2cf3f2449f1904b959863bbd3db6d3e5a47f79caa22f0370d042517bb33eb2,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,2cb3d631fc860f3269ece6116ee3c078dfa8a749d858cde2be832b799d929027,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,5aa090e7a0e0da3356e5c136fd9bfb0065478c01d5e3115aed70832822186692,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,173ec6c48ec04609f7bc8953ef549453f69b4818a036e261be495a92d1424dc9,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,50d0a47b7aecc1631eba662d9055abda10ddd7d6268db19138668051f3bca804,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,7a26dcf97785ab22a52c1048443c382fbc8e69a6bd976a74f933cc377d3e4afb,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,dced29eb001e22b6fa1821e748bc108589cc6b90601d8cb25261d57062c1f294,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,6e03c188b5c8a95df62d252446de47458c6c41e9a061712d3df4d4ec51b0fc40,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,b21b0aa6f9d174872b48ff695d6e6a8575292aff8663c342951c5281e18b8793,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,e0ac1ef33794ff859d6a469a6d865990a65647d5b3e39b5ff419ee471070bbad,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,e50d19d266f44f62bc618820d86057fe5369555a310d8a0bae4d8ce71542940f,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,8c7fe98c93fb852cdc041f4ef0e127b41315cfec7b7d6ebd28cd92e2fd624510,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,9add237f4fc4bfeaf1e12b9c7eafd88a5dad9322b00a75bffb76a68520bc3fd8,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,5b01663ac8d2fd693eb7c966f9de8fd2610fb68378a5a1b9467187fe8d50436f,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,64.89.163[.]224:18129,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,old-king-dc23[.]tarrigoniweng3399[.]workers[.]dev,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,94839f313815a3df2ebd749a82e638629f04f27a08729245a465fa1a2a5497d1,XMRIG
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,58027c80c6502327863ddca28c31d352e5707f5903340b9e6ccc0997fcb9631d,BLINDINGCAN
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,0fc12e03ee93d19003b2dd7117a66a3da03bd6177ac6eb396ed52a40be913db6,BLINDINGCAN
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,md5,e7718609577c6e34221b03de7e959a8c,BLINDINGCAN
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,md5,6c2d15114ebdd910a336b6b147512a74,BLINDINGCAN
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxps://bot-protect[.]cc/unlock,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxps://api[.]verify-node[.]cc/api/unlock,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://163[.]142[.]95[.]41:58330/Mozi[.]6,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxps://captcha[.]hotwall[.]dev/v1/widget[.]js,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxps://api[.]verify-security[.]cc/api/unlock,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://9[.]160[.]165[.]218:45990/wd_f660[.]sh,Unknown RAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,85.208.158[.]200:5000,OtterCandy
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://196[.]189[.]101[.]82:46143/i,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://196[.]189[.]101[.]82:46143/Mozi[.]m,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,cec506ef200275f4b6ff45c16ef951d021a841d0b0904d126330bc4eb323b256,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/x86_64,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/ppc,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/mips64b,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/mips64l,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/armv7l,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/m68k,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/armv6l,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/armv5l,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/armv4l,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://160[.]119[.]71[.]27/n2/aarch64,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,9db1d6b38a4f3bdad1f445be71f1da9873580c9bcdd19ff7446546dae1d6ab4f,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,199.91.220[.]146:3790,Meterpreter
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,49.13.10[.]34:3333,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,44.207.11[.]188:3333,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,147.45.245[.]194:8443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.161[.]105:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,34.1.230[.]74:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.245.149[.]23:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,144.225.33[.]17:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,137.220.137[.]166:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,137.220.137[.]159:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.1.43[.]254:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.1.43[.]253:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.1.43[.]246:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.1.43[.]237:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.1.43[.]231:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.1.43[.]228:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]99:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]97:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]95:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]93:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]92:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]91:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]90:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]89:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]88:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]84:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]83:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]80:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]7:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]76:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]73:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]66:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]5:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]39:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]38:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]37:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]33:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]26:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]27:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]254:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]253:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]248:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]250:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]247:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]243:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]235:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]234:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]242:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]240:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]232:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]231:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]228:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]226:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]224:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]221:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.81.57[.]96:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]220:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]219:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]212:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]206:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]211:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]203:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]202:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]19:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]199:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]194:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]190:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]186:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]184:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]183:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]182:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]181:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]171:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]169:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]166:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]165:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]164:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]162:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]160:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]15:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]157:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]153:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]152:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]151:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]14:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]147:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]140:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]130:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]134:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]126:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]128:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]123:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]122:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]120:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]118:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]111:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]107:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]106:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]105:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,85.189.81[.]173:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.152.219[.]64:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.160.243[.]136:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,202.61.139[.]180:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,202.61.139[.]110:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,145.63.141[.]10:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,166.88.4[.]208:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,134.122.173[.]161:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.112.175[.]202:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.112.175[.]150:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,md5,71bcd8402e1dc31948dcdfdb438e1043,AsyncRAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,api[.]onaego[.]me,AsyncRAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,backdoor[.]onaego[.]me,AsyncRAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.80.243[.]109:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.105[.]13:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.89[.]107:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,163.245.193[.]211:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,68.178.162[.]253:5003,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,151.243.236[.]126:8080,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,101.43.88[.]254:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.93[.]97:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.80[.]58:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.50[.]49:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.235[.]153:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,simple-verifier[.]com,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.88[.]92:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.248[.]195:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.150[.]61:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,1cb872d5877f67eb48ab43217e56d5d5d6a22c4a3618bb1479215c9c34dadb7b,XMRIG
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.114.177[.]130:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,40f34f9653d71f43e1a38e731d0a6090ee0bce22228bbc73dd1612af4539b578,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.79.124[.]131:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.91[.]129:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.91[.]251:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.221.119[.]17:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.213.238[.]171:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.199[.]238:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.90.226[.]206:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.80.240[.]60:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.89[.]213:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,1cfc0a4789c265ba0ab97061cf5abab5c0c952dc2c1f9a8d6a047a9158015f6f,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,696e49ff35683e9470a9b626ff99f9c5343e4cf03603d5374ed0fee992d0ba7c,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,02c31f0b70e5305973d15085d2173d00b7599c38b0127043e838c10184fa16ba,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.253.0[.]8:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.114.177[.]87:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.65[.]225:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.247[.]24:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.91[.]114:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.221.112[.]234:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.126[.]48:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.82[.]55:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,95.40.49[.]222:8801,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,91.110.231[.]179:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,82.29.54[.]149:8443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,82.148.229[.]232:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.84[.]93:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.36[.]98:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.222[.]23:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.207[.]36:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.187[.]135:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.204[.]243:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.124[.]175:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.160.168[.]57:5554,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,64.83.47[.]47:8097,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,61.37.18[.]118:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,48.103.144[.]169:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.90.251[.]16:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.84.242[.]41:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.90[.]103:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.80.244[.]18:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.80.244[.]127:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.1[.]98:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.207[.]122:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.252.11[.]24:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.252.83[.]138:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.55[.]13:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.190[.]46:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.237.137[.]177:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.77.141[.]65:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.92.81[.]100:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.92.83[.]10:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.250.54[.]136:3000,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.225.158[.]95:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.133.94[.]176:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.154[.]230:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipolewalimandar[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,42.193.153[.]222:7797,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,42.193.153[.]222:7794,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,39.107.118[.]55:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.55.198[.]228:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.45.239[.]45:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.45.126[.]132:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.147.172[.]46:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.11.209[.]34:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.14.232[.]151:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,3.141.190[.]64:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,27.102.128[.]95:8899,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,23.118.27[.]128:9119,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipelalawan[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,213.35.114[.]71:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,207.226.138[.]232:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,202.61.139[.]250:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,20.121.112[.]211:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,192.25.102[.]225:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,191.223.45[.]13:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,186.241.74[.]230:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,18.140.77[.]143:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,172.93.188[.]16:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,pgikc3am[.]aafipolewalimandar[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.219.105[.]152:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.218.2[.]192:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,149.33.12[.]36:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,149.104.69[.]204:9000,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,148.230.122[.]191:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,147.139.177[.]245:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,147.124.213[.]130:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.208[.]15:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,140.238.48[.]47:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,139.99.89[.]184:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,14.42.154[.]55:18888,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,134.122.189[.]210:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,134.122.140[.]132:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,13.230.234[.]90:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,129.158.39[.]87:6767,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,120.46.21[.]140:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,118.107.18[.]119:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,117.72.217[.]35:3101,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,m8msyek7[.]aafipelalawan[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,108.165.29[.]181:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,107.151.246[.]96:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,1.15.106[.]201:80,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,169.128.70[.]60:7002,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.12[.]150:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.91.25[.]42:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.18[.]100:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,183.82.159[.]68:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,166.111.82[.]171:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,118.195.133[.]211:7788,Cobalt Strike
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,87.121.218[.]217:57259,Cobalt Strike
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.124[.]138:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.83[.]117:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,2952249196b17ef1706afe4b99721d0615db443c89033a332c83bc9664f4f090,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,8cdca7622e28fa4e6fc9e18bbf798829bc9dcd8d0400c5a03735a375b41cc252,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,9dc4c95cdfc13b8d3e7e1bc3a2685f4edb4eb8e49760ef1d60b09d768a169f70,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.71[.]89:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.80.244[.]118:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.179.44[.]24:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://61[.]176[.]70[.]78:46019/Mozi[.]m,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.87[.]4:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://61[.]176[.]70[.]78:46019/Mozi[.]6,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,app-44d2ed6c[.]cf-j7dcqw1j[.]workers[.]dev,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafiparigimoutong[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.81.33[.]48:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,lo6vch6u[.]aafiparigimoutong[.]org,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,k3ing7hz[.]desasementara[.]com,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,white-box-dbd[.]cf-k3kypi00[.]workers[.]dev,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.89.248[.]254:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,46.247.109[.]122:18129,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.92.83[.]172:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.92.80[.]181:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,130.12.181[.]214:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,ddos[.]pwnd[.]click,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.90.247[.]247:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,clear-box-8a7[.]cf-8b4vsdxn[.]workers[.]dev,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,green-lab-fdd[.]cf-m62g3bpx[.]workers[.]dev,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,114.66.31[.]240:8443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://105[.]186[.]64[.]7:52693/Mozi[.]m,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://105[.]186[.]64[.]7:52693/i,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,e6c88affa59025323034d9ac48d7c3a6ec870f26d70d16f2b99827a25e243f00,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.75[.]134:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,136.109.15[.]159:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,20.100.173[.]216:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,34.62.172[.]202:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,129.226.64[.]19:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.86[.]128:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.86[.]186:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://5[.]196[.]77[.]130:18080/bins/1,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,3d7dda3e942035135538bc8602da0b6f2a4679c97bdc22c085333b66429aa95e,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://46[.]247[.]109[.]122/softbot[.]sh4,Mirai
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,ai88bet[.]life,AsyncRAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.195[.]63:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.72[.]175:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,edge-dfd2cc1c[.]cf-n53h2cbc[.]workers[.]dev,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.92.83[.]226:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,patriciabuschor[.]ch,ClearFake
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,www[.]te[.]innotica[.]com,StrelaStealer
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.70[.]96:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,81.71.97[.]245:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://2[.]193[.]48[.]215:33487/Mozi[.]m,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,cornflowersacristy[.]net,SmartApeSG
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,figkleyn-anvil[.]pro,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,solatokra[.]cc,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,js-cdn-1[.]cfd,Amadey
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,eskerclerestory[.]tech,SmartApeSG
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,adm[.]pleh[.]org,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.88[.]105:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.253.142[.]158:8787,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,107.148.158[.]50:56001,PureRAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://2[.]193[.]48[.]215:33487/Mozi[.]6,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,185.194.217[.]254:56001,PureRAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.92.81[.]246:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.91[.]158:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.141.235[.]105:80,Tsundere
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://209[.]99[.]185[.]11:8443/q4w7e9r2/gh,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://52[.]57[.]90[.]129/gps[.]zip,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]124[.]79[.]202/d/cb2048b9c3ca,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]124[.]79[.]202/d/cb0de9bddd0b,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]124[.]79[.]202/d/cbb663da07aa,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]124[.]79[.]202/d/cbc986dfb101,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.94.31[.]75:56001,PureRAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,64.89.162[.]134:443,PureRAT
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.83[.]242:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.92.83[.]245:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,43d9cd9c8ed741068a4e817b2ef8dbdcb6893bb404db3248505e0d53f1b4320c,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://188[.]191[.]144[.]64/ad1[.]ps1,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://188[.]191[.]144[.]64:8000/dbg_nem[.]sh,Unknown Loader
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://2[.]193[.]48[.]215:33487/i,Mozi
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.90.216[.]26:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.91[.]140:443,Unknown malware
+2026-12-25T19:00:31+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.236.42[.]7:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,nv[.]bosparty[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,yurticitasarim1[.]com,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,krealceko[.]com,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,73d56e969535dd3b91de6ee5d2b187fc7a9b7d9b7f587083cd59dde8a23898f3,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,jhdynamics[.]com,StrelaStealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipayakumbuh[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,3283e3790bbd2d69359ccc3f57497f90a22078273083c3d32feff91a08687a5c,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,de[.]bosjoko188[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,w[.]qq010[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,bosjoko188[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,1d24vhom[.]aafipayakumbuh[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,ow[.]bosparty[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,ps666[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,p[.]ps666[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,713978587241979c561468ba1ae352ee91f85d28c26cc540edd45887552fe538,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,150.241.70[.]64:80,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]226[.]240[.]40/Dubigoyuh,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]226[.]240[.]40/Cozeguz,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]226[.]240[.]40/Hitufa,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]226[.]240[.]40/1sepMeet,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]226[.]240[.]40/Pawahave,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]226[.]240[.]40/Vazehisaw,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/Raxemo,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/Kanileme,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/GoogleMeet,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/SoftwareUpdate,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/Tumizume,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/Sorugij,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/Vifefile,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/GoogleShield,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/Pometu,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://150[.]241[.]70[.]64/Gmeet,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,138.226.240[.]40:80,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,4dffc5ebdca3719d03bb5ccc272806b192522a801e91e82fc065fc9354a6ae76,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,e1f5b17ce3c9fedcca2371805e5ae12500548d305b9a8dce251e6c96d2cdf287,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,3b217928101133472c213e88138703d2adb47f5d02f4df02013d914d800c65a4,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,a6c8a1fe5f27a525c9adc41dc969c44d7b55fc0015a490ff27453610c2d8a241,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,d244f23bb9109c82731e9fcdec7b20390a79f040b3484b284be220487385c55e,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,bff0e0a7a1611c0a344b1a6a0b4353011642d8dc23a91680970c69db51a7e5e2,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,789dcfd1d3af1e9f8d064feba5632a12c2c3b9fbc03857e04f950b274b8261f9,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]226[.]240[.]40/Fubefafeh,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]226[.]240[.]40/Boyidima,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,24841f757a150421f62722b8980dff6a7faf046ae5e1ee24413c72aa7695c0cb,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,e0a9a3aebd0d6641c8cec7c3f14c504e58aaaa7403a83740e47179bbb9b9bca2,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,cdc3e4ff30a33c31f9f011e74506d6ce101fe799cd643f1cb082e08f404b37e8,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,076fdc23829b91711473b04c9e08197437971b425c54e750c6267ac8e1609f5b,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,4571d5d350404c3b727dd205c6d04cd5c59a8ecc4cb7ed7a64e81360e036b0ce,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,9c53c277fd6e9ecdf815dea6ae1080d804fa5b93bdce53971ee3703c5462f62b,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://rsvfb[.]top/,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.139.12[.]29:8082,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.139.12[.]29:6379,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.139.12[.]29:27017,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,b1[.]bosparty[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]251:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]96:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]241:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]119:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]18:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]193:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,82.25.91[.]191:32769,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,82.41.66[.]245:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,82.158.193[.]13:8444,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.219.111[.]174:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.52[.]21:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.33[.]195:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.220[.]210:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.144[.]113:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.234[.]53:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.115[.]223:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,79.110.48[.]49:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,54.169.1[.]253:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,54.254.173[.]49:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,54.166.252[.]73:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.90.220[.]154:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.92.94[.]117:8443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.80.30[.]213:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.81.29[.]199:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.235[.]214:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.220[.]32:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.207.228[.]93:5678,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.156.87[.]130:8081,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.139.104[.]78:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.201.149[.]169:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.142.185[.]55:8880,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,40.180.117[.]246:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.60.251[.]108:9000,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,35.76.31[.]81:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,35.220.167[.]202:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,23.144.188[.]103:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,217.216.95[.]34:8001,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,198.44.182[.]47:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,191.44.64[.]2:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,190.102.42[.]20:1337,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,185.132.125[.]67:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,182.124.3[.]140:9988,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,172.236.145[.]28:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,172.236.145[.]28:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,167.17.66[.]101:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.219.105[.]76:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.12.83[.]83:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.206.90[.]124:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,148.66.2[.]34:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,148.66.9[.]18:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,144.225.33[.]6:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,144.225.33[.]45:18082,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,142.44.142[.]140:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,129.146.68[.]33:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,129.225.11[.]159:3000,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,120.53.238[.]38:8099,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,118.107.18[.]125:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,116.204.132[.]39:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,106.55.238[.]230:3338,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.253.124[.]109:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.59.161[.]228:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.7.138[.]145:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.45.66[.]45:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.118.247[.]231:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.118.247[.]172:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.1.43[.]234:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,102.220.91[.]157:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.106.108[.]226:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,185.202.103[.]25:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,0ccccfd4145b9d41127412d833f71de316219ad5cf41746f849bc34cf918c4a6,AMOS
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,3040ead631bfe9aa2f8b1d257d232c4c8ec4bfeacb7c55d5807067555b7594e8,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,109.234.74[.]248:443,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,141.229.23[.]163:56003,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,145.79.140[.]68:56001,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,188.191.96[.]70:56002,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,212.224.107[.]183:50604,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,b6298565378faabbeb5d10e02e163e044d0fa69383bd9d6fccc73a29a1692824,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,37.27.55[.]222:56002,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,37.27.55[.]222:56001,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.17.88[.]8:56002,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.17.88[.]8:56001,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,93.113.180[.]95:443,PureRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,111.229.209[.]77:22,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,g[.]bosparty[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,g[.]ps666[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,194.135.80[.]37:50050,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,34.89.151[.]121:443,Ghost RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,147.45.116[.]45:50050,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,87.121.218[.]217:50050,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,86.54.25[.]90:50050,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,13.143.243[.]147:35004,XWorm
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,rzlpw-2a00-5400-e050-66f-5e6-ead0-d4e8-f7ba[.]run[.]pinggy-free[.]link,XWorm
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,yhgazlm6vh[.]localto[.]net,XWorm
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,95rywzqob2[.]localto[.]net,XWorm
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,6azs5wnmjj[.]localto[.]net,XWorm
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,13.143.243[.]147:40725,NjRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,foruuoooshfrohuug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,soruuoooshfrohoug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,toruuoooshfrohlug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://193[.]32[.]161[.]69/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,bbruuoooshfrohuug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,zzruuoooshfrohlug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,zeruuoooshfrohoug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://uoruuoooshfrohoug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,zeruuoooshfrohlug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://foruuoooshfrohuug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,zzruuoooshfrohoug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,bbruuoooshfrohoug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,toruuoooshfrohuug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,roruuoooshfrohfug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://toruuoooshfrohoug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,zeruuoooshfrohfug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://bbruuoooshfrohuug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://zeruuoooshfrohuug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://zzruuoooshfrohfug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://aoruuoooshfrohlug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://uoruuoooshfrohfug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://aoruuoooshfrohuug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,aoruuoooshfrohoug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,bbruuoooshfrohlug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,soruuoooshfrohuug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,zeruuoooshfrohuug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://zzruuoooshfrohoug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://roruuoooshfrohuug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://uoruuoooshfrohuug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,aoruuoooshfrohlug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://bbruuoooshfrohfug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://soruuoooshfrohoug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,foruuoooshfrohoug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,roruuoooshfrohuug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://bbruuoooshfrohlug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,soruuoooshfrohfug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,soruuoooshfrohlug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://roruuoooshfrohoug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://foruuoooshfrohoug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://zeruuoooshfrohfug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,zzruuoooshfrohfug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://zzruuoooshfrohlug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,uoruuoooshfrohoug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://soruuoooshfrohlug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,foruuoooshfrohlug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://zzruuoooshfrohuug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,roruuoooshfrohlug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,toruuoooshfrohoug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,roruuoooshfrohoug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,bbruuoooshfrohfug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,uoruuoooshfrohuug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://toruuoooshfrohuug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://toruuoooshfrohlug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,uoruuoooshfrohfug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,aoruuoooshfrohuug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://roruuoooshfrohfug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,aoruuoooshfrohfug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://roruuoooshfrohlug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,zzruuoooshfrohuug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://soruuoooshfrohfug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://soruuoooshfrohuug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://foruuoooshfrohfug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://uoruuoooshfrohlug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,toruuoooshfrohfug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://zeruuoooshfrohlug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://aoruuoooshfrohoug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://toruuoooshfrohfug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://foruuoooshfrohlug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,uoruuoooshfrohlug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://bbruuoooshfrohoug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://aoruuoooshfrohfug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://zeruuoooshfrohoug[.]su/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,foruuoooshfrohfug[.]su,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://193[.]32[.]161[.]77/,Phorpiex
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://101[.]35[.]248[.]201:8787/login,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://129[.]225[.]11[.]159:3000/login,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://153[.]51[.]165[.]126:8000/,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,139.162.73[.]210:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,172.239.44[.]212:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,20.199.108[.]145:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.215.56[.]70:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.67[.]54:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.92[.]228:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.236.38[.]12:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.148.10[.]201:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.96[.]160:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,169.40.142[.]78:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,169.40.142[.]29:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,169.40.142[.]33:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,201.4.75[.]2:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,157.245.145[.]236:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,169.40.142[.]180:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,169.40.142[.]182:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.251.61[.]55:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.84.236[.]102:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,169.40.142[.]229:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,191.44.64[.]2:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.77.229[.]180:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.38[.]42:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.106.86[.]129:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.77.197[.]139:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,67.216.223[.]222:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.244[.]212:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.106.64[.]222:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.211.150[.]173:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.91[.]216:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.91[.]246:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.232[.]71:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,186.240.202[.]209:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.221.103[.]62:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.215.43[.]240:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.24[.]128:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.89.152[.]211:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.82[.]190:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.216.43[.]87:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.108.90[.]228:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.254.232[.]107:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.213.211[.]66:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipasangkayu[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafiparepare[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.14[.]11:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.69[.]25:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,194.195.95[.]193:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,110.42.6[.]36:9443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.136.151[.]109:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipesawaran[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.136.151[.]109:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.136.151[.]110:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.136.151[.]110:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,203.91.72[.]168:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,124.223.200[.]19:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,148.66.2[.]38:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,148.66.2[.]35:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,148.66.2[.]36:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.247.134[.]76:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.22.89[.]165:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.175.16[.]191:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.195.199[.]38:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.195.199[.]77:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,189.13.219[.]148:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,130.210.12[.]164:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,130.210.12[.]164:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,79.110.48[.]49:8443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,50.35.188[.]73:20004,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,202.61.130[.]84:8443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,129.225.4[.]21:3000,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,62.171.163[.]29:3000,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,168.110.201[.]10:3000,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,168.110.200[.]0:3000,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,168.110.204[.]44:3000,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,168.110.216[.]32:3000,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,118.99.38[.]3:9137,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,k2ma5yqy[.]aafipesawaran[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,fwvgmg0d[.]aafiparepare[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,ey4rtqb3[.]aafipasangkayu[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,christmaspinetree[.]pages[.]dev,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,x3[.]bosparty[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,readyfordelivery[.]com,WARDENStealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,dsbgsdlkfg[.]rest,WARDENStealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://124[.]29[.]251[.]100:42039/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]227:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,94.101.98[.]126:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.221.121[.]136:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,78.153.130[.]177:11008,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,64.83.47[.]47:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,61.37.18[.]219:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,5.223.55[.]201:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.97[.]34:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.89.240[.]192:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.85.20[.]20:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.196[.]35:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.245.108[.]34:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.237.73[.]112:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.77.150[.]91:19000,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,45.195.8[.]100:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.92.81[.]29:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.114.184[.]164:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.73[.]251:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,42.193.153[.]222:3333,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.86.250[.]23:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.76.213[.]222:1234,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,20.120.82[.]209:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,192.229.81[.]223:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,189.13.217[.]179:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,161.97.88[.]30:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,151.245.104[.]212:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,149.129.248[.]247:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,147.124.213[.]127:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,148.113.222[.]67:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,142.44.136[.]12:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,134.122.204[.]7:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,118.107.18[.]99:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.236.82[.]177:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipekaleme[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,85.158.57[.]121:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.94[.]90:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,66.212.59[.]144:8443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,52.82.67[.]176:30550,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,51.250.38[.]222:8443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.90.215[.]123:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.89.149[.]165:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.96[.]202:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.87.92[.]236:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,swgpvu3p[.]aafipekaleme[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,217.249.60[.]245:8443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,216.118.239[.]108:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,182.18.82[.]150:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,176.97.118[.]92:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,173.249.208[.]32:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,133.18.155[.]149:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,130.94.3[.]175:8443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.129.182[.]54:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.142.25[.]83:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,130.12.182[.]177:8000,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,149.245.192[.]203:8000,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,130.12.182[.]177:8081,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,149.245.192[.]203:8081,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.217.139[.]154:8081,VShell
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.54.63[.]84:9988,VShell
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,194.135.80[.]37:443,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,175.178.26[.]180:8089,VShell
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,194.135.80[.]37:80,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,zk[.]bosjoko188[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,rk15[.]net,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,w3[.]rk15[.]net,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,bossmajong[.]com,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,ww[.]bossmajong[.]com,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://christmaspinetree[.]pages[.]dev/,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipinrang[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,194.135.80[.]37:8080,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,146.190.98[.]251:18112,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,152.136.30[.]242:22,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,wf[.]bossmajong[.]com,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,x[.]ps666[.]org,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,v4sd4gps[.]aafipinrang[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]77:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]30:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]218:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]222:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]216:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]197:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]198:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]204:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]150:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]154:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]156:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]136:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,98.158.30[.]127:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.220.100[.]151:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.215.58[.]70:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.204[.]73:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,8.208.232[.]217:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,67.209.184[.]216:8443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,61.37.18[.]165:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,61.111.249[.]110:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,61.37.18[.]117:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.251.163[.]71:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.40[.]84:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.250.151[.]246:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.110.155[.]33:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.45.126[.]134:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,38.45.126[.]130:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,35.220.167[.]202:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,3.147.56[.]232:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,209.99.190[.]102:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,207.148.18[.]120:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,187.124.40[.]70:9119,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,173.46.80[.]15:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,16.178.222[.]20:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.213.191[.]250:65533,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,147.139.191[.]107:443,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,137.220.137[.]146:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,134.122.189[.]211:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,119.45.220[.]192:28080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,112.121.179[.]94:9995,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,107.149.88[.]133:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,106.75.60[.]229:24386,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,106.55.238[.]230:3341,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,104.253.124[.]124:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.119.17[.]242:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,102.220.162[.]242:80,Cobalt Strike
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,2f9ba2040ff86b42b733ef0b193c3f1df9d7e07d1a6367bde2119b623fb002db,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,4ca91b00d22a7655774bc768aadbf503314b6f068a3a8bd6ca883cb0cb891e5d,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxp://legrand[.]ba/t3lib/contextmenu/pagetree/xi/cl/fre[.]php,Loki Password Stealer (PWS)
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,36.138.85[.]232:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,43.139.12[.]29:8083,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,pv[.]bossmajong[.]com,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,162.248.101[.]93:5555,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]arm5,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]arm7,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]arm6,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]ppc,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,7f9a606486e0d24756a2c927b5a89741616c20779afa3d48739775dba1f5005a,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,f3050c606e01be56a1408592c4d0575d15792536196e0120e78d3ea1b244d091,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,ad7ac7d6ae989f8cfc229d8d688ea97e618e07d7e015cac5ae164891467550b2,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://78[.]154[.]103[.]9:13751/dns/kworkerd-netns,XMRIG
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://78[.]154[.]103[.]9:13751/dns/kworkerd-blkcg,XMRIG
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://78[.]154[.]103[.]9:13751/dns/kworkerd,XMRIG
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,5fd7f68fa2fa2d791c856fd69a1680340e36b8f875f4ca5b1c17adb049678a3c,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,193.160.32[.]188:16387,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,162.248.101[.]93:8080,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,103.146.123[.]215:8443,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]mips,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]arm,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]x86_64,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]mpsl,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,debugfix[.]onl,Remus
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,mang0n[.]wiki,Remus
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,bulky1[.]wiki,Remus
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/telnet[.]sh,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://2[.]249[.]168[.]187:53397/bin[.]sh,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,193.160.32[.]188:8080,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,193.160.32[.]188:2082,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,162.248.101[.]86:2086,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,152.32.159[.]78:8388,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,152.32.159[.]78:2083,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,9dbcf47e2a843f469491a0ef937f6fa48e84f85d461ad2c1ac974ad36ee0c30e,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,169.128.70[.]60:7001,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://124[.]29[.]226[.]128:51446/i,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,62.105.220[.]51:80,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,162.248.101[.]93:2086,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://76[.]173[.]113[.]167:50303/i,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,25c230c3f4687ab0cab6122a1c723abc5fd97b88625fbdeea4baeb85b7f4c018,Unknown Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,1a2cd3a6df75cf545313e853fb0e63a4ed8589a8e459268835d7bff2e268b5fc,Unknown Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,b4d952dd11339ac13f0cc0113cadcd2980682577060461a0380b7cdd99a300b0,Unknown Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,funny-map[.]org,Unknown Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,16fb56ef01a3b56de3fcfd3d6751aa9e7e523df2a7dccfea58c0ccf0741997e4,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/arm6,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,1c6da363669aeb89cf63abf5bd0ab5071fb4f68cfa53935edbe9679fd4534417,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/sh4,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,cf22790a6435963d4d7d85f6fc57ffc82a3da87749dbb30a59e790394c51a25b,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,rsvfb[.]top,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://123[.]170[.]98[.]66:51486/Mozi[.]6,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,68.164.182[.]111:443,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,68.164.182[.]111:44553,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,68.164.182[.]111:22766,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,68.164.182[.]108:443,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,68.164.182[.]108:22766,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://123[.]170[.]98[.]66:51486/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,68.164.182[.]108:44553,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://68[.]164[.]182[.]111/e93ece55-936d-4d1d-8cf9-fae8766210c6,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://68[.]164[.]182[.]111:44553/xthv2jmp0bf[.]exe,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://68[.]164[.]182[.]111:22766/7ad7047ac81c718,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://68[.]164[.]182[.]108/e93ece55-936d-4d1d-8cf9-fae8766210c6,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://68[.]164[.]182[.]108:44553/xthv2jmp0bf[.]exe,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://68[.]164[.]182[.]108:22766/7ad7047ac81c718,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,3832f1bd4cd94674837b069b35a1ec082de2f54203b72ed5eb634606d998f920,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,f88cd458278848a0c7a052451485d0fc4a70c2b899b4df94b300ada8ef0ff1b4,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,fff8ede5c0031dab29b17707075c4adb64ca7054a0557aac6edb0d3f1e84462d,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,1d213cd18d2bf4a587092b814b91880f0b7a387d3a52ed3ff4c3eeb824a70737,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,3ab5458249aa4ae9f1cb4383cc986588ba1c220aab089c7b17969e312d8fbc7f,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,5fdb19fe8acbf3783ce8ab4a4f5d3b554e11bef8380103be33f7fb3572b12617,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,54a42fd55b6f9989af6d574bc6e3852dc3feca1ee1aea16318573fa04959f1a6,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,5df3c940d2bcadf02b6dac60d305ae68f0210a77566ff843d970b6402a9966d7,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,649e2201786cf4870ea69f25cff1db7bdc27eb29aebe375a0d9d9da0c36e2bca,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,746392b1362ae7efd7df648f64e966ed0de6fe8e5cce201082e2e907430a2bf0,Unknown RAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://60[.]209[.]187[.]226:43173/i,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://163[.]142[.]95[.]41:58330/i,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,e19d0eb4074c2eb18f412063e48a1132b612258d664fa235035663f809636909,Unknown Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,4b7edbb2d7d50b3d3b540fd7156ac7be809f25a882e7bc3f28205546dd3c6969,Unknown Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,2af90bf9e24dae4bf1dcb8f474fe9e7fb3ba231e371032ff9fabeca8a9e006b3,Unknown Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,slayermacroskyblock[.]com,Unknown Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://95[.]155[.]243[.]196:33648/Mozi[.]6,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,83209d32b30e3d230e64ad68b1e02a49b14db88b9019070751e368e1b27c83ed,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/spc,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,0b82a09a6b37abba3e680fd66fc34d7e510c1271375b9855f62a039bfeb6ac63,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/x86,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://46[.]9[.]62[.]175:60889/i,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://120[.]28[.]144[.]161:39125/i,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://153[.]117[.]46[.]234:40944/i,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,79.124.40[.]98:443,Lumma Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]252[.]75[.]128:44374/i,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,99abc4873c069796ed3b233008f0cd2931025cd933221949b03c5129b2bbad1c,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/x86_64,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,f610733c8c47e51de2230ae3e3556a4c54d2de12e7b78797bd19bec659f3670d,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/ppc,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,79.137.192[.]134:1999,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://46[.]9[.]62[.]175:60889/Mozi[.]6,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://46[.]9[.]62[.]175:60889/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://120[.]28[.]144[.]161:39125/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://222[.]127[.]55[.]224:58988/i,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,8191bb0b243cb9f5243bac19dfef6368ed631137ad218f1322e027091c81ca88,XMRIG
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://129[.]152[.]20[.]82:8000/WindowsUpdate[.]exe,XMRIG
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://222[.]127[.]55[.]224:58988/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,url,hxxps://rblxtools[.]pro/submit,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,ip:port,149.28.129[.]194:8080,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,13ec58b3e736f0e9df96196c6088ec673e9753ce84debcc5ab56aac91a9ebbf7,RevStealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,0d936d6aec923982adee39558daa1ba7f3da3d0ae052c8eccf0768808c6613a0,RevStealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,0841a6a623aa9dc9a0e49334902c22e17e3dbd9d7a6848221cbd67a9d7fac10f,RevStealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,feed[.]maxtools38[.]website,RevStealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,relay-f5c42dce[.]cf-1celhadl[.]workers[.]dev,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://95[.]155[.]243[.]196:33648/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,web-d48740dd[.]cf-evenh6f4[.]workers[.]dev,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://123[.]5[.]174[.]153:52328/i,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,rockstrs[.]top,Phantom Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://123[.]5[.]174[.]153:52328/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://123[.]5[.]174[.]153:52328/Mozi[.]6,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://223[.]123[.]34[.]187:41228/Mozi[.]a,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://190[.]111[.]112[.]94:50433/i,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,gate-2af448e1[.]cf-h68b7g1y[.]workers[.]dev,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://190[.]111[.]112[.]94:50433/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://190[.]111[.]112[.]94:50433/Mozi[.]6,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,806f0a7e1b57a1ed73eca10ee7e20f789d6b731c5070249ac3c3fe002867fd16,xmrig
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,2b9b6133f1648c291528c85b7116dec867a5b67e98282642c9c6ac71bc9c5b0b,xmrig
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,afdb881eb9d1bb3a71aae791f608c7f2bb0dad19a95920cc914ee3adfd27a1c9,xmrig
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://7010e4ad[.]gosite-exo-hu[.]pages[.]dev/payload[.]bin,xmrig
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://7010e4ad[.]gosite-exo-hu[.]pages[.]dev/version[.]json,xmrig
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://7010e4ad[.]gosite-exo-hu[.]pages[.]dev/mapper[.]cs,xmrig
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://7010e4ad[.]gosite-exo-hu[.]pages[.]dev/m[.]ps1,xmrig
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://7010e4ad[.]gosite-exo-hu[.]pages[.]dev/l4[.]ps1,xmrig
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,app-7201cbee[.]cf-lvecgyw2[.]workers[.]dev,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://105[.]224[.]7[.]169:57613/Mozi[.]6,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://223[.]123[.]47[.]153:40477/Mozi[.]m,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,proxy-c5eb0912[.]cf-1orqqxep[.]workers[.]dev,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]124[.]79[.]202/d/cb8d926c9a44,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://163[.]142[.]95[.]41:58330/Mozi[.]m,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://138[.]124[.]79[.]202/d/cb120f9d739f,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,hub-b5684ceb[.]cf-yijekdzy[.]workers[.]dev,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,d161c1155978fb85dcb2cd477417ec2555bb44fd7339483b674ce713ac179ebf,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxps://vercel-hook-six[.]vercel[.]app/agent-amd64,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://102[.]33[.]34[.]42:50578/Mozi[.]a,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://115[.]51[.]106[.]164:42441/i,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,9afc2d8adc8f5e9a34536508d43056bfbd12abd27addea234e08c292abb56447,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/mpsl,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,ee3e67de0d3326bb6ab7de0ca0077fa31eec0cc5c2948e79a9603f156832d259,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/arm5,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,aafipekalongan[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/adbpersist[.]arm7,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://2[.]249[.]168[.]187:53397/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,2m1iasmj[.]aafipekalongan[.]org,ClearFake
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://180[.]190[.]240[.]131:36172/Mozi[.]6,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,9386bd24e5413a4d46ae7fadddab4f28ab202da0dc82c36c6b2c7e39956ea368,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://180[.]190[.]240[.]131:36172/Mozi[.]m,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,ce263261382060e025d6b7a0fed81923f2481a69e17b601572f971cbf1b8f5a5,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,212.43.153[.]52:80,SectopRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]sh4,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://62[.]105[.]220[.]51/[.]bins/[.]5r3fqt67ew531has4231[.]m68k,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.89.194[.]77:443,AdaptixC2
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.89.194[.]77:8080,AdaptixC2
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.89.194[.]77:80,AdaptixC2
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,eo[.]bossmajong[.]com,Vidar
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://180[.]190[.]240[.]131:36172/i,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://60[.]209[.]187[.]226:43173/Mozi[.]6,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,4aae3f88ac40d65dfb7f7b7b9fb832b0514055c8549771abd13f40b74a740c01,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,906e67e46aae7f6b47c42f83b6b3942a7ab7dc2eb813940e5c3f7b4de9dbc98a,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,154.62.226[.]214:80,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,18.138.232[.]156:8787,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://202[.]47[.]53[.]62:49088/i,Unknown malware
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://2[.]249[.]168[.]187:53397/Mozi[.]6,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,b2ba7107edeeec50b3bad836a23b8b8f7d17faace740920d012be78aa606ff5c,Unknown Stealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,domain,condominiobotanica[.]com[.]br,StrelaStealer
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/mips,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://193[.]25[.]217[.]88/bins/i686,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,03bef098d8e57f8d17b14e69d2c79abb1b100b2b463c324f4ac754141e696833,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,c934fe3116bbbbb9f4268eb716049162562aa4f663c5d910d789a87715c8a56b,Mirai
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,113.96.24[.]51:20017,Remcos
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,128.90.63[.]217:4444,AsyncRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,144.22.151[.]196:443,DanaBot
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,149.88.91[.]23:8082,VShell
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,152.233.69[.]152:8443,BianLian
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,168.222.97[.]205:8808,AsyncRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,168.222.97[.]205:2324,AsyncRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,47.116.79[.]230:60115,Havoc
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,66.29.151[.]49:10443,BianLian
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,89.19.49[.]178:2404,Remcos
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,93.152.213[.]171:40000,AdaptixC2
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,ip:port,95.133.229[.]133:5001,Evilginx
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,125b3da459d13b6c585eb1b5471148cb5d29355705af24244ab4a259a9c5fc58,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,55ee954e81dd41b4a851c3945ff94039e901d0c9853abc5003842759712bd23c,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,aeac41bd1e6ddeb4d0349fc00d2bf0bd634ebd9f15b21b3e2a2f326d5f5be17a,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,019fb74ca22d70a22c0923aa914e6452a83d3628005e950c6bc228fb69077b0b,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,e246329344d08b5a489eca6b6a45a12933e18f23d6bde9adcae11fecc8278a2e,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,7e4035e3b4bffd42b4855626251d3a8d7c8fcc107378ed2c25697957c497498b,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,3f50e4b6b57d7f0fdf143ba262ffeeb82e90568a5aebdc2df4f9ba6e40b0fb93,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,1acbc914d83ee1e8cff6e22ae09634ff371b114c7602c00a25432f55df4494cf,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,f8d94554616c1d3a999bfbdfc74eb8840fa4c4ef9b2756209718bcaae733ec1e,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,378844b3297b6ec726e7834c3e3d1964f04c6977f3bcafafc63816769588bd85,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,455211af4483d57df88a99dce34736d0f83a4a8c84e707360bbb96053065ea99,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,829965d5bf5a93a65618c745414a027b7bde0f82f6791e22ae52fa65057050d2,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,962c24f31d75abf760f074ad4427f30e08a19c48250e4842ddd3e1d463acdafb,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,37c0dd430db3dbdd0a98e62f6bf8996ea858bcf672f52bc90b7d6eab2c18a96d,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,hurricanehomeprep[.]org,EtherRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware sample (payload),,sha256,7f94f36a9817bd6cf1c6cc0f3a5591943561a6faaf595e9084d7746949ef93c4,Unknown Loader
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a botnet command&control server (C&C),,domain,my-vps-2026[.]indiasouthcentral[.]cloudapp[.]azure[.]com,EtherRAT
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://24[.]190[.]222[.]71:54843/bin[.]sh,Mozi
+2026-12-25T11:04:25+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://101[.]53[.]233[.]94:42570/i,Unknown malware
 2026-12-25T01:46:40+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://196[.]190[.]105[.]170:49801/Mozi[.]m,Mozi
 2026-12-25T01:46:40+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://185[.]242[.]3[.]103/,Unknown Loader
 2026-12-25T01:46:40+00:00,ThreatFox,Indicator that identifies a malware distribution server (payload delivery),,url,hxxp://196[.]251[.]102[.]46:8081/bins/kswapd0,Unknown malware

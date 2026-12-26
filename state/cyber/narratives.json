@@ -1,6 +1,22 @@
 {
  "archived": [
   {
+   "article_count": 2,
+   "first_seen": "2026-12-19",
+   "group": "all",
+   "id": "microsoft-azure-storage-outage",
+   "last_updated": "2026-12-19",
+   "title": "Microsoft Azure storage outage"
+  },
+  {
+   "article_count": 5,
+   "first_seen": "2026-12-18",
+   "group": "all",
+   "id": "1password-data-breach-2",
+   "last_updated": "2026-12-19",
+   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft"
+  },
+  {
    "article_count": 3,
    "first_seen": "2026-12-18",
    "group": "all",
@@ -783,25 +799,34 @@
    "id": "acronis-cpanel-backup-plugin-vulnerability-exploit",
    "last_updated": "2026-12-04",
    "title": "Acronis cPanel backup plugin vulnerability exploitation"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-12-04",
-   "group": "all",
-   "id": "chinese-espionage-gitdoor-and-graphdoor-campaign",
-   "last_updated": "2026-12-04",
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-04",
-   "group": "all",
-   "id": "device-code-phishing-campaign",
-   "last_updated": "2026-12-04",
-   "title": "Device code phishing campaign"
   }
  ],
  "coverage": [
+  {
+   "articles": 68,
+   "asked": 3,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-26",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 56,
+   "in_stories": 2,
+   "kept": 2,
+   "merged": 0,
+   "new": 1,
+   "rejected": 0,
+   "reported_by_2": 1,
+   "runs": 1,
+   "sent": 1,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
   {
    "articles": 300,
    "asked": 11,
@@ -1115,34 +1140,10 @@
    "split_calls": 0,
    "updated": 0,
    "waiting": 0
-  },
-  {
-   "articles": 243,
-   "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 18,
-   "continuing": 8,
-   "corroborated": 0,
-   "date": "2026-12-12",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 217,
-   "in_stories": 25,
-   "kept": 19,
-   "merged": 3,
-   "new": 7,
-   "rejected": 2,
-   "reported_by_2": 6,
-   "runs": 2,
-   "sent": 18,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 8,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-25T19:01:27+00:00"
+  "all": "2026-12-26T01:45:32+00:00"
  },
  "narratives": [
   {
@@ -1786,152 +1787,6 @@
    "topic": "cyber"
   },
   {
-   "article_count": 5,
-   "articles": [
-    {
-     "added": "2026-12-18",
-     "id": "38c02665fbed8c47",
-     "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-12-18T14:31:09+00:00",
-     "publisher": "SecurityWeek",
-     "region": null,
-     "section": "news",
-     "title": "Fake Job Interview Led to 1Password Data Breach",
-     "type": null,
-     "url": "https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/"
-    },
-    {
-     "added": "2026-12-19",
-     "id": "2cfb171f935e0f64",
-     "lang": "en",
-     "outlet": "The Register Security",
-     "published": "2026-12-18T14:27:00+00:00",
-     "publisher": "The Register",
-     "region": null,
-     "section": "news",
-     "title": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-     "type": null,
-     "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
-    },
-    {
-     "added": "2026-12-18",
-     "id": "a87f22d097e0b233",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-18T08:13:51+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "1Password links November security breach to fake job interview",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
-    },
-    {
-     "added": "2026-12-18",
-     "dates": [
-      "2026-12-17"
-     ],
-     "id": "a617a040e2dcde70",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-18T06:04:58+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-    },
-    {
-     "added": "2026-12-18",
-     "dates": [
-      "2026-12-17"
-     ],
-     "id": "8875bd56cbc2c796",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-18T04:40:41+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "1Password Breach Traced to Fake Job Interview, Exposing Customer Emails and Account Details",
-     "type": null,
-     "url": "https://cybersecuritynews.com/1password-breach/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-18",
-   "group": "all",
-   "id": "1password-data-breach-2",
-   "label": "1Password data breach",
-   "last_reported": "2026-12-19",
-   "last_updated": "2026-12-19",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "2cfb171f935e0f64"
-     ],
-     "date": "2026-12-19",
-     "group": "all",
-     "outlets": [
-      "The Register"
-     ],
-     "published": "2026-12-18T14:27:00+00:00",
-     "text": "[The Register](https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662) reported that the password manager's postmortem reveals holes in endpoint security and software release controls."
-    },
-    {
-     "articles": [
-      "8875bd56cbc2c796"
-     ],
-     "date": "2026-12-18",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-18T04:40:41+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/1password-breach/) reported that a fake LinkedIn job interview gave an attacker entry into 1Password's development systems, exposing customer emails and account details."
-    },
-    {
-     "articles": [
-      "a617a040e2dcde70"
-     ],
-     "date": "2026-12-18",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-18T06:04:58+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html) reported that an attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records."
-    },
-    {
-     "articles": [
-      "a87f22d097e0b233"
-     ],
-     "date": "2026-12-18",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-12-18T08:13:51+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/) reported that 1Password stated attackers who stole customer data in a November breach first infected a developer's personal computer with malware in a fake job interview."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "title_from": {
-    "backing": 2,
-    "date": "2026-12-18",
-    "of": 2,
-    "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-   },
-   "topic": "security"
-  },
-  {
    "article_count": 3,
    "articles": [
     {
@@ -2025,79 +1880,6 @@
    "status": "unchanged",
    "title": "North Korean crypto targeting via fake company",
    "topic": "security"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-19",
-     "dates": [
-      "2026-12-13"
-     ],
-     "id": "7c61515c6e3acebd",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-19T02:49:03+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Microsoft’s Own Security Scan Triggered Major Azure Outage Across Multiple Regions",
-     "type": null,
-     "url": "https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/"
-    },
-    {
-     "added": "2026-12-19",
-     "id": "bcbe810e60af3037",
-     "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-12-18T12:53:57+00:00",
-     "publisher": "SecurityWeek",
-     "region": null,
-     "section": "news",
-     "title": "Microsoft Security Scan Triggered Major Azure Outage",
-     "type": null,
-     "url": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-19",
-   "group": "all",
-   "id": "microsoft-azure-storage-outage",
-   "label": "Microsoft Azure storage outage",
-   "last_reported": "2026-12-19",
-   "last_updated": "2026-12-19",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "bcbe810e60af3037"
-     ],
-     "date": "2026-12-19",
-     "group": "all",
-     "outlets": [
-      "SecurityWeek"
-     ],
-     "published": "2026-12-18T12:53:57+00:00",
-     "text": "[SecurityWeek](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/) reported that an internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions."
-    },
-    {
-     "articles": [
-      "7c61515c6e3acebd"
-     ],
-     "date": "2026-12-19",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-19T02:49:03+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/microsoft-scan-triggered-azure-outage/) reported that an authorized Microsoft security scan triggered an Azure Storage outage that disrupted virtual machines, databases, and other cloud services across multiple public regions."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Microsoft Azure storage outage",
-   "topic": "infrastructure"
   },
   {
    "article_count": 3,
@@ -5382,7 +5164,7 @@
      "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "sompo-japan-and-kfc-japan-data",
@@ -5390,7 +5172,7 @@
    "label_fits": true,
    "last_reported": "2026-12-25",
    "last_updated": "2026-12-25",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5455,7 +5237,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
    "title_from": {
     "date": "2026-12-25",
@@ -5507,7 +5289,7 @@
      "url": "https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "european-logistics-firms-spyware-campaign",
@@ -5515,7 +5297,7 @@
    "label_fits": true,
    "last_reported": "2026-12-24",
    "last_updated": "2026-12-25",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5542,9 +5324,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-target-trucking-firms/) reported that hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Cargo Hijack: Three-Pronged Attack on European Logistics",
    "title_from": {
     "date": "2026-12-25",
@@ -5706,7 +5488,7 @@
      "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-25",
    "group": "all",
    "id": "eclipse-adoptium-release-secrets-exposure",
@@ -5714,7 +5496,7 @@
    "label_fits": true,
    "last_reported": "2026-12-25",
    "last_updated": "2026-12-25",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5743,7 +5525,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Eclipse Adoptium release secrets exposure",
    "topic": "cyber"
   },
@@ -5777,7 +5559,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-25",
    "group": "all",
    "id": "singapore-healthcare-data-breach",
@@ -5785,7 +5567,7 @@
    "label_fits": true,
    "last_reported": "2026-12-25",
    "last_updated": "2026-12-25",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5814,7 +5596,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Singapore healthcare data breach",
    "topic": "cyber"
   },
@@ -5874,7 +5656,7 @@
      "url": "https://cybersecuritynews.com/debian-anacron-backdoor/"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-25",
    "group": "all",
    "id": "anacron-linux-utility-backdoor",
@@ -5882,7 +5664,7 @@
    "label_fits": true,
    "last_reported": "2026-12-25",
    "last_updated": "2026-12-25",
-   "outlets_today": 4,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5935,7 +5717,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
    "title_from": {
     "backing": 3,
@@ -5992,7 +5774,7 @@
      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-25",
    "group": "all",
    "id": "papercut-ng-mf-server-attacks",
@@ -6000,7 +5782,7 @@
    "label_fits": true,
    "last_reported": "2026-12-25",
    "last_updated": "2026-12-25",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6041,13 +5823,84 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "PaperCut NG/MF server attacks",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-26",
+     "id": "d69b187df8d18bc9",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-25T23:24:29+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
+     "type": null,
+     "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
+    },
+    {
+     "added": "2026-12-26",
+     "id": "36d9d6fee08f2813",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-25T17:19:21+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-26",
+   "group": "all",
+   "id": "coinbase-software-flaw-exploit",
+   "label": "Coinbase software flaw exploit",
+   "label_fits": true,
+   "last_reported": "2026-12-26",
+   "last_updated": "2026-12-26",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "36d9d6fee08f2813"
+     ],
+     "date": "2026-12-26",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-25T17:19:21+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) reported that attackers exploited a bug in Coinbase's deposit processing to steal corporate funds."
+    },
+    {
+     "articles": [
+      "d69b187df8d18bc9"
+     ],
+     "date": "2026-12-26",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-25T23:24:29+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html) reported that Coinbase fixed the flaw and is trying to recover the lost funds."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Coinbase software flaw exploit",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-25T19:01:32+00:00",
+ "updated": "2026-12-26T01:45:34+00:00",
  "version": 2
 }
