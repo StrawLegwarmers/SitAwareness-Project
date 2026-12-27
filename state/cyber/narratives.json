@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 55,
-   "asked": 0,
+   "articles": 61,
+   "asked": 1,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 0,
+   "calls": 2,
+   "candidates": 3,
+   "continuing": 2,
    "corroborated": 0,
    "date": "2026-12-27",
    "dropped": 1,
    "failed_calls": 0,
-   "groups": 46,
-   "in_stories": 0,
-   "kept": 0,
+   "groups": 55,
+   "in_stories": 2,
+   "kept": 1,
    "merged": 0,
    "new": 0,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 1,
-   "sent": 1,
+   "runs": 2,
+   "sent": 3,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 2,
    "waiting": 0
   },
   {
@@ -1144,7 +1144,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-27T06:30:50+00:00"
+  "all": "2026-12-27T13:58:12+00:00"
  },
  "narratives": [
   {
@@ -3970,8 +3970,21 @@
    }
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-27",
+     "id": "746b74c3194958ca",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-27T08:21:10+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+     "type": null,
+     "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
+    },
     {
      "added": "2026-12-26",
      "id": "f6baaaf2a0c00985",
@@ -4012,16 +4025,31 @@
      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "orlando-health-cyber-incident",
    "label": "Orlando Health cyber incident",
    "label_fits": true,
-   "last_reported": "2026-12-26",
-   "last_updated": "2026-12-26",
-   "outlets_today": 0,
+   "last_reported": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+   ],
    "reports": [
+    {
+     "articles": [
+      "746b74c3194958ca"
+     ],
+     "date": "2026-12-27",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-27T08:21:10+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html) reported that Orlando Health confirmed an Artex AI attack forced hospitals to use paper records."
+    },
     {
      "articles": [
       "f6baaaf2a0c00985"
@@ -4059,14 +4087,14 @@
      "text": "[Cybersecurity Dive](https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/) reported that Orlando Health operates across Florida, Alabama, and Puerto Rico, and has not disclosed how many locations were affected."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+   "status": "updated",
+   "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
    "title_from": {
-    "date": "2026-12-26",
-    "outlet": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/"
+    "date": "2026-12-27",
+    "outlet": "Security Affairs",
+    "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
    },
    "topic": "cyber"
   },
@@ -5862,8 +5890,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-27",
+     "id": "8638918947e37e7b",
+     "lang": "en",
+     "outlet": "FTN news",
+     "published": "2026-12-27T11:46:57+00:00",
+     "publisher": "FTN news",
+     "region": null,
+     "section": "aviation",
+     "title": "Iberia Passengers Warned After Christmas Cyberattack",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkZaanJFS1d0MEpvMnlmOEpCZ0JfWjdNelNVRWxVN1BPMEJOaFNEOVdxclZFS3F6UnVSVmREX2V1RHlkTloyY3VqSEZzSkVFZ0RHNXV3MHNYSE9ZRFVwWlRZUkVVaGt6U2Y0VHRxV2NyQmRWeUI5SzVoZmY5YW5fV1g5czY5S2dyLXJGVGZHWXAyb2VaOWdTXzZn?oc=5"
+    },
     {
      "added": "2026-12-26",
      "id": "d6474ac4188786ea",
@@ -5904,15 +5945,18 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-26",
    "group": "all",
    "id": "iberia-cyberattack-and-data-breach",
    "label": "Iberia cyberattack and data breach",
    "label_fits": true,
    "last_reported": "2026-12-26",
-   "last_updated": "2026-12-26",
-   "outlets_today": 0,
+   "last_updated": "2026-12-27",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Iberia warns of cyberattack exposing personal data of passengers with lost luggage"
+   ],
    "reports": [
     {
      "articles": [
@@ -5941,16 +5985,14 @@
      "text": "[Euronews.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5), [International Business Times](https://news.google.com/rss/articles/CBMia0FVX3lxTFBDM0cxX3NEUXdnSzA2OWR5X0dTcmlLbWhpZFZnVEZIeUVvWnBoSWl4N3VDd2lmNjl3TVhtWkFweE5fbXp4ZFdKWjdLcVlxVUJBT2d4Q1ZucXJEcWNmM0hYWjY5T0c3MHI5N1Zz?oc=5) reported that Iberia experienced a cyberattack exposing passenger data in a lost luggage system breach."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Iberia warns of cyberattack exposing personal data of passengers with lost luggage",
+   "status": "covered",
+   "title": "Iberia Passengers Warned After Christmas Cyberattack",
    "title_from": {
-    "backing": 2,
-    "date": "2026-12-26",
-    "of": 2,
-    "outlet": "International Business Times",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDM0cxX3NEUXdnSzA2OWR5X0dTcmlLbWhpZFZnVEZIeUVvWnBoSWl4N3VDd2lmNjl3TVhtWkFweE5fbXp4ZFdKWjdLcVlxVUJBT2d4Q1ZucXJEcWNmM0hYWjY5T0c3MHI5N1Zz?oc=5"
+    "date": "2026-12-27",
+    "outlet": "FTN news",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkZaanJFS1d0MEpvMnlmOEpCZ0JfWjdNelNVRWxVN1BPMEJOaFNEOVdxclZFS3F6UnVSVmREX2V1RHlkTloyY3VqSEZzSkVFZ0RHNXV3MHNYSE9ZRFVwWlRZUkVVaGt6U2Y0VHRxV2NyQmRWeUI5SzVoZmY5YW5fV1g5czY5S2dyLXJGVGZHWXAyb2VaOWdTXzZn?oc=5"
    },
    "topic": "cyber"
   },
@@ -6050,6 +6092,6 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-27T06:30:53+00:00",
+ "updated": "2026-12-27T13:58:19+00:00",
  "version": 2
 }

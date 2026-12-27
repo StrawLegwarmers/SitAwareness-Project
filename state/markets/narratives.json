@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 119,
-   "asked": 3,
+   "asked": 6,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 2,
-   "continuing": 2,
+   "calls": 2,
+   "candidates": 7,
+   "continuing": 4,
    "corroborated": 0,
    "date": "2026-12-27",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 111,
-   "in_stories": 3,
-   "kept": 2,
+   "in_stories": 9,
+   "kept": 5,
    "merged": 0,
-   "new": 0,
+   "new": 2,
    "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 1,
-   "sent": 2,
-   "skipped": 0,
+   "reported_by_2": 3,
+   "runs": 2,
+   "sent": 7,
+   "skipped": 1,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 4,
    "waiting": 0
   },
   {
@@ -1144,7 +1144,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-27T06:31:26+00:00"
+  "all": "2026-12-27T13:59:16+00:00"
  },
  "narratives": [
   {
@@ -1879,8 +1879,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-27",
+     "id": "4095f09d1598bb9c",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2026-12-27T09:00:06+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
+     "type": "regional",
+     "url": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks"
+    },
     {
      "added": "2026-12-24",
      "id": "fffa83446306cfa1",
@@ -1934,15 +1947,18 @@
      "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "hong-kong-luxury-property-market",
    "label": "Hong Kong luxury property market",
    "label_fits": true,
    "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_updated": "2026-12-27",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Buyers more cautious as higher interest rates hit Hong Kong’s residential property market"
+   ],
    "reports": [
     {
      "articles": [
@@ -1993,14 +2009,14 @@
      "text": "[South China Morning Post](https://www.scmp.com/business/markets/article/3378652/hong-kong-luxury-home-rents-rise-9-third-quarter-second-fastest-globally) reported that Hong Kong luxury home rents rose 9 per cent in the third quarter from a year earlier, marking the second-fastest increase among 15 major global cities."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Buyers more cautious as higher interest rates hit Hong Kong’s residential property market",
+   "status": "covered",
+   "title": "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
    "title_from": {
-    "date": "2026-12-24",
+    "date": "2026-12-27",
     "outlet": "South China Morning Post",
-    "url": "https://www.scmp.com/business/article/3379146/buyers-more-cautious-higher-interest-rates-hit-hong-kongs-residential-property-market"
+    "url": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks"
    },
    "topic": "business"
   },
@@ -3048,8 +3064,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-27",
+     "id": "01a0934312cafff1",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-27T11:55:01+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Iran prioritises military spending as war squeezes finances",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192"
+    },
     {
      "added": "2026-12-24",
      "id": "5db1e16bc85e793d",
@@ -3090,16 +3119,31 @@
      "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "iran-war-energy-supply-impact",
    "label": "Iran war energy supply impact",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Iran's Oil Blockade Could Reignite the War, DBS Warns"
+   ],
    "reports": [
+    {
+     "articles": [
+      "01a0934312cafff1"
+     ],
+     "date": "2026-12-27",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-27T11:55:01+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192) reported that Iran is prioritising military spending as war squeezes finances."
+    },
     {
      "articles": [
       "5db1e16bc85e793d"
@@ -3125,14 +3169,14 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html) reported that the IEA chief said the war between the United States and Israel with Iran has created a new energy world that will continue to affect the global energy system in 2027."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Iran's Oil Blockade Could Reignite the War, DBS Warns",
+   "status": "updated",
+   "title": "Iran prioritises military spending as war squeezes finances",
    "title_from": {
-    "date": "2026-12-24",
-    "outlet": "Oilprice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Irans-Oil-Blockade-Could-Reignite-the-War-DBS-Warns.html"
+    "date": "2026-12-27",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/economy-news/iran-prioritises-military-spending-as-war-squeezes-finances-5104192"
    },
    "topic": "energy"
   },
@@ -7398,10 +7442,128 @@
     "url": "https://www.investing.com/news/stock-market-news/kpmg-approves-funding-package-for-australian-business-amid-audit-scandal-5104150"
    },
    "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-27",
+     "id": "d95922faca0d6c73",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-27T06:41:51+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "China securities group urges coordinated support to stabilize stock market: report",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/china-securities-group-urges-coordinated-support-to-stabilize-stock-market-report-5104185"
+    },
+    {
+     "added": "2026-12-27",
+     "id": "482bc9dc1aeecc1c",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-27T04:15:02+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-27",
+   "group": "all",
+   "id": "china-stock-market-support-proposals",
+   "label": "China stock market support proposals",
+   "label_fits": true,
+   "last_reported": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "482bc9dc1aeecc1c"
+     ],
+     "date": "2026-12-27",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-27T04:15:02+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report) reported that a report by China's securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "China stock market support proposals",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-27",
+     "id": "d436c7a142f5cc04",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-27T13:42:19+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Israel’s central bank governor Amir Yaron announces his resignation",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/israels-central-bank-governor-amir-yaron-announces-his-resignation-5104196"
+    },
+    {
+     "added": "2026-12-27",
+     "id": "e21f7b24adfd94cb",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-27T13:18:09+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Bank of Israel Governor Yaron to Step Down by March",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-27",
+   "group": "all",
+   "id": "bank-of-israel-governor-resignation",
+   "label": "Bank of Israel Governor resignation",
+   "label_fits": true,
+   "last_reported": "2026-12-27",
+   "last_updated": "2026-12-27",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "e21f7b24adfd94cb"
+     ],
+     "date": "2026-12-27",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-27T13:18:09+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-27/bank-of-israel-governor-yaron-to-step-down-by-march) reported that Bank of Israel Governor Amir Yaron said he will step down by March, ending an eight-year tenure."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Bank of Israel Governor resignation",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-27T06:31:28+00:00",
+ "updated": "2026-12-27T13:59:26+00:00",
  "version": 2
 }
