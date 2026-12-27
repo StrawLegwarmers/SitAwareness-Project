@@ -806,25 +806,25 @@
    "articles": 61,
    "asked": 1,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 3,
-   "continuing": 2,
+   "calls": 3,
+   "candidates": 4,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-27",
    "dropped": 1,
    "failed_calls": 0,
-   "groups": 55,
-   "in_stories": 2,
+   "groups": 56,
+   "in_stories": 3,
    "kept": 1,
    "merged": 0,
    "new": 0,
    "rejected": 0,
    "reported_by_2": 1,
-   "runs": 2,
-   "sent": 3,
+   "runs": 3,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1144,7 +1144,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-27T13:58:12+00:00"
+  "all": "2026-12-27T20:01:00+00:00"
  },
  "narratives": [
   {
@@ -4202,8 +4202,24 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-27",
+     "dates": [
+      "2026-12-23"
+     ],
+     "id": "30b3097ba4313b6c",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-27T17:06:17+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+     "type": null,
+     "url": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/"
+    },
     {
      "added": "2026-12-24",
      "id": "0d97586486683788",
@@ -4231,15 +4247,15 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "cisa-quantum-catdv-and-movable-type",
    "label": "CISA Quantum CatDV and Movable Type zero-days",
    "label_fits": true,
    "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_updated": "2026-12-27",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -4266,10 +4282,15 @@
      "text": "[SecurityWeek](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/) reported that the Quantum CatDV zero-days could allow attackers to create administrator accounts and access the application."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "CISA Quantum CatDV and Movable Type zero-days",
+   "status": "covered",
+   "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
+   "title_from": {
+    "date": "2026-12-27",
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/movable-type-and-quantum-catdv-flaws/"
+   },
    "topic": "cyber"
   },
   {
@@ -6092,6 +6113,6 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-27T13:58:19+00:00",
+ "updated": "2026-12-27T20:01:05+00:00",
  "version": 2
 }

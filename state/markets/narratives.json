@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 119,
-   "asked": 6,
+   "asked": 8,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 7,
-   "continuing": 4,
+   "calls": 3,
+   "candidates": 8,
+   "continuing": 5,
    "corroborated": 0,
    "date": "2026-12-27",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 111,
-   "in_stories": 9,
+   "in_stories": 10,
    "kept": 5,
    "merged": 0,
    "new": 2,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 2,
-   "sent": 7,
+   "runs": 3,
+   "sent": 8,
    "skipped": 1,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1144,7 +1144,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-27T13:59:16+00:00"
+  "all": "2026-12-27T20:01:57+00:00"
  },
  "narratives": [
   {
@@ -2520,8 +2520,21 @@
    "topic": "business"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-27",
+     "id": "b6d4b37529bd5700",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-27T14:17:41+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+     "type": "international",
+     "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
+    },
     {
      "added": "2026-12-25",
      "id": "d58c03433572da21",
@@ -2575,15 +2588,18 @@
      "url": "https://www.investing.com/news/economy-news/nasdaq-futures-dip-congress-passes-new-chip-export-curbs--whats-moving-markets-5099735"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-22",
    "group": "all",
    "id": "us-chip-export-restrictions",
    "label": "US chip export restrictions",
    "label_fits": true,
    "last_reported": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
+   "last_updated": "2026-12-27",
+   "outlets_today": 1,
+   "previous_titles": [
+    "China warns of ‘resolute countermeasures’ against new U.S. chip export rules"
+   ],
    "reports": [
     {
      "articles": [
@@ -2610,14 +2626,14 @@
      "text": "[Wall Street Journal](https://www.wsj.com/finance/stocks/nasdaq-futures-fall-as-congress-moves-to-restrict-chip-exports-4fa37926?mod=rss_markets_main) reported that Nasdaq futures fell as Congress voted to pass a suite of measures restricting the export of computing chips."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
+   "status": "covered",
+   "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
    "title_from": {
-    "date": "2026-12-25",
-    "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/economy-news/china-warns-of-resolute-countermeasures-against-new-us-chip-export-rules-5104073"
+    "date": "2026-12-27",
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html"
    },
    "topic": "technology-policy"
   },
@@ -7564,6 +7580,6 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-27T13:59:26+00:00",
+ "updated": "2026-12-27T20:02:09+00:00",
  "version": 2
 }
