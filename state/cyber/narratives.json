@@ -1,6 +1,22 @@
 {
  "archived": [
   {
+   "article_count": 1,
+   "first_seen": "2026-12-20",
+   "group": "all",
+   "id": "github-actions-campaign",
+   "last_updated": "2026-12-20",
+   "title": "GitHub Actions campaign"
+  },
+  {
+   "article_count": 3,
+   "first_seen": "2026-12-19",
+   "group": "all",
+   "id": "hackers-exploit-two-acronis-backup-plugin",
+   "last_updated": "2026-12-20",
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers"
+  },
+  {
    "article_count": 2,
    "first_seen": "2026-12-19",
    "group": "all",
@@ -783,25 +799,34 @@
    "id": "roblox-youtube-browser-extension-infostealer-campa",
    "last_updated": "2026-12-04",
    "title": "Roblox YouTube browser extension infostealer campaign"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-04",
-   "group": "all",
-   "id": "zimbra-collaboration-suite-mailbox-persistence-vul",
-   "last_updated": "2026-12-04",
-   "title": "Zimbra collaboration suite mailbox persistence vulnerabilities"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-04",
-   "group": "all",
-   "id": "acronis-cpanel-backup-plugin-vulnerability-exploit",
-   "last_updated": "2026-12-04",
-   "title": "Acronis cPanel backup plugin vulnerability exploitation"
   }
  ],
  "coverage": [
+  {
+   "articles": 55,
+   "asked": 0,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-27",
+   "dropped": 1,
+   "failed_calls": 0,
+   "groups": 46,
+   "in_stories": 0,
+   "kept": 0,
+   "merged": 0,
+   "new": 0,
+   "rejected": 0,
+   "reported_by_2": 1,
+   "runs": 1,
+   "sent": 1,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
   {
    "articles": 80,
    "asked": 8,
@@ -1116,34 +1141,10 @@
    "split_calls": 0,
    "updated": 1,
    "waiting": 0
-  },
-  {
-   "articles": 70,
-   "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
-   "continuing": 0,
-   "corroborated": 0,
-   "date": "2026-12-13",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 67,
-   "in_stories": 0,
-   "kept": 0,
-   "merged": 0,
-   "new": 0,
-   "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 1,
-   "sent": 0,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 0,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-26T22:25:37+00:00"
+  "all": "2026-12-27T06:30:50+00:00"
  },
  "narratives": [
   {
@@ -1842,7 +1843,7 @@
      "url": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "north-korean-crypto-targeting-via-fake",
@@ -1850,7 +1851,7 @@
    "label_fits": true,
    "last_reported": "2026-12-26",
    "last_updated": "2026-12-26",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -1901,9 +1902,9 @@
      "text": "[The Record](https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front) reported that the FBI issued an alert stating that North Korean hacking group TraderTraitor operated a fake company named CITA Lab to lure targets into fraudulent employment interviews."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
    "title_from": {
     "date": "2026-12-26",
@@ -1911,146 +1912,6 @@
     "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
    },
    "topic": "security"
-  },
-  {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-12-20",
-     "id": "43f3df95cbc29bd9",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-20T16:25:32+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Two Acronis Backup Flaws Under Attack Could Let Hackers Gain Higher Access to cPanel Servers",
-     "type": null,
-     "url": "https://cybersecuritynews.com/two-acronis-backup-flaws/"
-    },
-    {
-     "added": "2026-12-19",
-     "id": "202479d2ebceba05",
-     "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-12-19T12:58:06+00:00",
-     "publisher": "SecurityWeek",
-     "region": null,
-     "section": "news",
-     "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
-     "type": null,
-     "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"
-    },
-    {
-     "added": "2026-12-19",
-     "id": "de627bab2777fda7",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-19T06:49:06+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-19",
-   "group": "all",
-   "id": "hackers-exploit-two-acronis-backup-plugin",
-   "label": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "last_reported": "2026-12-20",
-   "last_updated": "2026-12-20",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "43f3df95cbc29bd9"
-     ],
-     "date": "2026-12-20",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-20T16:25:32+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/two-acronis-backup-flaws/) reported that Acronis stated hackers have exploited two high-severity flaws in its Backup plugin for cPanel and WHM on Linux."
-    },
-    {
-     "articles": [
-      "de627bab2777fda7"
-     ],
-     "date": "2026-12-19",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-19T06:49:06+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html) reported that the U.S. Cybersecurity and Infrastructure Security Agency added two security vulnerabilities impacting Acronis Backup to its catalog."
-    },
-    {
-     "articles": [
-      "202479d2ebceba05"
-     ],
-     "date": "2026-12-19",
-     "group": "all",
-     "outlets": [
-      "SecurityWeek"
-     ],
-     "published": "2026-12-19T12:58:06+00:00",
-     "text": "[SecurityWeek](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/) reported that Acronis warned that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-20",
-     "id": "3c9c9a915ea66574",
-     "lang": "en",
-     "outlet": "OpenSourceMalware",
-     "published": "2026-12-19T23:48:43+00:00",
-     "publisher": "OpenSourceMalware",
-     "region": null,
-     "section": "intel",
-     "title": "Open an Issue, Steal the Secrets: Inside the \"80-Second Kraken\" GitHub Actions Campaign",
-     "type": null,
-     "url": "https://opensourcemalware.com/blog/80-second-kraken"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-20",
-   "group": "all",
-   "id": "github-actions-campaign",
-   "label": "GitHub Actions campaign",
-   "last_reported": "2026-12-20",
-   "last_updated": "2026-12-20",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "3c9c9a915ea66574"
-     ],
-     "date": "2026-12-20",
-     "group": "all",
-     "outlets": [
-      "OpenSourceMalware"
-     ],
-     "published": "2026-12-19T23:48:43+00:00",
-     "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/80-second-kraken) reported that the '80-Second Kraken' campaign plants shell commands in GitHub issues and pull requests so vulnerable Actions workflows run them and print their own secrets into public logs."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "GitHub Actions campaign",
-   "topic": "cyber"
   },
   {
    "article_count": 4,
@@ -4151,7 +4012,7 @@
      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "orlando-health-cyber-incident",
@@ -4159,7 +4020,7 @@
    "label_fits": true,
    "last_reported": "2026-12-26",
    "last_updated": "2026-12-26",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -4198,9 +4059,9 @@
      "text": "[Cybersecurity Dive](https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/) reported that Orlando Health operates across Florida, Alabama, and Puerto Rico, and has not disclosed how many locations were affected."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
    "title_from": {
     "date": "2026-12-26",
@@ -5743,7 +5604,7 @@
      "url": "https://cybersecuritynews.com/debian-anacron-backdoor/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-25",
    "group": "all",
    "id": "anacron-linux-utility-backdoor",
@@ -5751,7 +5612,7 @@
    "label_fits": true,
    "last_reported": "2026-12-26",
    "last_updated": "2026-12-26",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "previous_titles": [
     "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
    ],
@@ -5821,7 +5682,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
    "title_from": {
     "date": "2026-12-26",
@@ -5959,7 +5820,7 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-26",
    "group": "all",
    "id": "coinbase-software-flaw-exploit",
@@ -5967,7 +5828,7 @@
    "label_fits": true,
    "last_reported": "2026-12-26",
    "last_updated": "2026-12-26",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5996,7 +5857,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Coinbase software flaw exploit",
    "topic": "cyber"
   },
@@ -6043,7 +5904,7 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-26",
    "group": "all",
    "id": "iberia-cyberattack-and-data-breach",
@@ -6051,7 +5912,7 @@
    "label_fits": true,
    "last_reported": "2026-12-26",
    "last_updated": "2026-12-26",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6082,7 +5943,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Iberia warns of cyberattack exposing personal data of passengers with lost luggage",
    "title_from": {
     "backing": 2,
@@ -6136,7 +5997,7 @@
      "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-26",
    "group": "all",
    "id": "nexi-data-breach",
@@ -6144,7 +6005,7 @@
    "label_fits": true,
    "last_reported": "2026-12-26",
    "last_updated": "2026-12-26",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6175,7 +6036,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
    "title_from": {
     "backing": 2,
@@ -6189,6 +6050,6 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-26T22:25:38+00:00",
+ "updated": "2026-12-27T06:30:53+00:00",
  "version": 2
 }
