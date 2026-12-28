@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 57,
-   "asked": 0,
+   "articles": 104,
+   "asked": 2,
    "attached_by_code": 0,
-   "calls": 0,
-   "candidates": 0,
-   "continuing": 0,
+   "calls": 1,
+   "candidates": 8,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2026-12-28",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 54,
-   "in_stories": 0,
-   "kept": 0,
+   "groups": 97,
+   "in_stories": 10,
+   "kept": 10,
    "merged": 0,
-   "new": 0,
+   "new": 5,
    "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 1,
-   "sent": 0,
+   "reported_by_2": 4,
+   "runs": 2,
+   "sent": 8,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 1,
    "waiting": 0
   },
   {
@@ -1145,7 +1145,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-28T01:41:43+00:00"
+  "all": "2026-12-28T12:25:04+00:00"
  },
  "narratives": [
   {
@@ -5078,8 +5078,21 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "ef22666452fab8dd",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-28T07:50:08+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+     "type": null,
+     "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
+    },
     {
      "added": "2026-12-24",
      "id": "45d4ad81f889f999",
@@ -5107,16 +5120,28 @@
      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "netherlands-meta-smart-glasses-sales-ban",
    "label": "Netherlands Meta smart glasses sales ban",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "ef22666452fab8dd"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-28T07:50:08+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/) reported that a Dutch court stated the use of smart glasses with built-in cameras can lead to large-scale and structural privacy breaches."
+    },
     {
      "articles": [
       "73f1839dc8cf351e"
@@ -5142,10 +5167,15 @@
      "text": "[Security Affairs](https://securityaffairs.com/206354/security/meta-ray-ban-glasses-face-sales-ban-in-the-netherlands.html) reported that a Dutch court banned Meta Ray-Ban glasses over privacy risks, citing the danger of people being recorded without their knowledge."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Netherlands Meta smart glasses sales ban",
+   "status": "updated",
+   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "title_from": {
+    "date": "2026-12-28",
+    "outlet": "SecurityWeek",
+    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
+   },
    "topic": "technology-policy"
   },
   {
@@ -5880,10 +5910,343 @@
     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
    },
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "32603004f7fcab2f",
+     "lang": "en",
+     "outlet": "HackRead",
+     "published": "2026-12-28T10:14:39+00:00",
+     "publisher": "HackRead",
+     "region": null,
+     "section": "news",
+     "title": "Vodafone Data Breach Affects Up to 25,000 UK Customers",
+     "type": null,
+     "url": "https://hackread.com/vodafone-data-breach-25000-uk-customers/"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "57dbc10c2dfe6689",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-27T16:40:59+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Vodafone data breach exposes banking details of some UK customers",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "vodafone-data-breach",
+   "label": "Vodafone data breach",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "57dbc10c2dfe6689"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-27T16:40:59+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/) reported that Vodafone confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information."
+    },
+    {
+     "articles": [
+      "32603004f7fcab2f"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "HackRead"
+     ],
+     "published": "2026-12-28T10:14:39+00:00",
+     "text": "[HackRead](https://hackread.com/vodafone-data-breach-25000-uk-customers/) reported that a Vodafone data breach exposed contact information, bank account details, and recent device purchases for up to 25,000 UK customers."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Vodafone data breach",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "dates": [
+      "2026-12-27"
+     ],
+     "id": "1d9a8694d701287b",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-28T07:55:44+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers",
+     "type": null,
+     "url": "https://cybersecuritynews.com/halo2shell-zero-day-exploit/"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "3bde89e724883552",
+     "lang": "en",
+     "outlet": "Huntress",
+     "published": "2026-12-28T00:00:00+00:00",
+     "publisher": "Huntress",
+     "region": null,
+     "section": "intel",
+     "title": "Public \"Halo2Shell\" Exploit Gives Unauthenticated Attackers SYSTEM Access on HaloPSA Servers",
+     "type": null,
+     "url": "https://www.huntress.com/blog/halo2shell-halopsa"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "halopsa-halo2shell-vulnerability",
+   "label": "HaloPSA Halo2Shell vulnerability",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "3bde89e724883552"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Huntress"
+     ],
+     "published": "2026-12-28T00:00:00+00:00",
+     "text": "[Huntress](https://www.huntress.com/blog/halo2shell-halopsa) reported that a public exploit code named Halo2Shell lets an unauthenticated attacker take full control of a self-hosted HaloPSA server and reach MSP clients using stored credentials."
+    },
+    {
+     "articles": [
+      "1d9a8694d701287b"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-28T07:55:44+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/halo2shell-zero-day-exploit/) reported that security researcher Sean Bales published a working proof of concept for the zero-day exploit Halo2Shell, which allows unauthenticated SYSTEM access to vulnerable HaloPSA servers."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "HaloPSA Halo2Shell vulnerability",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "1eb402914da61aaa",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-28T12:15:22+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
+     "type": null,
+     "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "47bd4a0813f150ee",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-28T04:34:56+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "mistral-ai-security-breach",
+   "label": "Mistral AI security breach",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "47bd4a0813f150ee"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-28T04:34:56+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html) reported that Mistral AI informed affected customers that an unidentified intruder accessed a limited number of Vibe sandboxes in early November."
+    },
+    {
+     "articles": [
+      "1eb402914da61aaa"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-28T12:15:22+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/) reported that Mistral AI disclosed a security breach affecting Vibe users where an intruder accessed sandboxes and potentially exposed customer source code, files, and session histories."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Mistral AI security breach",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "fc576fc3831386f9",
+     "lang": "en",
+     "outlet": "AeroTime",
+     "published": "2026-12-28T11:23:28+00:00",
+     "publisher": "AeroTime",
+     "region": null,
+     "section": "aviation",
+     "title": "US F-35 fighter jets strike naval shipyard in Cuba, FAA restricts flights",
+     "type": null,
+     "url": "https://www.aerotime.aero/articles/usaf-f35-fighter-jets-strike-cuba-havana-shipyard"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "11f0bd54e3c4960e",
+     "lang": "en",
+     "outlet": "Simple Flying",
+     "published": "2026-12-28T09:52:32+00:00",
+     "publisher": "Simple Flying",
+     "region": null,
+     "section": "aviation",
+     "title": "FAA Shuts Cuban Airspace To All US Airlines For 12 Hours After F-35s Strike Havana Shipyard",
+     "type": null,
+     "url": "https://simpleflying.com/faa-shuts-cuban-airspace-us-airlines-f-35-strike-havana/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "faa-shuts-cuban-airspace-to-all",
+   "label": "FAA Shuts Cuban Airspace To All US Airlines For 12 Hours After F-35s Strike Havana Shipyard",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "11f0bd54e3c4960e"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Simple Flying"
+     ],
+     "published": "2026-12-28T09:52:32+00:00",
+     "text": "[Simple Flying](https://simpleflying.com/faa-shuts-cuban-airspace-us-airlines-f-35-strike-havana/) reported that the FAA shut Cuban airspace to all US airlines for 12 hours after F-35s struck a Havana shipyard, affecting four nearby flights."
+    },
+    {
+     "articles": [
+      "fc576fc3831386f9"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "AeroTime"
+     ],
+     "published": "2026-12-28T11:23:28+00:00",
+     "text": "[AeroTime](https://www.aerotime.aero/articles/usaf-f35-fighter-jets-strike-cuba-havana-shipyard) reported that US F-35 fighter jets struck a naval shipyard in the Port of Havana and the FAA restricted flights."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "FAA Shuts Cuban Airspace To All US Airlines For 12 Hours After F-35s Strike Havana Shipyard",
+   "topic": "conflict"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "bd799648e240a394",
+     "lang": "en",
+     "outlet": "Kaspersky Securelist",
+     "published": "2026-12-28T11:00:16+00:00",
+     "publisher": "Kaspersky",
+     "region": null,
+     "section": "intel",
+     "title": "What happens after infection? A look at common C2 communication methods",
+     "type": null,
+     "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "malware-c2-communication-methods-research",
+   "label": "Malware C2 communication methods research",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "bd799648e240a394"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Kaspersky"
+     ],
+     "published": "2026-12-28T11:00:16+00:00",
+     "text": "[Kaspersky](https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/) reported that Kaspersky experts analyzed common and rare malware C2 communication methods, including proxies, beaconing, LOLC2, and dead drop resolvers."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Malware C2 communication methods research",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-28T01:41:44+00:00",
+ "updated": "2026-12-28T12:25:09+00:00",
  "version": 2
 }

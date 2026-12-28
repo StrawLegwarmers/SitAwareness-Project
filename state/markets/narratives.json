@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 123,
-   "asked": 9,
+   "articles": 212,
+   "asked": 24,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 8,
-   "continuing": 7,
+   "calls": 2,
+   "candidates": 19,
+   "continuing": 15,
    "corroborated": 0,
    "date": "2026-12-28",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 108,
-   "in_stories": 10,
-   "kept": 9,
+   "groups": 184,
+   "in_stories": 25,
+   "kept": 20,
    "merged": 0,
-   "new": 1,
-   "rejected": 0,
-   "reported_by_2": 3,
-   "runs": 1,
-   "sent": 8,
-   "skipped": 0,
+   "new": 3,
+   "rejected": 1,
+   "reported_by_2": 5,
+   "runs": 2,
+   "sent": 19,
+   "skipped": 1,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 12,
    "waiting": 0
   },
   {
@@ -1145,7 +1145,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-28T01:42:17+00:00"
+  "all": "2026-12-28T12:27:04+00:00"
  },
  "narratives": [
   {
@@ -1721,8 +1721,21 @@
    "topic": "business"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "950e6ca8f30863c1",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-28T01:31:51+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "HSBC cracks down on property loans in Hong Kong",
+     "type": "international",
+     "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1"
+    },
     {
      "added": "2026-12-27",
      "id": "4095f09d1598bb9c",
@@ -1789,19 +1802,32 @@
      "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "hong-kong-luxury-property-market",
    "label": "Hong Kong luxury property market",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-27",
-   "outlets_today": 0,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 1,
    "previous_titles": [
-    "Buyers more cautious as higher interest rates hit Hong Kong’s residential property market"
+    "Buyers more cautious as higher interest rates hit Hong Kong’s residential property market",
+    "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks"
    ],
    "reports": [
+    {
+     "articles": [
+      "950e6ca8f30863c1"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-28T01:31:51+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1) reported that HSBC is pursuing winding-up petitions against Chinese developers and a spate of mortgage litigation against individuals."
+    },
     {
      "articles": [
       "fffa83446306cfa1"
@@ -1851,20 +1877,33 @@
      "text": "[South China Morning Post](https://www.scmp.com/business/markets/article/3378652/hong-kong-luxury-home-rents-rise-9-third-quarter-second-fastest-globally) reported that Hong Kong luxury home rents rose 9 per cent in the third quarter from a year earlier, marking the second-fastest increase among 15 major global cities."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
+   "status": "updated",
+   "title": "HSBC cracks down on property loans in Hong Kong",
    "title_from": {
-    "date": "2026-12-27",
-    "outlet": "South China Morning Post",
-    "url": "https://www.scmp.com/business/article/3379314/new-property-taxes-roll-out-uk-hong-kong-mainland-investors-face-returns-risks"
+    "date": "2026-12-28",
+    "outlet": "Financial Times",
+    "url": "https://www.ft.com/content/4cc65452-7b63-4437-a2aa-cdaa52fc8145?syn-25a6b1a6=1"
    },
    "topic": "business"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "8a4626f90040c3d6",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-28T08:38:28+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder"
+    },
     {
      "added": "2026-12-24",
      "id": "a8daa7668ba717c8",
@@ -1944,16 +1983,31 @@
      "url": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-21",
    "group": "all",
    "id": "european-natural-gas-prices",
    "label": "European natural gas prices",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 1,
+   "previous_titles": [
+    "European natural gas prices slip with Trump Iran comments, storage levels in focus"
+   ],
    "reports": [
+    {
+     "articles": [
+      "8a4626f90040c3d6"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-28T08:38:28+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder) reported that European natural gas prices gained as weather in parts of the region is set to turn colder."
+    },
     {
      "articles": [
       "a8daa7668ba717c8"
@@ -2027,14 +2081,14 @@
      "text": "[Investing.com](https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015) reported that European natural gas prices dropped as mild weather eases storage drawdown worries."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "European natural gas prices slip with Trump Iran comments, storage levels in focus",
+   "status": "updated",
+   "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
    "title_from": {
-    "date": "2026-12-24",
-    "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-slip-with-trump-iran-comments-storage-levels-in-focus-5102194"
+    "date": "2026-12-28",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder"
    },
    "topic": "energy"
   },
@@ -2362,8 +2416,34 @@
    "topic": "business"
   },
   {
-   "article_count": 7,
+   "article_count": 9,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "0939d80ce39d45aa",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-28T11:01:20+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "b352e55d160d0ab2",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-28T04:52:44+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "South Korea shares slip on chip export curbs",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms"
+    },
     {
      "added": "2026-12-28",
      "id": "edbff53cd4ca3622",
@@ -2456,7 +2536,7 @@
      "url": "https://www.investing.com/news/economy-news/nasdaq-futures-dip-congress-passes-new-chip-export-curbs--whats-moving-markets-5099735"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-22",
    "group": "all",
    "id": "us-chip-export-restrictions",
@@ -2464,12 +2544,36 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "previous_titles": [
     "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
     "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio"
    ],
    "reports": [
+    {
+     "articles": [
+      "b352e55d160d0ab2"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-28T04:52:44+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/south-korea-shares-slip-on-chip-export-curbs/articleshow/137096454.cms) reported that South Korean shares fell as chip restrictions dampened sentiment, with the KOSPI falling 1.02% and declines in Samsung Electronics and SK Hynix shares."
+    },
+    {
+     "articles": [
+      "0939d80ce39d45aa"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-28T11:01:20+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335) reported that US stock futures fell as Cuba strikes and looming chip curbs sapped risk appetite."
+    },
     {
      "articles": [
       "81ba1ec8e5eb72ed"
@@ -2933,8 +3037,21 @@
    "topic": "energy"
   },
   {
-   "article_count": 10,
+   "article_count": 11,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "149cedd435d83b9d",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-28T05:55:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"
+    },
     {
      "added": "2026-12-24",
      "id": "f5b79ad148890fa4",
@@ -3066,19 +3183,32 @@
      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "crude-oil-prices-and-iran-strikes",
    "label": "Crude oil prices and Iran strikes",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 1,
    "previous_titles": [
-    "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran"
+    "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
+    "Oil prices drop as supply fears recede after Trump rules out immediate Iran action"
    ],
    "reports": [
+    {
+     "articles": [
+      "149cedd435d83b9d"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-28T05:55:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html) reported that crude oil prices were little changed following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks."
+    },
     {
      "articles": [
       "641b2ab9adb1a428"
@@ -3186,16 +3316,14 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Fall-as-Trump-Signals-No-Immediate-Strikes-on-Iran.html) reported that crude oil prices moved lower after President Trump said there were no immediate plans to resume strikes on Iran."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+   "status": "updated",
+   "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
    "title_from": {
-    "backing": 3,
-    "date": "2026-12-24",
-    "of": 4,
-    "outlet": "ET Markets",
-    "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms"
+    "date": "2026-12-28",
+    "outlet": "Oilprice.com",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html"
    },
    "topic": "energy"
   },
@@ -5308,8 +5436,24 @@
    }
   },
   {
-   "article_count": 8,
+   "article_count": 9,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "dates": [
+      "2026-12-24"
+     ],
+     "id": "7fdbf8fa014c8aba",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-28T10:25:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Iran Steps Up Attacks on Ships in the Middle East",
+     "type": "specialist",
+     "url": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html"
+    },
     {
      "added": "2026-12-28",
      "id": "1cd5fb7e73766fdb",
@@ -5415,7 +5559,7 @@
      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "brent-oil-holds-near-90-as",
@@ -5423,7 +5567,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
     "Oil Wavers as Hormuz Flows Hold Steady",
@@ -5431,6 +5575,18 @@
     "Hormuz attacks cause ‘catastrophic’ oil spills"
    ],
    "reports": [
+    {
+     "articles": [
+      "7fdbf8fa014c8aba"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-28T10:25:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html) reported that a total of seven vessels have come under attack in the Persian Gulf, the Strait of Hormuz, and the Gulf of Oman since December 24."
+    },
     {
      "articles": [
       "1cd5fb7e73766fdb"
@@ -5516,7 +5672,7 @@
      "text": "[Financial Times](https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1) reported that ships suffered one of the heaviest weeks of attacks since the U.S. and Israel launched the latest war as Iran stepped up attacks on tankers around the Strait of Hormuz."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "split_from": "crude-oil-weekly-price-movement",
    "state_media_only_today": false,
    "status": "updated",
@@ -5654,8 +5810,34 @@
    }
   },
   {
-   "article_count": 20,
+   "article_count": 22,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "63df10de63cd5e9b",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-28T07:14:12+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "25b7ec786a24f8cc",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-28T02:11:51+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold slips as Fed rate-hike bets dampen appeal",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms"
+    },
     {
      "added": "2026-12-24",
      "id": "094641525dc2fa12",
@@ -5917,19 +6099,34 @@
      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/url-live-updates-gold-rate-today-26th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136176736.cms"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-11-26",
    "group": "all",
    "id": "gold-holds-drop-on-buoyant-dollar",
    "label": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
    "merged": [
     "gold-drops-fed-rate-hike-expectations"
    ],
-   "outlets_today": 0,
+   "outlets_today": 2,
+   "previous_titles": [
+    "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it."
+   ],
    "reports": [
+    {
+     "articles": [
+      "25b7ec786a24f8cc"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-28T02:11:51+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/commodities/news/gold-slips-as-fed-rate-hike-bets-dampen-appeal/articleshow/137094790.cms) reported that ahead of Wednesday’s minutes, markets assigned an 85% probability to a January rate increase."
+    },
     {
      "articles": [
       "9b6866242506ee0c"
@@ -6069,17 +6266,30 @@
    "single_source_today": false,
    "split_from": "us-dollar-and-gold-markets",
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
+   "status": "updated",
+   "title": "Gold prices slip as Fed rate hike bets, firm dollar weigh",
    "title_from": {
-    "date": "2026-12-24",
-    "outlet": "MarketWatch",
-    "url": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories"
+    "date": "2026-12-28",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/gold-prices-slip-as-fed-rate-hike-bets-firm-dollar-weigh-5104231"
    }
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "392a6af55cdffc78",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-28T02:52:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Gold Falls Amid Expectations for More Rate Hikes",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/gold-falls-amid-expectations-for-more-rate-hikes-58a9f59c?mod=rss_markets_main"
+    },
     {
      "added": "2026-12-28",
      "id": "a5791fbd332ee9f1",
@@ -6146,7 +6356,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-11-26/gold-edges-lower-as-us-inflation-data-fuels-bets-for-rate-hikes"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-11-26",
    "group": "all",
    "id": "gold-edges-lower-as-us-inflation",
@@ -6154,7 +6364,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Gold subdued as US inflation data fuels Fed rate hike bets"
    ],
@@ -6234,7 +6444,7 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-17/gold-steadies-near-14-month-low-as-rate-hike-pressure-mounts) reported that gold declined to the lowest since September 2025 after Federal Reserve officials made the case for more interest-rate hikes to tackle stubborn inflation."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "split_from": "us-dollar-and-gold-markets",
    "state_media_only_today": false,
    "status": "updated",
@@ -7177,10 +7387,187 @@
    "status": "new",
    "title": "US bill to curb China chip access",
    "topic": "markets"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "aa222470ca4931d2",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-28T09:37:49+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Megaspeed Charged in Singapore Probe of Nvidia Diversion",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "4bd6b26063fe49b5",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-28T06:07:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+     "type": "international",
+     "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "9d65f2bee19eabf3",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-28T05:54:20+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Singapore charges Megaspeed over Nvidia chip transfers",
+     "type": "international",
+     "url": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "81cf12ecfee7cd69",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-28T04:04:59+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "singapore-megaspeed-nvidia-chip-charges",
+   "label": "Singapore Megaspeed Nvidia chip charges",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 4,
+   "reports": [
+    {
+     "articles": [
+      "81cf12ecfee7cd69"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-28T04:04:59+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html) reported that Singapore charged former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds, conspiring to transfer 576 Nvidia-powered servers."
+    },
+    {
+     "articles": [
+      "9d65f2bee19eabf3"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-28T05:54:20+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1) reported that the indictment marks the first criminal action against a cloud computing group suspected of aiding smuggling to China."
+    },
+    {
+     "articles": [
+      "aa222470ca4931d2"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-28T09:37:49+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video) reported that Singapore granted Megaspeed’s request for an eight-week extension before the next court hearing."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-28",
+    "of": 3,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=pls_whats_news_us_business_f"
+   },
+   "topic": "business-strategic"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "86d614ef9a793536",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-28T02:16:08+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "BOJ Flagged Concerns Over Weak Yen During December Meeting",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "8c87a7c60e1d0550",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-28T00:18:20+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "bank-of-japan-december-meeting-weak",
+   "label": "Bank of Japan December meeting weak yen",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "86d614ef9a793536",
+      "8c87a7c60e1d0550"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Investing.com"
+     ],
+     "published": "2026-12-28T00:18:20+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/boj-flagged-concerns-over-weak-yen-during-december-meeting), [Investing.com](https://www.investing.com/news/economy-news/boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows-5104222) reported that the Bank of Japan's December meeting summary indicated board members discussed the weak yen as a risk factor for rising prices."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Bank of Japan December meeting weak yen",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-28T01:42:20+00:00",
+ "updated": "2026-12-28T12:27:26+00:00",
  "version": 2
 }
