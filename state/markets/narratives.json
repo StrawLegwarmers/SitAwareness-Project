@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 212,
-   "asked": 24,
+   "articles": 270,
+   "asked": 45,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 19,
-   "continuing": 15,
+   "calls": 3,
+   "candidates": 36,
+   "continuing": 28,
    "corroborated": 0,
    "date": "2026-12-28",
-   "dropped": 0,
+   "dropped": 1,
    "failed_calls": 0,
-   "groups": 184,
-   "in_stories": 25,
-   "kept": 20,
-   "merged": 0,
-   "new": 3,
-   "rejected": 1,
-   "reported_by_2": 5,
-   "runs": 2,
-   "sent": 19,
-   "skipped": 1,
+   "groups": 232,
+   "in_stories": 47,
+   "kept": 35,
+   "merged": 1,
+   "new": 6,
+   "rejected": 3,
+   "reported_by_2": 6,
+   "runs": 3,
+   "sent": 36,
+   "skipped": 2,
    "split_calls": 0,
-   "updated": 12,
+   "updated": 17,
    "waiting": 0
   },
   {
@@ -1145,7 +1145,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-28T12:27:04+00:00"
+  "all": "2026-12-28T23:00:12+00:00"
  },
  "narratives": [
   {
@@ -1889,8 +1889,60 @@
    "topic": "business"
   },
   {
-   "article_count": 7,
+   "article_count": 11,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "22478b9ac6dde4c3",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-28T20:55:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "fa691311695ffd92",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-28T20:22:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "61cca91cfba55536",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-28T14:58:45+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "6de094fe3b72ad33",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-28T12:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "European Gas Prices Near Four-Month Low as Stock Draws Slow",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html"
+    },
     {
      "added": "2026-12-28",
      "id": "8a4626f90040c3d6",
@@ -1983,7 +2035,7 @@
      "url": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 5,
    "first_seen": "2026-12-21",
    "group": "all",
    "id": "european-natural-gas-prices",
@@ -1991,11 +2043,35 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 1,
+   "outlets_today": 4,
    "previous_titles": [
     "European natural gas prices slip with Trump Iran comments, storage levels in focus"
    ],
    "reports": [
+    {
+     "articles": [
+      "6de094fe3b72ad33"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-28T12:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Near-Four-Month-Low-as-Stock-Draws-Slow.html) reported that Europe's benchmark natural gas prices rose in Amsterdam while remaining near four-month lows as strong LNG imports and milder weather slowed stock draws."
+    },
+    {
+     "articles": [
+      "61cca91cfba55536"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-28T14:58:45+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts) reported that US natural gas futures plunged by as much as 15% due to forecasts of substantially warmer weather."
+    },
     {
      "articles": [
       "8a4626f90040c3d6"
@@ -2081,7 +2157,7 @@
      "text": "[Investing.com](https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015) reported that European natural gas prices dropped as mild weather eases storage drawdown worries."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
@@ -2416,8 +2492,60 @@
    "topic": "business"
   },
   {
-   "article_count": 9,
+   "article_count": 14,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "c26fb20e6afb9573",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-28T22:32:38+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Crypto-linked stocks fall as bitcoin retreats amid Cuba strikes, chip export bill",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "633739869a197a33",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-28T21:01:58+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "8fad4fc9ce888f8b",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-28T16:01:10+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "US stocks drop on China bill jitters, Cuba strikes; chipmakers fall",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "35760cbf93f418b7",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-28T11:26:57+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower"
+    },
     {
      "added": "2026-12-28",
      "id": "0939d80ce39d45aa",
@@ -2430,6 +2558,19 @@
      "title": "US stock futures fall as Cuba strikes, looming chip curbs sap risk appetite",
      "type": "specialist",
      "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "99072ada626fea7e",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-28T10:54:15+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower"
     },
     {
      "added": "2026-12-28",
@@ -2536,7 +2677,7 @@
      "url": "https://www.investing.com/news/economy-news/nasdaq-futures-dip-congress-passes-new-chip-export-curbs--whats-moving-markets-5099735"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 9,
    "first_seen": "2026-12-22",
    "group": "all",
    "id": "us-chip-export-restrictions",
@@ -2544,12 +2685,49 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "previous_titles": [
     "China warns of ‘resolute countermeasures’ against new U.S. chip export rules",
-    "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio"
+    "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+    "Asian Stocks, Nasdaq Futures Slip on Chip Concerns: Markets Wrap"
    ],
    "reports": [
+    {
+     "articles": [
+      "8fad4fc9ce888f8b"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-28T16:01:10+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/us-stocks-drop-on-china-bill-jitters-cuba-strikes-chipmakers-fall/articleshow/137116007.cms) reported that US stocks fell as proposed Chinese restrictions on advanced chip exports weighed on technology shares, causing Nvidia, Intel and Micron to slide."
+    },
+    {
+     "articles": [
+      "c26fb20e6afb9573"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-28T22:32:38+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513) reported that crypto-linked stocks fell as bitcoin retreated amid Cuba strikes and the chip export bill."
+    },
+    {
+     "articles": [
+      "99072ada626fea7e"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-28T10:54:15+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower) reported that emerging-market stocks and currencies fell after a US strike on Cuba and Donald Trump's signal that he will let a bill restricting China's access to AI chips become law."
+    },
     {
      "articles": [
       "b352e55d160d0ab2"
@@ -2626,11 +2804,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Asian Stocks, Nasdaq Futures Slip on Chip Concerns: Markets Wrap",
+   "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
    "title_from": {
+    "backing": 2,
     "date": "2026-12-28",
+    "of": 3,
     "outlet": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap"
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower"
    },
    "topic": "technology-policy"
   },
@@ -2724,8 +2904,34 @@
    "topic": "business"
   },
   {
-   "article_count": 8,
+   "article_count": 10,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "74d262a75498c343",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-28T18:18:37+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Not just chips: How new controls on China exports could hit the broader AI trade",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=a42ef146-e190-495d-b036-056c8a8a83ff&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "f4cf5963ca692e62",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-28T18:13:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "It’s not just chips — how new controls on exports to China could hit the broader AI trade",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories"
+    },
     {
      "added": "2026-12-28",
      "id": "0f4281b592fe4b6f",
@@ -2831,7 +3037,7 @@
      "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 5,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "u-s-ai-chip-export-control",
@@ -2839,12 +3045,24 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "previous_titles": [
     "Trump to sign China AI chip crackdown bill despite retaliation threat",
     "Trump set to impose export controls on AI chips to China"
    ],
    "reports": [
+    {
+     "articles": [
+      "f4cf5963ca692e62"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-28T18:13:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories) reported that optical stocks are falling and rare earth stocks are rallying as Trump's comments about the bill to restrict AI chip exports could spark retaliation from China."
+    },
     {
      "articles": [
       "0f4281b592fe4b6f",
@@ -3328,8 +3546,73 @@
    "topic": "energy"
   },
   {
-   "article_count": 13,
+   "article_count": 18,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "2043ee25f31e8878",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-28T16:47:16+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "b8921f88eecf6c29",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-28T16:00:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
+     "type": "specialist",
+     "url": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "798a1be753bef520",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-28T05:14:41+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Grains Plunge as US Chip Curbs Risk China Trade Retaliation",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/grains-plunge-as-us-chip-curbs-risk-china-trade-retaliation"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "777c6d6667e5dabe",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-28T01:13:04+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Global stocks hesitant as US bill to curb China's chip access casts shadow",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "a01ab1d5e2784f41",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-28T01:12:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Stocks hesitant as US bill to curb China’s chip access casts shadow",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225"
+    },
     {
      "added": "2026-12-25",
      "id": "9a1a607b12061538",
@@ -3500,20 +3783,86 @@
      "url": "https://www.investing.com/news/economy-news/china-weighs-rare-earth-export-ban-in-retaliation-for-us-chip-bill--report-5102043"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 5,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "china-rare-earth-export-curbs",
    "label": "China rare earth export curbs",
    "label_fits": true,
-   "last_reported": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "merged": [
+    "us-bill-to-curb-china-chip"
+   ],
+   "outlets_today": 4,
    "previous_titles": [
     "US rare earth miners rally after Reuters report on China export curbs",
-    "US and China Play Truce or Dare With Chips and Rare Earths"
+    "US and China Play Truce or Dare With Chips and Rare Earths",
+    "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk"
    ],
    "reports": [
+    {
+     "articles": [
+      "777c6d6667e5dabe",
+      "a01ab1d5e2784f41"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Investing.com",
+      "ET Markets"
+     ],
+     "published": "2026-12-28T01:12:22+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225), [ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms) reported that global stocks were hesitant as a US bill to curb China's chip access cast a shadow."
+    },
+    {
+     "articles": [
+      "777c6d6667e5dabe"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-28T01:13:04+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms) reported that the dollar was steady ahead of Fed minutes and on pace for an 8% increase."
+    },
+    {
+     "articles": [
+      "798a1be753bef520"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-28T05:14:41+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/grains-plunge-as-us-chip-curbs-risk-china-trade-retaliation) reported that grain futures plunged on concerns that US legislation restricting China's access to advanced chips could threaten agricultural trade between the two countries."
+    },
+    {
+     "articles": [
+      "2043ee25f31e8878"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-28T16:47:16+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation) reported that crop futures tumbled as the prospect of new restrictions on China's ability to access artificial intelligence chips raised concerns over American exports."
+    },
+    {
+     "articles": [
+      "b8921f88eecf6c29"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-28T16:00:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html) reported that shares of Western rare earth miners moved higher in premarket trading in New York after President Trump signaled he would allow the Export Controls Modernization Act to pass."
+    },
     {
      "articles": [
       "9a1a607b12061538"
@@ -3566,12 +3915,14 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Chinese rare earth stocks rally as U.S. chip curbs raise retaliation risk",
+   "status": "updated",
+   "title": "Soybeans, Grains Tumble as US Chip Curbs Risk China Retaliation",
    "title_from": {
-    "date": "2026-12-25",
-    "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/stock-market-news/chinese-rare-earth-stocks-rally-as-us-chip-curbs-raise-retaliation-risk-5104061"
+    "backing": 2,
+    "date": "2026-12-28",
+    "of": 3,
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/soybeans-grains-tumble-as-us-chip-curbs-risk-china-retaliation"
    },
    "topic": "economy"
   },
@@ -6613,8 +6964,21 @@
    }
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "fec7d5e3a4c1be32",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-28T22:17:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
+    },
     {
      "added": "2026-12-24",
      "id": "a717c8e5bfdac706",
@@ -6642,16 +7006,28 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "asian-stocks-advance-on-tech-rebound",
    "label": "Asian Stocks Advance on Tech Rebound, Trade Truce: Markets Wrap",
    "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-24",
-   "outlets_today": 0,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "fec7d5e3a4c1be32"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-28T22:17:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates) reported that Asian stocks were poised for broad gains as investors looked past the initial fallout from US strikes on Cuba."
+    },
     {
      "articles": [
       "a717c8e5bfdac706",
@@ -6667,15 +7043,15 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates), [ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms) reported that Asian stocks advanced on a U.S. tech rebound and the trade truce extension."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "split_from": "asian-stocks-open-higher",
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Asian Stocks Advance on Tech Rebound, Trade Truce: Markets Wrap",
+   "status": "updated",
+   "title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
    "title_from": {
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "outlet": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates"
+    "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
    }
   },
   {
@@ -7316,80 +7692,7 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-28",
-     "id": "777c6d6667e5dabe",
-     "lang": "en",
-     "outlet": "ET Markets",
-     "published": "2026-12-28T01:13:04+00:00",
-     "publisher": "ET Markets",
-     "region": null,
-     "section": "news",
-     "title": "Global stocks hesitant as US bill to curb China's chip access casts shadow",
-     "type": "regional",
-     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms"
-    },
-    {
-     "added": "2026-12-28",
-     "id": "a01ab1d5e2784f41",
-     "lang": "en",
-     "outlet": "Investing.com Economy",
-     "published": "2026-12-28T01:12:22+00:00",
-     "publisher": "Investing.com",
-     "region": null,
-     "section": "news",
-     "title": "Stocks hesitant as US bill to curb China’s chip access casts shadow",
-     "type": "specialist",
-     "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225"
-    }
-   ],
-   "articles_today": 2,
-   "first_seen": "2026-12-28",
-   "group": "all",
-   "id": "us-bill-to-curb-china-chip",
-   "label": "US bill to curb China chip access",
-   "label_fits": true,
-   "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 2,
-   "reports": [
-    {
-     "articles": [
-      "777c6d6667e5dabe",
-      "a01ab1d5e2784f41"
-     ],
-     "date": "2026-12-28",
-     "group": "all",
-     "outlets": [
-      "Investing.com",
-      "ET Markets"
-     ],
-     "published": "2026-12-28T01:12:22+00:00",
-     "text": "[Investing.com](https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225), [ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms) reported that global stocks were hesitant as a US bill to curb China's chip access cast a shadow."
-    },
-    {
-     "articles": [
-      "777c6d6667e5dabe"
-     ],
-     "date": "2026-12-28",
-     "group": "all",
-     "outlets": [
-      "ET Markets"
-     ],
-     "published": "2026-12-28T01:13:04+00:00",
-     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/global-stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow/articleshow/137094114.cms) reported that the dollar was steady ahead of Fed minutes and on pace for an 8% increase."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "new",
-   "title": "US bill to curb China chip access",
-   "topic": "markets"
-  },
-  {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
     {
      "added": "2026-12-28",
@@ -7442,9 +7745,22 @@
      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
      "type": "international",
      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "e13a5a60927781ce",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-28T03:37:58+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 5,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "singapore-megaspeed-nvidia-chip-charges",
@@ -7452,7 +7768,10 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 4,
+   "outlets_today": 5,
+   "previous_titles": [
+    "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips"
+   ],
    "reports": [
     {
      "articles": [
@@ -7494,13 +7813,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
    "title_from": {
-    "backing": 3,
+    "backing": 4,
     "date": "2026-12-28",
-    "of": 3,
-    "outlet": "Wall Street Journal",
-    "url": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=pls_whats_news_us_business_f"
+    "of": 4,
+    "outlet": "BBC",
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
    },
    "topic": "business-strategic"
   },
@@ -7564,10 +7883,211 @@
    "status": "new",
    "title": "Bank of Japan December meeting weak yen",
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "1758c8516d127342",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-28T20:59:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "03bc4a9447549937",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-28T02:29:02+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "the-federal-reserve-is-the-most",
+   "label": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "1758c8516d127342"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-28T20:59:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories) reported that President Donald Trump described the Federal Reserve as America's biggest danger while Wall Street has tuned out the attacks and Democrats vowed to block rate hikes."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "e1eabd9cb566bfe5",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-28T17:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "a6bd5ad4d695f602",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-28T05:00:02+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Grid delays threaten UK’s switch to electric buses and trucks",
+     "type": "international",
+     "url": "https://www.ft.com/content/acf05267-6296-4b58-9af2-e6f9c1c47da8?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "uk-electric-transport-grid-connections",
+   "label": "UK electric transport grid connections",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a6bd5ad4d695f602"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-28T05:00:02+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/acf05267-6296-4b58-9af2-e6f9c1c47da8?syn-25a6b1a6=1) reported that transport companies want to be prioritised alongside other heavy industries in the net zero push as grid delays threaten the UK's switch to electric buses and trucks."
+    },
+    {
+     "articles": [
+      "e1eabd9cb566bfe5"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-28T17:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html) reported that delays in connecting to the grid are stifling the UK's push to boost heavy transport electrification with transport companies facing years of wait times."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "UK electric transport grid connections",
+   "topic": "infrastructure"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "52cea2090ebde01a",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-28T21:31:08+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US strikes, Cuban airspace bans raise fears of regional flight delays",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "793a046cd31bb6af",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-28T16:52:31+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "cuban-airspace-flight-restrictions",
+   "label": "Cuban airspace flight restrictions",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "793a046cd31bb6af"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-28T16:52:31+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html) reported that the FAA barred US commercial flights from Cuban airspace after an attack and flights were rerouted."
+    },
+    {
+     "articles": [
+      "52cea2090ebde01a"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-28T21:31:08+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482) reported that US strikes and Cuban airspace bans raised fears of regional flight delays."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Cuban airspace flight restrictions",
+   "topic": "infrastructure"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-28T12:27:26+00:00",
+ "updated": "2026-12-28T23:00:17+00:00",
  "version": 2
 }

@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 104,
-   "asked": 2,
+   "articles": 139,
+   "asked": 7,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 8,
-   "continuing": 3,
+   "calls": 2,
+   "candidates": 17,
+   "continuing": 6,
    "corroborated": 0,
    "date": "2026-12-28",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 97,
-   "in_stories": 10,
-   "kept": 10,
+   "groups": 126,
+   "in_stories": 20,
+   "kept": 19,
    "merged": 0,
-   "new": 5,
+   "new": 8,
    "rejected": 0,
    "reported_by_2": 4,
-   "runs": 2,
-   "sent": 8,
+   "runs": 3,
+   "sent": 17,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 3,
    "waiting": 0
   },
   {
@@ -1145,7 +1145,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-28T12:25:04+00:00"
+  "all": "2026-12-28T22:59:01+00:00"
  },
  "narratives": [
   {
@@ -1719,8 +1719,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "0c355b1e57f6e8dc",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-28T13:57:12+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
+     "type": null,
+     "url": "https://cybersecuritynews.com/fake-teams-meetings/"
+    },
     {
      "added": "2026-12-26",
      "id": "d8358c0fcd031e25",
@@ -1774,16 +1787,31 @@
      "url": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "north-korean-crypto-targeting-via-fake",
    "label": "North Korean crypto targeting via fake company",
    "label_fits": true,
-   "last_reported": "2026-12-26",
-   "last_updated": "2026-12-26",
-   "outlets_today": 0,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 1,
+   "previous_titles": [
+    "North Korean crypto hacks are reportedly powered by AI and social engineering"
+   ],
    "reports": [
+    {
+     "articles": [
+      "0c355b1e57f6e8dc"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-28T13:57:12+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/fake-teams-meetings/) reported that North Korean hackers used fake Microsoft Teams and Zoom meetings to spread malware in a campaign compromising more than 1,900 victims across over two dozen countries."
+    },
     {
      "articles": [
       "d8358c0fcd031e25"
@@ -1833,14 +1861,14 @@
      "text": "[The Record](https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front) reported that the FBI issued an alert stating that North Korean hacking group TraderTraitor operated a fake company named CITA Lab to lure targets into fraudulent employment interviews."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "status": "updated",
+   "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
    "title_from": {
-    "date": "2026-12-26",
-    "outlet": "TechCrunch Security",
-    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+    "date": "2026-12-28",
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/fake-teams-meetings/"
    },
    "topic": "security"
   },
@@ -4835,8 +4863,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "317ac9e057a1fbe7",
+     "lang": "en",
+     "outlet": "HackRead",
+     "published": "2026-12-28T15:16:14+00:00",
+     "publisher": "HackRead",
+     "region": null,
+     "section": "news",
+     "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
+     "type": null,
+     "url": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/"
+    },
     {
      "added": "2026-12-25",
      "id": "1426f44b83922726",
@@ -4906,16 +4947,31 @@
      "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "sompo-japan-and-kfc-japan-data",
    "label": "Sompo Japan and KFC Japan data breaches",
    "label_fits": true,
-   "last_reported": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 1,
+   "previous_titles": [
+    "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users"
+   ],
    "reports": [
+    {
+     "articles": [
+      "317ac9e057a1fbe7"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "HackRead"
+     ],
+     "published": "2026-12-28T15:16:14+00:00",
+     "text": "[HackRead](https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/) reported that Sompo Japan warned of up to 27.57 million records exposed in a second vendor breach, including personal details, insurance policy numbers, and health information."
+    },
     {
      "articles": [
       "cbac5035144a203c"
@@ -4977,14 +5033,14 @@
      "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/) reported that KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users",
+   "status": "updated",
+   "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
    "title_from": {
-    "date": "2026-12-25",
-    "outlet": "Security Affairs",
-    "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html"
+    "date": "2026-12-28",
+    "outlet": "HackRead",
+    "url": "https://hackread.com/sompo-japan-27m-records-exposed-second-vendor-breach/"
    },
    "topic": "security"
   },
@@ -6128,8 +6184,34 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "f4666a4b2fb6b86b",
+     "lang": "en",
+     "outlet": "Simple Flying",
+     "published": "2026-12-28T18:42:13+00:00",
+     "publisher": "Simple Flying",
+     "region": null,
+     "section": "aviation",
+     "title": "American Airlines Diverts 3 Jets To Cancun & Cancels All 24 Cuba Flights After FAA Airspace Ban",
+     "type": null,
+     "url": "https://simpleflying.com/american-airlines-diverts-cancun-cancels-cuba-flights-airspace-ban/"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "1121f6e880eb176e",
+     "lang": "en",
+     "outlet": "AeroTime",
+     "published": "2026-12-28T17:53:18+00:00",
+     "publisher": "AeroTime",
+     "region": null,
+     "section": "aviation",
+     "title": "FAA extends Cuba flight ban as disruption spreads across Caribbean",
+     "type": null,
+     "url": "https://www.aerotime.aero/articles/faa-extends-cuba-flight-ban-caribbean-travel-disruption"
+    },
     {
      "added": "2026-12-28",
      "id": "fc576fc3831386f9",
@@ -6157,7 +6239,7 @@
      "url": "https://simpleflying.com/faa-shuts-cuban-airspace-us-airlines-f-35-strike-havana/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "faa-shuts-cuban-airspace-to-all",
@@ -6167,6 +6249,30 @@
    "last_updated": "2026-12-28",
    "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "1121f6e880eb176e"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "AeroTime"
+     ],
+     "published": "2026-12-28T17:53:18+00:00",
+     "text": "[AeroTime](https://www.aerotime.aero/articles/faa-extends-cuba-flight-ban-caribbean-travel-disruption) reported that the Federal Aviation Administration extended its prohibition on US flights in Cuban airspace until December 29 as disruption spread across the Caribbean."
+    },
+    {
+     "articles": [
+      "f4666a4b2fb6b86b"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Simple Flying"
+     ],
+     "published": "2026-12-28T18:42:13+00:00",
+     "text": "[Simple Flying](https://simpleflying.com/american-airlines-diverts-cancun-cancels-cuba-flights-airspace-ban/) reported that American Airlines diverted three jets to Cancun and canceled all 24 Cuba flights after the FAA airspace ban, adding nearly an hour to some scheduled journeys."
+    },
     {
      "articles": [
       "11f0bd54e3c4960e"
@@ -6243,10 +6349,213 @@
    "status": "new",
    "title": "Malware C2 communication methods research",
    "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "a7f08c0dab521809",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-28T16:45:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "Coinbase confirms security incident after $84 million stolen on Christmas Day",
+     "type": null,
+     "url": "https://therecord.media/coinbase-crypto-theft-cyberattack"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "80c6ee0de3b6513e",
+     "lang": "en",
+     "outlet": "The Cyber Express",
+     "published": "2026-12-28T08:05:24+00:00",
+     "publisher": "The Cyber Express",
+     "region": null,
+     "section": "news",
+     "title": "Coinbase Confirms Christmas Day Hack, $86.4M in Crypto Withdrawals Reported",
+     "type": null,
+     "url": "https://thecyberexpress.com/coinbase-cyberattack-corporate-funds-stolen/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "coinbase-christmas-day-hack",
+   "label": "Coinbase Christmas Day hack",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "80c6ee0de3b6513e"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "The Cyber Express"
+     ],
+     "published": "2026-12-28T08:05:24+00:00",
+     "text": "[The Cyber Express](https://thecyberexpress.com/coinbase-cyberattack-corporate-funds-stolen/) reported that Coinbase confirmed attackers stole corporate cash by exploiting a deposit processing bug on Christmas Day."
+    },
+    {
+     "articles": [
+      "a7f08c0dab521809"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-28T16:45:00+00:00",
+     "text": "[The Record](https://therecord.media/coinbase-crypto-theft-cyberattack) reported that Coinbase suffered a security incident on Christmas involving the theft of more than $80 million worth of cryptocurrency."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Coinbase Christmas Day hack",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "82830f1c9e5a9cc5",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-28T21:37:41+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Blackboard confirms security breach behind global LMS outage",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "5e250bf278aefb1e",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-28T09:04:53+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+     "type": null,
+     "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "blackboard-learning-platform-breach",
+   "label": "Blackboard learning platform breach",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "5e250bf278aefb1e"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-28T09:04:53+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/) reported that a Blackboard breach triggered a global learning platform outage affecting customers in the Americas, Europe, the Middle East, Africa, Asia Pacific, and the US government cloud."
+    },
+    {
+     "articles": [
+      "82830f1c9e5a9cc5"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-28T21:37:41+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/) reported that Blackboard confirmed it took its Learning Management System service offline after a security breach impacting some customer environments."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Blackboard learning platform breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-28",
+     "id": "0f27c42912e36722",
+     "lang": "en",
+     "outlet": "Latest news from Azerbaijan",
+     "published": "2026-12-28T17:42:07+00:00",
+     "publisher": "Latest news from Azerbaijan",
+     "region": null,
+     "section": "aviation",
+     "title": "Cyberattack exposes Norwegian drone app users’ personal data",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMjRWYllzTE5xd3NQMXdzTjZzbEdEbVYyLVFKVDE2Q0xGVXA2ZnNvTkNZRmpjRXZMcEVxWTNFQTcweFVxb2RPMy1SV0ZqZjdURC1MYmhLWktKWk16R25zOEZQa3lsMUNidzQ5TUdrUFlaTE5IZzcwRC1BSnF5aGNCMFhMNUNhejQ?oc=5"
+    },
+    {
+     "added": "2026-12-28",
+     "id": "583d346ed4ea56a4",
+     "lang": "en",
+     "outlet": "Anadolu Ajansı",
+     "published": "2026-12-28T16:54:13+00:00",
+     "publisher": "Anadolu Ajansı",
+     "region": null,
+     "section": "aviation",
+     "title": "Cyberattack on Norwegian airport subcontractor exposes drone app users’ data",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZS15SU1ITjlOUklwaTNpY3VONTFIWTRBTHRsWFNTaGlXX0p2ZER1YUNrX3poVTAtY1VfNVVZOE5vR19mSzhiYjJoSi0xeklfZWNNTk9nd01PZ0trdjlmbHZzYWlvNnhERUpiNk5TTE1HVmFJZm1LSkhCeDJzQjBPNnFKRjlaeEFvaW9lbHIwQkQzV01jREpzS19FS2ZkS1g3OWlJYk82cENwXzNndDNDUDktc1BRQQ?oc=5"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-28",
+   "group": "all",
+   "id": "norwegian-airport-subcontractor-cyberattack",
+   "label": "Norwegian airport subcontractor cyberattack",
+   "label_fits": true,
+   "last_reported": "2026-12-28",
+   "last_updated": "2026-12-28",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0f27c42912e36722",
+      "583d346ed4ea56a4"
+     ],
+     "date": "2026-12-28",
+     "group": "all",
+     "outlets": [
+      "Anadolu Ajansı",
+      "Latest news from Azerbaijan"
+     ],
+     "published": "2026-12-28T16:54:13+00:00",
+     "text": "[Anadolu Ajansı](https://news.google.com/rss/articles/CBMitgFBVV95cUxQZS15SU1ITjlOUklwaTNpY3VONTFIWTRBTHRsWFNTaGlXX0p2ZER1YUNrX3poVTAtY1VfNVVZOE5vR19mSzhiYjJoSi0xeklfZWNNTk9nd01PZ0trdjlmbHZzYWlvNnhERUpiNk5TTE1HVmFJZm1LSkhCeDJzQjBPNnFKRjlaeEFvaW9lbHIwQkQzV01jREpzS19FS2ZkS1g3OWlJYk82cENwXzNndDNDUDktc1BRQQ?oc=5), [Latest news from Azerbaijan](https://news.google.com/rss/articles/CBMihwFBVV95cUxQMjRWYllzTE5xd3NQMXdzTjZzbEdEbVYyLVFKVDE2Q0xGVXA2ZnNvTkNZRmpjRXZMcEVxWTNFQTcweFVxb2RPMy1SV0ZqZjdURC1MYmhLWktKWk16R25zOEZQa3lsMUNidzQ5TUdrUFlaTE5IZzcwRC1BSnF5aGNCMFhMNUNhejQ?oc=5) reported that a cyberattack on a Norwegian airport subcontractor exposed drone app users' personal data."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Norwegian airport subcontractor cyberattack",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-28T12:25:09+00:00",
+ "updated": "2026-12-28T22:59:04+00:00",
  "version": 2
 }
