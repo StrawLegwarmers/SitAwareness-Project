@@ -2,6 +2,38 @@
  "archived": [
   {
    "article_count": 1,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "icloud-hide-my-email-abuse-in",
+   "last_updated": "2026-12-21",
+   "title": "iCloud Hide My Email abuse in threat campaigns"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "accused-shinyhunters-hacker-allegedly-tried-to",
+   "last_updated": "2026-12-21",
+   "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "vercel-and-netlify-preview-builds-malware",
+   "last_updated": "2026-12-21",
+   "title": "Vercel and Netlify preview builds malware campaign"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-15",
+   "group": "all",
+   "id": "tracking-silver-fox-in-belarus-from",
+   "last_updated": "2026-12-21",
+   "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT"
+  },
+  {
+   "article_count": 1,
    "first_seen": "2026-12-20",
    "group": "all",
    "id": "github-actions-campaign",
@@ -767,41 +799,34 @@
    "id": "g-skill-website-malware-distribution",
    "last_updated": "2026-12-05",
    "title": "G.SKILL website malware distribution"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-05",
-   "group": "all",
-   "id": "hivemind-backdoor-espionage-campaign",
-   "last_updated": "2026-12-05",
-   "title": "HiveMind backdoor espionage campaign"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-12-01",
-   "group": "all",
-   "id": "apple-app-store-spyware-incidents",
-   "last_updated": "2026-12-05",
-   "title": "Apple App Store spyware incidents"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-04",
-   "group": "all",
-   "id": "google-chrome-p-256-ca-keys",
-   "last_updated": "2026-12-04",
-   "title": "Google Chrome P-256 CA keys deprecation"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-12-04",
-   "group": "all",
-   "id": "roblox-youtube-browser-extension-infostealer-campa",
-   "last_updated": "2026-12-04",
-   "title": "Roblox YouTube browser extension infostealer campaign"
   }
  ],
  "coverage": [
+  {
+   "articles": 57,
+   "asked": 0,
+   "attached_by_code": 0,
+   "calls": 0,
+   "candidates": 0,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-28",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 54,
+   "in_stories": 0,
+   "kept": 0,
+   "merged": 0,
+   "new": 0,
+   "rejected": 0,
+   "reported_by_2": 0,
+   "runs": 1,
+   "sent": 0,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
   {
    "articles": 61,
    "asked": 1,
@@ -1117,34 +1142,10 @@
    "split_calls": 0,
    "updated": 10,
    "waiting": 0
-  },
-  {
-   "articles": 67,
-   "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 1,
-   "corroborated": 0,
-   "date": "2026-12-14",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 67,
-   "in_stories": 1,
-   "kept": 1,
-   "merged": 0,
-   "new": 0,
-   "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 1,
-   "sent": 1,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 1,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-27T20:01:00+00:00"
+  "all": "2026-12-28T01:41:43+00:00"
  },
  "narratives": [
   {
@@ -1567,76 +1568,6 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-21",
-     "id": "6d55d199df378b82",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-21T17:56:57+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
-    },
-    {
-     "added": "2026-12-15",
-     "id": "c083b66167798ddc",
-     "lang": "en",
-     "outlet": "Kaspersky Securelist",
-     "published": "2026-12-15T08:48:06+00:00",
-     "publisher": "Kaspersky",
-     "region": null,
-     "section": "intel",
-     "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-     "type": null,
-     "url": "https://securelist.com/tr/valleyrat-targets-belarus/122281/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-15",
-   "group": "all",
-   "id": "tracking-silver-fox-in-belarus-from",
-   "label": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-   "last_reported": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "6d55d199df378b82"
-     ],
-     "date": "2026-12-21",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-21T17:56:57+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html) reported that suspected Silver Fox hackers have been observed targeting Belarus with ValleyRAT in Telegram phishing attacks."
-    },
-    {
-     "articles": [
-      "c083b66167798ddc"
-     ],
-     "date": "2026-12-15",
-     "group": "all",
-     "outlets": [
-      "Kaspersky"
-     ],
-     "published": "2026-12-15T08:48:06+00:00",
-     "text": "[Kaspersky](https://securelist.com/tr/valleyrat-targets-belarus/122281/) reported a ValleyRAT attack chain targeting a Belarusian organization, possibly the work of the Silver Fox APT group."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Tracking Silver Fox in Belarus: from messenger phishing to ValleyRAT",
-   "topic": "cyber"
-  },
-  {
    "article_count": 5,
    "articles": [
     {
@@ -2017,166 +1948,6 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWNOejFNaFJ1VWhqc2RzZDk1aF9CR09ZN3ZldVBNc1VWdmZEa0VyUFNnSWN0c1FhYTZ1NVpfUGgxUlNRU0Z3OUhRTzJON3libEFjREliT0libU9oc2J3NV9aMjhEMGJqREk5YmVTbTl5d0RidnBDa0FBVFZJZ1RMbjFQOUZoMlZWSzh2YmM4ZnU3VFpkNlM0QjRDT2tQTlNOSVBIRGhxTlo4a1U1MG9Xc2dmT080dEtyUHBmaVByaw?oc=5"
    },
    "topic": "security"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-21",
-     "id": "6b5e22f8f63c4e48",
-     "lang": "en",
-     "outlet": "OpenSourceMalware",
-     "published": "2026-12-21T11:10:28+00:00",
-     "publisher": "OpenSourceMalware",
-     "region": null,
-     "section": "intel",
-     "title": "Vercel and Netlify Preview Builds Ran Attacker Code Without a Merge",
-     "type": null,
-     "url": "https://opensourcemalware.com/blog/github-attack-google-supabase"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-21",
-   "group": "all",
-   "id": "vercel-and-netlify-preview-builds-malware",
-   "label": "Vercel and Netlify preview builds malware campaign",
-   "last_reported": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "6b5e22f8f63c4e48"
-     ],
-     "date": "2026-12-21",
-     "group": "all",
-     "outlets": [
-      "OpenSourceMalware"
-     ],
-     "published": "2026-12-21T11:10:28+00:00",
-     "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/github-attack-google-supabase) reported that malicious pull requests targeted 20 projects through their CI builds and ran code in Gemini CLI and Supabase."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Vercel and Netlify preview builds malware campaign",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-21",
-     "id": "5ac7ef475480545c",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-21T18:33:29+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html"
-    },
-    {
-     "added": "2026-12-21",
-     "id": "7ae8b5d5853ce3b4",
-     "lang": "en",
-     "outlet": "WIRED Security",
-     "published": "2026-12-21T16:23:31+00:00",
-     "publisher": "WIRED Security",
-     "region": null,
-     "section": "news",
-     "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-     "type": null,
-     "url": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-21",
-   "group": "all",
-   "id": "accused-shinyhunters-hacker-allegedly-tried-to",
-   "label": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-   "last_reported": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "7ae8b5d5853ce3b4"
-     ],
-     "date": "2026-12-21",
-     "group": "all",
-     "outlets": [
-      "WIRED Security"
-     ],
-     "published": "2026-12-21T16:23:31+00:00",
-     "text": "[WIRED Security](https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/) reported that Dutch prosecutors filed court documents alleging that an accused ShinyHunters hacker paid someone to murder Google researcher Austin Larsen."
-    },
-    {
-     "articles": [
-      "5ac7ef475480545c"
-     ],
-     "date": "2026-12-21",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-21T18:33:29+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html) reported that Dutch prosecutors said in court that a suspected ShinyHunters hacker tried to have two people killed, including a researcher who investigated the data theft group at Google and an ex-group member."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
-   "topic": "crime"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-21",
-     "id": "ff646a6da27041b6",
-     "lang": "en",
-     "outlet": "OpenSourceMalware",
-     "published": "2026-12-21T21:16:57+00:00",
-     "publisher": "OpenSourceMalware",
-     "region": null,
-     "section": "intel",
-     "title": "iCloud Hide My Email Helps Threat Actors Slip Past Sign-Up Checks",
-     "type": null,
-     "url": "https://opensourcemalware.com/blog/icloud-apple-hide-my-email-abuse"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-21",
-   "group": "all",
-   "id": "icloud-hide-my-email-abuse-in",
-   "label": "iCloud Hide My Email abuse in threat campaigns",
-   "last_reported": "2026-12-21",
-   "last_updated": "2026-12-21",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "ff646a6da27041b6"
-     ],
-     "date": "2026-12-21",
-     "group": "all",
-     "outlets": [
-      "OpenSourceMalware"
-     ],
-     "published": "2026-12-21T21:16:57+00:00",
-     "text": "[OpenSourceMalware](https://opensourcemalware.com/blog/icloud-apple-hide-my-email-abuse) reported that bulk-made Apple iCloud Hide My Email relays pass as real users, supplying fake accounts for fraud and malware campaigns."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "iCloud Hide My Email abuse in threat campaigns",
-   "topic": "cyber"
   },
   {
    "article_count": 6,
@@ -4025,7 +3796,7 @@
      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "orlando-health-cyber-incident",
@@ -4033,7 +3804,7 @@
    "label_fits": true,
    "last_reported": "2026-12-27",
    "last_updated": "2026-12-27",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
    ],
@@ -4087,9 +3858,9 @@
      "text": "[Cybersecurity Dive](https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/) reported that Orlando Health operates across Florida, Alabama, and Puerto Rico, and has not disclosed how many locations were affected."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
    "title_from": {
     "date": "2026-12-27",
@@ -4247,7 +4018,7 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "cisa-quantum-catdv-and-movable-type",
@@ -4255,7 +4026,7 @@
    "label_fits": true,
    "last_reported": "2026-12-24",
    "last_updated": "2026-12-27",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -4282,9 +4053,9 @@
      "text": "[SecurityWeek](https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/) reported that the Quantum CatDV zero-days could allow attackers to create administrator accounts and access the application."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "CISA Warns of Four Actively Exploited Flaws in Movable Type and Quantum CatDV",
    "title_from": {
     "date": "2026-12-27",
@@ -5966,7 +5737,7 @@
      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-26",
    "group": "all",
    "id": "iberia-cyberattack-and-data-breach",
@@ -5974,7 +5745,7 @@
    "label_fits": true,
    "last_reported": "2026-12-26",
    "last_updated": "2026-12-27",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Iberia warns of cyberattack exposing personal data of passengers with lost luggage"
    ],
@@ -6006,9 +5777,9 @@
      "text": "[Euronews.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS3RqVTB6QVVTV2gtdWtoQ25XRTloUTVDS3RzM1lKYktYbERWNFlpNUpfN1k5Q0ZtSTVDVEF1cU1CcVByWE1Jd0RyWmV4RWZ3dWcxSjByMDgyYVVOd3RGNVdiSXlyX2x4RENqQW40NEtDZmRIeEhpd1RFXzNwNWRXeElTMHJQTU5aWTU5TUpqQjFqdUJfUlhWMEFEZEg5TmZfOTU5R19rNEtxMzQ?oc=5), [International Business Times](https://news.google.com/rss/articles/CBMia0FVX3lxTFBDM0cxX3NEUXdnSzA2OWR5X0dTcmlLbWhpZFZnVEZIeUVvWnBoSWl4N3VDd2lmNjl3TVhtWkFweE5fbXp4ZFdKWjdLcVlxVUJBT2d4Q1ZucXJEcWNmM0hYWjY5T0c3MHI5N1Zz?oc=5) reported that Iberia experienced a cyberattack exposing passenger data in a lost luggage system breach."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Iberia Passengers Warned After Christmas Cyberattack",
    "title_from": {
     "date": "2026-12-27",
@@ -6113,6 +5884,6 @@
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-27T20:01:05+00:00",
+ "updated": "2026-12-28T01:41:44+00:00",
  "version": 2
 }
