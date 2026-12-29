@@ -242,6 +242,14 @@ function reportLine(r, P) {
 
 const regionLabel = (day, r) => (r === "global" ? "international outlets" : groupName(day, r));
 
+// Does the headline already say what the wider story says? Every word of four letters or more, and every
+// number, has to be in it (compared by their first five letters: "meeting" and "meetings" are the same).
+function sameAsTitle(label, title) {
+  const words = (x) => (String(x).toLowerCase().match(/[\p{L}\p{N}]+/gu) || []).filter((w) => w.length > 3 || /\d/.test(w)).map((w) => (/\d/.test(w) ? w : w.slice(0, 5)));
+  const has = new Set(words(title)), need = words(label);
+  return need.length > 0 && need.every((w) => has.has(w));
+}
+
 // A story card: the wider story and the day's lead headline, the status in the corner, a thin
 // line, then up to two reports ("On 13 Nov 2026, Reuters reported that ...") and one footer line.
 // Everything else (more reports, dates mentioned, the original headlines) opens below on demand (morePanel).
@@ -274,7 +282,7 @@ function card(s, day, showGroup) {
   }
   // A story running since before this period: its wider story above the latest lead headline.
   // The button opens the earlier reporting, where the wider story's history is.
-  const wider = s.label && s.label !== s.title && s.first_seen < P.start
+  const wider = s.label && !sameAsTitle(s.label, s.title) && s.first_seen < P.start
     ? `<p class="wider"><span class="wider-tag">Wider story</span> <button type="button" class="wider-link" data-wider="${esc(s.id)}"
         title="Show the earlier reporting on this story (since ${esc(fmtDayShort(s.first_seen))})">${esc(s.label)}</button></p>` : "";
   const from = s.title_from && s.title_from.outlet ? ` title="Headline from ${esc(s.title_from.outlet)}"` : "";
@@ -287,8 +295,7 @@ function card(s, day, showGroup) {
   const n = (S.moreSeq = (S.moreSeq || 0) + 1);
 
   return `<article class="card ${esc(s.status)}${S.compact ? " compact" : ""}" data-story="${esc(s.id)}">
-    <div class="card-head"><div class="head-main">${wider}<h3${from}>${esc(s.title)}</h3></div>
-      <span class="status ${esc(s.status)}">● ${STATUS[s.status] || esc(s.status)}</span></div>
+    <div class="card-head"><span class="status ${esc(s.status)}">● ${STATUS[s.status] || esc(s.status)}</span>${wider}<h3${from}>${esc(s.title)}</h3></div>
     <div class="card-rule" aria-hidden="true"></div>
     ${lead}
     <div class="card-foot">
@@ -314,7 +321,7 @@ function morePanel(s, P, past) {
       `${esc(fmtDayShort(d.date))} <span class="muted">(${plural(d.outlets, "outlet")})</span>`).join(" · ")}</p>` : "",
     (s.names || []).length ? `<p class="dates" title="Threat groups, malware and vulnerabilities named in the headlines and reports, found by code (not the AI)">Named in the reporting: ${s.names.map((n) =>
       `${n.url ? ext(n.url, esc(n.name)) : esc(n.name)}${n.kind === "CVE" ? "" : ` <span class="muted">(${esc(n.kind.toLowerCase())})</span>`}`).join(" · ")}</p>` : "",
-    today.length > 2 ? `<h4>All reports ${esc(P.label)}</h4><ul class="reports">${today.map((r) => reportLine(r, P)).join("")}</ul>` : "",
+    today.length > 2 ? `<h4>More reports ${esc(P.label)}</h4><ul class="reports">${today.slice(2).map((r) => reportLine(r, P)).join("")}</ul>` : "",
     earlier.length || waiting ? `<h4>Earlier reporting</h4><ul class="reports">${earlier.map((r) => reportLine(r, { multi: true })).join("")}</ul>` : "",
     past && past.missing ? `<p class="small muted">The earlier reporting is in the earlier days' briefs, from ${esc(fmtDayShort(s.first_seen))} on.</p>` : "",
     `<h4>Original headlines</h4><ul class="heads">${articles.map(headlineItem).join("")}</ul>`,
@@ -338,6 +345,7 @@ async function openMore(cardEl, open = true) {
   const panel = btn && document.getElementById(btn.getAttribute("aria-controls"));
   if (!panel) return null;
   panel.hidden = !open;
+  cardEl.classList.toggle("open", open);          // in the list, the reports show only when a story is open
   btn.setAttribute("aria-expanded", String(open));
   if (open && !panel.childElementCount) {
     const [s, day] = S.cards.get(cardEl.dataset.story), P = period(day), q = S.q.trim().toLowerCase();
@@ -406,10 +414,14 @@ function quietRow(s, day) {
 }
 
 // A group of stories: the ones with new reporting as cards, the quiet ones folded away.
-function storyGrid(day, stories, P, showGroup) {
+function storyGrid(day, stories, P, showGroup, limit = 0) {
   const active = [...stories.filter(fresh), ...stories.filter((s) => s.status === "covered")], quiet = stories.filter((s) => !live(s));
-  let h = active.length ? `<div class="grid${S.compact ? " compact" : ""}">${active.map((s) => card(s, day, showGroup)).join("")}</div>`
-                        : `<p class="muted">No new reporting ${P.since}.</p>`;
+  const grid = (list) => `<div class="grid${S.compact ? " compact" : ""}">${list.map((s) => card(s, day, showGroup)).join("")}</div>`;
+  // A country's first stories: two rows of cards, twelve lines of the list, three cards on a phone.
+  const most = !limit ? Infinity : S.compact ? limit * 2 : matchMedia("(max-width: 720px)").matches ? limit / 2 : limit;
+  const first = active.length > most + 1 ? most : active.length;      // never fold a single one
+  let h = active.length ? grid(active.slice(0, first)) : `<p class="muted">No new reporting ${P.since}.</p>`;
+  if (first < active.length) h += `<details class="quiet rest"><summary>Show ${active.length - first} more stories</summary><div class="mt8">${grid(active.slice(first))}</div></details>`;
   if (quiet.length) h += `<details class="quiet"><summary>${plural(quiet.length, "story")} still tracked, no new reporting ${P.since}</summary>
     <ul class="mini mt8">${quiet.map((s) => quietRow(s, day)).join("")}</ul></details>`;
   return h;
@@ -442,17 +454,20 @@ function sections(day, P, list, o) {
 const BLOCKS = {
   bluf(day) {
     if (!day.bluf.length) return null;
+    const byId = Object.fromEntries(day.stories.map((s) => [s.id, s]));
+    const home = (id) => (byId[id] && regionPage(day, where(byId[id]))) || S.page;       // the page with the story's card
     return { html: `<section class="bluf" aria-label="Bottom line up front"><p class="bluf-label">BLUF</p><ul>${day.bluf.map((b) =>
-      `<li><strong><a class="linklike" href="${pageHref(S.page)}/s-${esc(b.story)}" data-jump="${esc(b.story)}" title="Show this story">${esc(b.title)}</a>:</strong> ${md(b.text)}
+      `<li><strong><a class="linklike" href="${pageHref(home(b.story))}/s-${esc(b.story)}" data-jump="${esc(b.story)}" title="Show this story">${esc(b.title)}</a>:</strong> ${md(b.text)}
        ${b.kind === "headline" ? `<span class="via">(headline)</span>` : ""}</li>`).join("")}</ul></section>` };
   },
 
+  // The stories after the BLUF's, in the same order (day.stories is ranked by the pipeline).
   top(day, P) {
-    const byId = Object.fromEntries(day.stories.map((s) => [s.id, s]));
-    const top = day.top.map((id) => byId[id]).filter(Boolean);
+    const said = new Set(day.bluf.map((b) => b.story));
+    const top = day.stories.filter((s) => fresh(s) && !said.has(s.id)).slice(0, 6);
     if (!top.length) return null;
     const byReach = top.some((s) => s.reach > 1);
-    return { id: "sec-top", label: "Most reported", html: `<h2 id="sec-top">Most reported ${P.since} <span class="count">ranked by ${byReach ? "regions reporting it, then " : ""}number of outlets</span></h2>
+    return { id: "sec-top", label: "Also widely reported", html: `<h2 id="sec-top">Also widely reported ${P.since} <span class="count">next after the BLUF, ranked by ${byReach ? "regions reporting it, then " : ""}number of outlets</span></h2>
       <div class="grid${S.compact ? " compact" : ""}">${top.map((s) => card(s, day, true)).join("")}</div>` };
   },
 
@@ -514,35 +529,42 @@ const BLOCKS = {
     const byCountry = {};
     for (const s of all) { const k = lead(s) || "_none"; (byCountry[k] = byCountry[k] || []).push(s); }
     const liveN = (k) => (byCountry[k] || []).filter(fresh).length;
-    // A country gets its own block if it has stories, or is regional tier 1 (always shown).
-    const shown = inRegion.filter((k) => byCountry[k] || C[k].regional === 1)
+    // A country gets its own block if something was reported about it; the others share one list below.
+    const shown = inRegion.filter((k) => (byCountry[k] || []).some(live))
       .sort((a, b) => C[a].regional - C[b].regional || liveN(b) - liveN(a) || C[b].last24 - C[a].last24);
-    const rest = inRegion.filter((k) => !shown.includes(k) && C[k].heads_total)
-      .sort((a, b) => C[b].last24 - C[a].last24);
+    const rest = inRegion.filter((k) => !shown.includes(k) && (C[k].heads_total || byCountry[k] || C[k].regional === 1))
+      .sort((a, b) => C[a].regional - C[b].regional || C[b].last24 - C[a].last24);
 
     // The headlines themselves live in a separate file, filled in by fillHeadlines().
-    const heads = (k, open) => {
-      const total = C[k].heads_total, shown = C[k].heads_shown ?? (C[k].heads || []).length;
-      if (!total) return "";
-      const note = total > shown ? `<p class="small muted">The newest ${shown} of ${total} ${P.multi ? P.since : "from the last 24 hours"}.</p>` : "";
-      return `<details class="quiet heads"${open ? " open" : ""}><summary>Other headlines mentioning ${esc(C[k].name)} (${total})</summary>
-        <div class="list mt8" data-heads="${esc(k)}"><div class="row"><span class="muted">Loading…</span></div></div>${note}</details>`;
+    const headList = (k) => {
+      const total = C[k].heads_total, some = C[k].heads_shown ?? (C[k].heads || []).length;
+      const note = total > some ? `<p class="small muted">The newest ${some} of ${total} ${P.multi ? P.since : "from the last 24 hours"}.</p>` : "";
+      return `<div class="list mt8" data-heads="${esc(k)}"><div class="row"><span class="muted">Loading…</span></div></div>${note}`;
+    };
+    const heads = (k) => (C[k].heads_total ? `<details class="quiet heads"><summary>Other headlines mentioning ${esc(C[k].name)} (${C[k].heads_total})</summary>${headList(k)}</details>` : "");
+    // One line per quiet country, opening its headlines and the stories still tracked.
+    const quietCountry = (k) => {
+      const tracked = byCountry[k] || [], total = C[k].heads_total;
+      const what = [total ? plural(total, "headline") : "", tracked.length ? `${plural(tracked.length, "story")} still tracked` : ""].filter(Boolean).join(" · ") || "no headlines";
+      const line = `<strong>${esc(C[k].name)}</strong> ${badges(k)} <span class="muted">${what}</span>`;
+      return total || tracked.length ? `<details id="c-${esc(k)}" class="crow${total ? " heads" : ""}"><summary>${line}</summary>
+        ${tracked.length ? `<ul class="mini mt8">${tracked.map((s) => quietRow(s, day)).join("")}</ul>` : ""}${total ? headList(k) : ""}</details>`
+        : `<p id="c-${esc(k)}" class="crow">${line}</p>`;
     };
     const badges = (k) => `${C[k].regional < 3 ? `<span class="tier t${C[k].regional}" title="Regional tier, set in config/geo/countries.yaml">Tier ${C[k].regional}</span>` : ""}
       ${C[k].hotspot ? `<span class="hot" title="${C[k].last24} headlines in 24 hours; its usual share of the news would be about ${C[k].avg7}">Hotspot</span>` : ""}`;
 
-    let h = `<nav class="jump" aria-label="Countries">${shown.map((k) => `<button type="button" data-goto="c-${esc(k)}">${esc(C[k].name)}${C[k].hotspot ? " ●" : ""}</button>`).join("")}
-      ${rest.length ? `<button type="button" data-goto="c-more">More countries</button>` : ""}${c ? `<button type="button" data-goto="${c.id}">Opinion and analysis</button>` : ""}</nav>`;
+    let h = `<nav class="jump" aria-label="Countries">${shown.map((k) => `<button type="button" data-goto="c-${esc(k)}">${esc(C[k].name)}${C[k].hotspot ? ` <span class="hot">Hotspot</span>` : ""}</button>`).join("")}
+      ${rest.length ? `<button type="button" data-goto="c-more">Other countries</button>` : ""}${c ? `<button type="button" data-goto="${c.id}">Opinion and analysis</button>` : ""}</nav>`;
     for (const k of shown) {
       const stories = byCountry[k] || [];
       h += `<section class="country" id="c-${esc(k)}"><h2>${esc(C[k].name)} ${badges(k)}
         <span class="count">${plural(liveN(k), "story")} with new reporting · ${plural(C[k].last24, "headline")} ${day.range ? "in this period" : "in 24h"}</span></h2>
-        ${stories.length ? storyGrid(day, stories, P, false) : `<p class="muted">No story with new reporting ${P.since}.</p>`}
-        ${heads(k, !stories.length && C[k].heads_total <= 4)}</section>`;
+        ${storyGrid(day, stories, P, false, 6)}${heads(k)}</section>`;
     }
     if (byCountry._none) h += `<section class="country"><h2>Other stories <span class="count">no country identified</span></h2>${storyGrid(day, byCountry._none, P, false)}</section>`;
-    if (rest.length) h += `<section class="country" id="c-more"><h2>More countries <span class="count">mentioned in headlines, no story yet</span></h2>
-      ${rest.map((k) => `<div id="c-${esc(k)}" class="more-country"><h3>${esc(C[k].name)} ${badges(k)}</h3>${heads(k, false)}</div>`).join("")}</section>`;
+    if (rest.length) h += `<section class="country" id="c-more"><h2>Other countries <span class="count">no story with new reporting ${P.since}</span></h2>
+      <div class="list crows">${rest.map(quietCountry).join("")}</div></section>`;
     // Multi-region stories live on Global; list the ones that involve this region.
     const elsewhere = day.stories.filter((s) => where(s) !== id && live(s) && (s.countries || []).some((k) => C[k] && C[k].region === id));
     if (elsewhere.length) h += `<section class="country"><h2>Involving this region, on other pages <span class="count">${plural(elsewhere.length, "story")}</span></h2>
@@ -711,7 +733,7 @@ const BLOCKS = {
       <h3>${g.url ? ext(g.url, esc(g.title)) : esc(g.title)}</h3>
       <p class="muted m0 small13">${Object.entries(g.counts).map(([t, n]) => `${n} ${esc(t)}`).join(" · ")}</p>
       <details class="more"><summary>Show indicators</summary>${Object.entries(g.items).map(([t, vals]) =>
-        `<h4>${esc(t.toUpperCase())}</h4><pre class="iocs">${vals.map(esc).join("\n")}</pre>`).join("")}</details>
+        `<h4>${esc(/^(domain|filename|email)/i.test(t) ? t[0].toUpperCase() + t.slice(1) : t.toUpperCase())}</h4><pre class="iocs">${vals.map(esc).join("\n")}</pre>`).join("")}</details>
     </section>`).join("")}</div>`;
     return { id: "sec-iocs", label: "New IOCs", html: h };
   },
@@ -746,13 +768,13 @@ const BLOCKS = {
       if (r.group !== group) { group = r.group; body += `<tr class="grp"><th colspan="4" scope="colgroup">${esc(group)}</th></tr>`; }
       const unit = r.unit === "%" ? "" : r.unit.startsWith("$") ? ` <span class="muted">${esc(r.unit)}</span>` : "";
       body += r.value == null
-        ? `<tr><th scope="row">${esc(r.name)}</th><td colspan="2" class="muted">not available (${esc(r.error || "no data")})</td><td>${ext(r.url, esc(r.source))}</td></tr>`
-        : `<tr><th scope="row">${esc(r.name)}</th><td class="num">${esc(value(r))}${unit}${r.stale ? ` <span class="flag single" title="Older than a week">stale</span>` : ""}</td>
+        ? `<tr><th scope="row">${esc(r.name)}<span class="phone-src">${ext(r.url, esc(r.source))}</span></th><td colspan="2" class="muted">not available (${esc(r.error || "no data")})</td><td class="wide-src">${ext(r.url, esc(r.source))}</td></tr>`
+        : `<tr><th scope="row">${esc(r.name)}<span class="phone-src">${esc(fmtDM(r.date))} · ${ext(r.url, esc(r.source))}</span></th><td class="num">${esc(value(r))}${unit}${r.stale ? ` <span class="flag single" title="Older than a week">stale</span>` : ""}</td>
             <td class="num" title="${r.previous_date ? `From ${esc(r.previous)} on ${esc(fmtDM(r.previous_date))}` : ""}">${esc(change(r))}</td>
-            <td>${esc(fmtDM(r.date))} · ${ext(r.url, esc(r.source))}</td></tr>`;
+            <td class="wide-src">${esc(fmtDM(r.date))} · ${ext(r.url, esc(r.source))}</td></tr>`;
     }
     h += `<div class="table-wrap"><table class="rates"><thead><tr><th scope="col">Rate or price</th><th scope="col" class="num">Latest</th>
-      <th scope="col" class="num">Change</th><th scope="col">Date and source</th></tr></thead><tbody>${body}</tbody></table></div>
+      <th scope="col" class="num">Change</th><th scope="col" class="wide-src">Date and source</th></tr></thead><tbody>${body}</tbody></table></div>
       <p class="page-meta mt8">Each value is the latest its source has published, for the date shown; the change is from the source's
       previous value (bp = basis points, hundredths of a percentage point). Exchange rates are the ECB's daily reference rates, not market
       closes. Stock index levels are licensed data and are not shown.</p>`;
@@ -792,8 +814,8 @@ const BLOCKS = {
     const rowsOf = (list) => list.map((x) => `<div class="row"><span class="src">${esc(x.ticker)}<br>${esc(fmtDM(x.filed))}</span>
       <span>${ext(x.url, esc(x.company))} <span class="muted">· ${esc(x.form)} · items ${esc(x.items.join(", "))}</span></span></div>`).join("");
     h += groups.map((g) => `<h3 class="sub" id="f-${esc(g.item.replace(".", "-"))}">${esc(g.label)} <span class="count">Item ${esc(g.item)} · ${g.filings.length}</span></h3>
-      <div class="list">${rowsOf(g.filings.slice(0, SHOW))}</div>${g.filings.length > SHOW ? `<details class="quiet"><summary>Show ${g.filings.length - SHOW} more</summary>
-      <div class="list mt8">${rowsOf(g.filings.slice(SHOW))}</div></details>` : ""}`).join("") || `<p class="muted">No filings of these kinds in the last day.</p>`;
+      <div class="list plain-links">${rowsOf(g.filings.slice(0, SHOW))}</div>${g.filings.length > SHOW ? `<details class="quiet"><summary>Show ${g.filings.length - SHOW} more</summary>
+      <div class="list mt8 plain-links">${rowsOf(g.filings.slice(SHOW))}</div></details>` : ""}`).join("") || `<p class="muted">No filings of these kinds in the last day.</p>`;
     return { id, label: "Company filings", html: h };
   },
 
@@ -816,7 +838,7 @@ const BLOCKS = {
     let h = `<h2 id="${id}">Incidents disclosed to the SEC <span class="count">8-K Item 1.05, material cybersecurity incidents, last day</span></h2>`;
     if (!x.configured) return { id, label: "SEC disclosures", html: h + `<p class="muted">Not collected: needs the <code>SEC_CONTACT_EMAIL</code> secret (see the Markets documentation).</p>` };
     if (x.error) return { id, label: "SEC disclosures", html: h + `<p class="muted">SEC EDGAR could not be read in this run (${esc(x.error)}).</p>` };
-    h += x.filings.length ? `<div class="list">${x.filings.map((f) => `<div class="row"><span class="src">${esc(f.ticker)}<br>${esc(fmtDM(f.filed))}</span>
+    h += x.filings.length ? `<div class="list plain-links">${x.filings.map((f) => `<div class="row"><span class="src">${esc(f.ticker)}<br>${esc(fmtDM(f.filed))}</span>
       <span>${ext(f.url, esc(f.company))} <span class="muted">· ${esc(f.form)} · items ${esc(f.items.join(", "))}</span></span></div>`).join("")}</div>`
       : `<p class="muted">None filed in the last day.</p>`;
     return { id, label: "SEC disclosures", html: h };
@@ -902,7 +924,9 @@ function renderPage(day, page) {
       <button type="button" data-view="cards" aria-pressed="${!S.compact}" title="Cards">${icon("cards", "ic-s")}Cards</button>
       <button type="button" data-view="list" aria-pressed="${S.compact}" title="Compact list">${icon("list", "ic-s")}List</button></div></div>`;
 
-  const all = page.show.map((b) => renderBlock(day, P, b)).filter(Boolean);
+  // A page that lists every story doesn't need its most reported ones twice.
+  const show = page.show.includes("stories") ? page.show.filter((b) => b !== "top") : page.show;
+  const all = show.map((b) => renderBlock(day, P, b)).filter(Boolean);
   const blocks = all.filter((b) => !b.top);
   h += all.filter((b) => b.top).map((b) => b.html).join("");
   const jumps = blocks.filter((b) => b.label);
@@ -978,10 +1002,12 @@ function fold(root, prefix) {
     }
     h.classList.add("fold");
     const set = (closed) => { h.classList.toggle("closed", closed); body.hidden = closed; btn.setAttribute("aria-expanded", String(!closed)); };
-    set(folded.has(key));
+    // A heading with data-folded starts folded. What's remembered is that you changed it, whichever way it starts.
+    const starts = "folded" in h.dataset;
+    set(folded.has(key) !== starts);
     btn.addEventListener("click", () => {
       const s = foldedSet(), closed = !h.classList.contains("closed");
-      closed ? s.add(key) : s.delete(key);
+      closed !== starts ? s.add(key) : s.delete(key);
       saveFolded(s);
       set(closed);
     });
@@ -993,6 +1019,7 @@ function fold(root, prefix) {
 function reveal(el) {
   for (let n = el; n && n !== view; n = n.parentElement) {
     if (n.classList && n.classList.contains("fold-body") && n.hidden) n.previousElementSibling._unfold?.();
+    if (n.tagName === "DETAILS" && !n.open) n.open = true;
   }
   if (el.classList && el.classList.contains("closed")) el._unfold?.();
 }
@@ -1014,12 +1041,15 @@ function wire() {
   }));
   // Clicking a BLUF title scrolls to its card and opens it.
   view.querySelectorAll("[data-jump]").forEach((a) => a.addEventListener("click", (e) => {
-    e.preventDefault();
-    showStory(a.dataset.jump, "smooth");
+    if (showStory(a.dataset.jump, "smooth")) e.preventDefault();      // not on this page: the link opens the page it's on
   }));
   // A card's footer button: show or hide everything else about the story.
   view.querySelectorAll(".more-toggle").forEach((b) => b.addEventListener("click", () => {
     openMore(b.closest(".card"), b.getAttribute("aria-expanded") !== "true");
+  }));
+  // In the list, the whole line opens the story (the button in it does the same for the keyboard).
+  view.querySelectorAll(".card.compact .card-head").forEach((x) => x.addEventListener("click", () => {
+    if (!String(getSelection())) x.closest(".card").querySelector(".more-toggle").click();
   }));
   // "Wider story": open this card's earlier reporting and bring it into view.
   view.querySelectorAll("[data-wider]").forEach((b) => b.addEventListener("click", async () => {
@@ -1088,7 +1118,7 @@ async function renderSearch(day, q) {
     if (!seen.has(a.url) && (a.title + " " + a.outlet).toLowerCase().includes(q)) { seen.add(a.url); heads.push(a); }
   }
   heads.sort((a, b) => (b.published || "").localeCompare(a.published || ""));
-  let h = `<p class="kicker">${esc(label.toUpperCase())} · ${esc(fmtDate(day.date).toUpperCase())}</p>
+  let h = `<p class="kicker">${esc(label)} · ${esc(fmtDate(day.date))}</p>
     <h1>Search: “${esc(S.q.trim())}”</h1>
     <p class="page-meta">${plural(stories.length, "story")} and ${plural(heads.length, "headline")} across every ${esc(label)} page</p>`;
   if (stories.length) h += `<h2>Stories</h2>${storyGrid(day, stories, period(day), true)}`;
@@ -1122,13 +1152,15 @@ async function searchPast(day, q) {
 // ── Watchlist: words you follow, kept in this browser only ────────────────
 async function renderWatch() {
   const terms = S.watch;
-  let h = `<p class="kicker">YOURS · ${esc(dateLabel().toUpperCase())}</p><h1>Watchlist</h1>
+  let h = `<p class="kicker">Yours · ${esc(dateLabel())}</p><h1>Watchlist</h1>
     <p class="page-meta">Words you follow: a country, a person, a company, a place. Stories and headlines that mention them are collected here and
       marked on every page. Your list is kept in this browser only; nothing is sent anywhere.</p>
     <form id="watchform" class="watchform"><input type="search" id="watchterm" placeholder="Add a word, e.g. Sahel or Nvidia" maxlength="60"
       aria-label="Add a word to your watchlist" autocomplete="off"><button type="submit">Add</button></form>
     <div class="chips">${terms.map((t, i) => `<span class="chip">${esc(t)} <button type="button" class="x" data-unwatch="${i}" aria-label="Remove ${esc(t)}">×</button></span>`).join("")}</div>`;
-  if (!terms.length) h += `<p class="empty">Nothing on your watchlist yet.</p>`;
+  if (!terms.length) h += `<div class="empty-box">${icon("eye")}<div><p class="m0"><strong>Nothing on your watchlist yet</strong></p>
+      <p class="muted m0">Add a word above, or start with one of these:</p>
+      <div class="chips mt8">${["Black Sea", "Taiwan", "Ransomware", "Sanctions"].map((w) => `<button type="button" class="chip" data-watch="${w}">${w}</button>`).join("")}</div></div></div>`;
   const lower = terms.map((t) => t.toLowerCase());
   const hit = (text) => watchHit(text).length > 0;
   for (const site of SITES) {
@@ -1150,12 +1182,13 @@ async function renderWatch() {
   view.innerHTML = h;
   wire();
   for (const t of lower) highlight(view, t);
-  $("watchform").addEventListener("submit", (e) => {
-    e.preventDefault();
-    const t = $("watchterm").value.trim().slice(0, 60);
+  const add = (word) => {
+    const t = word.trim().slice(0, 60);
     if (t.length >= 2 && !S.watch.some((w) => w.toLowerCase() === t.toLowerCase())) { S.watch.push(t); mem.set("sap-watch", S.watch); }
     route();
-  });
+  };
+  $("watchform").addEventListener("submit", (e) => { e.preventDefault(); add($("watchterm").value); });
+  view.querySelectorAll("[data-watch]").forEach((b) => b.addEventListener("click", () => add(b.dataset.watch)));
   view.querySelectorAll("[data-unwatch]").forEach((b) => b.addEventListener("click", () => {
     S.watch.splice(Number(b.dataset.unwatch), 1);
     mem.set("sap-watch", S.watch);
@@ -1166,7 +1199,7 @@ async function renderWatch() {
 function renderToolkit(tk, q) {
   const groups = (tk.groups || []).map((g) => ({ ...g, links: (g.links || []).filter((l) => !q || (l.name + " " + l.url).toLowerCase().includes(q)) }))
     .filter((g) => g.links.length);
-  view.innerHTML = `<p class="kicker">REFERENCE</p><h1>Toolkit</h1>
+  view.innerHTML = `<p class="kicker">Reference</p><h1>Toolkit</h1>
     <p class="page-meta">Open-source research links. Nothing here is fetched or analysed. Edit them in <code>config/geo/toolkit.yaml</code>.</p>
     <h2 class="sr-only">Links</h2>
     <div class="grid toolkit mt22">${groups.map((g) => `<section class="card"><h3>${esc(g.title)}</h3><ul>${g.links.map((l) =>
@@ -1200,31 +1233,43 @@ function renderSources(data, q) {
   const all = data.sources || [], by = (st) => all.filter((x) => x.status === st);
   const shown = all.filter((x) => !q || `${x.name} ${x.where} ${x.feed}`.toLowerCase().includes(q));
   const add = issueUrl("add-source.yml");
-  let h = `<p class="kicker">REFERENCE</p><h1>Sources</h1>
+  let h = `<p class="kicker">Reference</p><h1>Sources</h1>
     <p class="page-meta">${plural(all.length, "source")} · ${by("ok").length} working · ${by("quiet").length} quiet this week ·
       ${by("failing").length} failing · ${by("disabled").length} disabled · checked ${fmtTime(data.generated)}</p>
     <div class="actions">${add ? `<a class="btn primary" href="${esc(add)}" target="_blank" rel="noopener noreferrer">Add a source</a>
       <a class="btn" href="${esc(issueUrl("change-source.yml"))}" target="_blank" rel="noopener noreferrer">Change a source</a>
       <span class="small muted">Opens a short form on GitHub. A robot checks the feed, updates the list and replies there.</span>`
       : `<span class="small muted">Add or change sources in <code>config/&lt;site&gt;/sources.yaml</code>, or with <code>python pipeline/manage_sources.py</code>.</span>`}</div>`;
-  for (const st of STATE_ORDER) {
-    const rows = shown.filter((x) => x.status === st);
-    if (!rows.length) continue;
-    h += `<h2 id="src-${st.replace(" ", "-")}">${STATE_LABEL[st]} <span class="count">${plural(rows.length, "source")}</span></h2><div class="list sources">${rows.map((x) => {
-      const where = [S.index.sites[x.site] ? S.index.sites[x.site].label : x.site, x.where, x.type, x.lang].filter(Boolean).map(esc).join(" · ");
-      const health = x.status === "failing" ? `<span class="state-tag">${esc(x.error || "error")}</span> · failed ${plural(x.fails, "run")} in a row${x.last_ok ? ` · last worked ${esc(fmtTime(x.last_ok))}` : ""}`
-        : x.status === "disabled" || x.status === "no feed" ? esc(x.note || "") : `${plural(x.articles_7d, "article")} in 7 days${x.newest ? ` · newest ${esc(fmtTime(x.newest))}` : ""}`;
-      const act = x.status === "disabled" ? "Enable" : x.status === "no feed" ? "" : "Disable";
-      const link = act && issueUrl("change-source.yml", x.name, act);
-      return `<div class="row"><span class="src"><span class="dot ${x.status.replace(" ", "-")}"></span>${esc(where)}</span>
-        <span>${ext(x.feed, esc(x.name))} <span class="small muted">${health}</span></span>
-        ${link ? `<a class="small" href="${esc(link)}" target="_blank" rel="noopener noreferrer">${act}</a>` : "<span></span>"}</div>`;
-    }).join("")}</div>`;
-  }
-  if (!shown.length) h += `<p class="empty">No source matches.</p>`;
+  const sites = SITES.filter((s) => S.index.sites[s]);
+  h += `<div class="filters"><input type="search" id="srcq" placeholder="Filter by name, place or address" aria-label="Filter sources" value="${esc(S.srcQ || "")}">
+    <select id="srcsite" aria-label="Section"><option value="">All sections</option>${sites.map((s) =>
+      `<option value="${s}"${S.srcSite === s ? " selected" : ""}>${esc(S.index.sites[s].label)}</option>`).join("")}</select></div><div id="srclist"></div>`;
   view.innerHTML = h;
-  fold(view, "ref:sources");
-  highlight(view, q);
+  const row = (x) => {
+    const where = [S.index.sites[x.site] ? S.index.sites[x.site].label : x.site, x.where, x.type, x.lang].filter(Boolean).map(esc).join(" · ");
+    const health = x.status === "failing" ? `<span class="state-tag">${esc(x.error || "error")}</span> · failed ${plural(x.fails, "run")} in a row${x.last_ok ? ` · last worked ${esc(fmtTime(x.last_ok))}` : ""}`
+      : x.status === "disabled" || x.status === "no feed" ? esc(x.note || "") : `${plural(x.articles_7d, "article")} in 7 days${x.newest ? ` · newest ${esc(fmtTime(x.newest))}` : ""}`;
+    const act = x.status === "disabled" ? "Enable" : x.status === "no feed" ? "" : "Disable";
+    const link = act && issueUrl("change-source.yml", x.name, act);
+    return `<div class="row"><span class="src"><span class="dot ${x.status.replace(" ", "-")}"></span>${esc(where)}</span>
+      <span>${ext(x.feed, esc(x.name))} <span class="small muted">${health}</span></span>
+      ${link ? `<a class="row-act" href="${esc(link)}" target="_blank" rel="noopener noreferrer" aria-label="${act} ${esc(x.name)}">${act}</a>` : "<span></span>"}</div>`;
+  };
+  // Failing feeds are open; the long lists start folded, unless you're looking for something.
+  const draw = () => {
+    const f = (S.srcQ || "").trim().toLowerCase(), looking = !!(q || f);
+    const rows = shown.filter((x) => (!S.srcSite || x.site === S.srcSite) && (!f || `${x.name} ${x.where} ${x.feed}`.toLowerCase().includes(f)));
+    $("srclist").innerHTML = STATE_ORDER.map((st) => {
+      const some = rows.filter((x) => x.status === st);
+      return some.length ? `<h2 id="src-${st.replace(" ", "-")}"${looking || st === "failing" ? "" : " data-folded"}>${STATE_LABEL[st]} <span class="count">${plural(some.length, "source")}</span></h2>
+        <div class="list sources">${some.map(row).join("")}</div>` : "";
+    }).join("") || `<p class="empty">No source matches.</p>`;
+    fold($("srclist"), looking ? "ref:sources-found" : "ref:sources");
+    highlight($("srclist"), f || q);
+  };
+  draw();
+  $("srcq").addEventListener("input", (e) => { S.srcQ = e.target.value; draw(); });
+  $("srcsite").addEventListener("change", (e) => { S.srcSite = e.target.value; draw(); });
   $("footer-stats").textContent = "";
 }
 
@@ -1244,7 +1289,7 @@ async function renderOpenCTI() {
     <span>${esc(what)}<br><span class="small muted">In OpenCTI: ${esc(how)}</span>
     <span class="copyline"><code>${esc(base + f)}</code><button type="button" class="icon" data-copy="${esc(base + f)}" aria-label="Copy the address of ${esc(name)}">${icon("copy")}</button>
       <a class="small" href="feeds/${esc(f)}" download>Download</a></span></span></div>`;
-  view.innerHTML = `<p class="kicker">REFERENCE</p><h1>OpenCTI</h1>
+  view.innerHTML = `<p class="kicker">Reference</p><h1>OpenCTI</h1>
     <p class="page-meta">Connect an OpenCTI platform to this site. OpenCTI downloads these files on a schedule; this site never connects to it
       and holds no keys. Files rebuilt ${info ? esc(fmtTime(info.generated)) : "with every daily run"}.</p>
     <h2 id="oc-feeds">The feeds <span class="count">public addresses to paste into OpenCTI</span></h2>
@@ -1672,6 +1717,13 @@ $("theme").addEventListener("click", () => {
     : matchMedia("(prefers-color-scheme: dark)").matches;
   document.documentElement.dataset.theme = dark ? "light" : "dark";
   try { localStorage.setItem("sap-theme", document.documentElement.dataset.theme); } catch (e) {}
+});
+// Phones: search is a button that opens the box (it stays open while there's a search in it).
+$("searchbtn").addEventListener("click", () => {
+  const open = document.body.classList.toggle("search-open");
+  $("searchbtn").setAttribute("aria-expanded", String(open));
+  if (open) $("search").focus();
+  else if (S.q) { S.q = $("search").value = ""; route(); }
 });
 // Phones: the sidebar opens and closes with the menu button.
 $("menu").addEventListener("click", () => {

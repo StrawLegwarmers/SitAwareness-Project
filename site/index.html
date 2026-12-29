@@ -47,6 +47,10 @@
       </div>
       <div id="calendar" class="calendar" role="dialog" aria-label="Choose a day or several days" hidden></div>
       <input type="search" id="search" placeholder="Search stories and headlines" aria-label="Search">
+      <!-- On phones the search box opens from this button. -->
+      <button type="button" id="searchbtn" class="icon search-btn" aria-label="Search" aria-expanded="false" aria-controls="search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0-14 0M21 21l-6-6"/></svg>
+      </button>
       <button type="button" id="theme" class="icon" aria-label="Switch light or dark mode">&#9680;</button>
     </div>
   </header>

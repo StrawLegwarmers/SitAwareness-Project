@@ -11,6 +11,8 @@ an AI. GitHub Pages publishes it; locally, `python -m http.server --directory si
   themselves say what's new; a small red dot on Sources means some feeds are failing. At the foot:
   when the brief was built, sources read and sentences removed by the checks. On a phone the sidebar
   opens from the menu button.
+- **On a phone** the search box opens from a button, the "on this page" buttons are one row to swipe,
+  and each rate shows its date and source under its name.
 - **Top bar**: the title (a radar that keeps sweeping, and letters that decode once when the site
   opens), the date or range, search, and light/dark mode.
 - **Pages** come from `pages:` in each `site.yaml` ([configuration](configuration.md#siteyaml)).
@@ -19,7 +21,8 @@ an AI. GitHub Pages publishes it; locally, `python -m http.server --directory si
 
 Each card shows, top to bottom:
 
-- for a story running since before the period, its **wider story** in a small box; clicking it
+- for a story running since before the period, its **wider story** in a small box, unless the headline
+  already says the same; clicking it
   opens the earlier reporting (see [stories](stories.md#titles-the-latest-headline-under-its-wider-story));
 - its **title**, the day's lead headline (hover to see whose), with the **status** in the corner:
   New (green), Updated with new facts (blue), More coverage (more outlets, no new facts) or Still tracked;
@@ -32,12 +35,21 @@ Each card shows, top to bottom:
   wider story, reports and headlines as plain text, every sentence with its link, ready to paste.
 
 Countries aren't repeated on the card: the page, the region and the headline already say where.
-Labels (the page line, sidebar headings, the wider-story tag) use IBM Plex Sans, stored with the site.
+All text uses IBM Plex Sans, stored with the site, in six sizes set at the top of `style.css`. Scripts
+it doesn't cover (Arabic, Cyrillic, Chinese) use the reader's own system font.
+
+**No story twice.** The brief pages open with the five most reported stories as the BLUF. Below it the
+Overview shows the next six ("Also widely reported"); the Cyber and Markets briefs go straight to all
+their stories. A BLUF title opens its story, on the page of its region if it isn't on this one.
+
+**Region pages** give a country its own section when a story about it has new reporting: the first six
+cards (three on a phone, twelve lines in the list), the rest under "Show more". The other countries
+share one list at the end, one line each, which opens their headlines and the stories still tracked.
 
 Opinion and analysis pieces are listed separately with their outlet's label.
 
-**Cards / List** at the top of each page switches to a compact list (one line per story, details on
-demand). The choice is remembered.
+**Cards / List** at the top of each page switches to a list (one line per story: status, headline,
+sources; click it for the reports). The choice is remembered.
 
 **Collection and checks** (Overview, Cyber brief) shows the run's numbers: articles collected, events
 reported by two or more outlets, groups checked by the AI, stories with new reports, reports kept and
@@ -52,6 +64,11 @@ device starts empty.
   place. The page collects every story and headline that mentions them, on both sites, and cards
   everywhere carry a marker. A word matches at the start of a word: "Iran" finds "Iranian" but not
   "Tirana".
+
+## Sources page
+
+Failing feeds are listed first and open; the long lists (quiet, working, disabled) start folded. A
+filter finds sources by name, place or address, and a menu keeps one section only.
 
 ## Links to one story
 

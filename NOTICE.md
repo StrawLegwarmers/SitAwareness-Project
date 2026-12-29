@@ -39,7 +39,7 @@ on anything.
 
 ### IBM Plex Sans
 
-The label typeface in `site/assets/fonts/` is IBM Plex Sans, Copyright 2019 IBM Corp., licensed under
+The typeface in `site/assets/fonts/` is IBM Plex Sans, Copyright 2019 IBM Corp., licensed under
 the SIL Open Font License, Version 1.1 (full text in `site/assets/fonts/IBM-Plex-Sans-OFL.txt`).
 
 ### Tabler Icons

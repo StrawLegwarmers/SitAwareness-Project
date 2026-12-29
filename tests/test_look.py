@@ -40,3 +40,29 @@ def test_the_card_footer_stays_on_one_line_and_uses_region_codes():
     assert {g["id"]: g["short"] for g in groups} == {"namerica": "NA", "latam": "LATAM", "europe": "EU", "mena": "MENA",
                                                      "africa": "AFR", "asia": "APAC", "global": "GLOBAL"}
     assert "g.short || g.name" in JS
+
+
+# ── Update 17: less repetition, shorter pages ──
+
+def test_no_story_is_shown_twice_on_a_brief():
+    top = JS.split("  top(day, P) {")[1].split("\n  },")[0]
+    assert "day.bluf" in top and "!said.has(s.id)" in top                   # the BLUF's stories aren't repeated below it
+    assert 'page.show.includes("stories") ? page.show.filter((b) => b !== "top")' in JS
+    assert "today.slice(2).map" in JS                                       # an opened card doesn't repeat its first two reports
+
+
+def test_text_uses_the_six_sizes_and_no_capitals():
+    root, rules = CSS.split("* { box-sizing", 1)
+    assert len(re.findall(r"--t-\w+: \d+px", root)) == 6
+    assert not re.findall(r"font(?:-size)?:[^;}]*?\d+px", rules.replace("--t-2xl: 22px", "")), "use a --t-... size"
+    assert "text-transform: uppercase" not in CSS
+    assert not re.search(r'class="kicker">[A-Z]{3,}', JS)
+
+
+def test_cards_are_never_faded():
+    assert not re.search(r"\.card\.\w+ \{ opacity", CSS)                    # faded text fell below the contrast minimum
+
+
+def test_wider_story_bar_is_not_orange_and_the_box_goes_when_the_headline_says_it():
+    assert "border-left: 3px solid var(--quote)" in CSS.split(".wider {")[1].split("}")[0]
+    assert "!sameAsTitle(s.label, s.title)" in JS
