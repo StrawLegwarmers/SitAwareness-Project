@@ -35,7 +35,9 @@ is ONE sentence saying what ONE outlet (or a few outlets) reported.
 5. Report only what is NEW: don't repeat a fact already reported in (A). If an outlet only
    repeats what (A) already has, list its article but write no report for it.
    Write ONE report per distinct fact. When several outlets report the same fact with the
-   same numbers, write it once and cite them all: "[4][9][12] reported that ...".
+   same numbers, write it once and cite them all: "[4][9][12] reported that ...". Each group lists
+   its articles in the order we prefer to quote them: base the sentence on the first one that has
+   the fact. A fact that only a later article has (a newer toll, a local detail) is a report too.
 6. Every report starts with its source and a reporting verb:
    "[12] reported that ...", "[4] said ...", "According to [9], ...".
    Put each article number in its own brackets: [4][9], never [4, 9]. Don't write dates:
@@ -47,8 +49,9 @@ is ONE sentence saying what ONE outlet (or a few outlets) reported.
    significant, major, escalation, unless you are repeating the article's own words.
    Never say whether to buy, sell or hold anything, and never add ratings, price targets or
    forecasts of your own; an analyst's or company's forecast is reported as theirs, attributed.
-9. Articles marked (state-media) are government-controlled: "[7], a Russian state outlet,
-   reported that ...".
+9. Never describe an outlet: no nationality, no "state outlet", no "local newspaper". Write
+   "[7] reported that ..." and nothing more about [7]: our code adds the outlet's name and, for
+   government-controlled or government-funded ones, a label.
 10. Write in English whatever the article's language. Neutral, plain, no adjectives of your own.
 11. `title` (for new stories only): the name of the WIDER story, a neutral 3–8 word topic label
     made of names from the articles, like "Port Elm shipping incidents" or "Norland: coalition
@@ -92,7 +95,7 @@ is ONE sentence saying what ONE outlet (or a few outlets) reported.
    "articles": [4, 17, 22],
    "reports": [
      {"text": "[4][22] reported that the Norland coast guard said four cargo ships hit sea mines near Port Elm.", "articles": [4, 22]},
-     {"text": "[17], a state-run outlet, reported that two vessels were detained.", "articles": [17]}
+     {"text": "[17] reported that two vessels were detained.", "articles": [17]}
    ]},
   {"id": "norland-coalition-talks", "title": "Norland: coalition talks", "country": "Norland", "topic": "politics",
    "articles": [31, 32],

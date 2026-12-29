@@ -227,7 +227,7 @@ function groupName(day, id) {
 }
 
 function headlineItem(a) {
-  const tag = a.type === "state-media" ? ` · <span class="state-tag">state media</span>` : "";
+  const tag = a.label || a.type === "state-media" ? ` · <span class="state-tag">${esc(a.label || "state media")}</span>` : "";
   return `<li>${kindTag(a)}${ext(a.url, esc(a.title))}
     <span class="src">· ${esc(a.outlet)} · ${fmtTime(a.published)}${tag}</span></li>`;
 }
@@ -237,7 +237,7 @@ function reportLine(r, P) {
   const text = r.published ? md(r.text) : (P.multi ? `<span class="muted">${esc(r.date.slice(5))}:</span> ` : "") + md(r.text);
   const also = (r.also || []).filter((x) => x.outlet);
   return `<li>${text}${also.length ? ` <span class="also">Also reported by ${also.map((x) =>
-    `${ext(x.url, esc(x.outlet))}${x.published ? ` <span class="muted">(${esc(fmtDM(x.published.slice(0, 10)))})</span>` : ""}`).join(", ")}</span>` : ""}</li>`;
+    `${ext(x.url, esc(x.outlet))}${x.label ? ` (${esc(x.label)})` : ""}${x.published ? ` <span class="muted">(${esc(fmtDM(x.published.slice(0, 10)))})</span>` : ""}`).join(", ")}</span>` : ""}</li>`;
 }
 
 const regionLabel = (day, r) => (r === "global" ? "international outlets" : groupName(day, r));
@@ -367,7 +367,7 @@ function storyText(s, day) {
   lines.push("");
   for (const r of (reps.length ? reps : s.reports.slice(0, 3))) {
     lines.push(`- ${plain(r.text)}`);
-    for (const x of r.also || []) lines.push(`  Also reported by ${x.outlet} <${x.url}>`);
+    for (const x of r.also || []) lines.push(`  Also reported by ${x.outlet}${x.label ? ` (${x.label})` : ""} <${x.url}>`);
   }
   lines.push("", "Sources:");
   for (const a of s.articles.slice(0, 12)) lines.push(`- ${a.outlet}: ${a.title} <${a.url}>`);
@@ -1246,7 +1246,7 @@ function renderSources(data, q) {
       `<option value="${s}"${S.srcSite === s ? " selected" : ""}>${esc(S.index.sites[s].label)}</option>`).join("")}</select></div><div id="srclist"></div>`;
   view.innerHTML = h;
   const row = (x) => {
-    const where = [S.index.sites[x.site] ? S.index.sites[x.site].label : x.site, x.where, x.type, x.lang].filter(Boolean).map(esc).join(" · ");
+    const where = [S.index.sites[x.site] ? S.index.sites[x.site].label : x.site, x.where, x.type, x.lang, x.tier ? `tier ${x.tier}` : ""].filter(Boolean).map(esc).join(" · ");
     const health = x.status === "failing" ? `<span class="state-tag">${esc(x.error || "error")}</span> · failed ${plural(x.fails, "run")} in a row${x.last_ok ? ` · last worked ${esc(fmtTime(x.last_ok))}` : ""}`
       : x.status === "disabled" || x.status === "no feed" ? esc(x.note || "") : `${plural(x.articles_7d, "article")} in 7 days${x.newest ? ` · newest ${esc(fmtTime(x.newest))}` : ""}`;
     const act = x.status === "disabled" ? "Enable" : x.status === "no feed" ? "" : "Disable";
@@ -1388,13 +1388,15 @@ function mergeDays(days, from, to) {
              status: s.first_seen >= from ? "new" : reps.length ? "updated" : s.last_updated >= from ? "covered" : "unchanged",
              outlets_period: count, articles_period: arts.length, single_source: count === 1,
              reach: regions.size || s.reach || 0, regions: regions.size ? [...regions].sort() : s.regions,
-             state_media_only: arts.length > 0 && arts.every((a) => a.type === "state-media") };
+             major: told.some(([x]) => x.major), state_media_only: arts.length > 0 && arts.every((a) => a.type === "state-media") };
   }).filter((s) => tracked.has(s.id) || s.last_updated >= from)
     .sort((a, b) => (b.reach || 0) - (a.reach || 0) || (b.outlets_period || 0) - (a.outlets_period || 0)
       || (b.articles_period || 0) - (a.articles_period || 0) || (b.article_count || 0) - (a.article_count || 0));
   const active = stories.filter(fresh);
   const worldwide = last.worldwide ? stories.filter((s) => live(s) && (s.reach || 0) >= 3).slice(0, 12).map((s) => s.id) : undefined;
-  const bluf = active.slice(0, 5).map((s) => {
+  // As in the daily files: first the stories a news agency or major outlet reported (last.site cyber: no tiers).
+  const major = (s) => last.site !== "cyber" && !!s.major;
+  const bluf = [...active.filter(major), ...active.filter((s) => !major(s))].slice(0, 5).map((s) => {
     const r = s.reports.find((r) => r.date >= from);
     if (r) return { story: s.id, title: s.title, text: r.text, kind: "report" };
     const a = s.articles[0];

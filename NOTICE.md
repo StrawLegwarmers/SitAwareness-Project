@@ -37,6 +37,13 @@ on anything.
 
 ## Third-party software
 
+### Source tiers
+
+`config/source_tiers.yaml` was informed by the State Media Monitor Global Dataset 2026 (Dragomir, M., Media and
+Journalism Research Center, https://doi.org/10.5281/zenodo.23863495, CC BY 4.0) and by the World Press Freedom
+Index 2026 (Reporters Without Borders / RSF.org). The tiers are this project's own judgement; neither
+organisation made or endorsed them, and none of their data is reproduced.
+
 ### IBM Plex Sans
 
 The typeface in `site/assets/fonts/` is IBM Plex Sans, Copyright 2019 IBM Corp., licensed under

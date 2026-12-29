@@ -62,6 +62,7 @@ from functools import lru_cache
 
 import countries as gazetteer
 import guardrails
+import tiers
 from config import CONFIG, load_site
 
 # Tuned on a labelled day (pipeline/evaluate_grouping.py, tests/data/grouping_day.json.gz):
@@ -455,6 +456,7 @@ WIRE_TAG = re.compile(r"^\s*(?:\((?:urgent|lead|\d\w\w lead|yonhap[^)]*)\)|"
                       r"(?:breaking(?: news)?|exclusive|urgent|just in|alert|update(?:\s*\d+)?)\s*[:|–-])\s*", re.I)
 LEAD_MIN_ARTICLES = 3   # a day needs this many articles in a story before a headline can become its title
 LEAD_SUPPORT = 0.4      # ...and the headline must match this share of the day's other outlets (at least 2)
+LEAD_NEAR = 0.8        # a higher tier's headline wins if it matches at least this share of what the best one matches
 NAME_SUPPORT = 0.25     # a wider-story name is shown while it fits this share of the day's headlines
 NAME_COUNTRIES = 5      # ...and from this many headlines on, while the countries it names are among theirs
 
@@ -475,8 +477,9 @@ def title_candidates(articles: list[dict]) -> list[dict]:
 def lead_headline(idx: Index, articles: list[dict], site: str = "geo") -> tuple[dict | None, int, int]:
     """
     The real headline that best represents these articles (one day of a story's coverage): the
-    English headline that matches the most OTHER outlets' headlines (pair_related), wires and
-    international outlets first on a tie, then the one closest to a normal headline length. A state
+    English headline that matches the most OTHER outlets' headlines (pair_related). Among those that
+    match nearly as many (LEAD_NEAR), the highest source tier's (tiers.py), then the one that matches most,
+    then the one closest to a normal headline length. A state
     outlet's headline is used only when no other outlet's headline qualifies.
     Returns (article or None, outlets backing it, outlets that could). None when the day has fewer
     than LEAD_MIN_ARTICLES articles, or no headline is backed by LEAD_SUPPORT of the other outlets:
@@ -487,15 +490,16 @@ def lead_headline(idx: Index, articles: list[dict], site: str = "geo") -> tuple[
     g = gazetteer.load(site)
     pubs = {publisher_of(a) for a in articles}
     candidates = title_candidates(articles)
-    best, best_key, best_backing = None, None, 0
+    scored = []
     for a in candidates:
         backing = {publisher_of(b) for b in articles if b is not a and publisher_of(b) != publisher_of(a)
                    and pair_related(idx, a, b, g)}
-        key = (len(backing), a.get("type") in ("wire", "international"), -abs(len(a["title"]) - 80), a["title"])
-        if best_key is None or key > best_key:
-            best, best_key, best_backing = a, key, len(backing)
+        scored.append((len(backing), a))
     others = len(pubs) - 1
     need = max(2, math.ceil(others * LEAD_SUPPORT))
+    top = max((k for k, _ in scored), default=0)
+    near = [(k, a) for k, a in scored if k >= max(min(need, top), top * LEAD_NEAR)]
+    best_backing, best = max(near, key=lambda x: (-tiers.of_article(x[1]), x[0], -abs(len(x[1]["title"]) - 80), x[1]["title"]), default=(0, None))
     return (best if best is not None and best_backing >= need else None), best_backing, others
 
 
@@ -528,7 +532,7 @@ def fitting_headline(idx: Index, story: dict, articles: list[dict]) -> dict | No
     best, best_key = None, None
     for a in title_candidates(articles):
         v = vector(idx, [(a["title"], a.get("lang"))])
-        key = (sum(similarity(v, x) for x in aim), a.get("type") in ("wire", "international"), a.get("published") or "", a["title"])
+        key = (round(sum(similarity(v, x) for x in aim), 1), -tiers.of_article(a), a.get("published") or "", a["title"])
         if key[0] > 0 and (best_key is None or key > best_key):
             best, best_key = a, key
     return best

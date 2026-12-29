@@ -45,6 +45,7 @@ import content
 import countries as gazetteer
 import guardrails
 import store
+import tiers
 from config import CONFIG, ROOT, load_ai, load_publishers, load_site, sites
 from llm import LLMError, ask_json
 from mentioned_dates import dates_in
@@ -258,11 +259,10 @@ def select_articles(conn, site: str, site_cfg: dict, since: str, ai: dict, only_
 
 def pick_shown(items: list[dict], k: int) -> tuple[list[dict], list[dict]]:
     """
-    Which of a group's articles the AI sees: one per outlet first (wire and international outlets,
+    Which of a group's articles the AI sees: one per outlet first (the higher source tiers, tiers.py,
     then English), then more. The rest are added to the story by code if they match closely.
     """
-    order = sorted(items, key=lambda a: (a.get("type") not in ("wire", "international"),
-                                         (a.get("lang") or "en") != "en", a.get("published") or ""))
+    order = sorted(items, key=lambda a: (tiers.of_article(a), (a.get("lang") or "en") != "en", a.get("published") or ""))
     first, seen = [], set()
     for a in order:
         if a["publisher"] not in seen:
@@ -406,8 +406,9 @@ def cite(text: str, refs: dict[int, dict]) -> str:
     """
     def repl(m):
         links = {}
-        for n in re.findall(r"\d+", m.group(0)):
-            a = refs.get(int(n))
+        numbers = [int(n) for n in re.findall(r"\d+", m.group(0))]
+        for n in sorted(numbers, key=lambda n: tiers.of_article(refs[n]) if n in refs else 9):
+            a = refs.get(n)
             name = publisher(a["outlet"]) if a else None
             if a and name not in links:                     # one link per publisher
                 links[name] = f"[{name}]({a['url']})"
@@ -434,7 +435,7 @@ def slugify(title: str, taken: set[str]) -> str:
 def checked_title(title: str, arts: list[dict]) -> tuple[str, str]:
     """
     A new story's title must be a neutral label built from the articles' own names.
-    If it fails, use a real headline instead (from a wire or international outlet if possible).
+    If it fails, use a real headline instead (from the highest source tier there is).
     Returns (title, reason it was replaced or "").
     """
     title = " ".join((title or "").split()[:10]).strip(" .")
@@ -442,7 +443,7 @@ def checked_title(title: str, arts: list[dict]) -> tuple[str, str]:
     ok, why = guardrails.check(probe, arts)
     if title and ok:
         return title, ""
-    best = sorted(arts, key=lambda a: a.get("type") not in ("wire", "international"))[0]
+    best = sorted(arts, key=tiers.of_article)[0]
     return best["title"][:100], why or "empty title"
 
 
@@ -587,6 +588,29 @@ def same_facts(new_text: str, old: dict, refs_outlets: set[str]) -> bool:
         return False
     outlet_names = {w for o in refs_outlets | set(old.get("outlets", [])) for w in o.split()}
     return not (guardrails.names_in(new_plain) - guardrails.names_in(old_plain) - outlet_names)
+
+
+def lead_with(old: dict, text: str, cited: list[int], refs: dict[int, dict], outlets: list[str], n: dict) -> bool:
+    """
+    Today's report `old` came from a lower source tier than the outlets now reporting the same facts: quote
+    those instead and list the first ones under "also reported by". Only when nothing is lost: every number
+    and name of the old sentence must be in the new one. True if they changed places.
+    """
+    new = {"text": cite(text, refs), "outlets": outlets}
+    if tiers.report_tier(new) >= tiers.report_tier(old):
+        return False
+    was, now = strip_links(tiers.plain(old["text"])), guardrails.CITE.sub(" ", text)
+    if guardrails.numbers_in(was) - guardrails.numbers_in(now) or guardrails.names_in(was) - guardrails.names_in(now):
+        return False
+    links = dict(tiers.LINK.findall(old["text"]))
+    when = {a["id"]: a for a in n["articles"]} | {a["id"]: a for a in refs.values()}
+    first = [{"outlet": o, "url": links[o], "published": min((when[i]["published"] for i in old["articles"] if i in when
+              and publisher(when[i]["outlet"]) == o), default=old.get("published")), "date": old["date"]}
+             for o in old.get("outlets", []) if o in links]
+    also = [x for x in first + old.get("also", []) if x["outlet"] not in outlets]
+    old.update(text=new["text"], outlets=outlets, articles=sorted({refs[k]["id"] for k in cited}),
+               published=min(refs[k]["published"] for k in cited), also=also)
+    return True
 
 
 def subject_hint(site: str, name: str, arts: list[dict]) -> str | None:
@@ -734,7 +758,7 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
         for r in item.get("reports") or []:
             if not isinstance(r, dict):
                 continue
-            text = (r.get("text") or "").strip()
+            text = tiers.undescribed((r.get("text") or "").strip())      # code labels the outlets, never the AI
             cited = [int(k) for k in re.findall(r"\d+", " ".join(guardrails.CITE.findall(text)))]
             if not cited:   # named the outlet instead of writing [n]? (see repair_citation)
                 pointed = [k for k in r.get("articles") or [] if isinstance(k, int) and k in refs] or nums
@@ -763,6 +787,10 @@ def apply_result(state: dict, site_cfg: dict, batch: dict, result: dict, today: 
                 continue
             # The same facts from another outlet: corroboration ("also reported by"), not a new report.
             same = next((old for old in new_reports + n["reports"] if same_facts(text, old, set(outlets))), None)
+            if same and same["date"] == today and lead_with(same, text, cited, refs, outlets, n):
+                counts["corroborated"] += 1            # a higher tier reported it too: it is quoted, the first one is "also"
+                corroborated = True
+                continue
             if same:
                 have = set(same.get("outlets", [])) | {x["outlet"] for x in same.get("also", [])}
                 added_outlet = False

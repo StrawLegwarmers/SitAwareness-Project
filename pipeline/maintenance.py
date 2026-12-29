@@ -50,6 +50,7 @@ from datetime import datetime, timezone
 from string import Template
 
 import cluster
+import tiers
 from config import CONFIG, load_site, sites
 from llm import LLMError, ask_json
 from narratives import (checked_title, home_group, load_state, note, publisher, save_audit, save_state, set_title, slugify,
@@ -123,9 +124,9 @@ def confirm(state: dict, found: dict[str, list[list[dict]]]) -> dict[str, set[st
 
 
 def best_headline(arts: list[dict], idx, site: str) -> dict:
-    """The headline that titles a split-off story: its lead headline, else a proper one, from a wire or international outlet if possible."""
+    """The headline that titles a split-off story: its lead headline, else a proper one, from the highest source tier."""
     lead, _, _ = cluster.lead_headline(idx, arts, site)
-    return lead or sorted(cluster.title_candidates(arts) or arts, key=lambda a: a.get("type") not in ("wire", "international"))[0]
+    return lead or sorted(cluster.title_candidates(arts) or arts, key=tiers.of_article)[0]
 
 
 def split_off(state: dict, site: str, found: dict[str, list[list[dict]]], today: str, audit: list[dict], idx) -> list[str]:

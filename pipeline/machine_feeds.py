@@ -99,7 +99,7 @@ def page_for(day: dict, story: dict) -> str:
 
 def also_html(r: dict) -> str:
     """ (also reported by AP, BBC): other outlets that reported the same facts, with links."""
-    links = [f'<a href="{html.escape(x["url"])}">{html.escape(x["outlet"])}</a>' for x in r.get("also") or [] if str(x.get("url", "")).startswith(("https://", "http://"))]
+    links = [f'<a href="{html.escape(x["url"])}">{html.escape(x["outlet"])}</a>{f" ({html.escape(x['label'])})" if x.get("label") else ""}' for x in r.get("also") or [] if str(x.get("url", "")).startswith(("https://", "http://"))]
     return f" (also reported by {', '.join(links)})" if links else ""
 
 

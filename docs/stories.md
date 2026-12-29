@@ -147,7 +147,7 @@ A story has two names:
   and espionage claims"), and kept. Code places the story by it, so it doesn't move region daily.
 - its **title**: each day, the real headline that best represents that day's coverage, picked by
   code (`cluster.lead_headline`): the English headline that matches the most other outlets'
-  headlines that day, wires and international outlets first on a tie, never a live blog, explainer
+  headlines that day (among those that match nearly as many, the highest [source tier](sources.md#source-tiers)'s), never a live blog, explainer
   or question, and never a state outlet's headline when another qualifies. It needs at least three
   articles that day and backing from at least 40% of the day's other outlets (two at least);
   otherwise the title is the headline that fits the story best among the day's, so a title is never
@@ -202,8 +202,9 @@ explicit dates within the two weeks before publication count; weekday names are 
 Numbers are compared as values: "15,000" matches "15 thousand", "15 mil" or Turkish "15 bin";
 "$6.3bn" matches "6.3 billion"; for an article in another language, small numbers written as words
 count too (Russian "две машины" backs "two cars"). Countries match across languages and forms:
-"Chinese" is backed by "China", "Spain" by "España". The description of a state outlet that the
-prompt asks for ("[7], a Russian state outlet, reported...") is not checked as content.
+"Chinese" is backed by "China", "Spain" by "España". The AI is told never to describe an outlet; if it
+does ("[7], a state outlet, reported..."), code removes the words. Labels such as "(Russian state
+media)" come from `config/source_tiers.yaml` and are added by code when the page is written.
 
 The AI writes `[12]`; code replaces it with a link to article 12's outlet. **The AI never writes a
 web address.** When the AI names an outlet instead of a number, code adds the number only if that
@@ -283,8 +284,10 @@ placement says (see [geography](geography.md)). An old rule does nothing once th
 - **Reach** (Geopolitical): how many source regions' outlets reported the story (of seven: six
   regions plus international outlets). Shown on each card as "6 regions".
 - **Most reported** and the **BLUF** (bottom line up front) are the five stories with new reports
-  that have the widest reach, then the most outlets. Each BLUF line is the checked report that says
-  most of what the story's title says, or a real headline if none passed the checks. No new text is written for the BLUF.
+  that have the widest reach, then the most outlets; stories that a news agency or major outlet
+  reported go first in the BLUF (not on Cyber). Each BLUF line is a checked report close to the
+  story's title, from the highest [source tier](sources.md#source-tiers) that has one; if only tiers 4 and 5 do, a
+  major outlet's headline that close, marked as a headline; or a real headline if none passed the checks. No new text is written for the BLUF.
 - **Reported worldwide** (the Global page): up to 12 stories with coverage from at least three
   regions, widest reach first. They also stay on the page of the region they are about.
 - **Flags**: *single source* (one outlet) and *state media only* (every source is government-run).

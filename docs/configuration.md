@@ -99,6 +99,7 @@ A shared `concern` word list, then each industry's `topic`, `also_concern`, `exc
 | `prompts/duplicates.md` | The AI's instructions for the "same event?" check after each run |
 | `prompts/labels.md` | The AI's instructions for proposing wider-story names (Maintenance) |
 | `publishers.yaml` | Feeds that belong to one organisation, so they count as one outlet |
+| `source_tiers.yaml` | Which outlets are quoted first, and the labels after their names ([sources](sources.md#source-tiers)) |
 | `content_types.yaml` | How opinion, analysis and off-topic sections (sport, entertainment) are recognised: RSS categories, address folders, headline markers, source types; and `story_terms`, words that stop the AI from creating an entertainment or sport story |
 | `feeds.yaml` | Which machine feeds to write, how many days they cover, which indicator types to include |
 

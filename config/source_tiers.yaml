@@ -1,0 +1,88 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Source tiers: which outlet is quoted FIRST when several report the same thing.
+#
+# Tiers only set an order. No outlet is dropped, hidden or counted less because of its tier.
+# pipeline/tiers.py applies them; docs/sources.md ("Source tiers") explains how.
+#
+#   1  news agencies
+#   2  major international outlets
+#   3  independent national, local and specialist press, and official bodies (everything not listed here)
+#   4  limited editorial independence, or an advocacy outlet
+#   5  government-controlled media: every source with "type: state-media" in sources.yaml
+#
+# Use publisher names (config/publishers.yaml): "BBC", not "BBC Africa".
+#
+# How they were set: an editorial judgement, informed by who controls the outlet. References:
+#   State Media Monitor Global Dataset 2026 (Dragomir, M., Media and Journalism Research Center,
+#     https://doi.org/10.5281/zenodo.23863495, CC BY 4.0)
+#   World Press Freedom Index 2026 (Reporters Without Borders / RSF.org)
+# A country's press freedom alone never decides a tier: independent outlets work in unfree countries.
+# ─────────────────────────────────────────────────────────────────────────────
+
+# How many hours of being newer make up for one tier. A local outlet's 21:00 death toll goes
+# above a major outlet's 08:00 one; within these hours, the higher tier goes first.
+hours_per_tier: 12
+
+tiers:
+  1: [Reuters, Associated Press, AFP]
+  2: [BBC, CNN, New York Times, The Guardian, DW, France 24, RFI, Al Jazeera, Politico, NPR World, CBC News, ABC Australia,
+      Sky News World, The Economist International, The Independent World, The Telegraph, Le Monde, Der Spiegel International,
+      El País, Nikkei Asia, Euronews,
+      Bloomberg, Financial Times, Wall Street Journal, CNBC, The Economist]     # Markets
+  4: [Yeni Şafak (English), Daily Sabah, Sabah, Politika, Al-Watan (Syria), The National, Asharq News, Sada El Balad, Echorouk,
+      La Presse (Tunisia), Le Soleil (Senegal), Felesteen, Middle East Monitor]
+
+# What the site writes after an outlet's name: "Al Jazeera (Qatari state-funded) reported that ...".
+# Written by code from this list, never by the AI. State media not listed here get "state media".
+labels:
+  Al Jazeera: Qatari state-funded
+  RFE/RL: US government-funded
+  RFA China: US government-funded
+  Ukrinform: Ukrainian state agency
+  TASS: Russian state media
+  RT: Russian state media
+  RIA Novosti: Russian state media
+  Sputnik: Russian state media
+  Anadolu Agency: Turkish state media
+  TRT World: Turkish state media
+  IRNA English: Iranian state media
+  Tehran Times: Iranian state media
+  Mehr News: Iranian state media
+  CGTN: Chinese state media
+  China News Service: Chinese state media
+  RTHK Local: Hong Kong government broadcaster
+  AMAP (Mali): Malian state media
+  ANP (Niger): Nigerien state media
+  Radio Mogadishu: Somali state media
+  teleSUR English: Venezuelan state media
+  Egemen Qazaqstan: Kazakh state media
+  Global New Light of Myanmar: Myanmar state media
+  ArmyInform (Ukraine MoD): Ukrainian Ministry of Defence
+  Antara: Indonesian state media
+
+# An outlet's home country (ids from config/geo/countries.yaml), where its funding could matter most.
+# A report that names this country never leads on its word: the outlet counts as tier 4 for it.
+not_first_on:
+  Al Jazeera: qatar
+
+# State media reporting what its OWN government says ("TASS: the Kremlin said ...") is the source
+# closest to that statement: such a report counts as tier 3, still after agencies and major outlets.
+own_government:
+  TASS: russia
+  RT: russia
+  RIA Novosti: russia
+  Sputnik: russia
+  Anadolu Agency: turkey
+  TRT World: turkey
+  IRNA English: iran
+  Tehran Times: iran
+  Mehr News: iran
+  CGTN: china
+  China News Service: china
+  AMAP (Mali): mali
+  ANP (Niger): niger
+  Radio Mogadishu: somalia
+  teleSUR English: venezuela
+  Egemen Qazaqstan: kazakhstan
+  Global New Light of Myanmar: myanmar
+  ArmyInform (Ukraine MoD): ukraine

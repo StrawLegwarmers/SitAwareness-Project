@@ -36,9 +36,11 @@ from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 import actors
+import cluster
 import content
 import countries as gazetteer
 import store
+import tiers
 from config import CONFIG, ROOT, load_site, load_sources, load_yaml, sites
 from cyber_data import NEWS as CYBER_NEWS
 from cyber_data import OUT as CYBER_DATA
@@ -53,6 +55,7 @@ SITE = ROOT / "site"
 DATA = SITE / "data"
 TOP_N = 5          # "Most reported today"
 BLUF_N = 5         # bullets in the BLUF
+BLUF_NEAR = 0.5    # ...each quoting the highest tier whose report says at least this share of what the closest one says of the title
 WORLDWIDE_N = 12   # Global page: stories reported in the most regions
 WORLDWIDE_MIN = 3  # ...by outlets from at least this many regions
 HEADLINES_N = 40   # per headline list on the cyber page
@@ -94,13 +97,20 @@ def short_date(iso: str | None) -> str:
 
 
 def dated(text: str, published: str | None) -> str:
-    """'[Reuters](...) reported that ...' -> 'On 12 Nov 2026, [Reuters](...) reported that ...'. Code, not AI."""
+    """'[Reuters](...) reported that ...' -> 'On 12 Nov 2026, [Reuters](...) reported that ...'. Code, not AI. What the AI wrote about the outlet itself is left out."""
+    text = tiers.undescribed(text)
     when = short_date(published)
     if not when:
         return text
     if text.startswith("According to "):
         text = "according to " + text[len("According to "):]
     return f"On {when}, {text}"
+
+
+def with_label(outlet: str) -> dict:
+    """{"label": "Russian state media"} for an outlet that has one (config/source_tiers.yaml)."""
+    what = tiers.label(outlet)
+    return {"label": what} if what else {}
 
 
 def story_for_site(n: dict, start: str, kinds: dict[str, str], info: dict[str, dict] | None = None) -> dict:
@@ -148,12 +158,18 @@ def story_for_site(n: dict, start: str, kinds: dict[str, str], info: dict[str, d
         dates=[{"date": d, "outlets": len(p)} for d, p in sorted(mentioned.items())][-4:],
     )
     out["reports"] = []
-    for r in n.get("reports", []):
+    # The window's reports by source tier and time (tiers.in_order), then the earlier ones, newest first.
+    reports = [r if r.get("published") else r | {"published": min((published.get(i) or "" for i in r.get("articles", [])), default="")}
+               for r in n.get("reports", [])]
+    reports = tiers.in_order([r for r in reports if r["date"] >= start]) + [r for r in reports if r["date"] < start]
+    out["major"] = any(tiers.tier(o) <= 2 for o in outlets)          # a news agency or major outlet reported it
+    for r in reports:
         when = r.get("published") or min((published.get(i) or "" for i in r.get("articles", [])), default="") or r["date"]
         out["reports"].append({"date": r["date"], "published": when, "text": dated(r["text"], when),
                                "outlets": r.get("outlets", []),
-                               "also": [{k: x.get(k) for k in ("outlet", "url", "published", "date")} for x in r.get("also", [])]})
-    out["articles"] = [{k: a.get(k) for k in ("title", "outlet", "url", "published", "type", "lang", "added", "region")}
+                               "also": [{k: x.get(k) for k in ("outlet", "url", "published", "date")} | with_label(x["outlet"])
+                                        for x in sorted(r.get("also", []), key=lambda x: tiers.tier(x["outlet"]))]})
+    out["articles"] = [{k: a.get(k) for k in ("title", "outlet", "url", "published", "type", "lang", "added", "region")} | with_label(a["outlet"])
                        for a in n.get("articles", [])]
     if n.get("subject"):
         out["subject"] = n["subject"]
@@ -211,13 +227,30 @@ def bluf(stories: list[dict], start: str) -> list[dict]:
     the report that passed the guardrails and says most of what the title says (then the one most
     outlets confirmed, then the newest: the newest alone was often a side detail). If a story has no
     checked report, use a real headline instead. No new AI text is created here.
+
+    Stories that a news agency or major outlet reported come first (tiers 1 and 2), each part in its own
+    order. The quote comes from the highest tier with a report close to the title (BLUF_NEAR, and two of its
+    words at least); of that tier's reports, the closest to the title, then the newest. If only tiers 4 and 5
+    have a report but an agency or major outlet has a headline that close, its headline is shown, marked as one.
     """
     lines = []
-    for s in stories[:BLUF_N]:
-        todays = [r for r in s["reports"] if r["date"] >= start]   # newest first
+    for s in sorted(stories, key=lambda s: not s.get("major"))[:BLUF_N]:
+        todays = [r for r in s["reports"] if r["date"] >= start]   # by tier and time
         if todays:
             title = words(s["title"])
-            best = max(todays, key=lambda r: (len(title & words(r["text"])), len(r["outlets"]) + len(r["also"])))
+            shared = {id(r): len(title & words(r["text"])) for r in todays}
+            enough = min(max(shared.values()), max(2, max(shared.values()) * BLUF_NEAR))
+            best = min((r for r in todays if shared[id(r)] >= enough),
+                       key=lambda r: (tiers.report_tier(r), -shared[id(r)], todays.index(r)))
+            # Only state media or a limited outlet has a report, but an agency or major outlet has a headline: use that.
+            better = [a for a in s["articles"] if tiers.of_article(a) <= 2 and (a.get("added") or "") >= start
+                      and (a.get("lang") or "en") == "en" and not cluster.NOT_A_TITLE.search(a["title"])
+                      and len(title & words(a["title"])) >= max(2, len(title) * BLUF_NEAR)]
+            if tiers.report_tier(best) >= tiers.LIMITED and better:
+                a = min(better, key=lambda a: (tiers.of_article(a), -len(title & words(a["title"]))))
+                lines.append({"story": s["id"], "title": s["title"], "kind": "headline",
+                              "text": f"[{publisher(a['outlet'])}]({a['url']}): {a['title']}"})
+                continue
             lines.append({"story": s["id"], "title": s["title"], "text": best["text"], "kind": "report"})
         elif s["articles"]:
             a = s["articles"][0]
@@ -312,7 +345,7 @@ def export_site(site: str, conn, date: str) -> str:
         "generated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "groups": [{"id": g["id"], "name": g["name"]} | ({"short": g["short"]} if g.get("short") else {}) for g in cfg["groups"]],
         "pages": pages_for(cfg),
-        "bluf": bluf(active, start),
+        "bluf": bluf(active if site != "cyber" else [s | {"major": False} for s in active], start),    # tiers are for news, not security research
         "top": [s["id"] for s in active[:TOP_N]],
         "worldwide": worldwide(stories, site),
         "stories": [s for _, s, _ in split],
@@ -337,6 +370,11 @@ def export_site(site: str, conn, date: str) -> str:
                   "removed": (cov or {}).get("rejected", 0),        # AI sentences the guardrails rejected, all runs
                   "coverage": cov},
     }
+    # The outlets' labels go in last: "(Qatari state-funded)" must not count when code looks for the countries,
+    # names and words of a story.
+    for s in [*day["stories"], *more.values(), {"reports": day["bluf"]}]:
+        for r in s.get("reports") or []:
+            r["text"] = tiers.labelled(r["text"])
     path = DATA / site / f"{date}.json"
     write_json(path, day)
     write_json(DATA / site / "more" / f"{date}.json", more)
@@ -891,7 +929,7 @@ def write_sources(conn):
                       "failing" if st.get("fails_in_row") else "new" if not st else "quiet" if n == 0 else "ok")
             out.append({"site": site, "name": s["name"], "feed": s.get("feed") or s.get("site"),
                         "where": s.get("region") or s.get("section"), "type": s.get("type"), "lang": s.get("lang"),
-                        "kind": s.get("kind"), "status": status, "articles_7d": n, "newest": newest,
+                        "kind": s.get("kind"), "tier": tiers.tier(s["name"]) if site != "cyber" else None, "status": status, "articles_7d": n, "newest": newest,
                         "last_ok": st.get("last_ok"), "fails": st.get("fails_in_row") or 0,
                         "error": st.get("last_error"), "note": s.get("note")})
     write_json(DATA / "sources.json", {"generated": datetime.now(timezone.utc).isoformat(timespec="seconds"), "sources": out})

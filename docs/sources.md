@@ -27,6 +27,36 @@ for Cyber and 50 for Markets. A source is one line:
 Feeds from one organisation (an outlet's world, Europe and Africa feeds) are tied together in
 `config/publishers.yaml`, so they count as one outlet.
 
+## Source tiers
+
+`config/source_tiers.yaml` says who is quoted first when several outlets report the same thing:
+
+| Tier | Who |
+|---|---|
+| 1 | News agencies |
+| 2 | Major international outlets |
+| 3 | Independent national, local and specialist press, and official bodies: every outlet not listed |
+| 4 | Limited editorial independence, or an advocacy outlet |
+| 5 | Government-controlled media (`type: state-media`) |
+
+**Tiers only set an order.** No outlet is dropped or counted less. They decide which articles of a
+large group the AI reads, whose headline titles a story, whose report comes first, who is named first
+in a sentence, and which stories and quotes the BLUF prefers. The order is by code, never by the AI.
+
+- **Newer beats higher, with a margin**: each tier is worth `hours_per_tier` hours (12). A local
+  outlet's evening death toll goes above a major outlet's morning one.
+- **The same facts**: if a higher tier reports later that day what a lower one reported first, it is quoted
+  and the first is listed under "Also reported by", unless a number or name would be lost.
+- **State media** lead a story only when nobody else reported it. When they restate what their own government
+  said ("the Kremlin said"), they count as tier 3 (`own_government`).
+- **An outlet and its owner**: in reports that name the country funding it, an outlet in
+  `not_first_on` counts as tier 4.
+- **Labels** after an outlet's name ("Qatari state-funded", "US government-funded", "Russian state
+  media") are written by code from `labels`, never by the AI.
+
+The tiers are an editorial judgement about who controls an outlet, not a verdict on any article. To
+change one, move its publisher name in the file; the tests check that every name exists.
+
 ## Finding and testing feeds
 
 ```bash
