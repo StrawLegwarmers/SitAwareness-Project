@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 217,
-   "asked": 10,
+   "asked": 17,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 25,
-   "continuing": 10,
+   "calls": 3,
+   "candidates": 35,
+   "continuing": 18,
    "corroborated": 0,
    "date": "2026-12-29",
-   "dropped": 1,
+   "dropped": 2,
    "failed_calls": 0,
    "groups": 184,
-   "in_stories": 34,
-   "kept": 24,
+   "in_stories": 45,
+   "kept": 29,
    "merged": 0,
-   "new": 8,
-   "rejected": 0,
+   "new": 9,
+   "rejected": 1,
    "reported_by_2": 7,
-   "runs": 2,
-   "sent": 25,
+   "runs": 3,
+   "sent": 35,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1146,7 +1146,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-29T17:33:19+00:00"
+  "all": "2026-12-29T23:56:32+00:00"
  },
  "narratives": [
   {
@@ -5962,8 +5962,21 @@
    "topic": "security"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "c65cb974e09c2f0e",
+     "lang": "en",
+     "outlet": "Simple Flying",
+     "published": "2026-12-29T22:26:38+00:00",
+     "publisher": "Simple Flying",
+     "region": null,
+     "section": "aviation",
+     "title": "FAA Lifts Most Of Its Cuba Flight Ban, But Eastern Cuba Stays Off-Limits Until Wednesday",
+     "type": null,
+     "url": "https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/"
+    },
     {
      "added": "2026-12-29",
      "id": "bfa33aea54c66398",
@@ -6030,7 +6043,7 @@
      "url": "https://simpleflying.com/faa-shuts-cuban-airspace-us-airlines-f-35-strike-havana/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "faa-shuts-cuban-airspace-to-all",
@@ -6522,8 +6535,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "d1a8c34ea82b84d9",
+     "lang": "en",
+     "outlet": "The Stack",
+     "published": "2026-12-29T17:43:02+00:00",
+     "publisher": "The Stack",
+     "region": null,
+     "section": "news",
+     "title": "Ansible Galaxy remains down after attack that went unnoticed for 19 days",
+     "type": null,
+     "url": "https://www.thestack.technology/ansible-galaxy-remains-down-after-attack-that-went-unnoticed-for-19-days/"
+    },
     {
      "added": "2026-12-29",
      "id": "332e047665609c64",
@@ -6606,7 +6632,7 @@
      "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
     }
    ],
-   "articles_today": 6,
+   "articles_today": 7,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "ansible-galaxy-security-breach",
@@ -6614,8 +6640,20 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 6,
+   "outlets_today": 7,
    "reports": [
+    {
+     "articles": [
+      "d1a8c34ea82b84d9"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Stack"
+     ],
+     "published": "2026-12-29T17:43:02+00:00",
+     "text": "[The Stack](https://www.thestack.technology/ansible-galaxy-remains-down-after-attack-that-went-unnoticed-for-19-days/) reported that Ansible Galaxy remains down after an attack that went unnoticed for 19 days."
+    },
     {
      "articles": [
       "bb8c0999f89d502f"
@@ -6682,9 +6720,9 @@
    "status": "new",
    "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
    "title_from": {
-    "backing": 5,
+    "backing": 6,
     "date": "2026-12-29",
-    "of": 5,
+    "of": 6,
     "outlet": "Cybersecurity News",
     "url": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/"
    },
@@ -6880,8 +6918,73 @@
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 10,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "de7b00c1a4f6d4a7",
+     "lang": "en",
+     "outlet": "BankInfoSecurity",
+     "published": "2026-12-29T23:55:17+00:00",
+     "publisher": "BankInfoSecurity",
+     "region": null,
+     "section": "news",
+     "title": "Google Blocks Attempt to Steal Gemini AI Model Code",
+     "type": null,
+     "url": "https://www.bankinfosecurity.com/google-blocks-attempt-to-steal-gemini-ai-model-code-a-33840"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "355b094eaf1d74ca",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-29T21:11:23+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+     "type": null,
+     "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "7aa0c8e462b40fcf",
+     "lang": "en",
+     "outlet": "The Stack",
+     "published": "2026-12-29T18:32:13+00:00",
+     "publisher": "The Stack",
+     "region": null,
+     "section": "news",
+     "title": "Hackers make off with Google's Gemini model code in Christmas attack",
+     "type": null,
+     "url": "https://www.thestack.technology/hackers-make-off-with-googles-gemini-model-code-in-christmas-attack/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "978bce1af41b9196",
+     "lang": "en",
+     "outlet": "The Cyber Express",
+     "published": "2026-12-29T18:23:03+00:00",
+     "publisher": "The Cyber Express",
+     "region": null,
+     "section": "news",
+     "title": "Google Gemini Hacked: Code for Two AI Models Stolen Over Christmas",
+     "type": null,
+     "url": "https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "c99ec0c59ef90c36",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-29T17:58:28+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+     "type": null,
+     "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
+    },
     {
      "added": "2026-12-29",
      "dates": [
@@ -6916,6 +7019,32 @@
     },
     {
      "added": "2026-12-29",
+     "id": "2c7aa05ec0c8d102",
+     "lang": "fr",
+     "outlet": "Le Monde Informatique Sécurité",
+     "published": "2026-12-29T16:07:58+00:00",
+     "publisher": "Le Monde Informatique Sécurité",
+     "region": null,
+     "section": "news",
+     "title": "Google confirme le vol de code de deux modèles Gemini 4",
+     "type": null,
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/google-confirme-le-vol-de-code-de-deux-modeles-gemini-4"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "558df352fd3004df",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-29T15:45:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "Testing environment for two AI models penetrated by attacker, Google says",
+     "type": null,
+     "url": "https://therecord.media/google-gemini-cyberattack-ai"
+    },
+    {
+     "added": "2026-12-29",
      "id": "b0fbc4ba02645e1d",
      "lang": "en",
      "outlet": "BleepingComputer",
@@ -6928,7 +7057,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 10,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "google-gemini-model-code-breach",
@@ -6936,8 +7065,37 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 3,
+   "outlets_today": 10,
+   "previous_titles": [
+    "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+   ],
    "reports": [
+    {
+     "articles": [
+      "7aa0c8e462b40fcf",
+      "978bce1af41b9196"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Cyber Express",
+      "The Stack"
+     ],
+     "published": "2026-12-29T18:23:03+00:00",
+     "text": "[The Cyber Express](https://thecyberexpress.com/google-gemini-breach-hacker-steals-code/), [The Stack](https://www.thestack.technology/hackers-make-off-with-googles-gemini-model-code-in-christmas-attack/) reported that no customer data was taken in the attack on a Google test cloud."
+    },
+    {
+     "articles": [
+      "de7b00c1a4f6d4a7"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "BankInfoSecurity"
+     ],
+     "published": "2026-12-29T23:55:17+00:00",
+     "text": "[BankInfoSecurity](https://www.bankinfosecurity.com/google-blocks-attempt-to-steal-gemini-ai-model-code-a-33840) reported that Google's security team detected an attacker exploiting a vulnerability tied to an employee credential."
+    },
     {
      "articles": [
       "b0fbc4ba02645e1d"
@@ -6966,13 +7124,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
    "title_from": {
-    "backing": 2,
+    "backing": 9,
     "date": "2026-12-29",
-    "of": 2,
-    "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    "of": 9,
+    "outlet": "Security Affairs",
+    "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html"
    },
    "topic": "cyber"
   },
@@ -7170,10 +7328,81 @@
    "status": "new",
    "title": "Yale New Haven Health data breach settlement",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "0f4694acd9636f5e",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-29T19:17:32+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "70af6993421d11c0",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-29T07:50:25+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "bytedance-ui-tars-vulnerability",
+   "label": "ByteDance UI-TARS vulnerability",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "70af6993421d11c0"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-29T07:50:25+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html) reported that a maximum-severity security flaw impacting the open-source artificial intelligence agent ByteDance UI-TARS is under active exploitation in the wild."
+    },
+    {
+     "articles": [
+      "0f4694acd9636f5e"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-29T19:17:32+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/) reported that a critical vulnerability in ByteDance's open-source AI agent project is being exploited in attacks to execute commands without authentication."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "ByteDance UI-TARS vulnerability",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-29T17:33:29+00:00",
+ "updated": "2026-12-29T23:56:34+00:00",
  "version": 2
 }

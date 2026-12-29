@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 332,
-   "asked": 42,
+   "asked": 58,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 23,
-   "continuing": 17,
+   "calls": 3,
+   "candidates": 31,
+   "continuing": 21,
    "corroborated": 0,
    "date": "2026-12-29",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 285,
-   "in_stories": 28,
-   "kept": 15,
+   "in_stories": 41,
+   "kept": 25,
    "merged": 0,
-   "new": 4,
+   "new": 7,
    "rejected": 3,
    "reported_by_2": 7,
-   "runs": 2,
-   "sent": 23,
+   "runs": 3,
+   "sent": 31,
    "skipped": 2,
    "split_calls": 0,
-   "updated": 13,
+   "updated": 16,
    "waiting": 0
   },
   {
@@ -1146,7 +1146,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-29T17:35:52+00:00"
+  "all": "2026-12-29T23:57:35+00:00"
  },
  "narratives": [
   {
@@ -4972,8 +4972,34 @@
    "topic": "economy"
   },
   {
-   "article_count": 16,
+   "article_count": 18,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "2ec2189273c8d3f5",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-29T20:48:51+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Oil Falls as Middle East Crude Flows Hold",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/?rss=true"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "3f13426d2caf93d4",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-29T20:47:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Settles Lower as Oil Flows Continue to Offset Middle East Tensions",
+     "type": "international",
+     "url": "https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-29",
      "id": "70f8995b4c86952e",
@@ -5183,7 +5209,7 @@
      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "oil-prices-rise-as-middle-east",
@@ -5191,11 +5217,35 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 1,
+   "outlets_today": 3,
    "previous_titles": [
     "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast"
    ],
    "reports": [
+    {
+     "articles": [
+      "3f13426d2caf93d4"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-29T20:47:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/world/middle-east/oil-futures-little-changed-as-market-weighs-iran-cuba-events-a5b275ba?mod=pls_whats_news_us_business_f) reported that oil futures fell as continued oil flows out of the Persian Gulf tempered concerns about Iran's attacks on shipping and rejection of direct talks with the U.S."
+    },
+    {
+     "articles": [
+      "2ec2189273c8d3f5"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Rigzone"
+     ],
+     "published": "2026-12-29T20:48:51+00:00",
+     "text": "[Rigzone](https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/?rss=true) reported that oil fell below $90 as Middle Eastern crude flows remained robust despite vessel attacks."
+    },
     {
      "articles": [
       "70f8995b4c86952e"
@@ -5398,7 +5448,7 @@
      "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-prices-mixed-as-traders-weigh-middle-east-supply-risks-opec-meeting-c234598a?mod=pls_whats_news_us_business_f) reported that oil prices were mixed as traders weighed Middle East supply risks and an upcoming OPEC+ meeting."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "split_from": "crude-oil-weekly-price-movement",
    "state_media_only_today": false,
    "status": "updated",
@@ -6511,8 +6561,21 @@
    }
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "36f1c6c79bf03d51",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-29T22:20:55+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"
+    },
     {
      "added": "2026-12-28",
      "id": "fec7d5e3a4c1be32",
@@ -6553,16 +6616,31 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "asian-stocks-advance-on-tech-rebound",
    "label": "Asian Stocks Advance on Tech Rebound, Trade Truce: Markets Wrap",
    "label_fits": true,
-   "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 0,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap"
+   ],
    "reports": [
+    {
+     "articles": [
+      "36f1c6c79bf03d51"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-29T22:20:55+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates) reported that Asian stocks were poised to fall as concerns over potential US curbs on artificial intelligence model developers stoked fresh doubts about the market."
+    },
     {
      "articles": [
       "fec7d5e3a4c1be32"
@@ -6590,15 +6668,15 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates), [ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms) reported that Asian stocks advanced on a U.S. tech rebound and the trade truce extension."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "split_from": "asian-stocks-open-higher",
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
+   "status": "updated",
+   "title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
    "title_from": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "outlet": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates"
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates"
    }
   },
   {
@@ -7176,8 +7254,21 @@
    "topic": "infrastructure"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "beaede7a4d944399",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-29T22:01:01+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907"
+    },
     {
      "added": "2026-12-28",
      "id": "52cea2090ebde01a",
@@ -7205,16 +7296,28 @@
      "url": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "cuban-airspace-flight-restrictions",
    "label": "Cuban airspace flight restrictions",
    "label_fits": true,
-   "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 0,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "beaede7a4d944399"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-29T22:01:01+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907) reported that the FAA eased Cuba airspace restrictions for US airlines after military strikes."
+    },
     {
      "articles": [
       "793a046cd31bb6af"
@@ -7240,10 +7343,15 @@
      "text": "[Investing.com](https://www.investing.com/news/stock-market-news/skies-over-cuba-empty-after-us-strikes-airspace-bans-5104482) reported that US strikes and Cuban airspace bans raised fears of regional flight delays."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Cuban airspace flight restrictions",
+   "status": "updated",
+   "title": "FAA eases Cuba airspace restrictions for US airlines after military strikes",
+   "title_from": {
+    "date": "2026-12-29",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/miami-airport-flags-caribbean-travel-disruption-following-us-attacks-on-cuba-5105907"
+   },
    "topic": "infrastructure"
   },
   {
@@ -7511,10 +7619,269 @@
    "status": "new",
    "title": "Poundstretcher administration proceedings",
    "topic": "business"
+  },
+  {
+   "article_count": 5,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "5b1c28bac7783786",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-29T23:20:35+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "AI CEOs set to face off with Congress. Why more safety rules could help Big Tech",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=37311e4f-e732-4261-8bb2-7dcbad494daf&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "307569af50c84fde",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-29T23:11:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "a27444bd9ee76720",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-29T22:54:45+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/us-house-panel-sets-february-hearing-with-leading-ai-executives-5106260"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "45c8c2bff7bf0823",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-29T18:15:47+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+     "type": "international",
+     "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "32eaeab59677446a",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-29T16:12:58+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+    }
+   ],
+   "articles_today": 5,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "us-congress-ai-safety-hearings",
+   "label": "US Congress AI safety hearings",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 4,
+   "reports": [
+    {
+     "articles": [
+      "45c8c2bff7bf0823"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-29T18:15:47+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1) reported that Elon Musk, Mark Zuckerberg, and leaders of OpenAI, Anthropic, and Google will appear before the new Congress on February 9 for the first big hearing on AI safety."
+    },
+    {
+     "articles": [
+      "307569af50c84fde"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2026-12-29T23:11:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories) reported that some experts see the coming hearings as political theater, while others say new AI safety regulations could benefit Big Tech by raising costs for rivals."
+    },
+    {
+     "articles": [
+      "32eaeab59677446a"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-29T16:12:58+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html) reported that incoming House Energy and Commerce Chair Frank Pallone announced that leading frontier AI CEOs would testify before his committee in February."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-29",
+    "of": 3,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+   },
+   "topic": "technology-policy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "8af9a4d5aefc0fff",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-29T17:26:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Soybeans Climb After China Scoops Up Cargoes to Near US Pledge",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "cabc4aa59f2d61ae",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-29T12:53:48+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "us-soybean-exports-to-china",
+   "label": "US soybean exports to China",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "cabc4aa59f2d61ae"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-29T12:53:48+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/29/china-reportedly-scoops-up-us-soybeans-nears-25-million-ton-purchase-target.html) reported that China bought more than 700,000 metric tons of U.S. soybeans overnight, bringing Beijing closer to fulfilling its annual commitment of 25 million tons."
+    },
+    {
+     "articles": [
+      "8af9a4d5aefc0fff"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-29T17:26:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-29/soybeans-climb-after-china-scoops-up-cargoes-to-near-us-pledge) reported that soybeans edged higher after top importer China reportedly snatched up US cargoes following an easing in prices."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "US soybean exports to China",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "e53e7196ad908141",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-29T21:54:16+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Moderna avoids $1.3 billion payout in COVID vaccine patent case",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/moderna-wins-us-appeal-avoids-13-billion-payment-in-arbutus-patent-settlement-5106243"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "b0caf009128860c5",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-29T17:05:27+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "moderna-patent-appeal-ruling",
+   "label": "Moderna patent appeal ruling",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b0caf009128860c5"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-29T17:05:27+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/29/moderna-wins-us-appeal-in-arbutus-patent-settlement.html) reported that Moderna won a U.S. appeal and avoided a $1.3 billion payment after the U.S. Court of Appeals for the Federal Circuit overturned a Delaware federal court's decision."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Moderna patent appeal ruling",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-29T17:36:32+00:00",
+ "updated": "2026-12-29T23:57:40+00:00",
  "version": 2
 }
