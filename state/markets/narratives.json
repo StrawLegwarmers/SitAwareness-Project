@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 332,
-   "asked": 22,
+   "asked": 42,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 13,
-   "continuing": 12,
+   "calls": 2,
+   "candidates": 23,
+   "continuing": 17,
    "corroborated": 0,
    "date": "2026-12-29",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 283,
-   "in_stories": 13,
-   "kept": 8,
+   "groups": 285,
+   "in_stories": 28,
+   "kept": 15,
    "merged": 0,
-   "new": 0,
-   "rejected": 1,
-   "reported_by_2": 4,
-   "runs": 1,
-   "sent": 13,
-   "skipped": 1,
+   "new": 4,
+   "rejected": 3,
+   "reported_by_2": 7,
+   "runs": 2,
+   "sent": 23,
+   "skipped": 2,
    "split_calls": 0,
-   "updated": 10,
+   "updated": 13,
    "waiting": 0
   },
   {
@@ -1146,7 +1146,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-29T07:42:20+00:00"
+  "all": "2026-12-29T17:35:52+00:00"
  },
  "narratives": [
   {
@@ -1650,8 +1650,21 @@
    "topic": "business"
   },
   {
-   "article_count": 7,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "3b934789df87fcb1",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2026-12-29T11:00:08+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "Hong Kong home prices fall for second straight month in November as rents hit record high",
+     "type": "regional",
+     "url": "https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high"
+    },
     {
      "added": "2026-12-29",
      "id": "eb50828d27149ade",
@@ -1744,7 +1757,7 @@
      "url": "https://www.bloomberg.com/news/videos/2026-12-18/hong-kong-finance-elite-snap-up-luxury-homes-video"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "hong-kong-luxury-property-market",
@@ -1752,13 +1765,25 @@
    "label_fits": false,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "previous_titles": [
     "Buyers more cautious as higher interest rates hit Hong Kong’s residential property market",
     "As new property taxes roll out in UK, Hong Kong and mainland investors face returns risks",
     "HSBC cracks down on property loans in Hong Kong"
    ],
    "reports": [
+    {
+     "articles": [
+      "3b934789df87fcb1"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "South China Morning Post"
+     ],
+     "published": "2026-12-29T11:00:08+00:00",
+     "text": "[South China Morning Post](https://www.scmp.com/business/article/3379675/hong-kong-home-prices-fall-second-straight-month-november-rents-hit-record-high) reported that Hong Kong home prices fell for a second month in November as borrowing costs and new supply impacted the market."
+    },
     {
      "articles": [
       "eb50828d27149ade"
@@ -1832,7 +1857,7 @@
      "text": "[South China Morning Post](https://www.scmp.com/business/markets/article/3378652/hong-kong-luxury-home-rents-rise-9-third-quarter-second-fastest-globally) reported that Hong Kong luxury home rents rose 9 per cent in the third quarter from a year earlier, marking the second-fastest increase among 15 major global cities."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Hong Kong home prices ease for a second month in November",
@@ -1844,8 +1869,21 @@
    "topic": "business"
   },
   {
-   "article_count": 11,
+   "article_count": 12,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "1f70f6877c0e29f5",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-29T10:42:52+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "European gas splits as UK contract jumps on post-holiday catch-up",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/european-gas-splits-as-uk-contract-jumps-on-postholiday-catchup-5105839"
+    },
     {
      "added": "2026-12-28",
      "id": "22478b9ac6dde4c3",
@@ -1990,17 +2028,18 @@
      "url": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-21",
    "group": "all",
    "id": "european-natural-gas-prices",
    "label": "European natural gas prices",
    "label_fits": true,
    "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 0,
+   "last_updated": "2026-12-29",
+   "outlets_today": 1,
    "previous_titles": [
-    "European natural gas prices slip with Trump Iran comments, storage levels in focus"
+    "European natural gas prices slip with Trump Iran comments, storage levels in focus",
+    "European Natural Gas Prices Rise as Weather Set to Turn Colder"
    ],
    "reports": [
     {
@@ -2112,14 +2151,14 @@
      "text": "[Investing.com](https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015) reported that European natural gas prices dropped as mild weather eases storage drawdown worries."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "European Natural Gas Prices Rise as Weather Set to Turn Colder",
+   "status": "covered",
+   "title": "European gas splits as UK contract jumps on post-holiday catch-up",
    "title_from": {
-    "date": "2026-12-28",
-    "outlet": "Bloomberg",
-    "url": "https://www.bloomberg.com/news/articles/2026-12-28/european-natural-gas-prices-rise-as-weather-set-to-turn-colder"
+    "date": "2026-12-29",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/european-gas-splits-as-uk-contract-jumps-on-postholiday-catchup-5105839"
    },
    "topic": "energy"
   },
@@ -5371,8 +5410,47 @@
    }
   },
   {
-   "article_count": 13,
+   "article_count": 17,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "3e3dbae50adc2143",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-29T17:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "29d82805fd2f2b27",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-29T16:15:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+     "type": "specialist",
+     "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "df05f3af5bfe46c6",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-29T11:00:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html"
+    },
     {
      "added": "2026-12-29",
      "id": "9cac258093b612e7",
@@ -5411,6 +5489,19 @@
      "title": "Oil prices rise as Hormuz tanker attacks revive supply concern",
      "type": "specialist",
      "url": "https://www.investing.com/news/commodities-news/oil-edges-up-as-hormuz-attacks-stoke-supply-concern-5105689"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "5aa8e66c1a6f58d9",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-29T05:00:04+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+     "type": "international",
+     "url": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1"
     },
     {
      "added": "2026-12-29",
@@ -5546,7 +5637,7 @@
      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 8,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "brent-oil-holds-near-90-as",
@@ -5554,7 +5645,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 3,
+   "outlets_today": 4,
    "previous_titles": [
     "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
     "Oil Wavers as Hormuz Flows Hold Steady",
@@ -5563,6 +5654,30 @@
     "Oil slips below $90 as Iran rules out talks, Hormuz attacks persist"
    ],
    "reports": [
+    {
+     "articles": [
+      "29d82805fd2f2b27"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-29T16:15:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html) reported that persistent drone strikes in the Strait of Hormuz kept Brent crude prices above $90 during holiday trading."
+    },
+    {
+     "articles": [
+      "3e3dbae50adc2143"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-29T17:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html) reported that some Russian crude is selling for less than $50 a barrel as discounts hit record levels."
+    },
     {
      "articles": [
       "b050b8d6431acacc"
@@ -5704,7 +5819,7 @@
    "title_from": {
     "backing": 2,
     "date": "2026-12-29",
-    "of": 2,
+    "of": 3,
     "outlet": "Oilprice.com",
     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
    }
@@ -7130,10 +7245,276 @@
    "status": "unchanged",
    "title": "Cuban airspace flight restrictions",
    "topic": "infrastructure"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "7aa695256347624a",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-29T12:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "8dbdac775c0299ac",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-29T07:57:04+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Iraq Sends Another Oil Cargo via Syria",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/iraq_sends_another_oil_cargo_via_syria-29-dec-2026-185417-article/?rss=true"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "c15fdf0003b8453e",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-29T06:47:40+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "iraq-crude-exports-via-syria",
+   "label": "Iraq crude exports via Syria",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "7aa695256347624a",
+      "8dbdac775c0299ac",
+      "c15fdf0003b8453e"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Bloomberg",
+      "Rigzone",
+      "Oilprice.com"
+     ],
+     "published": "2026-12-29T06:47:40+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria), [Rigzone](https://www.rigzone.com/news/wire/iraq_sends_another_oil_cargo_via_syria-29-dec-2026-185417-article/?rss=true), [Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html) reported that Iraq has exported a second cargo of crude oil via an overland route through Syria to bypass the Persian Gulf."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Iraq Tests Hormuz Workaround With Second Oil Cargo Through Syria",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-29",
+    "of": 2,
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-29/iraq-tests-hormuz-workaround-with-second-oil-cargo-through-syria"
+   },
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "b63668db8ae2b39f",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-29T14:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "UK Urged to Boost Battery Recycling to Source Critical Minerals",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "886aed59130076d8",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-29T05:00:03+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "UK urged to stockpile critical minerals from old batteries",
+     "type": "international",
+     "url": "https://www.ft.com/content/2b059305-76d0-4a0a-991a-94e54a2a46c1?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "uk-critical-minerals-battery-recycling",
+   "label": "UK critical minerals battery recycling",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "886aed59130076d8",
+      "b63668db8ae2b39f"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "Oilprice.com"
+     ],
+     "published": "2026-12-29T05:00:03+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/2b059305-76d0-4a0a-991a-94e54a2a46c1?syn-25a6b1a6=1), [Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html) reported that the UK is being urged to stockpile 'black mass' from discarded lithium-ion batteries to recover critical minerals like lithium and cobalt."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "UK critical minerals battery recycling",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "8559712ab708b1c4",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-29T15:40:34+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Mercuria Set to Bring 1st Oil Imports to Argentina Since 2018",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/mercuria_set_to_bring_1st_oil_imports_to_argentina_since_2018-29-dec-2026-185424-article/?rss=true"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "2489886eec0719f1",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-29T08:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Argentina Set to Resume Oil Imports Despite Record Production",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "argentina-crude-oil-imports",
+   "label": "Argentina crude oil imports",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "2489886eec0719f1",
+      "8559712ab708b1c4"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com",
+      "Rigzone"
+     ],
+     "published": "2026-12-29T08:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html), [Rigzone](https://www.rigzone.com/news/wire/mercuria_set_to_bring_1st_oil_imports_to_argentina_since_2018-29-dec-2026-185424-article/?rss=true) reported that Argentina is set to resume crude oil imports with a cargo of Brazilian oil scheduled for February for an Argentinian refinery."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Argentina crude oil imports",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "6a61bb0cc11fc883",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-29T16:18:28+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Discount retailer Poundstretcher on brink of administration",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "dda848ad267498c0",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-29T12:58:04+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Discount retailer Poundstretcher on brink of collapse",
+     "type": "international",
+     "url": "https://www.ft.com/content/e125e56b-3634-4773-a733-35924e84f175?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "poundstretcher-administration-proceedings",
+   "label": "Poundstretcher administration proceedings",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "6a61bb0cc11fc883",
+      "dda848ad267498c0"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Financial Times",
+      "BBC"
+     ],
+     "published": "2026-12-29T12:58:04+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/e125e56b-3634-4773-a733-35924e84f175?syn-25a6b1a6=1), [BBC](https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss) reported that the discount retailer Poundstretcher is near administration as it seeks a buyer."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Poundstretcher administration proceedings",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-29T07:42:32+00:00",
+ "updated": "2026-12-29T17:36:32+00:00",
  "version": 2
 }

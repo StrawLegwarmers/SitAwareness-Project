@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 168,
-   "asked": 4,
+   "articles": 217,
+   "asked": 10,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 12,
-   "continuing": 4,
+   "calls": 2,
+   "candidates": 25,
+   "continuing": 10,
    "corroborated": 0,
    "date": "2026-12-29",
-   "dropped": 0,
+   "dropped": 1,
    "failed_calls": 0,
-   "groups": 143,
-   "in_stories": 14,
-   "kept": 13,
+   "groups": 184,
+   "in_stories": 34,
+   "kept": 24,
    "merged": 0,
-   "new": 4,
+   "new": 8,
    "rejected": 0,
-   "reported_by_2": 5,
-   "runs": 1,
-   "sent": 12,
+   "reported_by_2": 7,
+   "runs": 2,
+   "sent": 25,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1146,7 +1146,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-29T07:41:16+00:00"
+  "all": "2026-12-29T17:33:19+00:00"
  },
  "narratives": [
   {
@@ -5743,8 +5743,21 @@
    "topic": "security"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "fd257cfc8e6ef0ff",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-29T10:25:43+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure",
+     "type": null,
+     "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
+    },
     {
      "added": "2026-12-29",
      "dates": [
@@ -5807,7 +5820,7 @@
      "url": "https://www.huntress.com/blog/halo2shell-halopsa"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "halopsa-halo2shell-vulnerability",
@@ -5815,7 +5828,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 1,
+   "outlets_today": 2,
    "reports": [
     {
      "articles": [
@@ -5866,7 +5879,7 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/halo2shell-zero-day-exploit/) reported that security researcher Sean Bales published a working proof of concept for the zero-day exploit Halo2Shell, which allows unauthenticated SYSTEM access to vulnerable HaloPSA servers."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
@@ -6509,8 +6522,47 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "332e047665609c64",
+     "lang": "fr",
+     "outlet": "Le Monde Informatique Sécurité",
+     "published": "2026-12-29T14:45:00+00:00",
+     "publisher": "Le Monde Informatique Sécurité",
+     "region": null,
+     "section": "news",
+     "title": "Red Hat met Ansible Galaxy hors ligne après la compromission du registre",
+     "type": null,
+     "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/red-hat-met-ansible-galaxy-hors-ligne-apres-la-compromission-du-registre"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "703e3be0bc33eb2a",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-29T13:00:19+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Red Hat Investigating Ansible Galaxy Hack",
+     "type": null,
+     "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "bb8c0999f89d502f",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-29T12:28:42+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Red Hat takes Ansible Galaxy offline following security breach",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+    },
     {
      "added": "2026-12-29",
      "id": "a9fe3cb53db76022",
@@ -6539,9 +6591,22 @@
      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
      "type": null,
      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "b7a16ba87540dbc8",
+     "lang": "en",
+     "outlet": "StepSecurity",
+     "published": "2026-12-28T21:39:48+00:00",
+     "publisher": "StepSecurity",
+     "region": null,
+     "section": "intel",
+     "title": "Ansible Galaxy Compromise: What We Verified Across 1,026 Collection Versions, and How to Check Your Exposure",
+     "type": null,
+     "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 6,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "ansible-galaxy-security-breach",
@@ -6549,8 +6614,44 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 6,
    "reports": [
+    {
+     "articles": [
+      "bb8c0999f89d502f"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-29T12:28:42+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/) reported that Red Hat took its community hub offline while investigating the security breach."
+    },
+    {
+     "articles": [
+      "703e3be0bc33eb2a"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-29T13:00:19+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/) reported that a zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs."
+    },
+    {
+     "articles": [
+      "b7a16ba87540dbc8"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "StepSecurity"
+     ],
+     "published": "2026-12-28T21:39:48+00:00",
+     "text": "[StepSecurity](https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure) reported that the attacker's uploads targeted Galaxy credentials and users' GitHub OAuth tokens."
+    },
     {
      "articles": [
       "cce6553cb88e8995"
@@ -6579,12 +6680,103 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Ansible Galaxy security breach",
+   "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
+   "title_from": {
+    "backing": 5,
+    "date": "2026-12-29",
+    "of": 5,
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/"
+   },
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "f2e38fcfe4931dc3",
+     "lang": "en",
+     "outlet": "BankInfoSecurity",
+     "published": "2026-12-29T17:31:22+00:00",
+     "publisher": "BankInfoSecurity",
+     "region": null,
+     "section": "news",
+     "title": "Citrix Details Christmas Eve Breach, Urges Secrets Rotation",
+     "type": null,
+     "url": "https://www.bankinfosecurity.com/citrix-details-christmas-eve-breach-urges-secrets-rotation-a-33838"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "bcbdf2b0cd7ec67b",
+     "lang": "en",
+     "outlet": "CyberScoop",
+     "published": "2026-12-29T15:34:59+00:00",
+     "publisher": "CyberScoop",
+     "region": null,
+     "section": "news",
+     "title": "Hackers breached Citrix’s cloud service for managing work devices",
+     "type": null,
+     "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/"
+    },
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-24"
+     ],
+     "id": "ecba0c2cc6e91c9a",
+     "lang": "en",
+     "outlet": "CSO Online",
+     "published": "2026-12-29T14:52:32+00:00",
+     "publisher": "CSO Online",
+     "region": null,
+     "section": "news",
+     "title": "Citrix cloud breach exposes customer data, triggers widespread credential reset warning",
+     "type": null,
+     "url": "https://www.csoonline.com/article/4265519/citrix-cloud-breach-exposes-customer-data-triggers-widespread-credential-reset-warning.html"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "df1680f8db71260b",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-29T13:30:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "Citrix says breach exposed customers’ device management credentials",
+     "type": null,
+     "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+    },
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-24"
+     ],
+     "id": "34241193472513fc",
+     "lang": "en",
+     "outlet": "SOCRadar",
+     "published": "2026-12-29T13:16:45+00:00",
+     "publisher": "SOCRadar",
+     "region": null,
+     "section": "intel",
+     "title": "Citrix Endpoint Management Cloud Breach Exposes Customer Secrets",
+     "type": null,
+     "url": "https://socradar.io/blog/citrix-endpoint-management-cloud-breach/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "635047cbd53da477",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-29T10:50:00+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability",
+     "type": null,
+     "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+    },
     {
      "added": "2026-12-29",
      "dates": [
@@ -6615,7 +6807,7 @@
      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 8,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "citrix-cloud-security-breach",
@@ -6623,8 +6815,32 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 8,
    "reports": [
+    {
+     "articles": [
+      "df1680f8db71260b"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-29T13:30:00+00:00",
+     "text": "[The Record](https://therecord.media/citrix-cyberattack-breach-cloud) reported that an attacker stole customer data and potentially exposed device management passwords and keys."
+    },
+    {
+     "articles": [
+      "635047cbd53da477"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-29T10:50:00+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/) reported that an attacker exploited an Apache Axis flaw in the service."
+    },
     {
      "articles": [
       "f1c585803fb00b58"
@@ -6653,12 +6869,311 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Citrix Cloud security breach",
+   "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+   "title_from": {
+    "backing": 5,
+    "date": "2026-12-29",
+    "of": 7,
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/citrix-cloud-breach/"
+   },
+   "topic": "cyber"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-24"
+     ],
+     "id": "309aa7404c371492",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-29T16:36:27+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Google Gemini Hacked – Attackers Steal Data from Two Gemini 4 AI Models",
+     "type": null,
+     "url": "https://cybersecuritynews.com/google-gemini-hacked/"
+    },
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-24"
+     ],
+     "id": "c0b597fb92994c73",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-29T16:11:48+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "b0fbc4ba02645e1d",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-29T15:00:16+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "google-gemini-model-code-breach",
+   "label": "Google Gemini model code breach",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "b0fbc4ba02645e1d"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-29T15:00:16+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/) reported that Google disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models."
+    },
+    {
+     "articles": [
+      "c0b597fb92994c73"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-29T16:11:48+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) reported that an unknown attacker exploited a flaw involving an employee credential to steal copies of Gemini 4 Hydrogen and Carbon code."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-29",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html"
+   },
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-28"
+     ],
+     "id": "e7d2b1ed7261573c",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-29T12:46:39+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "e905ead417272344",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-29T08:56:13+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "13-Year-Old Linux Flaw Lets Hackers Bypass Firewalls and Reach Hidden Server Services",
+     "type": null,
+     "url": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "linux-bunkerbuster-vulnerability",
+   "label": "Linux BunkerBuster vulnerability",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "e905ead417272344"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-29T08:56:13+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/linux-firewalls-bypass-flaw/) reported that the BunkerBuster flaw exploits Linux IPv6 traffic handling to let remote attackers access services blocked by server firewalls."
+    },
+    {
+     "articles": [
+      "e7d2b1ed7261573c"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-29T12:46:39+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html) reported that researchers at Ikotas Labs demonstrated that the flaw can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Linux BunkerBuster vulnerability",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "f4ce067d6094e373",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-29T16:32:43+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Wyoming declares state of emergency after flood of cyberattacks",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "1a7353a86effc540",
+     "lang": "en",
+     "outlet": "DataBreaches.net",
+     "published": "2026-12-29T12:40:12+00:00",
+     "publisher": "DataBreaches.net",
+     "region": null,
+     "section": "news",
+     "title": "Wyoming Governor Gordon declares state of emergency in response to cyberattacks",
+     "type": null,
+     "url": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "wyoming-cyberattacks-state-of-emergency",
+   "label": "Wyoming cyberattacks state of emergency",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "1a7353a86effc540"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "DataBreaches.net"
+     ],
+     "published": "2026-12-29T12:40:12+00:00",
+     "text": "[DataBreaches.net](https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/) reported that Wyoming Governor Mark Gordon declared a state of emergency following a cyberattack that forced many government websites offline."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Wyoming cyberattacks state of emergency",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-28"
+     ],
+     "id": "82de901c6ee94521",
+     "lang": "en",
+     "outlet": "DataBreaches.net",
+     "published": "2026-12-29T15:14:38+00:00",
+     "publisher": "DataBreaches.net",
+     "region": null,
+     "section": "news",
+     "title": "Attorney General James Secures $7 Million From Yale New Haven Health for Failing to Protect Patients’ Data; Settlement Requires Security Improvements",
+     "type": null,
+     "url": "https://databreaches.net/2026/12/29/attorney-general-james-secures-7-million-from-yale-new-haven-health-for-failing-to-protect-patients-data-settlement-requires-security-improvements/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "0820c583900238f1",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-29T13:27:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach",
+     "type": null,
+     "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "yale-new-haven-health-data-breach",
+   "label": "Yale New Haven Health data breach settlement",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0820c583900238f1"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-29T13:27:00+00:00",
+     "text": "[The Record](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach) reported that Yale New Haven Health is to pay $7 million for cybersecurity failings leading to a 2025 breach after attorneys general alleged that a hacker gained access to the academic health system and data for about 5.83 million patients."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Yale New Haven Health data breach settlement",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-29T07:41:24+00:00",
+ "updated": "2026-12-29T17:33:29+00:00",
  "version": 2
 }
