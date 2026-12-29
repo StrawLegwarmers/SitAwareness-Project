@@ -2,6 +2,54 @@
  "archived": [
   {
    "article_count": 1,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "sophos-ai-threats-taxonomy",
+   "last_updated": "2026-12-22",
+   "title": "Sophos AI Threats Taxonomy"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "how-i-taught-a-fly-to",
+   "last_updated": "2026-12-22",
+   "title": "How I taught a fly to detect vishing emails"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "ai-quantum-computers-and-your-encryption",
+   "last_updated": "2026-12-22",
+   "title": "AI, quantum computers and your encryption: What changed and what to do now"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "google-messages-zero-click-vulnerability",
+   "last_updated": "2026-12-22",
+   "title": "Google Messages zero-click vulnerability"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-22",
+   "group": "all",
+   "id": "apache-traffic-server-vulnerabilities",
+   "last_updated": "2026-12-22",
+   "title": "Apache Traffic Server vulnerabilities"
+  },
+  {
+   "article_count": 4,
+   "first_seen": "2026-12-21",
+   "group": "all",
+   "id": "ben-gurion-airport-security-breach",
+   "last_updated": "2026-12-22",
+   "title": "Security Breach At Ben Gurion Airport As Man Boards Aircraft Undetected"
+  },
+  {
+   "article_count": 1,
    "first_seen": "2026-12-21",
    "group": "all",
    "id": "icloud-hide-my-email-abuse-in",
@@ -751,57 +799,34 @@
    "id": "microsoft-december-2026-patch-tuesday",
    "last_updated": "2026-12-09",
    "title": "Microsoft December 2026 Patch Tuesday"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-12-08",
-   "group": "all",
-   "id": "hashicorp-restricts-terraform-and-vault-software",
-   "last_updated": "2026-12-09",
-   "title": "HashiCorp Restricts Terraform and Vault Software Releases Following GitHub Security Breach"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-12-08",
-   "group": "all",
-   "id": "whatsapp-scam-alert-feature",
-   "last_updated": "2026-12-08",
-   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved"
-  },
-  {
-   "article_count": 4,
-   "first_seen": "2026-12-07",
-   "group": "all",
-   "id": "lg-energy-solution-cyberattack",
-   "last_updated": "2026-12-08",
-   "title": "LG Energy Solution cyberattack"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-12-07",
-   "group": "all",
-   "id": "crowdstrike-llm-assisted-campaign-against-apereo",
-   "last_updated": "2026-12-07",
-   "title": "CrowdStrike LLM-Assisted Campaign Against Apereo CAS"
-  },
-  {
-   "article_count": 5,
-   "first_seen": "2026-12-05",
-   "group": "all",
-   "id": "openai-and-anthropic-cryptography-weaknesses",
-   "last_updated": "2026-12-07",
-   "title": "OpenAI and Anthropic cryptography weaknesses"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-05",
-   "group": "all",
-   "id": "g-skill-website-malware-distribution",
-   "last_updated": "2026-12-05",
-   "title": "G.SKILL website malware distribution"
   }
  ],
  "coverage": [
+  {
+   "articles": 168,
+   "asked": 4,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 12,
+   "continuing": 4,
+   "corroborated": 0,
+   "date": "2026-12-29",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 143,
+   "in_stories": 14,
+   "kept": 13,
+   "merged": 0,
+   "new": 4,
+   "rejected": 0,
+   "reported_by_2": 5,
+   "runs": 1,
+   "sent": 12,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 4,
+   "waiting": 0
+  },
   {
    "articles": 139,
    "asked": 7,
@@ -1118,34 +1143,10 @@
    "split_calls": 0,
    "updated": 7,
    "waiting": 0
-  },
-  {
-   "articles": 328,
-   "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 40,
-   "continuing": 11,
-   "corroborated": 0,
-   "date": "2026-12-15",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 288,
-   "in_stories": 61,
-   "kept": 52,
-   "merged": 5,
-   "new": 22,
-   "rejected": 2,
-   "reported_by_2": 11,
-   "runs": 2,
-   "sent": 40,
-   "skipped": 2,
-   "split_calls": 0,
-   "updated": 10,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-28T22:59:01+00:00"
+  "all": "2026-12-29T07:41:16+00:00"
  },
  "narratives": [
   {
@@ -1787,7 +1788,7 @@
      "url": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-18",
    "group": "all",
    "id": "north-korean-crypto-targeting-via-fake",
@@ -1795,7 +1796,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "North Korean crypto hacks are reportedly powered by AI and social engineering"
    ],
@@ -1861,119 +1862,14 @@
      "text": "[The Record](https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front) reported that the FBI issued an alert stating that North Korean hacking group TraderTraitor operated a fake company named CITA Lab to lure targets into fraudulent employment interviews."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "North Korean Hackers Use Fake Teams Meetings to Steal Crypto Wallets From 1,900 Victims",
    "title_from": {
     "date": "2026-12-28",
     "outlet": "Cybersecurity News",
     "url": "https://cybersecuritynews.com/fake-teams-meetings/"
-   },
-   "topic": "security"
-  },
-  {
-   "article_count": 4,
-   "articles": [
-    {
-     "added": "2026-12-22",
-     "id": "49a98f108a5e0b87",
-     "lang": "en",
-     "outlet": "MiGFlug",
-     "published": "2026-12-22T09:08:59+00:00",
-     "publisher": "MiGFlug",
-     "region": null,
-     "section": "aviation",
-     "title": "Ben Gurion Security Breach: Man Boards Parked Plane, Found by Cleaners",
-     "type": null,
-     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUw1Y2V5d3BUZW9zNGIzVjBBeEVucVlSaG5BaGRBWVNJY2c4bnZNZG40NmRPNmVUdE5HZVAwc1NBb3kxd3hyaWJyRzFDZkhtdXk3OUkxRWdUUkJ1RWxzMDE0NzBVLXZtZU5mVURIWVo1dm9rMlUtVGJwbzl0UktVeHlyT3FOMWVmUmZWWEVZOFlELXlIZXpKXzdXM0xESDdQM2dNcXg1ekhuUmww?oc=5"
-    },
-    {
-     "added": "2026-12-21",
-     "id": "5b5f280571dbab1c",
-     "lang": "en",
-     "outlet": "i24NEWS",
-     "published": "2026-12-21T07:47:00+00:00",
-     "publisher": "i24NEWS",
-     "region": null,
-     "section": "aviation",
-     "title": "Security Breach At Ben Gurion Airport As Man Boards Aircraft Undetected",
-     "type": null,
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWNOejFNaFJ1VWhqc2RzZDk1aF9CR09ZN3ZldVBNc1VWdmZEa0VyUFNnSWN0c1FhYTZ1NVpfUGgxUlNRU0Z3OUhRTzJON3libEFjREliT0libU9oc2J3NV9aMjhEMGJqREk5YmVTbTl5d0RidnBDa0FBVFZJZ1RMbjFQOUZoMlZWSzh2YmM4ZnU3VFpkNlM0QjRDT2tQTlNOSVBIRGhxTlo4a1U1MG9Xc2dmT080dEtyUHBmaVByaw?oc=5"
-    },
-    {
-     "added": "2026-12-21",
-     "id": "0ce289b9fa49492e",
-     "lang": "en",
-     "outlet": "shattered.io",
-     "published": "2026-12-21T03:58:21+00:00",
-     "publisher": "shattered.io",
-     "region": null,
-     "section": "aviation",
-     "title": "Ben Gurion Airport Security Breach: 1 Man Reached Gate",
-     "type": null,
-     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDlwbGd4WUdtcjBZSDJUbW5yNnRaaEY3ekFkN0JhMDB1dktIVXV5b3ZNdjE5TTN2bXo5bFUtajFGaXdvUkZVcWRQTWoxaTVNTXhDSmVYc25IMHkxc2tpQktUVDVVVjc4WnpzQk5MV21Gb3JCZ3ZGcjR0WWxFUXZscWNxN0VrSjZnM0ZrZ1Bpc00?oc=5"
-    },
-    {
-     "added": "2026-12-21",
-     "id": "05869ae6d926757a",
-     "lang": "en",
-     "outlet": "Ynetnews",
-     "published": "2026-12-20T22:33:46+00:00",
-     "publisher": "Ynetnews",
-     "region": null,
-     "section": "aviation",
-     "title": "Major security breach at Ben Gurion Airport: All flights halted after man reaches gate undetected",
-     "type": null,
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnNFo2cm9RSE0wZkh6aGVOeVdvM0kxOFU1eWhtcFRWVG9BSXpGX2VPVS1yVDl2Ymc1aGZHcXhvekNFd3dOZGJnMDYtMHRsN0NJMzBuRFVB?oc=5"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-21",
-   "group": "all",
-   "id": "ben-gurion-airport-security-breach",
-   "label": "Ben Gurion Airport security breach",
-   "last_reported": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "49a98f108a5e0b87"
-     ],
-     "date": "2026-12-22",
-     "group": "all",
-     "outlets": [
-      "MiGFlug"
-     ],
-     "published": "2026-12-22T09:08:59+00:00",
-     "text": "[MiGFlug](https://news.google.com/rss/articles/CBMirAFBVV95cUxPTUw1Y2V5d3BUZW9zNGIzVjBBeEVucVlSaG5BaGRBWVNJY2c4bnZNZG40NmRPNmVUdE5HZVAwc1NBb3kxd3hyaWJyRzFDZkhtdXk3OUkxRWdUUkJ1RWxzMDE0NzBVLXZtZU5mVURIWVo1dm9rMlUtVGJwbzl0UktVeHlyT3FOMWVmUmZWWEVZOFlELXlIZXpKXzdXM0xESDdQM2dNcXg1ekhuUmww?oc=5) reported that during the Ben Gurion security breach, a man boarded a parked plane and was subsequently found by cleaners."
-    },
-    {
-     "articles": [
-      "05869ae6d926757a",
-      "0ce289b9fa49492e"
-     ],
-     "date": "2026-12-21",
-     "group": "all",
-     "outlets": [
-      "Ynetnews",
-      "shattered.io"
-     ],
-     "published": "2026-12-20T22:33:46+00:00",
-     "text": "[Ynetnews](https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnNFo2cm9RSE0wZkh6aGVOeVdvM0kxOFU1eWhtcFRWVG9BSXpGX2VPVS1yVDl2Ymc1aGZHcXhvekNFd3dOZGJnMDYtMHRsN0NJMzBuRFVB?oc=5), [shattered.io](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcDlwbGd4WUdtcjBZSDJUbW5yNnRaaEY3ekFkN0JhMDB1dktIVXV5b3ZNdjE5TTN2bXo5bFUtajFGaXdvUkZVcWRQTWoxaTVNTXhDSmVYc25IMHkxc2tpQktUVDVVVjc4WnpzQk5MV21Gb3JCZ3ZGcjR0WWxFUXZscWNxN0VrSjZnM0ZrZ1Bpc00?oc=5) reported that a man reached the gate undetected, causing all flights to be halted due to a security breach at Ben Gurion Airport."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Security Breach At Ben Gurion Airport As Man Boards Aircraft Undetected",
-   "title_from": {
-    "backing": 2,
-    "date": "2026-12-21",
-    "of": 2,
-    "outlet": "i24NEWS",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONWNOejFNaFJ1VWhqc2RzZDk1aF9CR09ZN3ZldVBNc1VWdmZEa0VyUFNnSWN0c1FhYTZ1NVpfUGgxUlNRU0Z3OUhRTzJON3libEFjREliT0libU9oc2J3NV9aMjhEMGJqREk5YmVTbTl5d0RidnBDa0FBVFZJZ1RMbjFQOUZoMlZWSzh2YmM4ZnU3VFpkNlM0QjRDT2tQTlNOSVBIRGhxTlo4a1U1MG9Xc2dmT080dEtyUHBmaVByaw?oc=5"
    },
    "topic": "security"
   },
@@ -2143,76 +2039,6 @@
     "url": "https://www.helpnetsecurity.com/2026/12/23/shinyhunters-breachforums-suspects-charged/"
    },
    "topic": "crime"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-22",
-     "id": "c05f380789a4afc5",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-21T21:23:47+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "Apache patches max-severity Traffic Server bugs that could expose protected resources",
-     "type": null,
-     "url": "https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html"
-    },
-    {
-     "added": "2026-12-22",
-     "id": "c28ccdcd6d52d016",
-     "lang": "en",
-     "outlet": "SecurityWeek",
-     "published": "2026-12-21T13:10:55+00:00",
-     "publisher": "SecurityWeek",
-     "region": null,
-     "section": "news",
-     "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-     "type": null,
-     "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-22",
-   "group": "all",
-   "id": "apache-traffic-server-vulnerabilities",
-   "label": "Apache Traffic Server vulnerabilities",
-   "last_reported": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "c28ccdcd6d52d016"
-     ],
-     "date": "2026-12-22",
-     "group": "all",
-     "outlets": [
-      "SecurityWeek"
-     ],
-     "published": "2026-12-21T13:10:55+00:00",
-     "text": "[SecurityWeek](https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/) reported that fresh Apache Traffic Server updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low."
-    },
-    {
-     "articles": [
-      "c05f380789a4afc5"
-     ],
-     "date": "2026-12-22",
-     "group": "all",
-     "outlets": [
-      "Security Affairs"
-     ],
-     "published": "2026-12-21T21:23:47+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/206122/security/apache-patches-max-severity-traffic-server-bugs-that-could-expose-protected-resources.html) reported that Apache fixes 39 Traffic Server flaws, including two CVSS 10.0 vulnerabilities, and urges users to upgrade to patched versions."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Apache Traffic Server vulnerabilities",
-   "topic": "security"
   },
   {
    "article_count": 8,
@@ -2440,140 +2266,6 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-22",
-     "id": "9e800cae68d8ffe0",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-22T08:04:56+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Google Messages Zero-Click Flaw Could Let Strangers Execute Native Code Through RCS Attachments",
-     "type": null,
-     "url": "https://cybersecuritynews.com/google-messages-zero-click-flaw/"
-    },
-    {
-     "added": "2026-12-22",
-     "id": "d97144a390193031",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-21T18:09:44+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-22",
-   "group": "all",
-   "id": "google-messages-zero-click-vulnerability",
-   "label": "Google Messages zero-click vulnerability",
-   "last_reported": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "9e800cae68d8ffe0"
-     ],
-     "date": "2026-12-22",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-22T08:04:56+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/google-messages-zero-click-flaw/) reported that a zero-click flaw in Google Messages permitted malicious RCS attachments to exploit multiple flaws and execute native code without recipient action."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Google Messages zero-click vulnerability",
-   "topic": "security"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-22",
-     "id": "4c6cfae2d808fb0e",
-     "lang": "en",
-     "outlet": "ESET WeLiveSecurity",
-     "published": "2026-12-21T15:07:49+00:00",
-     "publisher": "ESET WeLiveSecurity",
-     "region": null,
-     "section": "intel",
-     "title": "AI, quantum computers and your encryption: What changed and what to do now",
-     "type": null,
-     "url": "https://www.eset.com/blog/en/business-topics/threat-landscape/ai-quantum-computers/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-22",
-   "group": "all",
-   "id": "ai-quantum-computers-and-your-encryption",
-   "label": "AI, quantum computers and your encryption: What changed and what to do now",
-   "last_updated": "2026-12-22",
-   "outlets_today": 0,
-   "reports": [],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "AI, quantum computers and your encryption: What changed and what to do now",
-   "topic": "security"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-22",
-     "id": "8432f0fcc03b12e0",
-     "lang": "en",
-     "outlet": "Kaspersky Securelist",
-     "published": "2026-12-22T08:00:17+00:00",
-     "publisher": "Kaspersky",
-     "region": null,
-     "section": "intel",
-     "title": "How I taught a fly to detect vishing emails",
-     "type": null,
-     "url": "https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-22",
-   "group": "all",
-   "id": "how-i-taught-a-fly-to",
-   "label": "How I taught a fly to detect vishing emails",
-   "last_reported": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "8432f0fcc03b12e0"
-     ],
-     "date": "2026-12-22",
-     "group": "all",
-     "outlets": [
-      "Kaspersky"
-     ],
-     "published": "2026-12-22T08:00:17+00:00",
-     "text": "[Kaspersky](https://securelist.com/fruit-fly-connectome-versus-vishing-emails/122441/) reported that a Kaspersky expert developed an algorithm using the Drosophila connectome to detect TOAD attacks."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "How I taught a fly to detect vishing emails",
-   "topic": "security"
-  },
-  {
    "article_count": 3,
    "articles": [
     {
@@ -2687,51 +2379,6 @@
     "url": "https://news.risky.biz/risky-bulletin-germany-takes-down-ai-coded-dark-web-marketplace/"
    },
    "topic": "crime"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-22",
-     "id": "be4e97a9152a2789",
-     "lang": "en",
-     "outlet": "Sophos X-Ops",
-     "published": "2026-12-22T00:00:00+00:00",
-     "publisher": "Sophos X-Ops",
-     "region": null,
-     "section": "intel",
-     "title": "Moving up the gradient of autonomy: An update to the Sophos AI Threats Taxonomy",
-     "type": null,
-     "url": "https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-22",
-   "group": "all",
-   "id": "sophos-ai-threats-taxonomy",
-   "label": "Sophos AI Threats Taxonomy",
-   "last_reported": "2026-12-22",
-   "last_updated": "2026-12-22",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "be4e97a9152a2789"
-     ],
-     "date": "2026-12-22",
-     "group": "all",
-     "outlets": [
-      "Sophos X-Ops"
-     ],
-     "published": "2026-12-22T00:00:00+00:00",
-     "text": "[Sophos X-Ops](https://www.sophos.com/en-us/blog/moving-up-the-gradient-of-autonomy-an-update-to-the-sophos-ai-threats-taxonomy) reported that Sophos X-Ops presented updates to its AI Threats Taxonomy based on casework and developments in the threat landscape."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Sophos AI Threats Taxonomy",
-   "topic": "security"
   },
   {
    "article_count": 5,
@@ -3769,8 +3416,40 @@
    }
   },
   {
-   "article_count": 4,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-20"
+     ],
+     "id": "1da29abbb89d263e",
+     "lang": "en",
+     "outlet": "The Cyber Express",
+     "published": "2026-12-29T07:02:29+00:00",
+     "publisher": "The Cyber Express",
+     "region": null,
+     "section": "news",
+     "title": "Orlando Health Cyberattack Disrupts Epic Patient Records, Recovery Underway",
+     "type": null,
+     "url": "https://thecyberexpress.com/orlando-health-cyberattack-epic-recovery/"
+    },
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-20"
+     ],
+     "id": "592658a79c969fe2",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-29T03:33:17+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
+     "type": null,
+     "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/"
+    },
     {
      "added": "2026-12-27",
      "id": "746b74c3194958ca",
@@ -3824,19 +3503,44 @@
      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "orlando-health-cyber-incident",
    "label": "Orlando Health cyber incident",
    "label_fits": true,
-   "last_reported": "2026-12-27",
-   "last_updated": "2026-12-27",
-   "outlets_today": 0,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
    "previous_titles": [
-    "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack"
+    "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage"
    ],
    "reports": [
+    {
+     "articles": [
+      "592658a79c969fe2"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-29T03:33:17+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/orlando-health-artex-cyberattack/) reported that Orlando Health confirmed a cyberattack involving ARTEX disrupted hospital IT systems and access to electronic patient records."
+    },
+    {
+     "articles": [
+      "1da29abbb89d263e"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Cyber Express"
+     ],
+     "published": "2026-12-29T07:02:29+00:00",
+     "text": "[The Cyber Express](https://thecyberexpress.com/orlando-health-cyberattack-epic-recovery/) reported that the Orlando Health cyberattack kept parts of the hospital network's IT offline since the evening of December 20, 2026, restricting access to electronic patient records in Epic."
+    },
     {
      "articles": [
       "746b74c3194958ca"
@@ -3888,12 +3592,12 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+   "status": "updated",
+   "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
    "title_from": {
-    "date": "2026-12-27",
-    "outlet": "Security Affairs",
-    "url": "https://securityaffairs.com/206556/ai/orlando-health-confirms-artex-ai-cyberattack-behind-hospital-it-outage.html"
+    "date": "2026-12-29",
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/"
    },
    "topic": "cyber"
   },
@@ -4947,7 +4651,7 @@
      "url": "https://databreaches.net/2026/12/23/sompo-japan-warns-of-potential-data-breach-affecting-27-6-million-customer-records/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "sompo-japan-and-kfc-japan-data",
@@ -4955,7 +4659,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "KFC Japan Data Breach May Expose Personal Information of 17.45 Million Users"
    ],
@@ -5033,9 +4737,9 @@
      "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/) reported that KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Sompo Japan Warns of Up to 27.57M Records Exposed in Second Vendor Breach",
    "title_from": {
     "date": "2026-12-28",
@@ -5176,7 +4880,7 @@
      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "netherlands-meta-smart-glasses-sales-ban",
@@ -5184,7 +4888,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5223,9 +4927,9 @@
      "text": "[Security Affairs](https://securityaffairs.com/206354/security/meta-ray-ban-glasses-face-sales-ban-in-the-netherlands.html) reported that a Dutch court banned Meta Ray-Ban glasses over privacy risks, citing the danger of people being recorded without their knowledge."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
    "title_from": {
     "date": "2026-12-28",
@@ -5997,7 +5701,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "vodafone-data-breach",
@@ -6005,7 +5709,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6034,13 +5738,29 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Vodafone data breach",
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-28"
+     ],
+     "id": "df64ea19f5cecee1",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-29T04:18:04+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    },
     {
      "added": "2026-12-28",
      "dates": [
@@ -6056,6 +5776,22 @@
      "title": "Halo2Shell Zero-Day Exploit Allows Unauthenticated SYSTEM Access to HaloPSA Servers",
      "type": null,
      "url": "https://cybersecuritynews.com/halo2shell-zero-day-exploit/"
+    },
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-27"
+     ],
+     "id": "132f348383f5d159",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-28T03:49:24+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html"
     },
     {
      "added": "2026-12-28",
@@ -6077,10 +5813,34 @@
    "id": "halopsa-halo2shell-vulnerability",
    "label": "HaloPSA Halo2Shell vulnerability",
    "label_fits": true,
-   "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 2,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "132f348383f5d159"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-28T03:49:24+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html) reported that attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday."
+    },
+    {
+     "articles": [
+      "df64ea19f5cecee1"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-29T04:18:04+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html) reported that Halo disclosed it is seeing limited exploitation associated with the newly disclosed critical security flaw in the HaloPSA platform."
+    },
     {
      "articles": [
       "3bde89e724883552"
@@ -6106,10 +5866,15 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/halo2shell-zero-day-exploit/) reported that security researcher Sean Bales published a working proof of concept for the zero-day exploit Halo2Shell, which allows unauthenticated SYSTEM access to vulnerable HaloPSA servers."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
-   "title": "HaloPSA Halo2Shell vulnerability",
+   "status": "updated",
+   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "title_from": {
+    "date": "2026-12-29",
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+   },
    "topic": "security"
   },
   {
@@ -6142,7 +5907,7 @@
      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "mistral-ai-security-breach",
@@ -6150,7 +5915,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6179,13 +5944,26 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Mistral AI security breach",
    "topic": "security"
   },
   {
-   "article_count": 4,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "bfa33aea54c66398",
+     "lang": "en",
+     "outlet": "Simple Flying",
+     "published": "2026-12-29T03:56:24+00:00",
+     "publisher": "Simple Flying",
+     "region": null,
+     "section": "aviation",
+     "title": "American Airlines Boeing 737 Stranded In Cuba By FAA Ban Hours Before Its Flight Home",
+     "type": null,
+     "url": "https://simpleflying.com/american-airlines-boeing-737-stranded-cuba-faa-airspace-ban/"
+    },
     {
      "added": "2026-12-28",
      "id": "f4666a4b2fb6b86b",
@@ -6239,15 +6017,15 @@
      "url": "https://simpleflying.com/faa-shuts-cuban-airspace-us-airlines-f-35-strike-havana/"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 1,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "faa-shuts-cuban-airspace-to-all",
    "label": "FAA Shuts Cuban Airspace To All US Airlines For 12 Hours After F-35s Strike Havana Shipyard",
    "label_fits": true,
    "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 2,
+   "last_updated": "2026-12-29",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -6298,10 +6076,15 @@
      "text": "[AeroTime](https://www.aerotime.aero/articles/usaf-f35-fighter-jets-strike-cuba-havana-shipyard) reported that US F-35 fighter jets struck a naval shipyard in the Port of Havana and the FAA restricted flights."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
-   "title": "FAA Shuts Cuban Airspace To All US Airlines For 12 Hours After F-35s Strike Havana Shipyard",
+   "status": "covered",
+   "title": "American Airlines Boeing 737 Stranded In Cuba By FAA Ban Hours Before Its Flight Home",
+   "title_from": {
+    "date": "2026-12-29",
+    "outlet": "Simple Flying",
+    "url": "https://simpleflying.com/american-airlines-boeing-737-stranded-cuba-faa-airspace-ban/"
+   },
    "topic": "conflict"
   },
   {
@@ -6321,7 +6104,7 @@
      "url": "https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "malware-c2-communication-methods-research",
@@ -6329,7 +6112,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6344,15 +6127,28 @@
      "text": "[Kaspersky](https://securelist.com/tr/how-malware-communicates-with-c2-servers/122579/) reported that Kaspersky experts analyzed common and rare malware C2 communication methods, including proxies, beaconing, LOLC2, and dead drop resolvers."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Malware C2 communication methods research",
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "6b01cfcab34e9ea1",
+     "lang": "en",
+     "outlet": "BankInfoSecurity",
+     "published": "2026-12-28T22:57:26+00:00",
+     "publisher": "BankInfoSecurity",
+     "region": null,
+     "section": "news",
+     "title": "Before Coinbase Theft, a Trail of Tiny Withdrawals",
+     "type": null,
+     "url": "https://www.bankinfosecurity.com/before-coinbase-theft-trail-tiny-withdrawals-a-33823"
+    },
     {
      "added": "2026-12-28",
      "id": "a7f08c0dab521809",
@@ -6380,16 +6176,28 @@
      "url": "https://thecyberexpress.com/coinbase-cyberattack-corporate-funds-stolen/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 1,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "coinbase-christmas-day-hack",
    "label": "Coinbase Christmas Day hack",
    "label_fits": true,
-   "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 2,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "6b01cfcab34e9ea1"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "BankInfoSecurity"
+     ],
+     "published": "2026-12-28T22:57:26+00:00",
+     "text": "[BankInfoSecurity](https://www.bankinfosecurity.com/before-coinbase-theft-trail-tiny-withdrawals-a-33823) reported that wallets suspected of draining about $87.5 million from Coinbase on Christmas Day had been making tiny withdrawals starting with $1 in August."
+    },
     {
      "articles": [
       "80c6ee0de3b6513e"
@@ -6415,10 +6223,15 @@
      "text": "[The Record](https://therecord.media/coinbase-crypto-theft-cyberattack) reported that Coinbase suffered a security incident on Christmas involving the theft of more than $80 million worth of cryptocurrency."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "new",
-   "title": "Coinbase Christmas Day hack",
+   "status": "updated",
+   "title": "Before Coinbase Theft, a Trail of Tiny Withdrawals",
+   "title_from": {
+    "date": "2026-12-29",
+    "outlet": "BankInfoSecurity",
+    "url": "https://www.bankinfosecurity.com/before-coinbase-theft-trail-tiny-withdrawals-a-33823"
+   },
    "topic": "cyber"
   },
   {
@@ -6451,7 +6264,7 @@
      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "blackboard-learning-platform-breach",
@@ -6459,7 +6272,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6488,7 +6301,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Blackboard learning platform breach",
    "topic": "cyber"
   },
@@ -6522,7 +6335,7 @@
      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZS15SU1ITjlOUklwaTNpY3VONTFIWTRBTHRsWFNTaGlXX0p2ZER1YUNrX3poVTAtY1VfNVVZOE5vR19mSzhiYjJoSi0xeklfZWNNTk9nd01PZ0trdjlmbHZzYWlvNnhERUpiNk5TTE1HVmFJZm1LSkhCeDJzQjBPNnFKRjlaeEFvaW9lbHIwQkQzV01jREpzS19FS2ZkS1g3OWlJYk82cENwXzNndDNDUDktc1BRQQ?oc=5"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "norwegian-airport-subcontractor-cyberattack",
@@ -6530,7 +6343,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-28",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6549,13 +6362,303 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Norwegian airport subcontractor cyberattack",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "ab9f29efb606da38",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-29T04:25:29+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft Teams Expands Weaponizable File Protection to Block Dangerous Files in Workplace Chats",
+     "type": null,
+     "url": "https://cybersecuritynews.com/microsoft-teams-weaponizable-file-protection/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "d38f65e7f6cefe97",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-28T13:28:56+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Microsoft Teams now lets admins block custom file extensions",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "microsoft-teams-file-protection",
+   "label": "Microsoft Teams file protection",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "d38f65e7f6cefe97"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-28T13:28:56+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/) reported that Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements."
+    },
+    {
+     "articles": [
+      "ab9f29efb606da38"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-29T04:25:29+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/microsoft-teams-weaponizable-file-protection/) reported that Microsoft has expanded weaponizable file protection in Microsoft Teams to give administrators control over which file extensions the platform blocks in workplace chats and channels."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Microsoft Teams file protection",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "20b4f8e85d84a01c",
+     "lang": "en",
+     "outlet": "The Cyber Express",
+     "published": "2026-12-29T05:54:57+00:00",
+     "publisher": "The Cyber Express",
+     "region": null,
+     "section": "news",
+     "title": "Christmas Eve Cyberattack Takes University of Arizona Offline, Delays Winter Classes",
+     "type": null,
+     "url": "https://thecyberexpress.com/university-of-arizona-cyberattack/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "0a0c8e6f6ee21fcc",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-28T19:15:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "University of Arizona delays classes after cyberattack",
+     "type": null,
+     "url": "https://therecord.media/arizona-cyberattack-university-ai"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "university-of-arizona-cyberattack",
+   "label": "University of Arizona cyberattack",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "0a0c8e6f6ee21fcc"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-28T19:15:00+00:00",
+     "text": "[The Record](https://therecord.media/arizona-cyberattack-university-ai) reported that a cyberattack forced the University of Arizona to shut down most campus systems and delay winter classes."
+    },
+    {
+     "articles": [
+      "20b4f8e85d84a01c"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Cyber Express"
+     ],
+     "published": "2026-12-29T05:54:57+00:00",
+     "text": "[The Cyber Express](https://thecyberexpress.com/university-of-arizona-cyberattack/) reported that the University of Arizona cyberattack disruption stretched into its fifth day after the Tucson-based university cut off access to every system requiring a university login on Christmas Eve."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "University of Arizona cyberattack",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "id": "a9fe3cb53db76022",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-29T06:28:51+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
+     "type": null,
+     "url": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/"
+    },
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-28"
+     ],
+     "id": "cce6553cb88e8995",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-29T03:17:05+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "ansible-galaxy-security-breach",
+   "label": "Ansible Galaxy security breach",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "cce6553cb88e8995"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-29T03:17:05+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html) reported that attackers compromised Ansible Galaxy and uploaded collections built to run on its servers and steal credentials."
+    },
+    {
+     "articles": [
+      "a9fe3cb53db76022"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-29T06:28:51+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/) reported according to security firm Lava that an attacker exploited a previously unknown flaw in Ansible Galaxy to target cloud keys and GitHub access tokens."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Ansible Galaxy security breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-29",
+     "dates": [
+      "2026-12-24"
+     ],
+     "id": "3af4d3a9812b06ea",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-29T04:54:25+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
+     "type": null,
+     "url": "https://cybersecuritynews.com/citrix-cloud-breach/"
+    },
+    {
+     "added": "2026-12-29",
+     "id": "f1c585803fb00b58",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-29T03:48:40+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-29",
+   "group": "all",
+   "id": "citrix-cloud-security-breach",
+   "label": "Citrix Cloud security breach",
+   "label_fits": true,
+   "last_reported": "2026-12-29",
+   "last_updated": "2026-12-29",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "f1c585803fb00b58"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-29T03:48:40+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html) reported that an attacker broke into Citrix Endpoint Management and copied customer data last Thursday."
+    },
+    {
+     "articles": [
+      "3af4d3a9812b06ea"
+     ],
+     "date": "2026-12-29",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-29T04:54:25+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/citrix-cloud-breach/) reported that an attacker broke into the Citrix Endpoint Management cloud on December 24, 2026, and copied customer data from the service."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Citrix Cloud security breach",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-28T22:59:04+00:00",
+ "updated": "2026-12-29T07:41:24+00:00",
  "version": 2
 }
