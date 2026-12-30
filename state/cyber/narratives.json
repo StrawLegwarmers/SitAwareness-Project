@@ -1,6 +1,46 @@
 {
  "archived": [
   {
+   "article_count": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "vercel-malicious-ai-skills-campaign",
+   "last_updated": "2026-12-23",
+   "title": "Vercel malicious AI skills campaign"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "verus-ethereum-bridge-security-incident",
+   "last_updated": "2026-12-23",
+   "title": "Verus-Ethereum bridge security incident"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "storm-3429-ivanti-integration-credentials-campaign",
+   "last_updated": "2026-12-23",
+   "title": "Storm-3429 Ivanti integration credentials campaign"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "german-prime-market-darkweb-platform-investigation",
+   "last_updated": "2026-12-23",
+   "title": "German Prime Market darkweb platform investigation"
+  },
+  {
+   "article_count": 1,
+   "first_seen": "2026-12-23",
+   "group": "all",
+   "id": "dnssec-cache-flaws-research",
+   "last_updated": "2026-12-23",
+   "title": "DNSSEC cache flaws research"
+  },
+  {
    "article_count": 1,
    "first_seen": "2026-12-22",
    "group": "all",
@@ -759,49 +799,34 @@
    "id": "anthropic-claude-cryptography-policy-update",
    "last_updated": "2026-12-10",
    "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-12-09",
-   "group": "all",
-   "id": "uk-national-cyber-action-plan",
-   "last_updated": "2026-12-10",
-   "title": "UK National Cyber Action Plan"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-12-08",
-   "group": "all",
-   "id": "microsoft-threat-intelligence-clickfix-campaign",
-   "last_updated": "2026-12-10",
-   "title": "Microsoft Threat Intelligence ClickFix campaign"
-  },
-  {
-   "article_count": 6,
-   "first_seen": "2026-12-08",
-   "group": "all",
-   "id": "fortra-cobalt-strike-license-revocation",
-   "last_updated": "2026-12-10",
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack"
-  },
-  {
-   "article_count": 4,
-   "first_seen": "2026-12-08",
-   "group": "all",
-   "id": "teamviewer-vulnerability",
-   "last_updated": "2026-12-10",
-   "title": "TeamViewer vulnerability"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-08",
-   "group": "all",
-   "id": "microsoft-december-2026-patch-tuesday",
-   "last_updated": "2026-12-09",
-   "title": "Microsoft December 2026 Patch Tuesday"
   }
  ],
  "coverage": [
+  {
+   "articles": 190,
+   "asked": 4,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2026-12-30",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 147,
+   "in_stories": 2,
+   "kept": 2,
+   "merged": 0,
+   "new": 1,
+   "rejected": 0,
+   "reported_by_2": 3,
+   "runs": 1,
+   "sent": 1,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
   {
    "articles": 217,
    "asked": 17,
@@ -1119,34 +1144,10 @@
    "split_calls": 0,
    "updated": 6,
    "waiting": 0
-  },
-  {
-   "articles": 327,
-   "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 23,
-   "continuing": 7,
-   "corroborated": 0,
-   "date": "2026-12-16",
-   "dropped": 2,
-   "failed_calls": 0,
-   "groups": 281,
-   "in_stories": 30,
-   "kept": 26,
-   "merged": 1,
-   "new": 10,
-   "rejected": 0,
-   "reported_by_2": 10,
-   "runs": 2,
-   "sent": 23,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 7,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-29T23:56:32+00:00"
+  "all": "2026-12-30T07:14:18+00:00"
  },
  "narratives": [
   {
@@ -2525,281 +2526,6 @@
    "topic": "security"
   },
   {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-23",
-     "id": "3407aacc218a394f",
-     "lang": "en",
-     "outlet": "Unit 42 (Palo Alto)",
-     "published": "2026-12-22T23:00:48+00:00",
-     "publisher": "Unit 42 (Palo Alto)",
-     "region": null,
-     "section": "intel",
-     "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
-     "type": null,
-     "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-23",
-   "group": "all",
-   "id": "dnssec-cache-flaws-research",
-   "label": "DNSSEC cache flaws research",
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "3407aacc218a394f"
-     ],
-     "date": "2026-12-23",
-     "group": "all",
-     "outlets": [
-      "Unit 42 (Palo Alto)"
-     ],
-     "published": "2026-12-22T23:00:48+00:00",
-     "text": "[Unit 42 (Palo Alto)](https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/) reported that analyzing DNSSEC RFCs reveals hidden cache flaws allowing attackers to forge validated DNS answers."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "DNSSEC cache flaws research",
-   "topic": "security"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-23",
-     "id": "7a72cd9238c1418e",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-23T09:42:19+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "German Police Investigate Teen Who Ran AI-Powered darknet drug market",
-     "type": null,
-     "url": "https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html"
-    },
-    {
-     "added": "2026-12-23",
-     "id": "9dbccf42978eacfb",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-22T18:50:58+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "German police investigate teen behind AI-built Prime Market drug platform",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-23",
-   "group": "all",
-   "id": "german-prime-market-darkweb-platform-investigation",
-   "label": "German Prime Market darkweb platform investigation",
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "9dbccf42978eacfb"
-     ],
-     "date": "2026-12-23",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-12-22T18:50:58+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/) reported that German authorities identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents."
-    },
-    {
-     "articles": [
-      "7a72cd9238c1418e"
-     ],
-     "date": "2026-12-23",
-     "group": "all",
-     "outlets": [
-      "Security Affairs"
-     ],
-     "published": "2026-12-23T09:42:19+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/206239/cyber-crime/german-police-investigate-teen-who-ran-ai-powered-darknet-drug-market.html) reported that German police targeted a teenager accused of running an AI-assisted darknet drug market with 11,000 customers and nearly €600,000 in sales."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "German Prime Market darkweb platform investigation",
-   "topic": "crime"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-23",
-     "id": "2a4a7f2a50fb7f1d",
-     "lang": "en",
-     "outlet": "Microsoft Threat Intelligence",
-     "published": "2026-12-23T03:35:12+00:00",
-     "publisher": "Microsoft",
-     "region": null,
-     "section": "intel",
-     "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
-     "type": null,
-     "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-23",
-   "group": "all",
-   "id": "storm-3429-ivanti-integration-credentials-campaign",
-   "label": "Storm-3429 Ivanti integration credentials campaign",
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "2a4a7f2a50fb7f1d"
-     ],
-     "date": "2026-12-23",
-     "group": "all",
-     "outlets": [
-      "Microsoft"
-     ],
-     "published": "2026-12-23T03:35:12+00:00",
-     "text": "[Microsoft](https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/) reported that Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Storm-3429 Ivanti integration credentials campaign",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 1,
-   "articles": [
-    {
-     "added": "2026-12-23",
-     "id": "3f7d3e8c2303e358",
-     "lang": "en",
-     "outlet": "Kaspersky Securelist",
-     "published": "2026-12-23T10:00:34+00:00",
-     "publisher": "Kaspersky",
-     "region": null,
-     "section": "intel",
-     "title": "The signed checkpoint that told two different stories: the Verus-Ethereum incident",
-     "type": null,
-     "url": "https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-23",
-   "group": "all",
-   "id": "verus-ethereum-bridge-security-incident",
-   "label": "Verus-Ethereum bridge security incident",
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "3f7d3e8c2303e358"
-     ],
-     "date": "2026-12-23",
-     "group": "all",
-     "outlets": [
-      "Kaspersky"
-     ],
-     "published": "2026-12-23T10:00:34+00:00",
-     "text": "[Kaspersky](https://securelist.com/a-dfir-look-on-the-verus-ethereum-cross-chain-incident/122509/) reported that valid notary signatures, different parsers, and weak value checks in the Verus-Ethereum bridge led to a Web3 incident."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Verus-Ethereum bridge security incident",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-23",
-     "id": "a55433a362e41689",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-22T17:31:22+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Vercel Warns of 10,000 Malicious AI Coding Skills Targeting Windows Passwords and Crypto Wallets",
-     "type": null,
-     "url": "https://cybersecuritynews.com/malicious-ai-coding-skills/"
-    },
-    {
-     "added": "2026-12-23",
-     "id": "68148a65caff93d1",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-22T16:32:08+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-23",
-   "group": "all",
-   "id": "vercel-malicious-ai-skills-campaign",
-   "label": "Vercel malicious AI skills campaign",
-   "last_reported": "2026-12-23",
-   "last_updated": "2026-12-23",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "68148a65caff93d1"
-     ],
-     "date": "2026-12-23",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-12-22T16:32:08+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/) reported that Vercel removed 9,100 malicious AI skills from skills.sh rankings that were designed to deliver Windows malware stealing browser credentials."
-    },
-    {
-     "articles": [
-      "a55433a362e41689"
-     ],
-     "date": "2026-12-23",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-22T17:31:22+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/malicious-ai-coding-skills/) reported that Vercel issued an urgent warning after approximately 10,000 malicious AI coding skills appeared on the skills.sh directory targeting Windows passwords and crypto wallets."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Vercel malicious AI skills campaign",
-   "topic": "security"
-  },
-  {
    "article_count": 3,
    "articles": [
     {
@@ -3503,7 +3229,7 @@
      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "orlando-health-cyber-incident",
@@ -3511,7 +3237,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "previous_titles": [
     "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
     "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage"
@@ -3592,7 +3318,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
    "title_from": {
     "date": "2026-12-29",
@@ -5820,7 +5546,7 @@
      "url": "https://www.huntress.com/blog/halo2shell-halopsa"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "halopsa-halo2shell-vulnerability",
@@ -5828,7 +5554,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5881,7 +5607,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
    "title_from": {
     "date": "2026-12-29",
@@ -6043,7 +5769,7 @@
      "url": "https://simpleflying.com/faa-shuts-cuban-airspace-us-airlines-f-35-strike-havana/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "faa-shuts-cuban-airspace-to-all",
@@ -6051,7 +5777,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-29",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6102,9 +5828,9 @@
      "text": "[AeroTime](https://www.aerotime.aero/articles/usaf-f35-fighter-jets-strike-cuba-havana-shipyard) reported that US F-35 fighter jets struck a naval shipyard in the Port of Havana and the FAA restricted flights."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "American Airlines Boeing 737 Stranded In Cuba By FAA Ban Hours Before Its Flight Home",
    "title_from": {
     "date": "2026-12-29",
@@ -6202,7 +5928,7 @@
      "url": "https://thecyberexpress.com/coinbase-cyberattack-corporate-funds-stolen/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "coinbase-christmas-day-hack",
@@ -6210,7 +5936,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6249,9 +5975,9 @@
      "text": "[The Record](https://therecord.media/coinbase-crypto-theft-cyberattack) reported that Coinbase suffered a security incident on Christmas involving the theft of more than $80 million worth of cryptocurrency."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Before Coinbase Theft, a Trail of Tiny Withdrawals",
    "title_from": {
     "date": "2026-12-29",
@@ -6422,7 +6148,7 @@
      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "microsoft-teams-file-protection",
@@ -6430,7 +6156,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6459,7 +6185,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Microsoft Teams file protection",
    "topic": "cyber"
   },
@@ -6493,7 +6219,7 @@
      "url": "https://therecord.media/arizona-cyberattack-university-ai"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "university-of-arizona-cyberattack",
@@ -6501,7 +6227,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6530,7 +6256,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "University of Arizona cyberattack",
    "topic": "cyber"
   },
@@ -6632,7 +6358,7 @@
      "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
     }
    ],
-   "articles_today": 7,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "ansible-galaxy-security-breach",
@@ -6640,7 +6366,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 7,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6717,7 +6443,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
    "title_from": {
     "backing": 6,
@@ -6845,7 +6571,7 @@
      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
     }
    ],
-   "articles_today": 8,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "citrix-cloud-security-breach",
@@ -6853,7 +6579,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 8,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6906,7 +6632,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Hackers Breach Citrix Cloud, Steal Customer Data and Expose Access Credentials",
    "title_from": {
     "backing": 5,
@@ -7057,7 +6783,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
     }
    ],
-   "articles_today": 10,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "google-gemini-model-code-breach",
@@ -7065,7 +6791,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 10,
+   "outlets_today": 0,
    "previous_titles": [
     "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
    ],
@@ -7123,7 +6849,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
    "title_from": {
     "backing": 9,
@@ -7167,7 +6893,7 @@
      "url": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "linux-bunkerbuster-vulnerability",
@@ -7175,7 +6901,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7204,7 +6930,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Linux BunkerBuster vulnerability",
    "topic": "cyber"
   },
@@ -7238,7 +6964,7 @@
      "url": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "wyoming-cyberattacks-state-of-emergency",
@@ -7246,7 +6972,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7263,7 +6989,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Wyoming cyberattacks state of emergency",
    "topic": "cyber"
   },
@@ -7300,7 +7026,7 @@
      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "yale-new-haven-health-data-breach",
@@ -7308,7 +7034,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7325,7 +7051,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Yale New Haven Health data breach settlement",
    "topic": "cyber"
   },
@@ -7359,7 +7085,7 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "bytedance-ui-tars-vulnerability",
@@ -7367,7 +7093,7 @@
    "label_fits": true,
    "last_reported": "2026-12-29",
    "last_updated": "2026-12-29",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -7396,13 +7122,84 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "ByteDance UI-TARS vulnerability",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "52713a4f71d844f2",
+     "lang": "en",
+     "outlet": "AeroTime",
+     "published": "2026-12-30T04:10:49+00:00",
+     "publisher": "AeroTime",
+     "region": null,
+     "section": "aviation",
+     "title": "FAA orders Boeing 757 wing inspections after multiple reports of cracks",
+     "type": null,
+     "url": "https://www.aerotime.aero/articles/faa-boeing-757-wing-cracks-inspections-winglets"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "3e539a1a066d7496",
+     "lang": "en",
+     "outlet": "Simple Flying",
+     "published": "2026-12-29T23:17:45+00:00",
+     "publisher": "Simple Flying",
+     "region": null,
+     "section": "aviation",
+     "title": "40 Boeing 757-200s Face Mandatory FAA Inspections Over Cracks That Could Cause Wing Separation",
+     "type": null,
+     "url": "https://simpleflying.com/40-boeing-757-200-mandatory-faa-inspections-cracks-wing-separation/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "boeing-757-faa-inspections",
+   "label": "Boeing 757 FAA inspections",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "3e539a1a066d7496"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Simple Flying"
+     ],
+     "published": "2026-12-29T23:17:45+00:00",
+     "text": "[Simple Flying](https://simpleflying.com/40-boeing-757-200-mandatory-faa-inspections-cracks-wing-separation/) reported that 40 Boeing 757-200s face mandatory FAA inspections over cracks that could cause wing separation."
+    },
+    {
+     "articles": [
+      "52713a4f71d844f2"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "AeroTime"
+     ],
+     "published": "2026-12-30T04:10:49+00:00",
+     "text": "[AeroTime](https://www.aerotime.aero/articles/faa-boeing-757-wing-cracks-inspections-winglets) reported that the Federal Aviation Administration ordered inspections of certain Boeing 757-200 airliners after receiving 13 reports of cracks."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Boeing 757 FAA inspections",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-29T23:56:34+00:00",
+ "updated": "2026-12-30T07:14:45+00:00",
  "version": 2
 }

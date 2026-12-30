@@ -271,7 +271,7 @@ sources:
   - {name: Gazeta Shqiptare, feed: "https://gazetashqiptare.al/feed/", region: europe, type: local, lang: sq}
   - {name: Blic, feed: "https://www.blic.rs/rss/danasnje-vesti", region: europe, type: local, lang: sr}
   - {name: Politika, feed: "https://www.politika.rs/rss/", region: europe, type: local, lang: sr}
-  - {name: Politico Europe, feed: "https://www.politico.eu/feed/", region: europe, type: international, lang: en}
+  - {name: "Politico Europe", feed: "https://www.politico.eu/feed/", region: "europe", type: "international", lang: "en", enabled: false, note: "Auto-disabled 2026-12-30: failing since 2026-12-23 (23 runs, HTTP 403). Re-enable when it works again."}
   - {name: Oslobođenje, feed: "https://www.oslobodjenje.ba/rss.xml", region: europe, type: local, lang: bs}
   - {name: Novaya Gazeta Europe, feed: "https://novayagazeta.eu/feed/rss", region: europe, topics: [russia-ukraine], type: local, lang: ru}
   - {name: EU Council press releases, feed: "https://www.consilium.europa.eu/en/rss/pressreleases.ashx", region: europe, type: government, lang: en}
