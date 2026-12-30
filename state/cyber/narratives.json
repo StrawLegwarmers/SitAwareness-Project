@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 190,
-   "asked": 4,
+   "asked": 5,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 0,
+   "calls": 2,
+   "candidates": 16,
+   "continuing": 9,
    "corroborated": 0,
    "date": "2026-12-30",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 147,
-   "in_stories": 2,
-   "kept": 2,
+   "in_stories": 19,
+   "kept": 11,
    "merged": 0,
-   "new": 1,
+   "new": 4,
    "rejected": 0,
-   "reported_by_2": 3,
-   "runs": 1,
-   "sent": 1,
+   "reported_by_2": 4,
+   "runs": 2,
+   "sent": 16,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 0,
+   "updated": 7,
    "waiting": 0
   },
   {
@@ -1147,7 +1147,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-30T07:14:18+00:00"
+  "all": "2026-12-30T20:33:41+00:00"
  },
  "narratives": [
   {
@@ -5886,8 +5886,21 @@
    "topic": "security"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "a9c2f6b3608d5485",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-30T09:16:32+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+    },
     {
      "added": "2026-12-29",
      "id": "6b01cfcab34e9ea1",
@@ -5928,16 +5941,31 @@
      "url": "https://thecyberexpress.com/coinbase-cyberattack-corporate-funds-stolen/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "coinbase-christmas-day-hack",
    "label": "Coinbase Christmas Day hack",
    "label_fits": true,
-   "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Before Coinbase Theft, a Trail of Tiny Withdrawals"
+   ],
    "reports": [
+    {
+     "articles": [
+      "a9c2f6b3608d5485"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-30T09:16:32+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/) reported that Coinbase stated the attackers behind the Christmas Day crypto theft incident did not affect customer funds."
+    },
     {
      "articles": [
       "6b01cfcab34e9ea1"
@@ -5975,14 +6003,14 @@
      "text": "[The Record](https://therecord.media/coinbase-crypto-theft-cyberattack) reported that Coinbase suffered a security incident on Christmas involving the theft of more than $80 million worth of cryptocurrency."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Before Coinbase Theft, a Trail of Tiny Withdrawals",
+   "status": "updated",
+   "title": "Coinbase says Christmas Day hack didn't affect customer funds",
    "title_from": {
-    "date": "2026-12-29",
-    "outlet": "BankInfoSecurity",
-    "url": "https://www.bankinfosecurity.com/before-coinbase-theft-trail-tiny-withdrawals-a-33823"
+    "date": "2026-12-30",
+    "outlet": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
    },
    "topic": "cyber"
   },
@@ -6261,8 +6289,24 @@
    "topic": "cyber"
   },
   {
-   "article_count": 7,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "dates": [
+      "2026-12-26"
+     ],
+     "id": "738793d1729fb3c2",
+     "lang": "en",
+     "outlet": "SOCRadar",
+     "published": "2026-12-30T11:22:13+00:00",
+     "publisher": "SOCRadar",
+     "region": null,
+     "section": "intel",
+     "title": "Ansible Galaxy Breach Exposed Admin Credentials and GitHub Tokens",
+     "type": null,
+     "url": "https://socradar.io/blog/ansible-galaxy-breach-collections-github-tokens/"
+    },
     {
      "added": "2026-12-29",
      "id": "d1a8c34ea82b84d9",
@@ -6358,16 +6402,31 @@
      "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "ansible-galaxy-security-breach",
    "label": "Ansible Galaxy security breach",
    "label_fits": true,
-   "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens"
+   ],
    "reports": [
+    {
+     "articles": [
+      "738793d1729fb3c2"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "SOCRadar"
+     ],
+     "published": "2026-12-30T11:22:13+00:00",
+     "text": "[SOCRadar](https://socradar.io/blog/ansible-galaxy-breach-collections-github-tokens/) reported that an attacker ran code on Ansible Galaxy production servers on December 26, 2026, exposing admin credentials and GitHub tokens."
+    },
     {
      "articles": [
       "d1a8c34ea82b84d9"
@@ -6441,16 +6500,14 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/) reported according to security firm Lava that an attacker exploited a previously unknown flaw in Ansible Galaxy to target cloud keys and GitHub access tokens."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Hackers Exploit Ansible Galaxy Zero-Day to Target Cloud Keys and GitHub Access Tokens",
+   "status": "updated",
+   "title": "Ansible Galaxy Breach Exposed Admin Credentials and GitHub Tokens",
    "title_from": {
-    "backing": 6,
-    "date": "2026-12-29",
-    "of": 6,
-    "outlet": "Cybersecurity News",
-    "url": "https://cybersecuritynews.com/hackers-exploit-ansible-galaxy-zero-day/"
+    "date": "2026-12-30",
+    "outlet": "SOCRadar",
+    "url": "https://socradar.io/blog/ansible-galaxy-breach-collections-github-tokens/"
    },
    "topic": "cyber"
   },
@@ -6644,8 +6701,38 @@
    "topic": "cyber"
   },
   {
-   "article_count": 10,
+   "article_count": 12,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "7a9d3a7dc814b3a5",
+     "lang": "en",
+     "outlet": "Risky Bulletin",
+     "published": "2026-12-30T18:19:57+00:00",
+     "publisher": "Risky Bulletin",
+     "region": null,
+     "section": "news",
+     "title": "Risky Bulletin: Hackers stole two Google AI models",
+     "type": null,
+     "url": "https://news.risky.biz/risky-bulletin-hackers-stole-two-google-ai-models/"
+    },
+    {
+     "added": "2026-12-30",
+     "dates": [
+      "2026-12-24",
+      "2026-12-29"
+     ],
+     "id": "e54f71a3a6d7bf8f",
+     "lang": "en",
+     "outlet": "DataBreaches.net",
+     "published": "2026-12-30T13:43:55+00:00",
+     "publisher": "DataBreaches.net",
+     "region": null,
+     "section": "news",
+     "title": "Google reports theft of two AI models to SEC",
+     "type": null,
+     "url": "https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/"
+    },
     {
      "added": "2026-12-29",
      "id": "de7b00c1a4f6d4a7",
@@ -6783,19 +6870,32 @@
      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "google-gemini-model-code-breach",
    "label": "Google Gemini model code breach",
    "label_fits": true,
-   "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
    "previous_titles": [
-    "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+    "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "Hackers Breach Google Testing Environment and Steal Gemini Code"
    ],
    "reports": [
+    {
+     "articles": [
+      "e54f71a3a6d7bf8f"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "DataBreaches.net"
+     ],
+     "published": "2026-12-30T13:43:55+00:00",
+     "text": "[DataBreaches.net](https://databreaches.net/2026/12/30/google-reports-theft-of-two-ai-models-to-sec/) reported that Google reported the theft of two AI models in an 8-K filing to the SEC by Alphabet."
+    },
     {
      "articles": [
       "7aa0c8e462b40fcf",
@@ -6849,20 +6949,31 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Hackers Breach Google Testing Environment and Steal Gemini Code",
+   "status": "updated",
+   "title": "Risky Bulletin: Hackers stole two Google AI models",
    "title_from": {
-    "backing": 9,
-    "date": "2026-12-29",
-    "of": 9,
-    "outlet": "Security Affairs",
-    "url": "https://securityaffairs.com/206852/ai/hackers-breach-google-testing-environment-and-steal-gemini-code.html"
+    "date": "2026-12-30",
+    "outlet": "Risky Bulletin",
+    "url": "https://news.risky.biz/risky-bulletin-hackers-stole-two-google-ai-models/"
    },
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "58e40426fc4ea1bc",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-30T08:14:11+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+    },
     {
      "added": "2026-12-29",
      "dates": [
@@ -6893,15 +7004,15 @@
      "url": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "linux-bunkerbuster-vulnerability",
    "label": "Linux BunkerBuster vulnerability",
    "label_fits": true,
    "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_updated": "2026-12-30",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -6928,15 +7039,59 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html) reported that researchers at Ikotas Labs demonstrated that the flaw can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Linux BunkerBuster vulnerability",
+   "status": "covered",
+   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "title_from": {
+    "date": "2026-12-30",
+    "outlet": "BleepingComputer",
+    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+   },
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "08e404007e208858",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-30T18:51:32+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
+     "type": null,
+     "url": "https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "091ef2aa3771d136",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-30T09:03:21+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+     "type": null,
+     "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "2d06f12ffac3f8dc",
+     "lang": "en",
+     "outlet": "The Record",
+     "published": "2026-12-29T21:19:00+00:00",
+     "publisher": "The Record",
+     "region": null,
+     "section": "news",
+     "title": "Wyoming latest state to declare state of emergency after series of cyber intrusions",
+     "type": null,
+     "url": "https://therecord.media/wyoming-state-government-cyberattacks"
+    },
     {
      "added": "2026-12-29",
      "id": "f4ce067d6094e373",
@@ -6964,16 +7119,42 @@
      "url": "https://databreaches.net/2026/12/29/wyoming-governor-gordon-declares-state-of-emergency-in-response-to-cyberattacks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 3,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "wyoming-cyberattacks-state-of-emergency",
    "label": "Wyoming cyberattacks state of emergency",
    "label_fits": true,
-   "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "2d06f12ffac3f8dc"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "The Record"
+     ],
+     "published": "2026-12-29T21:19:00+00:00",
+     "text": "[The Record](https://therecord.media/wyoming-state-government-cyberattacks) reported that the director of Wyoming's Department of Enterprise Technology Service said the state experienced a series of separate, similarly styled cyberattacks targeting state websites and infrastructure."
+    },
+    {
+     "articles": [
+      "08e404007e208858",
+      "091ef2aa3771d136"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek",
+      "Security Affairs"
+     ],
+     "published": "2026-12-30T09:03:21+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/), [Security Affairs](https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html) reported that Wyoming became the fourth state to declare a cyber emergency in December following cyberattacks, with two of them believed to be AI-assisted."
+    },
     {
      "articles": [
       "1a7353a86effc540"
@@ -6989,13 +7170,31 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Wyoming cyberattacks state of emergency",
+   "status": "updated",
+   "title": "Wyoming Declares Cyber Emergency After Wave of Attacks on State Systems",
+   "title_from": {
+    "date": "2026-12-30",
+    "outlet": "Security Affairs",
+    "url": "https://securityaffairs.com/206926/cyber-crime/wyoming-declares-cyber-emergency-after-wave-of-attacks-on-state-systems.html"
+   },
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "fe8df5ba7d703e4c",
+     "lang": "en",
+     "outlet": "HIPAA Journal",
+     "published": "2026-12-30T13:02:36+00:00",
+     "publisher": "HIPAA Journal",
+     "region": null,
+     "section": "news",
+     "title": "Yale New Haven Health to Pay $7 Million to Resolve Multistate Data Breach Investigation",
+     "type": null,
+     "url": "https://www.hipaajournal.com/yale-new-haven-health-settlement-ny-ct-ma/"
+    },
     {
      "added": "2026-12-29",
      "dates": [
@@ -7026,15 +7225,15 @@
      "url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "yale-new-haven-health-data-breach",
    "label": "Yale New Haven Health data breach settlement",
    "label_fits": true,
    "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_updated": "2026-12-30",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -7049,15 +7248,33 @@
      "text": "[The Record](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach) reported that Yale New Haven Health is to pay $7 million for cybersecurity failings leading to a 2025 breach after attorneys general alleged that a hacker gained access to the academic health system and data for about 5.83 million patients."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Yale New Haven Health data breach settlement",
+   "status": "covered",
+   "title": "Yale New Haven Health to Pay $7 Million to Resolve Multistate Data Breach Investigation",
+   "title_from": {
+    "date": "2026-12-30",
+    "outlet": "HIPAA Journal",
+    "url": "https://www.hipaajournal.com/yale-new-haven-health-settlement-ny-ct-ma/"
+   },
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "b142d06559b042d9",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-30T11:35:20+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+     "type": null,
+     "url": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/"
+    },
     {
      "added": "2026-12-29",
      "id": "0f4694acd9636f5e",
@@ -7085,16 +7302,28 @@
      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "bytedance-ui-tars-vulnerability",
    "label": "ByteDance UI-TARS vulnerability",
    "label_fits": true,
-   "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "b142d06559b042d9"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-30T11:35:20+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/) reported that hackers are exploiting CVE-2026-81735, a critical vulnerability in ByteDance's open-source UI-TARS project, to execute remote commands."
+    },
     {
      "articles": [
       "70af6993421d11c0"
@@ -7120,10 +7349,15 @@
      "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/) reported that a critical vulnerability in ByteDance's open-source AI agent project is being exploited in attacks to execute commands without authentication."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "ByteDance UI-TARS vulnerability",
+   "status": "updated",
+   "title": "Hackers Exploit CVSS 10 ByteDance UI-TARS Vulnerability CVE-2026-81735 for Remote Code Execution",
+   "title_from": {
+    "date": "2026-12-30",
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/bytedance-ui-tars-vulnerability/"
+   },
    "topic": "cyber"
   },
   {
@@ -7196,10 +7430,215 @@
    "status": "new",
    "title": "Boeing 757 FAA inspections",
    "topic": "security"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "234543466269250c",
+     "lang": "en",
+     "outlet": "CSO Online",
+     "published": "2026-12-30T20:27:38+00:00",
+     "publisher": "CSO Online",
+     "region": null,
+     "section": "news",
+     "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
+     "type": null,
+     "url": "https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "05a6781a41f4868b",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-30T15:07:26+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "9d44327ff505c0e7",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-30T11:03:59+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Critical Ubiquiti UniFi OS Flaw Lets Hackers Bypass Login and Access Devices",
+     "type": null,
+     "url": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "ubiquiti-unifi-os-vulnerabilities",
+   "label": "Ubiquiti UniFi OS vulnerabilities",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "05a6781a41f4868b",
+      "234543466269250c",
+      "9d44327ff505c0e7"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News",
+      "The Hacker News",
+      "CSO Online"
+     ],
+     "published": "2026-12-30T11:03:59+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/), [The Hacker News](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html), [CSO Online](https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html) reported that Ubiquiti released security updates for 10 UniFi OS vulnerabilities, including a critical login bypass giving unauthorized access to devices."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-30",
+    "of": 2,
+    "outlet": "CSO Online",
+    "url": "https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html"
+   },
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "54c83913c39b1fbb",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-30T13:58:29+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Apache Software Foundation discloses breach, resets credentials",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "f482eb77c44d4e83",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-30T02:38:42+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "apache-software-foundation-security-breach",
+   "label": "Apache Software Foundation security breach",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "54c83913c39b1fbb",
+      "f482eb77c44d4e83"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "The Hacker News",
+      "BleepingComputer"
+     ],
+     "published": "2026-12-30T02:38:42+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html), [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/) reported that an intruder gained access to internal systems, backups, and credentials of the Apache Software Foundation via a public Syncope demo."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Apache Software Foundation security breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "e17e74e5e394ff04",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-30T12:50:55+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Hide Malware Servers in Nike and Facebook Logos to Steal iPhone Passwords",
+     "type": null,
+     "url": "https://cybersecuritynews.com/hackers-hide-malware-servers-2/"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "21d96f2aa4688fa8",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-30T09:53:16+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "P7 iPhone Stealer Hides C2 Servers Inside Nike, Facebook and Telegram Logos",
+     "type": null,
+     "url": "https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "p7-iphone-stealer-campaign",
+   "label": "P7 iPhone stealer campaign",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "21d96f2aa4688fa8",
+      "e17e74e5e394ff04"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Security Affairs",
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-30T09:53:16+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206879/malware/p7-iphone-stealer-hides-c2-servers-inside-nike-facebook-and-telegram-logos.html), [Cybersecurity News](https://cybersecuritynews.com/hackers-hide-malware-servers-2/) reported that the P7 iPhone stealer hides command and control servers inside Nike, Facebook, and Telegram logos to steal passwords, crypto wallets, and private messages across more than 90 countries."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "P7 iPhone stealer campaign",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-30T07:14:45+00:00",
+ "updated": "2026-12-30T20:33:48+00:00",
  "version": 2
 }

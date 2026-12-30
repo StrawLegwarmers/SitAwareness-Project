@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 387,
-   "asked": 24,
+   "asked": 48,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 11,
-   "continuing": 7,
+   "calls": 2,
+   "candidates": 34,
+   "continuing": 19,
    "corroborated": 0,
    "date": "2026-12-30",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 329,
-   "in_stories": 14,
-   "kept": 9,
+   "in_stories": 46,
+   "kept": 24,
    "merged": 0,
-   "new": 3,
-   "rejected": 2,
-   "reported_by_2": 5,
-   "runs": 1,
-   "sent": 11,
-   "skipped": 1,
+   "new": 10,
+   "rejected": 5,
+   "reported_by_2": 13,
+   "runs": 2,
+   "sent": 34,
+   "skipped": 7,
    "split_calls": 0,
-   "updated": 5,
+   "updated": 10,
    "waiting": 0
   },
   {
@@ -1147,7 +1147,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-30T07:16:27+00:00"
+  "all": "2026-12-30T20:35:51+00:00"
  },
  "narratives": [
   {
@@ -1370,8 +1370,21 @@
    "topic": "business"
   },
   {
-   "article_count": 12,
+   "article_count": 13,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "5d6b994f415dd4cb",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-30T12:31:16+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "European gas edges lower near 4-month lows yet caps best year since 2021",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274"
+    },
     {
      "added": "2026-12-29",
      "id": "1f70f6877c0e29f5",
@@ -1529,18 +1542,19 @@
      "url": "https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-21",
    "group": "all",
    "id": "european-natural-gas-prices",
    "label": "European natural gas prices",
    "label_fits": true,
    "last_reported": "2026-12-28",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_updated": "2026-12-30",
+   "outlets_today": 1,
    "previous_titles": [
     "European natural gas prices slip with Trump Iran comments, storage levels in focus",
-    "European Natural Gas Prices Rise as Weather Set to Turn Colder"
+    "European Natural Gas Prices Rise as Weather Set to Turn Colder",
+    "European gas splits as UK contract jumps on post-holiday catch-up"
    ],
    "reports": [
     {
@@ -1652,14 +1666,14 @@
      "text": "[Investing.com](https://www.investing.com/news/commodities-news/european-natural-gas-prices-drop-as-mild-weather-eases-storage-drawdown-worries-5098015) reported that European natural gas prices dropped as mild weather eases storage drawdown worries."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "European gas splits as UK contract jumps on post-holiday catch-up",
+   "status": "covered",
+   "title": "European gas edges lower near 4-month lows yet caps best year since 2021",
    "title_from": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/european-gas-splits-as-uk-contract-jumps-on-postholiday-catchup-5105839"
+    "url": "https://www.investing.com/news/commodities-news/european-gas-edges-lower-near-4month-lows-yet-caps-best-year-since-2021-5107274"
    },
    "topic": "energy"
   },
@@ -3861,8 +3875,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 19,
+   "article_count": 20,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "a266228be7db93e4",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-30T18:33:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Middle East Risks",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e?mod=pls_whats_news_us_business_f"
+    },
     {
      "added": "2026-12-30",
      "id": "e33d19fd9c8f203d",
@@ -4111,7 +4138,7 @@
      "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-rise-as-middle-east-supply-disruption-concerns-persist-2b344e78?mod=rss_markets_main"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 2,
    "first_seen": "2026-12-01",
    "group": "all",
    "id": "oil-prices-rise-as-middle-east",
@@ -4125,6 +4152,18 @@
     "Oil mixed as Brent rebounds above $91, supply surplus concerns persist"
    ],
    "reports": [
+    {
+     "articles": [
+      "a266228be7db93e4"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-30T18:33:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-prices-fall-despite-fresh-houthi-strikes-43bb5f7e?mod=pls_whats_news_us_business_f) reported that oil futures fell as a large U.S. crude-oil inventory build outweighed Middle East shipping risks and reported Houthi attacks on Saudi Arabian energy infrastructure."
+    },
     {
      "articles": [
       "e33d19fd9c8f203d"
@@ -4375,8 +4414,34 @@
    }
   },
   {
-   "article_count": 17,
+   "article_count": 19,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "20947c733f0b247e",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-30T16:05:06+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Covert Oil Transfers Shift South as Iran Raises Gulf Tanker Risk",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/vast-network-of-gulf-oil-transfers-shifts-to-evade-iran-attacks"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "c44148bfd491686c",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-30T09:30:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html"
+    },
     {
      "added": "2026-12-29",
      "id": "3e3dbae50adc2143",
@@ -4602,23 +4667,36 @@
      "url": "https://www.ft.com/content/4cd7dc53-ae26-4334-bc1f-3c11f7c075c6?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-17",
    "group": "all",
    "id": "brent-oil-holds-near-90-as",
    "label": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
    "label_fits": true,
-   "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
    "previous_titles": [
     "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
     "Oil Wavers as Hormuz Flows Hold Steady",
     "Iran says third tanker on fire after mine strike east of Hormuz",
     "Hormuz attacks cause ‘catastrophic’ oil spills",
-    "Oil slips below $90 as Iran rules out talks, Hormuz attacks persist"
+    "Oil slips below $90 as Iran rules out talks, Hormuz attacks persist",
+    "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz"
    ],
    "reports": [
+    {
+     "articles": [
+      "c44148bfd491686c"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-30T09:30:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html) reported that the Islamic Revolutionary Guard Corps Navy said two oil tankers that used a route through the Strait of Hormuz without authorization from Iran exploded."
+    },
     {
      "articles": [
       "29d82805fd2f2b27"
@@ -4779,19 +4857,108 @@
    "single_source_today": false,
    "split_from": "crude-oil-weekly-price-movement",
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+   "status": "updated",
+   "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
    "title_from": {
-    "backing": 2,
-    "date": "2026-12-29",
-    "of": 3,
+    "date": "2026-12-30",
     "outlet": "Oilprice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html"
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html"
    }
   },
   {
-   "article_count": 24,
+   "article_count": 31,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "73ed64d531822501",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-30T20:06:24+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "48b3b05907f9cc8e",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-30T19:58:10+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Three Fed Rate Hikes More Likely Than Two in 2027, Rosengren Says",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "13222e53929c4f47",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-30T19:54:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "The Fed wrapped up its final policy meeting of the year this month with officials firmly focused on stubborn inflation and committed to raising rates further to bring it under control, the minutes say",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/central-banking/fed-officials-worried-this-month-that-inflation-progress-has-stalled-8d36f33e?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "256613977c9c2859",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-30T19:43:41+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "5903d3540c7d0720",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-30T19:30:23+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "2637f13aee543f9a",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-30T19:00:01+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Fed Minutes Show All Officials Supported December Rate Hike",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "8f3a7a75c8df24e2",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-30T13:06:47+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "US Stock Market live: US stocks fall over 1% as Fed minutes signal more rate hikes",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/stock-market-live-updates-dow-jones-nasdaq-sp-500-alphabet-google-gemini-ai-broadcom-amd-intel-nvidia-meta-apple-semiconductor-stocks-chip-stocks-treasury-yield-fed-meeting-minutes-interest-rates-fed-rate-hike-us-stock-market-today-wall-street-futures-santa-claus-rally-us-cuba-tensions-30th-december-2026/liveblog/137172246.cms"
+    },
     {
      "added": "2026-12-30",
      "id": "f8942fc8d9914683",
@@ -5105,24 +5272,50 @@
      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/url-live-updates-gold-rate-today-26th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136176736.cms"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 8,
    "first_seen": "2026-11-26",
    "group": "all",
    "id": "gold-holds-drop-on-buoyant-dollar",
    "label": "Gold Holds Drop on Buoyant Dollar and Bets for More Rate Hikes",
    "label_fits": true,
-   "last_reported": "2026-12-29",
+   "last_reported": "2026-12-30",
    "last_updated": "2026-12-30",
    "merged": [
     "gold-drops-fed-rate-hike-expectations"
    ],
-   "outlets_today": 1,
+   "outlets_today": 5,
    "previous_titles": [
     "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
     "Gold prices slip as Fed rate hike bets, firm dollar weigh",
-    "Gold inches higher as investors await Fed minutes for rate clues"
+    "Gold inches higher as investors await Fed minutes for rate clues",
+    "Gold holds steady as markets await Fed minutes for rate clues"
    ],
    "reports": [
+    {
+     "articles": [
+      "2637f13aee543f9a",
+      "5903d3540c7d0720"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-30T19:00:01+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-30/fed-minutes-show-all-officials-supported-december-rate-hike) reported that all Federal Reserve officials supported raising interest rates at their December policy meeting, and almost all agreed that additional increases would be necessary in their base-case outlooks."
+    },
+    {
+     "articles": [
+      "48b3b05907f9cc8e"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-30T19:58:10+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-30/three-fed-hikes-more-likely-than-two-in-2027-rosengren-video) reported that former Boston Federal Reserve President Eric Rosengren said three rate increases in 2027 are more likely due to persistent inflation."
+    },
     {
      "articles": [
       "79e002adea8b40c1"
@@ -5283,15 +5476,17 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-18/gold-steadies-near-14-month-low-as-fed-signals-more-rate-hikes), [Investing.com](https://www.investing.com/news/commodities-news/gold-rebounds-from-14month-low-as-bargain-hunters-emerge-despite-fed-hike-risks-5037506) reported that gold climbed from a 14-month low as dip buyers and bargain hunters helped cushion expectations that the Federal Reserve will hike interest rates."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "split_from": "us-dollar-and-gold-markets",
    "state_media_only_today": false,
-   "status": "covered",
-   "title": "Gold holds steady as markets await Fed minutes for rate clues",
+   "status": "updated",
+   "title": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
    "title_from": {
+    "backing": 4,
     "date": "2026-12-30",
-    "outlet": "ET Markets",
-    "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-holds-steady-as-markets-await-fed-minutes-for-rate-clues/articleshow/137155802.cms"
+    "of": 4,
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/videos/2026-12-30/all-fed-officials-supported-rate-hike-fomc-minutes-show-video"
    }
   },
   {
@@ -5838,8 +6033,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "965900b7696b361b",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-28T14:35:19+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+     "type": "international",
+     "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
+    },
     {
      "added": "2026-12-28",
      "id": "aa222470ca4931d2",
@@ -5906,17 +6114,18 @@
      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "singapore-megaspeed-nvidia-chip-charges",
    "label": "Singapore Megaspeed Nvidia chip charges",
    "label_fits": true,
    "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 0,
+   "last_updated": "2026-12-30",
+   "outlets_today": 1,
    "previous_titles": [
-    "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips"
+    "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
+    "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal"
    ],
    "reports": [
     {
@@ -5956,16 +6165,14 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-28/megaspeed-charged-in-singapore-probe-of-nvidia-diversion-video) reported that Singapore granted Megaspeed’s request for an eight-week extension before the next court hearing."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "status": "covered",
+   "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
    "title_from": {
-    "backing": 4,
-    "date": "2026-12-28",
-    "of": 4,
-    "outlet": "BBC",
-    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    "date": "2026-12-30",
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china"
    },
    "topic": "business-strategic"
   },
@@ -6907,8 +7114,34 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "1170e575e3dc8f9d",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-30T20:06:37+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Dollar holds gains after Fed meeting minutes",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/dollar-gains-before-fed-meeting-minutes-5107528"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "bda9740c6bf00260",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-30T10:26:48+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Rupee lingers near one-month low as dollar climbs, oil firms step up bids",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms"
+    },
     {
      "added": "2026-12-30",
      "id": "baefe222628f9be5",
@@ -6934,9 +7167,22 @@
      "title": "Dollar perched near 22-month high ahead of Fed minutes",
      "type": "regional",
      "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "cf4344579cfbefdd",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-30T01:36:20+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes-5107001"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 5,
    "first_seen": "2026-12-30",
    "group": "all",
    "id": "dollar-near-22-month-high",
@@ -6946,6 +7192,18 @@
    "last_updated": "2026-12-30",
    "outlets_today": 2,
    "reports": [
+    {
+     "articles": [
+      "bda9740c6bf00260"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-30T10:26:48+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/india-rupee-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids/articleshow/137167014.cms) reported that the rupee weakened as a stronger dollar and state-run oil firms' purchases added pressure."
+    },
     {
      "articles": [
       "036f2ccaabb2d728"
@@ -7035,10 +7293,505 @@
    "status": "new",
    "title": "Oracle financing for OpenAI chips",
    "topic": "markets-strategic"
+  },
+  {
+   "article_count": 5,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "ceadbc4305514f8c",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-30T17:57:32+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "8b05fe6da96a03b4",
+     "lang": "en",
+     "outlet": "The Guardian Economics",
+     "published": "2026-12-30T17:00:09+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Luxury group Kering’s CEO ‘truly sorry’ after saying top Gucci customers are milked like cows – business live",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "faf27f5f9b438613",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-30T16:45:08+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Gucci Parent's CEO Apologizes for Calling Customers 'Crazies'",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-30/gucci-parent-s-ceo-apologizes-for-remarks-on-customers-video"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "df90df5191cd0d32",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-30T16:27:31+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "c3f5b369b3a9e776",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-30T16:18:18+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html"
+    }
+   ],
+   "articles_today": 5,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "kering-executive-remarks-controversy",
+   "label": "Kering executive remarks controversy",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 4,
+   "reports": [
+    {
+     "articles": [
+      "df90df5191cd0d32"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-30T16:27:31+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss) reported that Kering told media outlets the comments by the boss of Gucci owner do not reflect the substance or spirit of the discussion."
+    },
+    {
+     "articles": [
+      "8b05fe6da96a03b4"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-30T17:00:09+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/business/live/2026/dec/30/uk-house-price-growth-interest-rates-stock-markets-latest-news-updates) reported that Kering shares hit a 10-year low after the CEO stated that highest-spending customers are crazies and milked like cows."
+    },
+    {
+     "articles": [
+      "c3f5b369b3a9e776"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-30T16:18:18+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html) reported that Kering CEO Luca de Meo apologized in an online video for calling Gucci's wealthiest clients crazies one could milk like cows."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Gucci battles PR disaster after boss says top customers ‘milked like cows’",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-30",
+    "of": 3,
+    "outlet": "The Guardian",
+    "url": "https://www.theguardian.com/business/2026/dec/30/boss-of-gucci-owner-kering-top-customers-milk-like-cows-in-leaked-video"
+   },
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "551e6de3be2f74c1",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-29T23:02:55+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Selling fast access to Trump’s Truth Social posts probably unconstitutional, judge says",
+     "type": "international",
+     "url": "https://www.ft.com/content/6b075cd8-0712-4931-a827-9a994b77deb9?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "88b4c144c8e9b70f",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-29T21:59:52+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds",
+     "type": "international",
+     "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "truth-social-financial-disclosure-court-ruling",
+   "label": "Truth Social financial disclosure court ruling",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "88b4c144c8e9b70f"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-29T21:59:52+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street) reported that a judge found President Donald Trump is probably violating the constitution by letting Wall Street firms pay to access market-moving information sooner than the general public."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Truth Social financial disclosure court ruling",
+   "topic": "justice"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "a15fe0e07040296a",
+     "lang": "en",
+     "outlet": "WSJ Economy",
+     "published": "2026-12-30T12:38:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Spanish Inflation Cools to Nine-Month Low on Lower Fuel Prices",
+     "type": "international",
+     "url": "https://www.wsj.com/economy/global/spanish-inflation-cools-to-nine-month-low-on-lower-fuel-prices-8b856d5b?mod=rss_socialeconomyfeed"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "aebb248839080802",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-30T08:00:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Spanish Inflation Slows to Nine-Month Low in Final 2026 Take",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "spanish-inflation-rate",
+   "label": "Spanish inflation rate",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "aebb248839080802"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-30T08:00:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-30/spanish-inflation-slows-to-nine-month-low-in-final-take-of-2026) reported that Spanish inflation slowed to a nine-month low as falling energy costs helped alleviate price pressures."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Spanish inflation rate",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "933f014cf1ca9433",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-30T12:21:46+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
+     "type": "international",
+     "url": "https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "01ad0a08dd4245fd",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-30T11:09:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Sumitomo Mitsui to Take Control of India’s Yes Bank",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "sumitomo-mitsui-acquisition-of-yes-bank",
+   "label": "Sumitomo Mitsui acquisition of Yes Bank",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "01ad0a08dd4245fd"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-30T11:09:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main) reported that Sumitomo Mitsui Banking Corp. plans to take control of Yes Bank through a merger of its Indian branches with the Indian lender and a capital injection of up to $5.7 billion."
+    },
+    {
+     "articles": [
+      "933f014cf1ca9433"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-30T12:21:46+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1) reported that the transaction is the largest foreign takeover of an Indian lender in history and will boost SMFG's stake to 62%."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Sumitomo Mitsui acquisition of Yes Bank",
+   "topic": "business-strategic"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "d9d8e8b3cf8518fe",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-30T14:04:39+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/30/reckitt-to-pay-up-to-425-million-to-settle-over-15000-us-baby-formula-claims.html"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "df59a076dbdf8ec0",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-30T12:42:45+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Reckitt settles majority of baby formula claims for $425mn",
+     "type": "international",
+     "url": "https://www.ft.com/content/cbaea65d-0888-4ee0-a5b6-5f30a07244d9?syn-25a6b1a6=1"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "reckitt-settles-majority-of-baby-formula",
+   "label": "Reckitt settles majority of baby formula claims for $425mn",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "df59a076dbdf8ec0"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-30T12:42:45+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/cbaea65d-0888-4ee0-a5b6-5f30a07244d9?syn-25a6b1a6=1) reported that consumer group Reckitt settled the majority of baby formula claims for $425 million, clearing 15,000 US claims over allegations that formula caused potentially life-threatening intestinal disease."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Reckitt settles majority of baby formula claims for $425mn",
+   "topic": "business"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "8c4b937f0d63b017",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-30T14:17:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "NRG Energy Plans $3.2 Billion Gas Plant for Hyperscaler Data Center",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/nrg-energy-plans-3-2-billion-gas-plant-for-hyperscaler-data-center-1b0070d2?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "49e8aefa75bd572a",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-30T14:09:48+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "nrg-energy-texas-power-plant-project",
+   "label": "NRG Energy Texas power plant project",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "49e8aefa75bd572a"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-30T14:09:48+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html) reported that NRG Energy signed a 15-year deal to supply about 1 gigawatt of power to a cloud and AI hyperscaler in Texas by building a $3.2 billion plant."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "NRG Energy Texas power plant project",
+   "topic": "infrastructure"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-30",
+     "id": "992bc914ef6dcf69",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-30T17:00:33+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Nigeria central bank sees faster growth, lower inflation in 2027",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/nigeria-central-bank-sees-faster-growth-lower-inflation-in-2027-5107636"
+    },
+    {
+     "added": "2026-12-30",
+     "id": "d3b9a6ed53ebc551",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-30T14:17:14+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-30/nigeria-central-bank-sees-lower-yields-firmer-naira-in-2027"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-30",
+   "group": "all",
+   "id": "nigeria-central-bank-sees-lower-yields",
+   "label": "Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027",
+   "label_fits": true,
+   "last_reported": "2026-12-30",
+   "last_updated": "2026-12-30",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "d3b9a6ed53ebc551"
+     ],
+     "date": "2026-12-30",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-30T14:17:14+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-30/nigeria-central-bank-sees-lower-yields-firmer-naira-in-2027) reported that Nigeria's central bank expects yields on government bonds to fall and the naira to strengthen in 2027."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Nigeria Central Bank Sees Lower Yields, Firmer Naira in 2027",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-30T07:16:44+00:00",
+ "updated": "2026-12-30T20:35:59+00:00",
  "version": 2
 }
