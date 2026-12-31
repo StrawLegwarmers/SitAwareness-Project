@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 150,
-   "asked": 4,
+   "articles": 237,
+   "asked": 9,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 9,
-   "continuing": 5,
-   "corroborated": 0,
+   "calls": 3,
+   "candidates": 19,
+   "continuing": 9,
+   "corroborated": 1,
    "date": "2026-12-31",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 130,
-   "in_stories": 12,
-   "kept": 9,
+   "groups": 200,
+   "in_stories": 32,
+   "kept": 23,
    "merged": 0,
-   "new": 4,
+   "new": 10,
    "rejected": 0,
-   "reported_by_2": 3,
-   "runs": 2,
-   "sent": 9,
+   "reported_by_2": 5,
+   "runs": 3,
+   "sent": 19,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 4,
+   "updated": 6,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-31T07:18:37+00:00"
+  "all": "2026-12-31T17:32:21+00:00"
  },
  "narratives": [
   {
@@ -1306,8 +1306,21 @@
    "topic": "security"
   },
   {
-   "article_count": 6,
+   "article_count": 7,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "cd32ce66d2b8b85f",
+     "lang": "en",
+     "outlet": "DataBreaches.net",
+     "published": "2026-12-31T14:30:07+00:00",
+     "publisher": "DataBreaches.net",
+     "region": null,
+     "section": "news",
+     "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
+     "type": null,
+     "url": "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/"
+    },
     {
      "added": "2026-12-29",
      "dates": [
@@ -1393,20 +1406,33 @@
      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "orlando-health-cyber-incident",
    "label": "Orlando Health cyber incident",
    "label_fits": true,
-   "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
    "previous_titles": [
     "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-    "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage"
+    "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
+    "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records"
    ],
    "reports": [
+    {
+     "articles": [
+      "cd32ce66d2b8b85f"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "DataBreaches.net"
+     ],
+     "published": "2026-12-31T14:30:07+00:00",
+     "text": "[DataBreaches.net](https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/) reported that Orlando Health is working towards restoring hospital IT systems at 28 hospitals after suffering a cyberattack involving ARTEX."
+    },
     {
      "articles": [
       "592658a79c969fe2"
@@ -1480,14 +1506,14 @@
      "text": "[Cybersecurity Dive](https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/) reported that Orlando Health operates across Florida, Alabama, and Puerto Rico, and has not disclosed how many locations were affected."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Orlando Health Confirms ARTEX AI Cyberattack Disrupted Hospital IT and Patient Records",
+   "status": "updated",
+   "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
    "title_from": {
-    "date": "2026-12-29",
-    "outlet": "Cybersecurity News",
-    "url": "https://cybersecuritynews.com/orlando-health-artex-cyberattack/"
+    "date": "2026-12-31",
+    "outlet": "DataBreaches.net",
+    "url": "https://databreaches.net/2026/12/31/artex-cyberattack-disrupts-it-systems-at-28-orlando-health-hospitals/"
    },
    "topic": "cyber"
   },
@@ -1855,8 +1881,21 @@
    "topic": "security"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "d25fb6583b662f33",
+     "lang": "en",
+     "outlet": "Schneier on Security",
+     "published": "2026-12-31T17:03:09+00:00",
+     "publisher": "Schneier on Security",
+     "region": null,
+     "section": "news",
+     "title": "Dutch Court Bans Meta Smart Glasses",
+     "type": null,
+     "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
+    },
     {
      "added": "2026-12-28",
      "id": "ef22666452fab8dd",
@@ -1897,15 +1936,18 @@
      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "netherlands-meta-smart-glasses-sales-ban",
    "label": "Netherlands Meta smart glasses sales ban",
    "label_fits": true,
    "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 0,
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
+   ],
    "reports": [
     {
      "articles": [
@@ -1944,14 +1986,14 @@
      "text": "[Security Affairs](https://securityaffairs.com/206354/security/meta-ray-ban-glasses-face-sales-ban-in-the-netherlands.html) reported that a Dutch court banned Meta Ray-Ban glasses over privacy risks, citing the danger of people being recorded without their knowledge."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+   "status": "covered",
+   "title": "Dutch Court Bans Meta Smart Glasses",
    "title_from": {
-    "date": "2026-12-28",
-    "outlet": "SecurityWeek",
-    "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/"
+    "date": "2026-12-31",
+    "outlet": "Schneier on Security",
+    "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
    },
    "topic": "technology-policy"
   },
@@ -5077,8 +5119,21 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "e1a7e4f7fe3dfdbd",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-31T14:45:30+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Zoho confirms data breach after hackers compromise employee accounts",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+    },
     {
      "added": "2026-12-31",
      "dates": [
@@ -5109,7 +5164,7 @@
      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "zoho-data-breach",
@@ -5117,9 +5172,17 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
+     "also": [
+      {
+       "date": "2026-12-31",
+       "outlet": "BleepingComputer",
+       "published": "2026-12-31T14:45:30+00:00",
+       "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/"
+      }
+     ],
      "articles": [
       "9774c2c81ead0987",
       "98e5800735067198"
@@ -5137,11 +5200,18 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Zoho data breach",
+   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-31",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+   },
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
     {
      "added": "2026-12-31",
@@ -5158,6 +5228,19 @@
     },
     {
      "added": "2026-12-31",
+     "id": "2b668e435a690751",
+     "lang": "en",
+     "outlet": "NZ Herald",
+     "published": "2026-12-31T06:33:45+00:00",
+     "publisher": "NZ Herald",
+     "region": null,
+     "section": "aviation",
+     "title": "Auckland Airport data breach impacts more than 9000 customers",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQM1RwQzdNcHJxTjdhQlNzRlNPbm5ya2IzMWU5OG5XTEhKUnBjcXdXWWFrUlJxV1l1aWUtbGlfQWNmZFYxZklyQklncnl3X1dJLWRNcXI5SEwxYk15eTJvUGRYdmNTb2VGQWRjbFAwZHZwZ3g4NllTZURCcmFMMEZGVnB6MTBNUVlwT19oZExyLThLSWtLUGdYRm5zdF9KNjdXR0hPOUtpTFhNRWsyR3JtT1pUbkR1ODJwOG1ZMA?oc=5"
+    },
+    {
+     "added": "2026-12-31",
      "id": "49ff919bfe068929",
      "lang": "en",
      "outlet": "1News",
@@ -5170,7 +5253,7 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjYyUzhqQUUtTzV5NzEzM0tYR2pDaW5QLWNKTGFvVGxxaWNLMHQzSTBfc0JvZUhuQnhZbFFkSEJGWmZ3OU9lZXU4SzJRcXpOZE9Oc1hXV1pBQjllbmttQUpERGh0WlZ4YXhnRjV4bWwwSHM4em9lc0pjRko3a1ZRWk40aDRzR29rR1ZwUlhxVl9Ydi1tWWZ5MnVUSlF6dTNIQXJuZw?oc=5"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "auckland-airport-data-breach",
@@ -5178,8 +5261,20 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "2b668e435a690751"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "NZ Herald"
+     ],
+     "published": "2026-12-31T06:33:45+00:00",
+     "text": "[NZ Herald](https://news.google.com/rss/articles/CBMivAFBVV95cUxQM1RwQzdNcHJxTjdhQlNzRlNPbm5ya2IzMWU5OG5XTEhKUnBjcXdXWWFrUlJxV1l1aWUtbGlfQWNmZFYxZklyQklncnl3X1dJLWRNcXI5SEwxYk15eTJvUGRYdmNTb2VGQWRjbFAwZHZwZ3g4NllTZURCcmFMMEZGVnB6MTBNUVlwT19oZExyLThLSWtLUGdYRm5zdF9KNjdXR0hPOUtpTFhNRWsyR3JtT1pUbkR1ODJwOG1ZMA?oc=5) reported that the Auckland Airport data breach impacts more than 9000 customers."
+    },
     {
      "articles": [
       "3b84b6024114007b",
@@ -5246,10 +5341,510 @@
    "status": "new",
    "title": "Ransom & Dark Web Issues Week 5, December 2026",
    "topic": "security"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "dates": [
+      "2026-12-30"
+     ],
+     "id": "434cc00f06331fcf",
+     "lang": "en",
+     "outlet": "SOCRadar",
+     "published": "2026-12-31T12:46:02+00:00",
+     "publisher": "SOCRadar",
+     "region": null,
+     "section": "intel",
+     "title": "Trellix HX and VMware vCenter Flaws Are Under Active Exploitation",
+     "type": null,
+     "url": "https://socradar.io/blog/trellix-hx-vmware-vcenter-exploited-flaws-cisa-kev/"
+    },
+    {
+     "added": "2026-12-31",
+     "dates": [
+      "2026-12-30"
+     ],
+     "id": "8ffabdb51801ce6e",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-31T11:08:19+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+     "type": null,
+     "url": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "5cf7897773f77b99",
+     "lang": "en",
+     "outlet": "SecurityWeek",
+     "published": "2026-12-31T10:30:44+00:00",
+     "publisher": "SecurityWeek",
+     "region": null,
+     "section": "news",
+     "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+     "type": null,
+     "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "2c6492ad79c184ed",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-31T08:48:35+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "cisa-known-exploited-vulnerabilities-catalog",
+   "label": "CISA Known Exploited Vulnerabilities Catalog",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 4,
+   "reports": [
+    {
+     "articles": [
+      "2c6492ad79c184ed",
+      "8ffabdb51801ce6e"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Hacker News",
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-31T08:48:35+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html), [Cybersecurity News](https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/) reported that the U.S. Cybersecurity and Infrastructure Security Agency added eight security flaws impacting Trellix HX Console, VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities Catalog."
+    },
+    {
+     "articles": [
+      "5cf7897773f77b99"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "SecurityWeek"
+     ],
+     "published": "2026-12-31T10:30:44+00:00",
+     "text": "[SecurityWeek](https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/) reported that CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow in VMware vCenter that leads to arbitrary command execution."
+    },
+    {
+     "articles": [
+      "434cc00f06331fcf"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "SOCRadar"
+     ],
+     "published": "2026-12-31T12:46:02+00:00",
+     "text": "[SOCRadar](https://socradar.io/blog/trellix-hx-vmware-vcenter-exploited-flaws-cisa-kev/) reported that attackers are exploiting flaws in Trellix HX appliances and VMware vCenter servers."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-31",
+    "of": 3,
+    "outlet": "Cybersecurity News",
+    "url": "https://cybersecuritynews.com/exploited-vmware-papercut-trellix-flaws/"
+   },
+   "topic": "cyber"
+  },
+  {
+   "article_count": 4,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "465a597d2b7a7484",
+     "lang": "en",
+     "outlet": "صوت الإمارات",
+     "published": "2026-12-31T16:43:46+00:00",
+     "publisher": "صوت الإمارات",
+     "region": null,
+     "section": "aviation",
+     "title": "A suspect was shot after attempting to breach a security barrier at Israel’s Ben Gurion Airport",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSHNvcllNd2d6TjFERWkwdU5mVWhlSFJ5SXpfWWRrM2R5QmZkY2h1WE5SUnhqdlh3ZW5SQUJXRFI2bzVDOG11alNVN1RMTkZYVWhhV1NwNzlQdk1PeVpZYzduRWhnYllpOVVsV200UDRGVk4wc1VzVGx6SmdoM2NxQ2pqOTZDaWpkOWtyZlVxVXh0STY2U0JPVVY1MXJfQVltcXRnay1jVkNpWkpwNXJ0a2pxdklGUl9TUklzTGY1cl9LM1lEY0ZFSlZscWFXSmI4bVZIc3liQWFEdnkxTXZz?oc=5"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "73c776de78442776",
+     "lang": "en",
+     "outlet": "Daily Observer",
+     "published": "2026-12-31T16:17:03+00:00",
+     "publisher": "Daily Observer",
+     "region": null,
+     "section": "aviation",
+     "title": "Israel shoots driver in Ben Gurion airport security breach",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9MRkhaMFdubjRSN0VrbUpuSnZaUDNJVHVPSjJwQ1l4LVVzUFVNTXE4OEkzbi1qVVZnMUctejNhdXdGQTI0T29qZllB?oc=5"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "cc82903bb9a07e26",
+     "lang": "en",
+     "outlet": "Arab News",
+     "published": "2026-12-31T15:28:57+00:00",
+     "publisher": "Arab News",
+     "region": null,
+     "section": "aviation",
+     "title": "Driver shot after trying to breach Israel’s Ben Gurion Airport security",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVJTUktjSnBEMy16T2dlSmhyVkh6Q29BQ3dqTVlNVHU2TFhPNnlOUHV3LW50dEJJaHNrNklQaE83YldmaU9YRlFoMEZYaHRSX0JTcDNJSVVSRElMLXJtbWZuTFRFV3hQZkh5Q3dsNmdSZzlVNDhneER0ZU1od1BYNlllZEpIMERVaGE1S0llQll5SFpTejFFbHYxZWJrWmR1V2xaZXVJSkVNZlRoVUNZWkdLNFNPdw?oc=5"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "5c22d41dca441a95",
+     "lang": "en",
+     "outlet": "Ynetnews",
+     "published": "2026-12-31T14:58:01+00:00",
+     "publisher": "Ynetnews",
+     "region": null,
+     "section": "aviation",
+     "title": "Security scare at Ben Gurion Airport: Driver shot after breaching checkpoint, flights briefly delayed",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6cE5CN216Qkd0cDQxQWhITUNyanNPblo3TGpKbHVCMk9HbnFTNDV4eXpmal94TDlHYzZwODhobUxrU3hGZ05DOTA5WFh0OFpmRUx3THJR?oc=5"
+    }
+   ],
+   "articles_today": 4,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "ben-gurion-airport-security-incident",
+   "label": "Ben Gurion Airport security incident",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 4,
+   "reports": [
+    {
+     "articles": [
+      "5c22d41dca441a95"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Ynetnews"
+     ],
+     "published": "2026-12-31T14:58:01+00:00",
+     "text": "[Ynetnews](https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6cE5CN216Qkd0cDQxQWhITUNyanNPblo3TGpKbHVCMk9HbnFTNDV4eXpmal94TDlHYzZwODhobUxrU3hGZ05DOTA5WFh0OFpmRUx3THJR?oc=5) reported that a driver was shot after breaching a checkpoint at Ben Gurion Airport, causing flights to be briefly delayed."
+    },
+    {
+     "articles": [
+      "cc82903bb9a07e26"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Arab News"
+     ],
+     "published": "2026-12-31T15:28:57+00:00",
+     "text": "[Arab News](https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVJTUktjSnBEMy16T2dlSmhyVkh6Q29BQ3dqTVlNVHU2TFhPNnlOUHV3LW50dEJJaHNrNklQaE83YldmaU9YRlFoMEZYaHRSX0JTcDNJSVVSRElMLXJtbWZuTFRFV3hQZkh5Q3dsNmdSZzlVNDhneER0ZU1od1BYNlllZEpIMERVaGE1S0llQll5SFpTejFFbHYxZWJrWmR1V2xaZXVJSkVNZlRoVUNZWkdLNFNPdw?oc=5) reported that a driver was shot after trying to breach Israel’s Ben Gurion Airport security."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Driver shot after trying to breach Israel’s Ben Gurion Airport security",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-31",
+    "of": 3,
+    "outlet": "Arab News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVJTUktjSnBEMy16T2dlSmhyVkh6Q29BQ3dqTVlNVHU2TFhPNnlOUHV3LW50dEJJaHNrNklQaE83YldmaU9YRlFoMEZYaHRSX0JTcDNJSVVSRElMLXJtbWZuTFRFV3hQZkh5Q3dsNmdSZzlVNDhneER0ZU1od1BYNlllZEpIMERVaGE1S0llQll5SFpTejFFbHYxZWJrWmR1V2xaZXVJSkVNZlRoVUNZWkdLNFNPdw?oc=5"
+   },
+   "topic": "security"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "5bed23cb0b6be188",
+     "lang": "en",
+     "outlet": "Simple Flying",
+     "published": "2026-12-31T13:11:02+00:00",
+     "publisher": "Simple Flying",
+     "region": null,
+     "section": "aviation",
+     "title": "Hackers Breach Airline Booking System As Passengers Warned Of Passport & Bank Details Exposure",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRWGlMdF9iS1JhUm1KcXpQRUs0Y29HOUNaN3JKVUw0ZmY5ZFJfcnNVMC1NYnFMaVZZU3FMelM2aU1Lbmo1SkVVZjZJVVI4M2I4b3AtbG9hSFItNVZCNlhzeUVYVFNuNXdzclFyYUVUd3k?oc=5"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "7cf6ede1b048f9ec",
+     "lang": "en",
+     "outlet": "The Independent",
+     "published": "2026-12-31T08:30:00+00:00",
+     "publisher": "The Independent",
+     "region": null,
+     "section": "aviation",
+     "title": "Tui customers warned passport and bank details were compromised in data breach",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQmR4RXNsMzcxYXhPYk5oeXN0dkxGTHJaLVVlUXlMc2xIeW8wU2RTTkFzTTRncXIxdEdSV0Vtb3I1am05ZkMyOF9LUDNtNEVnVFpmcG1UWU5zVmZTSmRGdlhSWHVkZ1hoR2Y5VlFIdG1teXVNOG9CMVphWHQ2VVBYeHVydy16YWRMcnRhOFkzNTVGMExSSGNxaVpNMFhDR0huT1U0ZjFR?oc=5"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "e7839af4b767ac9d",
+     "lang": "en",
+     "outlet": "The Independent",
+     "published": "2026-12-31T07:37:00+00:00",
+     "publisher": "The Independent",
+     "region": null,
+     "section": "aviation",
+     "title": "TUI Airways warns passengers’ passport and bank details may have been accessed in cyberattack",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGJKTVRCMWRNZElpZUxZSEE2WGV0cVpPVENndmx2SGRzeTg2ZGVnUEg4SldsVHNlYVV1MElZT0pwY3k2U2ZFSDdOUDRGQU9lUWNTaHNaNFpSWUZzYmViTm1jUU9xYmhVNWpzSUZpYzkyWEoyUGdBdnRoeHZEaVFycGUzTF9MZTlKZUZnMjJfUQ?oc=5"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "tui-airways-data-breach",
+   "label": "TUI Airways data breach",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "e7839af4b767ac9d"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Independent"
+     ],
+     "published": "2026-12-31T07:37:00+00:00",
+     "text": "[The Independent](https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGJKTVRCMWRNZElpZUxZSEE2WGV0cVpPVENndmx2SGRzeTg2ZGVnUEg4SldsVHNlYVV1MElZT0pwY3k2U2ZFSDdOUDRGQU9lUWNTaHNaNFpSWUZzYmViTm1jUU9xYmhVNWpzSUZpYzkyWEoyUGdBdnRoeHZEaVFycGUzTF9MZTlKZUZnMjJfUQ?oc=5) reported that TUI Airways warned passengers that passport and bank details may have been accessed in a cyberattack."
+    },
+    {
+     "articles": [
+      "5bed23cb0b6be188"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Simple Flying"
+     ],
+     "published": "2026-12-31T13:11:02+00:00",
+     "text": "[Simple Flying](https://news.google.com/rss/articles/CBMicEFVX3lxTFBRWGlMdF9iS1JhUm1KcXpQRUs0Y29HOUNaN3JKVUw0ZmY5ZFJfcnNVMC1NYnFMaVZZU3FMelM2aU1Lbmo1SkVVZjZJVVI4M2I4b3AtbG9hSFItNVZCNlhzeUVYVFNuNXdzclFyYUVUd3k?oc=5) reported that hackers breached an airline booking system as passengers were warned of passport and bank details exposure."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "TUI Airways data breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "f5c62328e6a7335c",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2026-12-31T16:14:11+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "65251b6ceb20147c",
+     "lang": "en",
+     "outlet": "The Cyber Express",
+     "published": "2026-12-31T06:59:55+00:00",
+     "publisher": "The Cyber Express",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei",
+     "type": null,
+     "url": "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "anthropic-and-google-ai-cyberattacks",
+   "label": "Anthropic and Google AI cyberattacks",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "65251b6ceb20147c"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Cyber Express"
+     ],
+     "published": "2026-12-31T06:59:55+00:00",
+     "text": "[The Cyber Express](https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/) reported that Anthropic chief executive Dario Amodei said Anthropic cyberattack attempts this week did not get through, following a Google Gemini breach."
+    },
+    {
+     "articles": [
+      "f5c62328e6a7335c"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2026-12-31T16:14:11+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/) reported that Anthropic confirmed it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Anthropic and Google AI cyberattacks",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "8ab6f7b7c953a41b",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-31T17:20:01+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "GitHub Warns Security Flaw Could Let Hackers Hijack Actions Workflows",
+     "type": null,
+     "url": "https://cybersecuritynews.com/github-actions-security-flaw/"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "bd8de9cc11a8a1bb",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-31T11:54:01+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "github-actions-workflow-security-flaw",
+   "label": "GitHub Actions workflow security flaw",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "bd8de9cc11a8a1bb"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-31T11:54:01+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html) reported that GitHub disclosed it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows, temporarily disrupting Actions."
+    },
+    {
+     "articles": [
+      "8ab6f7b7c953a41b"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-31T17:20:01+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/github-actions-security-flaw/) reported that GitHub patched a security flaw that could have let attackers hijack some GitHub Actions workflows."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "GitHub Actions workflow security flaw",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "675b85e665165a17",
+     "lang": "en",
+     "outlet": "Unit 42 (Palo Alto)",
+     "published": "2026-12-31T15:00:31+00:00",
+     "publisher": "Palo Alto Networks",
+     "region": null,
+     "section": "intel",
+     "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+     "type": null,
+     "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "etherhiding-blockchain-c2-smart-contracts",
+   "label": "EtherHiding blockchain C2 smart contracts",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "675b85e665165a17"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Palo Alto Networks"
+     ],
+     "published": "2026-12-31T15:00:31+00:00",
+     "text": "[Palo Alto Networks](https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/) reported on tracking, decompiling, and mapping EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "EtherHiding blockchain C2 smart contracts",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-31T07:18:47+00:00",
+ "updated": "2026-12-31T17:32:31+00:00",
  "version": 2
 }

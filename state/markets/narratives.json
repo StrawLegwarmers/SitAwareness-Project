@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 316,
-   "asked": 41,
+   "articles": 451,
+   "asked": 63,
    "attached_by_code": 0,
-   "calls": 2,
-   "candidates": 24,
-   "continuing": 16,
+   "calls": 3,
+   "candidates": 38,
+   "continuing": 27,
    "corroborated": 0,
    "date": "2026-12-31",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 265,
-   "in_stories": 30,
-   "kept": 21,
-   "merged": 0,
-   "new": 6,
+   "groups": 368,
+   "in_stories": 56,
+   "kept": 32,
+   "merged": 1,
+   "new": 9,
    "rejected": 4,
    "reported_by_2": 8,
-   "runs": 2,
-   "sent": 24,
+   "runs": 3,
+   "sent": 38,
    "skipped": 5,
    "split_calls": 0,
-   "updated": 8,
+   "updated": 10,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-31T07:20:17+00:00"
+  "all": "2026-12-31T17:33:58+00:00"
  },
  "narratives": [
   {
@@ -2574,8 +2574,112 @@
    "topic": "energy"
   },
   {
-   "article_count": 19,
+   "article_count": 27,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "d5554919052aaa91",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-31T16:52:54+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "dbdb129136842652",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-31T16:30:17+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+     "type": "international",
+     "url": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "9e48b76747446d7b",
+     "lang": "en",
+     "outlet": "The Guardian Economics",
+     "published": "2026-12-31T16:02:23+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "FTSE 100 equals its best annual streak ever; oil price jumps 6% as Trump ‘weighs fresh attacks on Iran’ – as it happened",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "5594239b9bdea2b8",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2026-12-31T13:06:16+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "Trump Weighs Fresh Round of Iran Strikes, Report Says",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/wire/trump_weighs_fresh_round_of_iran_strikes_report_says-31-dec-2026-185445-article/?rss=true"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "2a264578852cc009",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-31T11:34:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes",
+     "type": "international",
+     "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "3bcfaae46c0226f5",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-31T09:54:47+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Europe gas jumps on fresh Iran strike reports, capping 130% annual surge",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "d407b4018a50217b",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-31T09:37:14+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "0a60c5fee1df5715",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-31T09:28:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+     "type": "specialist",
+     "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+    },
     {
      "added": "2026-12-31",
      "id": "51cbd2513265d21c",
@@ -2824,7 +2928,7 @@
      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 12,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "crude-oil-prices-and-iran-strikes",
@@ -2832,15 +2936,79 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "merged": [
+    "ftse-100-equals-its-best-annual"
+   ],
+   "outlets_today": 8,
    "previous_titles": [
     "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
     "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
     "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
     "Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations",
-    "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks"
+    "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+    "Oil prices up nearly 4% following report that US is weighing new Iran strikes"
    ],
    "reports": [
+    {
+     "articles": [
+      "9e48b76747446d7b"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-31T16:02:23+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/business/live/2026/dec/31/stock-markets-2926-ftse-100-wall-street-europe-gold-oil-bitcoin-latest-news-updates) reported that the London stock market achieved a record-equalling sixth annual gain in a row, after rising 10.3% in 2026."
+    },
+    {
+     "articles": [
+      "3bcfaae46c0226f5"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-31T09:54:47+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/europe-gas-jumps-on-fresh-iran-strike-reports-capping-130-annual-surge-5108537) reported that Europe gas jumped on fresh Iran strike reports, capping a 130% annual surge."
+    },
+    {
+     "articles": [
+      "2a264578852cc009"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-31T11:34:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f) reported that President Trump is considering new strikes against Iran, citing U.S. officials."
+    },
+    {
+     "articles": [
+      "dbdb129136842652"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Financial Times"
+     ],
+     "published": "2026-12-31T16:30:17+00:00",
+     "text": "[Financial Times](https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1) reported that US short-term borrowing costs hit highest level in more than two years as rising crude prices bolster Fed rate rise bets."
+    },
+    {
+     "articles": [
+      "d5554919052aaa91"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-31T16:52:54+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html) reported that Brent and WTI crude futures rose after The New York Times reported that President Donald Trump was considering major new strikes on Iran."
+    },
     {
      "articles": [
       "fe374fcd2792e4a9"
@@ -3035,11 +3203,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
    "title_from": {
+    "backing": 7,
     "date": "2026-12-31",
-    "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417"
+    "of": 7,
+    "outlet": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
    },
    "topic": "energy"
   },
@@ -7362,8 +7532,21 @@
    "topic": "markets-strategic"
   },
   {
-   "article_count": 8,
+   "article_count": 9,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "401db9381567fdef",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-31T16:24:42+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918"
+    },
     {
      "added": "2026-12-31",
      "id": "0ead6069249fad5b",
@@ -7469,7 +7652,7 @@
      "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-30",
    "group": "all",
    "id": "kering-executive-remarks-controversy",
@@ -7482,6 +7665,18 @@
     "Gucci battles PR disaster after boss says top customers ‘milked like cows’"
    ],
    "reports": [
+    {
+     "articles": [
+      "401db9381567fdef"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-31T16:24:42+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/some-loyal-gucci-customers-shun-brand-as-company-stands-by-ceo-5108918) reported that some loyal Gucci customers shun the brand as the company stands by its CEO."
+    },
     {
      "articles": [
       "83d96afa678ab20f"
@@ -8187,8 +8382,47 @@
    "topic": "economy"
   },
   {
-   "article_count": 3,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "6fafef5771b5143a",
+     "lang": "en",
+     "outlet": "WSJ US Business",
+     "published": "2026-12-31T15:34:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.",
+     "type": "international",
+     "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "6bad527cd3d2e286",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-31T15:16:36+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Why has the US banned Chinese cars?",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "c4d8a3b34639941e",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-31T10:27:05+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Trump signs bill banning Chinese car sales in US until at least 2042",
+     "type": "international",
+     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    },
     {
      "added": "2026-12-31",
      "id": "d169685735e43990",
@@ -8229,7 +8463,7 @@
      "url": "https://www.investing.com/news/economy-news/trump-signs-legislation-banning-chinese-cars-from-us-market-reuters-reports-5108456"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 6,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "u-s-ban-on-chinese-cars",
@@ -8237,8 +8471,20 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 3,
+   "outlets_today": 5,
    "reports": [
+    {
+     "articles": [
+      "c4d8a3b34639941e"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-31T10:27:05+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill) reported that Donald Trump has banned the sale of Chinese cars in the US until at least 2042."
+    },
     {
      "articles": [
       "b335ff978063f1e4"
@@ -8267,7 +8513,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "U.S. ban on Chinese cars",
+   "title": "The U.S. Has Banned Chinese Cars. Here Are Five Things to Know.",
+   "title_from": {
+    "backing": 3,
+    "date": "2026-12-31",
+    "of": 4,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/business/autos/the-u-s-has-banned-chinese-cars-here-are-five-things-to-know-264102bd?mod=pls_whats_news_us_business_f"
+   },
    "topic": "economy"
   },
   {
@@ -8342,8 +8595,99 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 12,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "497f0c72362bcd63",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-31T17:22:01+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Mining Veteran Discusses Fallout From Trump's Copper Tariffs",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "bdee8807acc47262",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-31T17:08:51+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "59b1ddaa296a2687",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-31T16:43:12+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Trump Announces 15% Tariff on Refined Copper",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-announces-15-tariff-on-refined-copper-video"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "defccffcf74f4d31",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-31T15:54:23+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Copper miners rise as Trump announces tariffs on refined copper imports",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/copper-miners-rise-as-trump-announces-tariffs-on-refined-copper-imports-5108582"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "eebd70675be817cd",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-31T11:15:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Copper Jumps After U.S. Imposes New Tariff",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "250c51ea621a6690",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-31T09:49:40+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Copper surges after Trump imposes new tariff",
+     "type": "international",
+     "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "f3ceba479a3cfe74",
+     "lang": "en",
+     "outlet": "FT Markets",
+     "published": "2026-12-31T06:15:06+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Copper jumps after Trump imposes new tariff",
+     "type": "international",
+     "url": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b"
+    },
     {
      "added": "2026-12-31",
      "id": "7fe4ae887f9a580c",
@@ -8359,6 +8703,19 @@
     },
     {
      "added": "2026-12-31",
+     "id": "c4b36272bee07af9",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-31T05:32:50+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460"
+    },
+    {
+     "added": "2026-12-31",
      "id": "fcf9d79c1e591885",
      "lang": "en",
      "outlet": "Investing.com Economy",
@@ -8369,9 +8726,35 @@
      "title": "U.S. to impose 15% tariff on refined copper imports; prices spike",
      "type": "specialist",
      "url": "https://www.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5108453"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "95c88eee5b7cf909",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-31T02:57:44+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-from-jan-1"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "bb7355b3d9323fc6",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-31T02:52:22+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 12,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "u-s-refined-copper-tariff",
@@ -8379,8 +8762,32 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 5,
    "reports": [
+    {
+     "articles": [
+      "eebd70675be817cd"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-31T11:15:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/commodities-futures/copper-jumps-after-u-s-imposes-new-tariff-ac47ca50?mod=rss_markets_main) reported that copper prices soared after the U.S. imposed a surprise 15% tariff on imports of the refined metal, triggering record intraday gains on renewed fears of a global supply squeeze."
+    },
+    {
+     "articles": [
+      "497f0c72362bcd63"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-31T17:22:01+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-31/mining-veteran-on-fallout-from-trump-s-copper-tariffs-video) reported that Ivanhoe Electric Executive Chairman Robert Friedland discussed what the tariffs mean for the mining industry."
+    },
     {
      "articles": [
       "7fe4ae887f9a580c"
@@ -8397,12 +8804,137 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "U.S. refined copper tariff",
+   "title": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
+   "title_from": {
+    "backing": 4,
+    "date": "2026-12-31",
+    "of": 4,
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal"
+   },
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "d6e0393b81be8737",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-31T16:54:24+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Analysis-Dollar may wrong-foot bears again in 2027, investors say",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/analysisdollar-may-wrongfoot-bears-again-in-2027-investors-say-5108852"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "53beda3a45864bdc",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-31T15:07:10+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Dollar may wrong-foot bears again in 2027, say investors",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "dollar-may-wrong-foot-bears-again",
+   "label": "Dollar may wrong-foot bears again in 2027, say investors",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "53beda3a45864bdc"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-31T15:07:10+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/news/dollar-may-wrong-foot-bears-again-in-2027-say-investors/articleshow/137204266.cms) reported that the dollar's 2026 rise caught investors off guard, as expectations of higher interest rates helped deliver annual gains."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Dollar may wrong-foot bears again in 2027, say investors",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "6cb5ddf1c66526b6",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-31T15:49:54+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "BP and ConocoPhillips to rejoin U.S. West Coast oil lobby group",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/bp-and-conocophillips-to-rejoin-us-west-coast-oil-lobby-group-5108905"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "aa03689950401888",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-31T15:28:03+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "BP and ConocoPhillips to Rejoin Oil-Lobbying Group in US West",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "bp-and-conocophillips-oil-lobbying",
+   "label": "BP and ConocoPhillips oil-lobbying",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "aa03689950401888"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-31T15:28:03+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/bp-and-conocophillips-to-rejoin-oil-lobbying-group-in-us-west) reported that BP Plc and ConocoPhillips are set to rejoin a major oil lobbying group in the US West."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "BP and ConocoPhillips oil-lobbying",
+   "topic": "business-strategic"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-31T07:20:40+00:00",
+ "updated": "2026-12-31T17:34:03+00:00",
  "version": 2
 }
