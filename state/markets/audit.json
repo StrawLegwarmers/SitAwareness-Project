@@ -1,29 +1,5 @@
 [
  {
-  "date": "2026-12-23",
-  "kind": "rejected",
-  "group": "all",
-  "story": "China rare earth export curbs",
-  "text": "[6] reported that rare earth stocks rallied on U.S. chip curbs as China retaliation fears grew.",
-  "reason": "analysis word not used by the source: 'rallied'"
- },
- {
-  "date": "2026-12-23",
-  "kind": "rejected",
-  "group": "all",
-  "story": "Trump farm bill signing",
-  "text": "[23] reported that Donald Trump is set to sign the first farm bill since 2018 at Mar-a-Lago.",
-  "reason": "names not in cited articles: Donald"
- },
- {
-  "date": "2026-12-23",
-  "kind": "dropped",
-  "group": "all",
-  "story": "",
-  "text": "Santa rally lifts shares at London stock market as oil falls; China ‘considering rare earth export curbs’ – business live",
-  "reason": "the AI returned no story for this group of 2 outlets (judged off-topic or not news)"
- },
- {
   "date": "2026-12-24",
   "kind": "merged",
   "group": "all",
@@ -718,5 +694,37 @@
   "story": "Google Gemini cybersecurity incident",
   "text": "",
   "reason": "off-topic for this site (topic: cyber): not created"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "skipped",
+  "group": "all",
+  "story": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+  "text": "",
+  "reason": "not added to this story (headline doesn't match it): Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "skipped",
+  "group": "all",
+  "story": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+  "text": "",
+  "reason": "not added to this story (headline doesn't match it): Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "rejected",
+  "group": "all",
+  "story": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+  "text": "[7] reported that Asian stocks were poised to decline in holiday-thinned trading after minutes of the Federal Reserve meeting signaled broad support for further interest-rate increases.",
+  "reason": "cites an article that doesn't belong to this story"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "rejected",
+  "group": "all",
+  "story": "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+  "text": "[8] reported that Canadian yields dropped as hawkish Fed minutes and equity losses spurred a move to bonds.",
+  "reason": "cites an article that doesn't belong to this story"
  }
 ]
