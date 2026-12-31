@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 451,
-   "asked": 63,
+   "asked": 76,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 38,
-   "continuing": 27,
+   "calls": 4,
+   "candidates": 43,
+   "continuing": 32,
    "corroborated": 0,
    "date": "2026-12-31",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 368,
-   "in_stories": 56,
-   "kept": 32,
+   "in_stories": 61,
+   "kept": 35,
    "merged": 1,
    "new": 9,
-   "rejected": 4,
+   "rejected": 6,
    "reported_by_2": 8,
-   "runs": 3,
-   "sent": 38,
+   "runs": 4,
+   "sent": 43,
    "skipped": 5,
    "split_calls": 0,
-   "updated": 10,
+   "updated": 13,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-31T17:33:58+00:00"
+  "all": "2026-12-31T23:56:01+00:00"
  },
  "narratives": [
   {
@@ -2574,8 +2574,34 @@
    "topic": "energy"
   },
   {
-   "article_count": 27,
+   "article_count": 30,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "c496f597dafda4ae",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-31T19:30:40+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Trump Weighs Additional Iran Strikes",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "e8ea2f1875c34387",
+     "lang": "en",
+     "outlet": "The Guardian Business",
+     "published": "2026-12-31T17:05:15+00:00",
+     "publisher": "The Guardian",
+     "region": null,
+     "section": "news",
+     "title": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
+     "type": "international",
+     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+    },
     {
      "added": "2026-12-31",
      "id": "d5554919052aaa91",
@@ -2627,6 +2653,19 @@
      "title": "Trump Weighs Fresh Round of Iran Strikes, Report Says",
      "type": "specialist",
      "url": "https://www.rigzone.com/news/wire/trump_weighs_fresh_round_of_iran_strikes_report_says-31-dec-2026-185445-article/?rss=true"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "21d5cfae44c9c9bc",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-31T12:29:06+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html"
     },
     {
      "added": "2026-12-31",
@@ -2928,7 +2967,7 @@
      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
     }
    ],
-   "articles_today": 12,
+   "articles_today": 15,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "crude-oil-prices-and-iran-strikes",
@@ -2939,16 +2978,53 @@
    "merged": [
     "ftse-100-equals-its-best-annual"
    ],
-   "outlets_today": 8,
+   "outlets_today": 9,
    "previous_titles": [
     "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
     "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
     "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
     "Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations",
     "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
-    "Oil prices up nearly 4% following report that US is weighing new Iran strikes"
+    "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+    "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years"
    ],
    "reports": [
+    {
+     "articles": [
+      "21d5cfae44c9c9bc"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-31T12:29:06+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html) reported that Iran warned it is ready for a return to open warfare after President Donald Trump reportedly met top security officials to discuss next steps."
+    },
+    {
+     "articles": [
+      "e8ea2f1875c34387"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Guardian"
+     ],
+     "published": "2026-12-31T17:05:15+00:00",
+     "text": "[The Guardian](https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran) reported that Brent crude was on track to close the year 45% higher than at the start of 2026 following reports that President Donald Trump met national security aides."
+    },
+    {
+     "articles": [
+      "c496f597dafda4ae"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-31T19:30:40+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-31/trump-weighs-additional-iran-strikes-video) reported that President Donald Trump has repeatedly threatened to bomb Pickaxe Mountain, a heavily fortified underground complex in Iran suspected of housing nuclear-related facilities."
+    },
     {
      "articles": [
       "9e48b76747446d7b"
@@ -3203,13 +3279,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+   "title": "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes",
    "title_from": {
-    "backing": 7,
+    "backing": 8,
     "date": "2026-12-31",
-    "of": 7,
-    "outlet": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html"
+    "of": 8,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/business/energy-oil/oil-prices-rise-over-4-as-trump-weighs-iran-strikes-1da540d1?mod=pls_whats_news_us_business_f"
    },
    "topic": "energy"
   },
@@ -5776,8 +5852,21 @@
    }
   },
   {
-   "article_count": 8,
+   "article_count": 9,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "cb6fa54dbc0707ab",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-31T19:24:57+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006"
+    },
     {
      "added": "2026-12-30",
      "id": "047af304a93eab6c",
@@ -5883,19 +5972,20 @@
      "url": "https://www.bloomberg.com/news/articles/2026-11-26/gold-edges-lower-as-us-inflation-data-fuels-bets-for-rate-hikes"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-11-26",
    "group": "all",
    "id": "gold-edges-lower-as-us-inflation",
    "label": "Gold Edges Lower as US Inflation Data Fuels Bets for Rate Hikes",
    "label_fits": true,
    "last_reported": "2026-12-28",
-   "last_updated": "2026-12-30",
-   "outlets_today": 0,
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
    "previous_titles": [
     "Gold subdued as US inflation data fuels Fed rate hike bets",
     "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
-    "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside"
+    "Gold edges higher amid geopolitical risks, but Fed hike bets cap upside",
+    "Gold edges higher after two-session slide; Fed minutes in focus"
    ],
    "reports": [
     {
@@ -5973,15 +6063,15 @@
      "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-11-17/gold-steadies-near-14-month-low-as-rate-hike-pressure-mounts) reported that gold declined to the lowest since September 2025 after Federal Reserve officials made the case for more interest-rate hikes to tackle stubborn inflation."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "split_from": "us-dollar-and-gold-markets",
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Gold edges higher after two-session slide; Fed minutes in focus",
+   "status": "covered",
+   "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
    "title_from": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/commodities-news/gold-holds-losses-as-investors-await-fed-minutes-amid-ratehike-concerns-5106998"
+    "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006"
    }
   },
   {
@@ -6445,8 +6535,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "4d5a1a524f8131ac",
+     "lang": "en",
+     "outlet": "MarketWatch Bulletins",
+     "published": "2026-12-30T21:04:45+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
+     "type": "international",
+     "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins"
+    },
     {
      "added": "2026-12-29",
      "id": "d25b2f91b1c84b8d",
@@ -6487,15 +6590,18 @@
      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "the-federal-reserve-is-the-most",
    "label": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
    "label_fits": true,
    "last_reported": "2026-12-28",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Trump says the Fed is America’s biggest enemy. Why he can’t stop rate hikes."
+   ],
    "reports": [
     {
      "articles": [
@@ -6510,14 +6616,14 @@
      "text": "[MarketWatch](https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories) reported that President Donald Trump described the Federal Reserve as America's biggest danger while Wall Street has tuned out the attacks and Democrats vowed to block rate hikes."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Trump says the Fed is America’s biggest enemy. Why he can’t stop rate hikes.",
+   "status": "covered",
+   "title": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
    "title_from": {
-    "date": "2026-12-29",
+    "date": "2026-12-31",
     "outlet": "MarketWatch",
-    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=9844f27c-c560-4d05-acee-2939ac35cb78&mod=mw_rss_bulletins"
+    "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&mod=mw_rss_bulletins"
    },
    "topic": "economy"
   },
@@ -8935,6 +9041,6 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-31T17:34:03+00:00",
+ "updated": "2026-12-31T23:56:17+00:00",
  "version": 2
 }

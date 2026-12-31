@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 237,
-   "asked": 9,
+   "asked": 13,
    "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 19,
-   "continuing": 9,
+   "calls": 4,
+   "candidates": 27,
+   "continuing": 16,
    "corroborated": 1,
    "date": "2026-12-31",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 200,
-   "in_stories": 32,
-   "kept": 23,
+   "in_stories": 40,
+   "kept": 28,
    "merged": 0,
-   "new": 10,
+   "new": 11,
    "rejected": 0,
    "reported_by_2": 5,
-   "runs": 3,
-   "sent": 19,
+   "runs": 4,
+   "sent": 27,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 6,
+   "updated": 8,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-31T17:32:21+00:00"
+  "all": "2026-12-31T23:55:08+00:00"
  },
  "narratives": [
   {
@@ -2929,8 +2929,21 @@
    "topic": "security"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "2481ad77a2d8bf8f",
+     "lang": "en",
+     "outlet": "DataBreaches.net",
+     "published": "2026-12-31T21:00:07+00:00",
+     "publisher": "DataBreaches.net",
+     "region": null,
+     "section": "news",
+     "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+     "type": null,
+     "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/"
+    },
     {
      "added": "2026-12-28",
      "id": "1eb402914da61aaa",
@@ -2958,15 +2971,15 @@
      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "mistral-ai-security-breach",
    "label": "Mistral AI security breach",
    "label_fits": true,
    "last_reported": "2026-12-28",
-   "last_updated": "2026-12-28",
-   "outlets_today": 0,
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -2993,10 +3006,15 @@
      "text": "[SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/) reported that Mistral AI disclosed a security breach affecting Vibe users where an intruder accessed sandboxes and potentially exposed customer source code, files, and session histories."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Mistral AI security breach",
+   "status": "covered",
+   "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "title_from": {
+    "date": "2026-12-31",
+    "outlet": "DataBreaches.net",
+    "url": "https://databreaches.net/2026/12/31/intruder-breached-mistral-ais-vibe-sandboxes-exposure-of-customer-code-and-secrets-unresolved/"
+   },
    "topic": "security"
   },
   {
@@ -4926,8 +4944,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "b5c6912b4389c678",
+     "lang": "en",
+     "outlet": "CSO Online",
+     "published": "2026-12-31T20:43:55+00:00",
+     "publisher": "CSO Online",
+     "region": null,
+     "section": "news",
+     "title": "Apache Software Foundation data breach exposed backups and credentials",
+     "type": null,
+     "url": "https://www.csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html"
+    },
     {
      "added": "2026-12-30",
      "id": "54c83913c39b1fbb",
@@ -4955,15 +4986,15 @@
      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-30",
    "group": "all",
    "id": "apache-software-foundation-security-breach",
    "label": "Apache Software Foundation security breach",
    "label_fits": true,
    "last_reported": "2026-12-30",
-   "last_updated": "2026-12-30",
-   "outlets_today": 0,
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
    "reports": [
     {
      "articles": [
@@ -4980,10 +5011,15 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html), [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/) reported that an intruder gained access to internal systems, backups, and credentials of the Apache Software Foundation via a public Syncope demo."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Apache Software Foundation security breach",
+   "status": "covered",
+   "title": "Apache Software Foundation data breach exposed backups and credentials",
+   "title_from": {
+    "date": "2026-12-31",
+    "outlet": "CSO Online",
+    "url": "https://www.csoonline.com/article/4265857/apache-software-foundation-data-breach-exposed-backups-and-credentials.html"
+   },
    "topic": "cyber"
   },
   {
@@ -5467,8 +5503,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 4,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "3d29d52ab27375d9",
+     "lang": "en",
+     "outlet": "news.sbs.co.kr",
+     "published": "2026-12-31T22:08:19+00:00",
+     "publisher": "news.sbs.co.kr",
+     "region": null,
+     "section": "aviation",
+     "title": "Driver Shot and Injured After Attempting to Breach Israel Airport Security Checkpoint",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92bV9qY3Nmc21NakVtWmVzYkNLWGtxcklwSHVKbElYaktMVWlFM0ExSF9MeTkwX2xmRjlHbk5hZHZBaDFZXzJxMmR2R2FIMTZRQTAyR0VvTjBrSlhZaEZGRWpzNVVFczJSYjFKaVZB?oc=5"
+    },
     {
      "added": "2026-12-31",
      "id": "465a597d2b7a7484",
@@ -5497,6 +5546,19 @@
     },
     {
      "added": "2026-12-31",
+     "id": "4e6392e482792ea2",
+     "lang": "en",
+     "outlet": "The Jerusalem Post",
+     "published": "2026-12-31T15:30:37+00:00",
+     "publisher": "The Jerusalem Post",
+     "region": null,
+     "section": "aviation",
+     "title": "Security guards shoot suspect after Ben-Gurion Airport checkpoint breach attempt",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DWVlZdGcwM2hYNDZCUTVoZVE5WTYtOEUzS19XN20xdTR1aFNxd0JnLVBNMUhoa2Q2dWFRM3JoSlk0bVFVQkttMDBxNHN1WXgyQTNBamoyQUtUTXZO?oc=5"
+    },
+    {
+     "added": "2026-12-31",
      "id": "cc82903bb9a07e26",
      "lang": "en",
      "outlet": "Arab News",
@@ -5522,7 +5584,7 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6cE5CN216Qkd0cDQxQWhITUNyanNPblo3TGpKbHVCMk9HbnFTNDV4eXpmal94TDlHYzZwODhobUxrU3hGZ05DOTA5WFh0OFpmRUx3THJR?oc=5"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 6,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "ben-gurion-airport-security-incident",
@@ -5530,8 +5592,35 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 4,
+   "outlets_today": 6,
+   "previous_titles": [
+    "Driver shot after trying to breach Israel’s Ben Gurion Airport security"
+   ],
    "reports": [
+    {
+     "articles": [
+      "4e6392e482792ea2"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Jerusalem Post"
+     ],
+     "published": "2026-12-31T15:30:37+00:00",
+     "text": "[The Jerusalem Post](https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DWVlZdGcwM2hYNDZCUTVoZVE5WTYtOEUzS19XN20xdTR1aFNxd0JnLVBNMUhoa2Q2dWFRM3JoSlk0bVFVQkttMDBxNHN1WXgyQTNBamoyQUtUTXZO?oc=5) reported that security guards shot a suspect after a Ben-Gurion Airport checkpoint breach attempt."
+    },
+    {
+     "articles": [
+      "3d29d52ab27375d9"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "news.sbs.co.kr"
+     ],
+     "published": "2026-12-31T22:08:19+00:00",
+     "text": "[news.sbs.co.kr](https://news.google.com/rss/articles/CBMibkFVX3lxTE92bV9qY3Nmc21NakVtWmVzYkNLWGtxcklwSHVKbElYaktMVWlFM0ExSF9MeTkwX2xmRjlHbk5hZHZBaDFZXzJxMmR2R2FIMTZRQTAyR0VvTjBrSlhZaEZGRWpzNVVFczJSYjFKaVZB?oc=5) reported that a driver was shot and injured after attempting to breach Israel airport security checkpoint."
+    },
     {
      "articles": [
       "5c22d41dca441a95"
@@ -5560,18 +5649,18 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Driver shot after trying to breach Israel’s Ben Gurion Airport security",
+   "title": "Driver Shot and Injured After Attempting to Breach Israel Airport Security Checkpoint",
    "title_from": {
-    "backing": 3,
+    "backing": 4,
     "date": "2026-12-31",
-    "of": 3,
-    "outlet": "Arab News",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaVJTUktjSnBEMy16T2dlSmhyVkh6Q29BQ3dqTVlNVHU2TFhPNnlOUHV3LW50dEJJaHNrNklQaE83YldmaU9YRlFoMEZYaHRSX0JTcDNJSVVSRElMLXJtbWZuTFRFV3hQZkh5Q3dsNmdSZzlVNDhneER0ZU1od1BYNlllZEpIMERVaGE1S0llQll5SFpTejFFbHYxZWJrWmR1V2xaZXVJSkVNZlRoVUNZWkdLNFNPdw?oc=5"
+    "of": 5,
+    "outlet": "news.sbs.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92bV9qY3Nmc21NakVtWmVzYkNLWGtxcklwSHVKbElYaktMVWlFM0ExSF9MeTkwX2xmRjlHbk5hZHZBaDFZXzJxMmR2R2FIMTZRQTAyR0VvTjBrSlhZaEZGRWpzNVVFczJSYjFKaVZB?oc=5"
    },
    "topic": "security"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
     {
      "added": "2026-12-31",
@@ -5585,6 +5674,19 @@
      "title": "Hackers Breach Airline Booking System As Passengers Warned Of Passport & Bank Details Exposure",
      "type": null,
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRWGlMdF9iS1JhUm1KcXpQRUs0Y29HOUNaN3JKVUw0ZmY5ZFJfcnNVMC1NYnFMaVZZU3FMelM2aU1Lbmo1SkVVZjZJVVI4M2I4b3AtbG9hSFItNVZCNlhzeUVYVFNuNXdzclFyYUVUd3k?oc=5"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "abd32d704d2609a8",
+     "lang": "en",
+     "outlet": "Nacionale",
+     "published": "2026-12-31T08:32:21+00:00",
+     "publisher": "Nacionale",
+     "region": null,
+     "section": "aviation",
+     "title": "TUI data breach: was my passport or bank data taken, and do I need a new passport?",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRnNINWhtcUtQUGduVGo5Mm5US0J1MTJOT2lwQV94cmhub2M5SlM3U3dWbzlNVzBYU1VLeVlsWGdDVXFDNzlHM1JfaDJLQXViTkFzc2dvZEpPQWRmak5NMHBfZi0zSXpFTkl3V2ZuTUt1MGt6aDlkVzJnVFloSmcyNDJHN0lVR28tMk9EUDF4WmpjVC1URG5WX3lqbjR5NjBDQUxCdl9CcVFBSDFGdEE?oc=5"
     },
     {
      "added": "2026-12-31",
@@ -5613,7 +5715,7 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGJKTVRCMWRNZElpZUxZSEE2WGV0cVpPVENndmx2SGRzeTg2ZGVnUEg4SldsVHNlYVV1MElZT0pwY3k2U2ZFSDdOUDRGQU9lUWNTaHNaNFpSWUZzYmViTm1jUU9xYmhVNWpzSUZpYzkyWEoyUGdBdnRoeHZEaVFycGUzTF9MZTlKZUZnMjJfUQ?oc=5"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 4,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "tui-airways-data-breach",
@@ -5621,7 +5723,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -5651,12 +5753,32 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "TUI Airways data breach",
+   "title": "Hackers Breach Airline Booking System As Passengers Warned Of Passport & Bank Details Exposure",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-31",
+    "of": 2,
+    "outlet": "Simple Flying",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRWGlMdF9iS1JhUm1KcXpQRUs0Y29HOUNaN3JKVUw0ZmY5ZFJfcnNVMC1NYnFMaVZZU3FMelM2aU1Lbmo1SkVVZjZJVVI4M2I4b3AtbG9hSFItNVZCNlhzeUVYVFNuNXdzclFyYUVUd3k?oc=5"
+   },
    "topic": "cyber"
   },
   {
-   "article_count": 2,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "a82cb42d6477fb76",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2026-12-31T18:11:06+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "AI Giants Under Attack: Google Suffers Data Theft, Anthropic Stops Intrusion",
+     "type": null,
+     "url": "https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html"
+    },
     {
      "added": "2026-12-31",
      "id": "f5c62328e6a7335c",
@@ -5672,6 +5794,19 @@
     },
     {
      "added": "2026-12-31",
+     "id": "42851468a17fba7a",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-31T08:51:31+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html"
+    },
+    {
+     "added": "2026-12-31",
      "id": "65251b6ceb20147c",
      "lang": "en",
      "outlet": "The Cyber Express",
@@ -5684,7 +5819,7 @@
      "url": "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 4,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "anthropic-and-google-ai-cyberattacks",
@@ -5692,8 +5827,32 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 4,
    "reports": [
+    {
+     "articles": [
+      "42851468a17fba7a"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-31T08:51:31+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html) reported that artificial intelligence company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google."
+    },
+    {
+     "articles": [
+      "a82cb42d6477fb76"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2026-12-31T18:11:06+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206971/ai/ai-giants-under-attack-google-suffers-data-theft-anthropic-stops-intrusion.html) reported that hackers targeted Google and Anthropic in attempts to steal valuable AI technology, but only Google’s breach resulted in data theft."
+    },
     {
      "articles": [
       "65251b6ceb20147c"
@@ -5722,7 +5881,14 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Anthropic and Google AI cyberattacks",
+   "title": "Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-31",
+    "of": 3,
+    "outlet": "The Cyber Express",
+    "url": "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/"
+   },
    "topic": "cyber"
   },
   {
@@ -5841,10 +6007,56 @@
    "status": "new",
    "title": "EtherHiding blockchain C2 smart contracts",
    "topic": "cyber"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "05ba9a03478f1d8c",
+     "lang": "en",
+     "outlet": "ReversingLabs",
+     "published": "2026-12-31T23:53:55+00:00",
+     "publisher": "ReversingLabs",
+     "region": null,
+     "section": "intel",
+     "title": "2026 Wrapped: The cyberattacks and trends that defined the year",
+     "type": null,
+     "url": "https://www.reversinglabs.com/blog/cyberattacks-and-trends-that-defined-2026"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "reversinglabs-2026-cyberattacks-review",
+   "label": "ReversingLabs 2026 cyberattacks review",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "05ba9a03478f1d8c"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "ReversingLabs"
+     ],
+     "published": "2026-12-31T23:53:55+00:00",
+     "text": "[ReversingLabs](https://www.reversinglabs.com/blog/cyberattacks-and-trends-that-defined-2026) reported that ReversingLabs looked back at the year’s defining threats and what security leaders should prepare for in 2027."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "ReversingLabs 2026 cyberattacks review",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-31T17:32:31+00:00",
+ "updated": "2026-12-31T23:55:13+00:00",
  "version": 2
 }
