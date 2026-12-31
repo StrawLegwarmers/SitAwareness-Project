@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 307,
-   "asked": 15,
+   "articles": 316,
+   "asked": 41,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 6,
-   "continuing": 2,
+   "calls": 2,
+   "candidates": 24,
+   "continuing": 16,
    "corroborated": 0,
    "date": "2026-12-31",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 250,
-   "in_stories": 9,
-   "kept": 7,
+   "groups": 265,
+   "in_stories": 30,
+   "kept": 21,
    "merged": 0,
-   "new": 3,
-   "rejected": 2,
+   "new": 6,
+   "rejected": 4,
    "reported_by_2": 8,
-   "runs": 1,
-   "sent": 6,
-   "skipped": 2,
+   "runs": 2,
+   "sent": 24,
+   "skipped": 5,
    "split_calls": 0,
-   "updated": 2,
+   "updated": 8,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-31T00:02:02+00:00"
+  "all": "2026-12-31T07:20:17+00:00"
  },
  "narratives": [
   {
@@ -2405,8 +2405,21 @@
    "topic": "technology-policy"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "06485e0bca77e559",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-31T06:00:00+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai"
+    },
     {
      "added": "2026-12-30",
      "id": "dbfe1c0f66f4f6a1",
@@ -2473,20 +2486,33 @@
      "url": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "iran-war-energy-supply-impact",
    "label": "Iran war energy supply impact",
    "label_fits": true,
-   "last_reported": "2026-12-30",
-   "last_updated": "2026-12-30",
-   "outlets_today": 0,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
    "previous_titles": [
     "Iran's Oil Blockade Could Reignite the War, DBS Warns",
-    "Iran prioritises military spending as war squeezes finances"
+    "Iran prioritises military spending as war squeezes finances",
+    "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next."
    ],
    "reports": [
+    {
+     "articles": [
+      "06485e0bca77e559"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-31T06:00:00+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai) reported that war in the Middle East and artificial intelligence-related spending drove a 12% gain for Europe’s benchmark index in 2026."
+    },
     {
      "articles": [
       "dbfe1c0f66f4f6a1"
@@ -2536,20 +2562,72 @@
      "text": "[Oilprice.com](https://oilprice.com/Latest-Energy-News/World-News/IEA-Chief-Warns-Iran-War-Will-Reshape-Global-Energy-for-25-Years.html) reported that the IEA chief said the war between the United States and Israel with Iran has created a new energy world that will continue to affect the global energy system in 2027."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+   "status": "updated",
+   "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
    "title_from": {
-    "date": "2026-12-30",
-    "outlet": "Wall Street Journal",
-    "url": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main"
+    "date": "2026-12-31",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai"
    },
    "topic": "energy"
   },
   {
-   "article_count": 15,
+   "article_count": 19,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "51cbd2513265d21c",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-31T04:58:26+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices jump 4% as Houthi threats and Iran strike risk revive supply fears",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-mixed-as-us-stockpile-surge-offsets-fresh-hormuz-shipping-attacks-5108403"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "3633f4df7f376b10",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-31T04:36:23+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "452aa6a7a2e0168a",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-31T02:32:16+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "fe374fcd2792e4a9",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-31T01:31:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Oil Prices Bounce Back on Worries About Fresh U.S. Strikes",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main"
+    },
     {
      "added": "2026-12-30",
      "id": "27d6f814a435ebd5",
@@ -2746,22 +2824,59 @@
      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 4,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "crude-oil-prices-and-iran-strikes",
    "label": "Crude oil prices and Iran strikes",
    "label_fits": true,
-   "last_reported": "2026-12-30",
-   "last_updated": "2026-12-30",
-   "outlets_today": 0,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
    "previous_titles": [
     "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
     "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
     "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
-    "Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations"
+    "Oil Gains After Iran Rejects U.S. Offer for Direct Negotiations",
+    "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks"
    ],
    "reports": [
+    {
+     "articles": [
+      "fe374fcd2792e4a9"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Wall Street Journal"
+     ],
+     "published": "2026-12-31T01:31:00+00:00",
+     "text": "[Wall Street Journal](https://www.wsj.com/finance/commodities-futures/oil-prices-bounce-back-on-worries-about-fresh-u-s-strikes-8a542ec5?mod=rss_markets_main) reported that oil prices rose in early Asia trade, bouncing back after declining on reports of a bigger-than-expected U.S. crude-stocks build."
+    },
+    {
+     "articles": [
+      "452aa6a7a2e0168a"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-31T02:32:16+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429) reported that Trump is weighing fresh Iran strikes as Hormuz tensions threaten escalation."
+    },
+    {
+     "articles": [
+      "3633f4df7f376b10"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-31T04:36:23+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417) reported that oil prices were up nearly 4% following the report that the U.S. is weighing new Iran strikes."
+    },
     {
      "articles": [
       "9103ecf575a9cf72"
@@ -2919,12 +3034,12 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+   "status": "updated",
+   "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
    "title_from": {
-    "date": "2026-12-30",
-    "outlet": "Oilprice.com",
-    "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html"
+    "date": "2026-12-31",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-more-than-2-after-fresh-houthi-strikes-on-riyadh-5108417"
    },
    "topic": "energy"
   },
@@ -4762,8 +4877,47 @@
    }
   },
   {
-   "article_count": 33,
+   "article_count": 36,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "2f0d36c88001848a",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2026-12-31T05:53:08+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Gold heads for 4th monthly loss on hawkish Fed outlook, set for annual drop",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "810b661a7f76a4cb",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-31T01:59:43+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Gold heads for biggest annual drop since 2013 on hawkish Fed outlook",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "872a48417f424bf7",
+     "lang": "en",
+     "outlet": "WSJ Markets",
+     "published": "2026-12-31T00:05:00+00:00",
+     "publisher": "Wall Street Journal",
+     "region": null,
+     "section": "news",
+     "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
+     "type": "international",
+     "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main"
+    },
     {
      "added": "2026-12-31",
      "id": "71037bafa41afff6",
@@ -5194,7 +5348,7 @@
      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/url-live-updates-gold-rate-today-26th-november-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136176736.cms"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 5,
    "first_seen": "2026-11-26",
    "group": "all",
    "id": "gold-holds-drop-on-buoyant-dollar",
@@ -5205,15 +5359,40 @@
    "merged": [
     "gold-drops-fed-rate-hike-expectations"
    ],
-   "outlets_today": 2,
+   "outlets_today": 4,
    "previous_titles": [
     "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
     "Gold prices slip as Fed rate hike bets, firm dollar weigh",
     "Gold inches higher as investors await Fed minutes for rate clues",
     "Gold holds steady as markets await Fed minutes for rate clues",
-    "All Fed Officials Supported December Rate Hike, FOMC Minutes Show"
+    "All Fed Officials Supported December Rate Hike, FOMC Minutes Show",
+    "Almost all Fed monetary policy committee participants see more rate hikes likely"
    ],
    "reports": [
+    {
+     "articles": [
+      "810b661a7f76a4cb"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-31T01:59:43+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/commodities/news/gold-heads-for-biggest-annual-drop-since-2013-on-hawkish-fed-outlook/articleshow/137185837.cms) reported that spot gold fell 0.2% to $3,518.75 an ounce while US February futures were almost unchanged."
+    },
+    {
+     "articles": [
+      "2f0d36c88001848a"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-31T05:53:08+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/gold-heads-for-4th-monthly-loss-on-hawkish-fed-outlook-set-for-annual-drops-5108418) reported that gold is heading for its fourth monthly loss on a hawkish Fed outlook and is set for an annual drop."
+    },
     {
      "articles": [
       "71037bafa41afff6",
@@ -5417,11 +5596,13 @@
    "split_from": "us-dollar-and-gold-markets",
    "state_media_only_today": false,
    "status": "updated",
-   "title": "Almost all Fed monetary policy committee participants see more rate hikes likely",
+   "title": "Gold Drops as Fed Minutes Boost Rate Hike Expectations",
    "title_from": {
+    "backing": 3,
     "date": "2026-12-31",
-    "outlet": "Investing.com",
-    "url": "https://www.investing.com/news/economy-news/almost-all-fed-monetary-policy-committee-participants-see-more-rate-hikes-likely-5107723"
+    "of": 3,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/finance/commodities-futures/gold-drops-as-fed-minutes-boost-rate-hike-expectations-e0468748?mod=rss_markets_main"
    }
   },
   {
@@ -6970,8 +7151,21 @@
    "topic": "markets"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "a2a964151cf2f0eb",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2026-12-31T03:10:08+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
+    },
     {
      "added": "2026-12-30",
      "id": "1170e575e3dc8f9d",
@@ -7038,16 +7232,28 @@
      "url": "https://www.investing.com/news/economy-news/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes-5107001"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-30",
    "group": "all",
    "id": "dollar-near-22-month-high",
    "label": "Dollar near 22-month high",
-   "label_fits": true,
-   "last_reported": "2026-12-30",
-   "last_updated": "2026-12-30",
-   "outlets_today": 0,
+   "label_fits": false,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "a2a964151cf2f0eb"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2026-12-31T03:10:08+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms) reported that the rupee may start Thursday on a weaker note as demand for dollars builds following Federal Reserve minutes that signaled further rate increases, with traders pricing in a January hike."
+    },
     {
      "articles": [
       "bda9740c6bf00260"
@@ -7073,10 +7279,15 @@
      "text": "[ET Markets](https://economictimes.indiatimes.com/markets/forex/forex-news/dollar-perched-near-22-month-high-ahead-of-fed-minutes/articleshow/137155878.cms) reported that the dollar hovered near a 22-month high as traders awaited Fed minutes and anticipated rate hikes, with the euro falling 9.5% and the dollar index staying on track for a 9% annual gain."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Dollar near 22-month high",
+   "status": "updated",
+   "title": "Hawkish Fed minutes, higher oil prices to weigh on Indian rupee",
+   "title_from": {
+    "date": "2026-12-31",
+    "outlet": "ET Markets",
+    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/hawkish-fed-minutes-higher-oil-prices-to-weigh-on-indian-rupee/articleshow/137186739.cms"
+   },
    "topic": "markets"
   },
   {
@@ -7151,8 +7362,34 @@
    "topic": "markets-strategic"
   },
   {
-   "article_count": 6,
+   "article_count": 8,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "0ead6069249fad5b",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-31T03:48:22+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Kering CEO de Meo apologises after calling Gucci’s top clients ’crazies’",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/gucci-ceo-regrets-choice-of-words-in-leaked-video-says-remarks-taken-out-of-context-5107121"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "e13950e969f186dd",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2026-12-31T00:22:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Kering CEO’s remarks about ‘crazy’ consumers show the luxury industry is losing its way",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories"
+    },
     {
      "added": "2026-12-30",
      "id": "ceadbc4305514f8c",
@@ -7232,7 +7469,7 @@
      "url": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 3,
    "first_seen": "2026-12-30",
    "group": "all",
    "id": "kering-executive-remarks-controversy",
@@ -7240,7 +7477,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 3,
    "previous_titles": [
     "Gucci battles PR disaster after boss says top customers ‘milked like cows’"
    ],
@@ -7294,7 +7531,7 @@
      "text": "[CNBC](https://www.cnbc.com/2026/12/30/kering-ceo-de-meo-apologizes-after-calling-guccis-top-clients-crazies.html) reported that Kering CEO Luca de Meo apologized in an online video for calling Gucci's wealthiest clients crazies one could milk like cows."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "updated",
    "title": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
@@ -7424,8 +7661,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "fa59577d857dcb1e",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-31T05:03:29+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal"
+    },
     {
      "added": "2026-12-30",
      "id": "933f014cf1ca9433",
@@ -7453,16 +7703,28 @@
      "url": "https://www.wsj.com/finance/banking/sumitomo-mitsui-to-take-control-of-indias-yes-bank-4f838dae?mod=rss_markets_main"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-30",
    "group": "all",
    "id": "sumitomo-mitsui-acquisition-of-yes-bank",
    "label": "Sumitomo Mitsui acquisition of Yes Bank",
    "label_fits": true,
-   "last_reported": "2026-12-30",
-   "last_updated": "2026-12-30",
-   "outlets_today": 0,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "fa59577d857dcb1e"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-31T05:03:29+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal) reported that shares of Yes Bank Ltd. declined after Sumitomo Mitsui Financial Group Inc. agreed to acquire a controlling stake in a $5.7 billion deal."
+    },
     {
      "articles": [
       "01ad0a08dd4245fd"
@@ -7488,10 +7750,15 @@
      "text": "[Financial Times](https://www.ft.com/content/6cd08a58-e98e-4795-9ab3-cc37560d3ef0?syn-25a6b1a6=1) reported that the transaction is the largest foreign takeover of an Indian lender in history and will boost SMFG's stake to 62%."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Sumitomo Mitsui acquisition of Yes Bank",
+   "status": "updated",
+   "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
+   "title_from": {
+    "date": "2026-12-31",
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal"
+   },
    "topic": "business-strategic"
   },
   {
@@ -7743,7 +8010,7 @@
    "topic": "markets"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
     {
      "added": "2026-12-31",
@@ -7760,6 +8027,19 @@
     },
     {
      "added": "2026-12-31",
+     "id": "e97f9372be86da1d",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-30T20:26:13+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
+    },
+    {
+     "added": "2026-12-31",
      "id": "8a7cefb02971311f",
      "lang": "en",
      "outlet": "WSJ US Business",
@@ -7772,7 +8052,7 @@
      "url": "https://www.wsj.com/tech/snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-254c9c16?mod=pls_whats_news_us_business_f"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "snap-teen-addiction-lawsuits",
@@ -7780,8 +8060,20 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
+    {
+     "articles": [
+      "e97f9372be86da1d"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-30T20:26:13+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html) reported that Snap settled its case with a coalition of 38 state attorneys general four months after Meta's landmark agreement."
+    },
     {
      "articles": [
       "8a7cefb02971311f",
@@ -7800,11 +8092,18 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Snap teen addiction lawsuits",
+   "title": "Snap to Pay Up to $500 Million to Settle Teen-Addiction Suits",
+   "title_from": {
+    "backing": 2,
+    "date": "2026-12-31",
+    "of": 2,
+    "outlet": "Wall Street Journal",
+    "url": "https://www.wsj.com/tech/snap-to-pay-up-to-500-million-to-settle-teen-addiction-suits-254c9c16?mod=pls_whats_news_us_business_f"
+   },
    "topic": "business"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
     {
      "added": "2026-12-31",
@@ -7821,6 +8120,19 @@
     },
     {
      "added": "2026-12-31",
+     "id": "00e8e89fa5c39b9f",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-30T23:36:17+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/south-korea-inflation-quickens-to-27-in-2026-keeps-policy-tightening-bias-alive-5108353"
+    },
+    {
+     "added": "2026-12-31",
      "id": "b092698419593ce1",
      "lang": "en",
      "outlet": "Bloomberg Economics",
@@ -7833,7 +8145,7 @@
      "url": "https://www.bloomberg.com/news/articles/2026-12-30/south-korea-inflation-accelerates-testing-bok-after-three-hikes"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "south-korea-inflation-acceleration",
@@ -7841,7 +8153,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -7873,10 +8185,224 @@
    "status": "new",
    "title": "South Korea inflation acceleration",
    "topic": "economy"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "d169685735e43990",
+     "lang": "en",
+     "outlet": "BBC Business",
+     "published": "2026-12-31T05:26:06+00:00",
+     "publisher": "BBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump signs legislation to ban Chinese cars from US market",
+     "type": "international",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "b335ff978063f1e4",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-31T05:07:09+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "08805a3e02198bdb",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-31T04:20:50+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump signs legislation banning Chinese cars from U.S. market, Reuters reports",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/trump-signs-legislation-banning-chinese-cars-from-us-market-reuters-reports-5108456"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "u-s-ban-on-chinese-cars",
+   "label": "U.S. ban on Chinese cars",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "b335ff978063f1e4"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-31T05:07:09+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/31/trump-car-ban-china-2042-legislation.html) reported that Trump signed legislation Wednesday to ban Chinese cars through at least 2042 after U.S. lawmakers sounded the alarm on national security and job concerns."
+    },
+    {
+     "articles": [
+      "d169685735e43990"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "BBC"
+     ],
+     "published": "2026-12-31T05:26:06+00:00",
+     "text": "[BBC](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss) reported that the measure is one of the biggest motor industry actions by Washington in decades and follows concerns about national security and jobs."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "U.S. ban on Chinese cars",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "8a48adbb583f6263",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-31T02:42:53+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "China's factory activity contracts for a third straight month",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "54b61621bbd1a213",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2026-12-31T01:35:50+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "China Factory Activity Ends 2026 in Contraction as AI Boom Cools",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "china-factory-activity-contraction",
+   "label": "China factory activity contraction",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "54b61621bbd1a213"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-31T01:35:50+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/articles/2026-12-31/china-s-factory-activity-ends-2026-with-third-monthly-decline) reported that a slowdown in China’s high-tech manufacturing weighed on factory activity in December, dimming the outlook for an economy increasingly reliant on the global artificial intelligence trade."
+    },
+    {
+     "articles": [
+      "8a48adbb583f6263"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-31T02:42:53+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html) reported that the non-manufacturing PMI came in at 50, compared with 49.7 in November, snapping two straight months of contraction."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "China factory activity contraction",
+   "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "7fe4ae887f9a580c",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2026-12-31T05:40:29+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "US to Impose 15% Tariff on Refined Copper Imports",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "fcf9d79c1e591885",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-31T03:59:05+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "U.S. to impose 15% tariff on refined copper imports; prices spike",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5108453"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "u-s-refined-copper-tariff",
+   "label": "U.S. refined copper tariff",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "7fe4ae887f9a580c"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Bloomberg"
+     ],
+     "published": "2026-12-31T05:40:29+00:00",
+     "text": "[Bloomberg](https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video) reported that the Trump administration will impose a 15% tariff on imports of refined copper from Jan. 1, with the tariff set to rise to 30% a year later on Jan. 1, 2028."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "U.S. refined copper tariff",
+   "topic": "economy"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2026-12-31T00:02:27+00:00",
+ "updated": "2026-12-31T07:20:40+00:00",
  "version": 2
 }

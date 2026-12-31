@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 139,
-   "asked": 1,
+   "articles": 150,
+   "asked": 4,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 1,
-   "continuing": 1,
+   "calls": 2,
+   "candidates": 9,
+   "continuing": 5,
    "corroborated": 0,
    "date": "2026-12-31",
    "dropped": 0,
    "failed_calls": 0,
-   "groups": 122,
-   "in_stories": 1,
-   "kept": 0,
+   "groups": 130,
+   "in_stories": 12,
+   "kept": 9,
    "merged": 0,
-   "new": 0,
+   "new": 4,
    "rejected": 0,
-   "reported_by_2": 0,
-   "runs": 1,
-   "sent": 1,
+   "reported_by_2": 3,
+   "runs": 2,
+   "sent": 9,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 4,
    "waiting": 0
   },
   {
@@ -1148,7 +1148,7 @@
   }
  ],
  "last_run": {
-  "all": "2026-12-31T00:00:52+00:00"
+  "all": "2026-12-31T07:18:37+00:00"
  },
  "narratives": [
   {
@@ -2711,8 +2711,21 @@
    "topic": "security"
   },
   {
-   "article_count": 5,
+   "article_count": 6,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "af8bdd24e375f0f2",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-31T01:14:13+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+    },
     {
      "added": "2026-12-29",
      "id": "fd257cfc8e6ef0ff",
@@ -2788,16 +2801,31 @@
      "url": "https://www.huntress.com/blog/halo2shell-halopsa"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "halopsa-halo2shell-vulnerability",
    "label": "HaloPSA Halo2Shell vulnerability",
    "label_fits": true,
-   "last_reported": "2026-12-29",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers"
+   ],
    "reports": [
+    {
+     "articles": [
+      "af8bdd24e375f0f2"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-31T01:14:13+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html) reported that an artificial intelligence-assisted operation abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public in activity involving Numa."
+    },
     {
      "articles": [
       "132f348383f5d159"
@@ -2847,14 +2875,14 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/halo2shell-zero-day-exploit/) reported that security researcher Sean Bales published a working proof of concept for the zero-day exploit Halo2Shell, which allows unauthenticated SYSTEM access to vulnerable HaloPSA servers."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "status": "updated",
+   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
    "title_from": {
-    "date": "2026-12-29",
+    "date": "2026-12-31",
     "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+    "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
    },
    "topic": "security"
   },
@@ -3943,8 +3971,21 @@
    "topic": "cyber"
   },
   {
-   "article_count": 12,
+   "article_count": 13,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "96b4ab50c25f2258",
+     "lang": "en",
+     "outlet": "HackRead",
+     "published": "2026-12-31T01:01:38+00:00",
+     "publisher": "HackRead",
+     "region": null,
+     "section": "news",
+     "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
+     "type": null,
+     "url": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/"
+    },
     {
      "added": "2026-12-30",
      "id": "7a9d3a7dc814b3a5",
@@ -4112,20 +4153,33 @@
      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "google-gemini-model-code-breach",
    "label": "Google Gemini model code breach",
    "label_fits": true,
-   "last_reported": "2026-12-30",
-   "last_updated": "2026-12-30",
-   "outlets_today": 0,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
    "previous_titles": [
     "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-    "Hackers Breach Google Testing Environment and Steal Gemini Code"
+    "Hackers Breach Google Testing Environment and Steal Gemini Code",
+    "Risky Bulletin: Hackers stole two Google AI models"
    ],
    "reports": [
+    {
+     "articles": [
+      "96b4ab50c25f2258"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "HackRead"
+     ],
+     "published": "2026-12-31T01:01:38+00:00",
+     "text": "[HackRead](https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/) reported that Google confirmed an attacker exploited an employee credential vulnerability to steal code from Gemini 4 Hydrogen and Carbon, while user data remained unaffected."
+    },
     {
      "articles": [
       "e54f71a3a6d7bf8f"
@@ -4189,20 +4243,49 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) reported that an unknown attacker exploited a flaw involving an employee credential to steal copies of Gemini 4 Hydrogen and Carbon code."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Risky Bulletin: Hackers stole two Google AI models",
+   "status": "updated",
+   "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
    "title_from": {
-    "date": "2026-12-30",
-    "outlet": "Risky Bulletin",
-    "url": "https://news.risky.biz/risky-bulletin-hackers-stole-two-google-ai-models/"
+    "date": "2026-12-31",
+    "outlet": "HackRead",
+    "url": "https://hackread.com/google-hackers-stole-code-gemini-4-ai-models/"
    },
    "topic": "cyber"
   },
   {
-   "article_count": 3,
+   "article_count": 5,
    "articles": [
+    {
+     "added": "2026-12-31",
+     "dates": [
+      "2026-12-28"
+     ],
+     "id": "7e65c310ba6aa4f8",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-31T04:32:34+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Linux BunkerBuster Flaw Lets Hackers Access SSH Ports Blocked by Firewalls",
+     "type": null,
+     "url": "https://cybersecuritynews.com/linux-bunkerbuster-flaw/"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "b5961d782382bec3",
+     "lang": "en",
+     "outlet": "Tenable",
+     "published": "2026-12-31T03:20:34+00:00",
+     "publisher": "Tenable",
+     "region": null,
+     "section": "intel",
+     "title": "glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
+     "type": null,
+     "url": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
+    },
     {
      "added": "2026-12-30",
      "id": "58e40426fc4ea1bc",
@@ -4246,16 +4329,43 @@
      "url": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 2,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "linux-bunkerbuster-vulnerability",
    "label": "Linux BunkerBuster vulnerability",
    "label_fits": true,
-   "last_reported": "2026-12-29",
-   "last_updated": "2026-12-30",
-   "outlets_today": 0,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "previous_titles": [
+    "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls"
+   ],
    "reports": [
+    {
+     "articles": [
+      "b5961d782382bec3"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Tenable"
+     ],
+     "published": "2026-12-31T03:20:34+00:00",
+     "text": "[Tenable](https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux) reported that four separate Linux flaws were disclosed in December 2026, including public exploit code for glib*hit which lets a local user gain root."
+    },
+    {
+     "articles": [
+      "7e65c310ba6aa4f8"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-31T04:32:34+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/linux-bunkerbuster-flaw/) reported that the Linux kernel flaw dubbed BunkerBuster with identifier CVE-2026-157642 could allow remote attackers to access SSH and other services that a server's firewall is configured to block."
+    },
     {
      "articles": [
       "e905ead417272344"
@@ -4283,12 +4393,12 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "status": "updated",
+   "title": "Glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
    "title_from": {
-    "date": "2026-12-30",
-    "outlet": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+    "date": "2026-12-31",
+    "outlet": "Tenable",
+    "url": "https://www.tenable.com/blog/glibhit-confusedtcp-bunkerbuster-and-rootrelic-frequently-asked-questions-about-four-linux"
    },
    "topic": "cyber"
   },
@@ -4894,10 +5004,252 @@
    "status": "unchanged",
    "title": "P7 iPhone stealer campaign",
    "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "8ff1d901ac47cb95",
+     "lang": "en",
+     "outlet": "HackRead",
+     "published": "2026-12-31T01:50:37+00:00",
+     "publisher": "HackRead",
+     "region": null,
+     "section": "news",
+     "title": "New RPG Stealer Mac Malware Disguises Itself as Google Chrome Updates",
+     "type": null,
+     "url": "https://hackread.com/new-rpg-stealer-mac-malware-google-chrome-updates/"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "31032f68cfa90787",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-30T11:42:48+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "rpg-stealer-macos-malware",
+   "label": "RPG Stealer macOS malware",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "31032f68cfa90787"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2026-12-30T11:42:48+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html) reported that researchers disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and harvests a wide range of data from compromised Macs."
+    },
+    {
+     "articles": [
+      "8ff1d901ac47cb95"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "HackRead"
+     ],
+     "published": "2026-12-31T01:50:37+00:00",
+     "text": "[HackRead](https://hackread.com/new-rpg-stealer-mac-malware-google-chrome-updates/) reported that the new malware disguises itself as Google Chrome updates to steal passwords, cryptocurrency wallet data, developer credentials, and hijack sessions."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "RPG Stealer macOS malware",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "dates": [
+      "2026-12-30"
+     ],
+     "id": "98e5800735067198",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2026-12-31T02:44:39+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Zoho Confirms Data Breach After Hackers Compromise Two Employee Accounts",
+     "type": null,
+     "url": "https://cybersecuritynews.com/zoho-data-breach/"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "9774c2c81ead0987",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2026-12-31T01:18:44+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+     "type": null,
+     "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "zoho-data-breach",
+   "label": "Zoho data breach",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "9774c2c81ead0987",
+      "98e5800735067198"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "The Hacker News",
+      "Cybersecurity News"
+     ],
+     "published": "2026-12-31T01:18:44+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html), [Cybersecurity News](https://cybersecuritynews.com/zoho-data-breach/) reported that Zoho confirmed hackers stole customer data after compromising the work accounts of two employees through social engineering and using one to copy information from the customer records system."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Zoho data breach",
+   "topic": "security"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "3b84b6024114007b",
+     "lang": "en",
+     "outlet": "Around Prague",
+     "published": "2026-12-31T07:05:26+00:00",
+     "publisher": "Around Prague",
+     "region": null,
+     "section": "aviation",
+     "title": "Auckland Airport Data Breach: What The Collection Point Shoppers Should Know",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWNDZ205Z3ZZUlJORG9PUHBVdloySmxhR0szNi1Hd3gzcFQ2bWZUWU9VYUZSMjJ0c2I3dGttclRoRFpBNWowQU0yZkVhemVWRXZNck9JS2phRVJ2SmM1REg3QnBla1Z2ZUhuTWtoaHYwYURNQW9BWmxkbWtLdXdnNE1ZaTgyYVNOaklDODFpWXNVTUhkYzlQNlprYkxZeWRpNk5uaEVCU2RabGdGV0lMUHYzMWZpSFM2YUE?oc=5"
+    },
+    {
+     "added": "2026-12-31",
+     "id": "49ff919bfe068929",
+     "lang": "en",
+     "outlet": "1News",
+     "published": "2026-12-31T06:10:15+00:00",
+     "publisher": "1News",
+     "region": null,
+     "section": "aviation",
+     "title": "Auckland Airport's The Collection Point hit by customer data breach",
+     "type": null,
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjYyUzhqQUUtTzV5NzEzM0tYR2pDaW5QLWNKTGFvVGxxaWNLMHQzSTBfc0JvZUhuQnhZbFFkSEJGWmZ3OU9lZXU4SzJRcXpOZE9Oc1hXV1pBQjllbmttQUpERGh0WlZ4YXhnRjV4bWwwSHM4em9lc0pjRko3a1ZRWk40aDRzR29rR1ZwUlhxVl9Ydi1tWWZ5MnVUSlF6dTNIQXJuZw?oc=5"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "auckland-airport-data-breach",
+   "label": "Auckland Airport data breach",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "3b84b6024114007b",
+      "49ff919bfe068929"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "1News",
+      "Around Prague"
+     ],
+     "published": "2026-12-31T06:10:15+00:00",
+     "text": "[1News](https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjYyUzhqQUUtTzV5NzEzM0tYR2pDaW5QLWNKTGFvVGxxaWNLMHQzSTBfc0JvZUhuQnhZbFFkSEJGWmZ3OU9lZXU4SzJRcXpOZE9Oc1hXV1pBQjllbmttQUpERGh0WlZ4YXhnRjV4bWwwSHM4em9lc0pjRko3a1ZRWk40aDRzR29rR1ZwUlhxVl9Ydi1tWWZ5MnVUSlF6dTNIQXJuZw?oc=5), [Around Prague](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaWNDZ205Z3ZZUlJORG9PUHBVdloySmxhR0szNi1Hd3gzcFQ2bWZUWU9VYUZSMjJ0c2I3dGttclRoRFpBNWowQU0yZkVhemVWRXZNck9JS2phRVJ2SmM1REg3QnBla1Z2ZUhuTWtoaHYwYURNQW9BWmxkbWtLdXdnNE1ZaTgyYVNOaklDODFpWXNVTUhkYzlQNlprYkxZeWRpNk5uaEVCU2RabGdGV0lMUHYzMWZpSFM2YUE?oc=5) reported that Auckland Airport's The Collection Point was hit by a customer data breach."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Auckland Airport data breach",
+   "topic": "security"
+  },
+  {
+   "article_count": 1,
+   "articles": [
+    {
+     "added": "2026-12-31",
+     "id": "91e4a3a5af49908f",
+     "lang": "en",
+     "outlet": "AhnLab ASEC",
+     "published": "2026-12-29T15:00:00+00:00",
+     "publisher": "AhnLab ASEC",
+     "region": null,
+     "section": "intel",
+     "title": "Ransom & Dark Web Issues Week 5, December 2026",
+     "type": null,
+     "url": "https://asec.ahnlab.com/en/97468/"
+    }
+   ],
+   "articles_today": 1,
+   "first_seen": "2026-12-31",
+   "group": "all",
+   "id": "ransom-dark-web-issues-week-5",
+   "label": "Ransom & Dark Web Issues Week 5, December 2026",
+   "label_fits": true,
+   "last_reported": "2026-12-31",
+   "last_updated": "2026-12-31",
+   "outlets_today": 1,
+   "reports": [
+    {
+     "articles": [
+      "91e4a3a5af49908f"
+     ],
+     "date": "2026-12-31",
+     "group": "all",
+     "outlets": [
+      "AhnLab ASEC"
+     ],
+     "published": "2026-12-29T15:00:00+00:00",
+     "text": "[AhnLab ASEC](https://asec.ahnlab.com/en/97468/) reported that INC Ransom claimed data theft from a South Korean pharmaceutical company and OBSOFT claimed data theft from a South Korean educational entity."
+    }
+   ],
+   "single_source_today": true,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Ransom & Dark Web Issues Week 5, December 2026",
+   "topic": "security"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-31T00:00:57+00:00",
+ "updated": "2026-12-31T07:18:47+00:00",
  "version": 2
 }
