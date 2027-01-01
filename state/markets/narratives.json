@@ -804,27 +804,27 @@
  "coverage": [
   {
    "articles": 267,
-   "asked": 10,
+   "asked": 20,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 6,
-   "continuing": 3,
+   "calls": 2,
+   "candidates": 18,
+   "continuing": 13,
    "corroborated": 0,
    "date": "2027-01-01",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 233,
-   "in_stories": 11,
-   "kept": 8,
+   "in_stories": 25,
+   "kept": 16,
    "merged": 0,
-   "new": 3,
+   "new": 5,
    "rejected": 0,
    "reported_by_2": 3,
-   "runs": 1,
-   "sent": 6,
+   "runs": 2,
+   "sent": 18,
    "skipped": 0,
    "split_calls": 0,
-   "updated": 3,
+   "updated": 5,
    "waiting": 0
   },
   {
@@ -1149,7 +1149,7 @@
   }
  ],
  "last_run": {
-  "all": "2027-01-01T07:38:45+00:00"
+  "all": "2027-01-01T17:45:14+00:00"
  },
  "narratives": [
   {
@@ -3560,8 +3560,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 23,
+   "article_count": 24,
    "articles": [
+    {
+     "added": "2027-01-01",
+     "id": "03d752a180c8f8d5",
+     "lang": "en",
+     "outlet": "Investing.com Commodities",
+     "published": "2027-01-01T14:36:31+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685"
+    },
     {
      "added": "2026-12-29",
      "id": "abdf5f2f1a9d46aa",
@@ -3862,21 +3875,34 @@
      "url": "https://www.bloomberg.com/news/newsletters/2026-12-23/us-china-trade-truce-and-chips"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "us-and-china-trade-truce-extension",
    "label": "US and China trade truce extension",
    "label_fits": true,
-   "last_reported": "2026-12-25",
-   "last_updated": "2026-12-29",
-   "outlets_today": 0,
+   "last_reported": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "outlets_today": 1,
    "previous_titles": [
     "US and China Agree to Extend Trade Truce",
     "US & China Agree to Extend Trade Truce, US Diesel Falls Below $5 a Gallon",
-    "China's yuan weakens as US chip curbs threaten renewed trade tensions"
+    "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+    "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test"
    ],
    "reports": [
+    {
+     "articles": [
+      "03d752a180c8f8d5"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2027-01-01T14:36:31+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685) reported that US chip curbs on China are set to become law, risking renewed trade tensions."
+    },
     {
      "articles": [
       "c0890bc8c6cc82c3"
@@ -3990,14 +4016,14 @@
      "text": "[Financial Times](https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1), [Investing.com](https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947) reported that Treasury secretary Scott Bessent said the two nations agreed to move the Busan Agreement expiration to July."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "status": "updated",
+   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
    "title_from": {
-    "date": "2026-12-29",
-    "outlet": "CNBC",
-    "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html"
+    "date": "2027-01-01",
+    "outlet": "Investing.com",
+    "url": "https://www.investing.com/news/commodities-news/us-chip-curbs-on-china-set-to-become-law-risking-renewed-trade-tensions-5109685"
    },
    "topic": "economy"
   },
@@ -8051,8 +8077,24 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2027-01-01",
+     "dates": [
+      "2026-12-25"
+     ],
+     "id": "25a17c2bcf377974",
+     "lang": "en",
+     "outlet": "Rigzone",
+     "published": "2027-01-01T07:00:00+00:00",
+     "publisher": "Rigzone",
+     "region": null,
+     "section": "news",
+     "title": "USA Crude Oil Stocks Rise 5MM Barrels Week on Week",
+     "type": "specialist",
+     "url": "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_5mm_barrels_week_on_week-01-jan-2027-185442-article/?rss=true"
+    },
     {
      "added": "2026-12-31",
      "id": "dae1f0427ce377a5",
@@ -8080,16 +8122,28 @@
      "url": "https://www.wsj.com/business/energy-oil/u-s-crude-oil-stockpiles-post-large-weekly-increase-d411da78?mod=rss_markets_main"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "us-crude-oil-inventories",
    "label": "US crude oil inventories",
    "label_fits": true,
-   "last_reported": "2026-12-31",
-   "last_updated": "2026-12-31",
-   "outlets_today": 0,
+   "last_reported": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "outlets_today": 1,
    "reports": [
+    {
+     "articles": [
+      "25a17c2bcf377974"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Rigzone"
+     ],
+     "published": "2027-01-01T07:00:00+00:00",
+     "text": "[Rigzone](https://www.rigzone.com/news/usa_crude_oil_stocks_rise_5mm_barrels_week_on_week-01-jan-2027-185442-article/?rss=true) reported that commercial crude oil stocks came in at 428.269 million barrels on December 25."
+    },
     {
      "articles": [
       "6490e2481dc8ee31"
@@ -8115,10 +8169,15 @@
      "text": "[Rigzone](https://www.rigzone.com/news/wire/oil_slides_as_us_crude_stockpiles_surge-30-dec-2026-185440-article/?rss=true) reported that oil fell as US crude inventories posted their biggest increase since August."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "US crude oil inventories",
+   "status": "updated",
+   "title": "USA Crude Oil Stocks Rise 5MM Barrels Week on Week",
+   "title_from": {
+    "date": "2027-01-01",
+    "outlet": "Rigzone",
+    "url": "https://www.rigzone.com/news/usa_crude_oil_stocks_rise_5mm_barrels_week_on_week-01-jan-2027-185442-article/?rss=true"
+   },
    "topic": "markets"
   },
   {
@@ -8876,8 +8935,34 @@
    "topic": "business-strategic"
   },
   {
-   "article_count": 4,
+   "article_count": 11,
    "articles": [
+    {
+     "added": "2027-01-01",
+     "id": "e9bb5f54f01ee3a0",
+     "lang": "en",
+     "outlet": "Bloomberg Economics",
+     "published": "2027-01-01T16:30:07+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "38790a11248c5f2c",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2027-01-01T11:00:09+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+     "type": "international",
+     "url": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1"
+    },
     {
      "added": "2027-01-01",
      "id": "3757044b345db4af",
@@ -8890,6 +8975,32 @@
      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
      "type": "international",
      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "bbbb8f826caabab3",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2026-12-31T23:41:46+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+     "type": "international",
+     "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "dd4382c18b31dc08",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2026-12-31T23:22:08+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "Trump hikes Canada auto tariffs to 35%",
+     "type": "international",
+     "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
     },
     {
      "added": "2027-01-01",
@@ -8929,9 +9040,48 @@
      "title": "Trump Raises Tariffs on Canadian Autos to 35%",
      "type": "international",
      "url": "https://www.wsj.com/economy/trade/trump-raises-tariffs-on-canadian-autos-to-35-e8df8754?mod=pls_whats_news_us_business_f"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "041d584580cd800b",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-31T23:08:24+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump to impose 35% tariff on Canadian auto imports",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "d69592f7f1caa67d",
+     "lang": "en",
+     "outlet": "Investing.com Economy",
+     "published": "2026-12-31T22:30:19+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "US raises tariff on Canadian passenger vehicles to 35% from 25%",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "65ac1bb33997ca06",
+     "lang": "en",
+     "outlet": "Oilprice.com",
+     "published": "2026-12-31T22:00:00+00:00",
+     "publisher": "Oilprice.com",
+     "region": null,
+     "section": "news",
+     "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+     "type": "specialist",
+     "url": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 11,
    "first_seen": "2027-01-01",
    "group": "all",
    "id": "us-tariffs-on-canadian-automobiles",
@@ -8939,8 +9089,47 @@
    "label_fits": true,
    "last_reported": "2027-01-01",
    "last_updated": "2027-01-01",
-   "outlets_today": 3,
+   "outlets_today": 8,
+   "previous_titles": [
+    "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war"
+   ],
    "reports": [
+    {
+     "articles": [
+      "65ac1bb33997ca06"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Oilprice.com"
+     ],
+     "published": "2026-12-31T22:00:00+00:00",
+     "text": "[Oilprice.com](https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html) reported that U.S. auto industry leaders are joining their Canadian counterparts in warning that proposed tariff increases could severely disrupt manufacturing on both sides of the border."
+    },
+    {
+     "articles": [
+      "d69592f7f1caa67d"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-31T22:30:19+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303) reported that the US raised the tariff on Canadian passenger vehicles to 35% from 25%."
+    },
+    {
+     "articles": [
+      "dd4382c18b31dc08"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2026-12-31T23:22:08+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html) reported that the White House said the latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security."
+    },
     {
      "articles": [
       "42293d8c495eb7ae",
@@ -8982,13 +9171,13 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
+   "title": "Donald Trump’s Auto Parts Tariffs Create Multibillion Dollar Problem for Carney",
    "title_from": {
-    "backing": 2,
+    "backing": 7,
     "date": "2027-01-01",
-    "of": 2,
-    "outlet": "The Guardian",
-    "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+    "of": 7,
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/donald-trump-s-auto-parts-tariffs-create-multibillion-dollar-problem-for-carney"
    },
    "topic": "economy"
   },
@@ -9064,8 +9253,21 @@
    "topic": "economy"
   },
   {
-   "article_count": 2,
+   "article_count": 3,
    "articles": [
+    {
+     "added": "2027-01-01",
+     "id": "4a473e8dae524840",
+     "lang": "en",
+     "outlet": "FT Companies",
+     "published": "2027-01-01T08:16:17+00:00",
+     "publisher": "Financial Times",
+     "region": null,
+     "section": "news",
+     "title": "Chinese court declares Evergrande onshore unit bankrupt",
+     "type": "international",
+     "url": "https://www.ft.com/content/5f54d767-743f-487e-995e-a39dcabebdfc?syn-25a6b1a6=1"
+    },
     {
      "added": "2027-01-01",
      "id": "d2e13fa3ca954a10",
@@ -9093,7 +9295,7 @@
      "url": "https://www.investing.com/news/stock-market-news/china-court-declares-evergrandes-main-property-unit-bankrupt-5109618"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 3,
    "first_seen": "2027-01-01",
    "group": "all",
    "id": "china-evergrande-unit-bankruptcy",
@@ -9101,7 +9303,7 @@
    "label_fits": true,
    "last_reported": "2027-01-01",
    "last_updated": "2027-01-01",
-   "outlets_today": 2,
+   "outlets_today": 3,
    "reports": [
     {
      "articles": [
@@ -9121,12 +9323,149 @@
    "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "China Evergrande unit bankruptcy",
+   "title": "Chinese Court Declares Evergrande’s Main Onshore Unit Bankrupt",
+   "title_from": {
+    "backing": 2,
+    "date": "2027-01-01",
+    "of": 2,
+    "outlet": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2027-01-01/chinese-court-declares-evergrande-s-main-onshore-unit-bankrupt"
+   },
    "topic": "economy"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2027-01-01",
+     "id": "0a86880fa4b67bfe",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2027-01-01T13:44:33+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Wall Street's 2026 report card: Fourth straight year of gains, but a rocky finish",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "ef38fceff64b22f3",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2026-12-31T21:47:49+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2027-01-01",
+   "group": "all",
+   "id": "tsx-posts-third-straight-year-of",
+   "label": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
+   "label_fits": true,
+   "last_reported": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "ef38fceff64b22f3"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Investing.com"
+     ],
+     "published": "2026-12-31T21:47:49+00:00",
+     "text": "[Investing.com](https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714) reported that the TSX posted its third straight year of double-digit percentage gains and beat Wall Street."
+    },
+    {
+     "articles": [
+      "0a86880fa4b67bfe"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "ET Markets"
+     ],
+     "published": "2027-01-01T13:44:33+00:00",
+     "text": "[ET Markets](https://economictimes.indiatimes.com/markets/us-stocks/wall-street-guide/wall-streets-2026-report-card-fourth-straight-year-of-gains-but-a-rocky-finish/slideshow/137226460.cms) reported that Wall Street's major indices posted a fourth straight year of gains in 2026, but ended the year on a weak note after a volatile final quarter."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "TSX posts third straight year of double-digit percentage gains, beats Wall Street",
+   "topic": "markets"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2027-01-01",
+     "id": "603c794713f1f7a2",
+     "lang": "en",
+     "outlet": "Investing.com Stock Markets",
+     "published": "2027-01-01T11:36:19+00:00",
+     "publisher": "Investing.com",
+     "region": null,
+     "section": "news",
+     "title": "BYD posts weakest sales growth in six years as competition intensifies",
+     "type": "specialist",
+     "url": "https://www.investing.com/news/stock-market-news/byd-sells-46-million-vehicles-in-2026-as-growth-stays-flat-5109669"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "04e49198fe789978",
+     "lang": "en",
+     "outlet": "CNBC Top News",
+     "published": "2027-01-01T10:53:21+00:00",
+     "publisher": "CNBC",
+     "region": null,
+     "section": "news",
+     "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+     "type": "international",
+     "url": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2027-01-01",
+   "group": "all",
+   "id": "byd-sales-growth",
+   "label": "BYD sales growth",
+   "label_fits": true,
+   "last_reported": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "04e49198fe789978"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "CNBC"
+     ],
+     "published": "2027-01-01T10:53:21+00:00",
+     "text": "[CNBC](https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html) reported that China's BYD posted its weakest sales growth in six years as competition intensifies."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "BYD sales growth",
+   "topic": "business"
   }
  ],
  "retry": [],
  "site": "markets",
- "updated": "2027-01-01T07:39:04+00:00",
+ "updated": "2027-01-01T17:45:25+00:00",
  "version": 2
 }

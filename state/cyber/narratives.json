@@ -804,24 +804,24 @@
  "coverage": [
   {
    "articles": 131,
-   "asked": 4,
+   "asked": 8,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 2,
+   "calls": 2,
+   "candidates": 4,
    "continuing": 0,
    "corroborated": 0,
    "date": "2027-01-01",
    "dropped": 0,
    "failed_calls": 0,
    "groups": 103,
-   "in_stories": 4,
-   "kept": 4,
+   "in_stories": 9,
+   "kept": 9,
    "merged": 0,
-   "new": 2,
+   "new": 4,
    "rejected": 0,
    "reported_by_2": 2,
-   "runs": 1,
-   "sent": 2,
+   "runs": 2,
+   "sent": 4,
    "skipped": 0,
    "split_calls": 0,
    "updated": 0,
@@ -1149,7 +1149,7 @@
   }
  ],
  "last_run": {
-  "all": "2027-01-01T07:37:58+00:00"
+  "all": "2027-01-01T17:43:59+00:00"
  },
  "narratives": [
   {
@@ -5873,10 +5873,184 @@
    "status": "new",
    "title": "Foxit security breach",
    "topic": "cyber"
+  },
+  {
+   "article_count": 3,
+   "articles": [
+    {
+     "added": "2027-01-01",
+     "id": "284e93e0ce2ffdaa",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2027-01-01T12:38:49+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic Admits Sharing Claude Users’ Chat Titles and Location Data With Fraud Detection Vendor",
+     "type": null,
+     "url": "https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "9c12b10f639fc493",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2027-01-01T11:44:55+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic Admits Claude Shared Private Chat Titles With Outside Company for Over Two Years",
+     "type": null,
+     "url": "https://cybersecuritynews.com/claude-shared-private-chat-titles/"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "c90af4cebbabb4dd",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2027-01-01T10:32:44+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+     "type": null,
+     "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+    }
+   ],
+   "articles_today": 3,
+   "first_seen": "2027-01-01",
+   "group": "all",
+   "id": "anthropic-chat-titles-data-sharing",
+   "label": "Anthropic chat titles data sharing",
+   "label_fits": true,
+   "last_reported": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "outlets_today": 3,
+   "reports": [
+    {
+     "articles": [
+      "c90af4cebbabb4dd"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2027-01-01T10:32:44+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html) reported that Anthropic confirmed it unintentionally transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years."
+    },
+    {
+     "articles": [
+      "9c12b10f639fc493"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2027-01-01T11:44:55+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/claude-shared-private-chat-titles/) said the sharing affected Claude on the web and Claude Desktop."
+    },
+    {
+     "articles": [
+      "284e93e0ce2ffdaa"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2027-01-01T12:38:49+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/206990/cyber-crime/anthropic-admits-sharing-claude-users-chat-titles-and-location-data-with-fraud-detection-vendor.html) reported that Anthropic accidentally shared Claude chat titles and some location data with fraud vendor Sift."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "title_from": {
+    "backing": 2,
+    "date": "2027-01-01",
+    "of": 2,
+    "outlet": "The Hacker News",
+    "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+   },
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2027-01-01",
+     "id": "f8649e722074859f",
+     "lang": "en",
+     "outlet": "BleepingComputer",
+     "published": "2027-01-01T13:31:39+00:00",
+     "publisher": "BleepingComputer",
+     "region": null,
+     "section": "news",
+     "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+     "type": null,
+     "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
+    },
+    {
+     "added": "2027-01-01",
+     "id": "b9f80e7ab280e6e5",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2027-01-01T03:53:22+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Exploit iOS 27 Safari Flaws Using d0wnp0ur Exploit Kit to Steal iPhone Login Cookies",
+     "type": null,
+     "url": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2027-01-01",
+   "group": "all",
+   "id": "ios-safari-d0wnp0ur-exploit-kit-attacks",
+   "label": "iOS Safari d0wnp0ur exploit kit attacks",
+   "label_fits": true,
+   "last_reported": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "b9f80e7ab280e6e5"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News"
+     ],
+     "published": "2027-01-01T03:53:22+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/) reported that hackers deployed the d0wnp0ur exploit kit on live websites about 14 hours after a researcher published code targeting an iOS 27 Safari vulnerability."
+    },
+    {
+     "articles": [
+      "f8649e722074859f"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "BleepingComputer"
+     ],
+     "published": "2027-01-01T13:31:39+00:00",
+     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/) reported that a new iOS 27 exploit kit named d0wnp0ur is being deployed on hacked websites to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "iOS Safari d0wnp0ur exploit kit attacks",
+   "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2027-01-01T07:38:02+00:00",
+ "updated": "2027-01-01T17:44:04+00:00",
  "version": 2
 }
