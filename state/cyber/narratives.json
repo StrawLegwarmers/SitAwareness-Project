@@ -1,6 +1,38 @@
 {
  "archived": [
   {
+   "article_count": 3,
+   "first_seen": "2026-12-25",
+   "group": "all",
+   "id": "papercut-ng-mf-server-attacks",
+   "last_updated": "2026-12-25",
+   "title": "PaperCut NG/MF server attacks"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-25",
+   "group": "all",
+   "id": "singapore-healthcare-data-breach",
+   "last_updated": "2026-12-25",
+   "title": "Singapore healthcare data breach"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-25",
+   "group": "all",
+   "id": "eclipse-adoptium-release-secrets-exposure",
+   "last_updated": "2026-12-25",
+   "title": "Eclipse Adoptium release secrets exposure"
+  },
+  {
+   "article_count": 3,
+   "first_seen": "2026-12-24",
+   "group": "all",
+   "id": "european-logistics-firms-spyware-campaign",
+   "last_updated": "2026-12-25",
+   "title": "Cargo Hijack: Three-Pronged Attack on European Logistics"
+  },
+  {
    "article_count": 1,
    "first_seen": "2026-12-24",
    "group": "all",
@@ -767,41 +799,34 @@
    "id": "akira-ransomware-international-takedown",
    "last_updated": "2026-12-15",
    "title": "International law enforcement maneuver takes down Akira ransomware gang"
-  },
-  {
-   "article_count": 3,
-   "first_seen": "2026-12-15",
-   "group": "all",
-   "id": "kazu-ransomware-arrest-and-takedown",
-   "last_updated": "2026-12-15",
-   "title": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-15",
-   "group": "all",
-   "id": "british-leader-says-russia-was-behind",
-   "last_updated": "2026-12-15",
-   "title": "British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June"
-  },
-  {
-   "article_count": 4,
-   "first_seen": "2026-12-15",
-   "group": "all",
-   "id": "mailbird-installer-malware-compromise",
-   "last_updated": "2026-12-15",
-   "title": "Mailbird tells Windows users to reinstall OS after malware found in official downloads"
-  },
-  {
-   "article_count": 2,
-   "first_seen": "2026-12-15",
-   "group": "all",
-   "id": "uk-atomic-fusion-lab-cyber-incident",
-   "last_updated": "2026-12-15",
-   "title": "UK atomic fusion lab cyber incident"
   }
  ],
  "coverage": [
+  {
+   "articles": 131,
+   "asked": 4,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 2,
+   "continuing": 0,
+   "corroborated": 0,
+   "date": "2027-01-01",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 103,
+   "in_stories": 4,
+   "kept": 4,
+   "merged": 0,
+   "new": 2,
+   "rejected": 0,
+   "reported_by_2": 2,
+   "runs": 1,
+   "sent": 2,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 0,
+   "waiting": 0
+  },
   {
    "articles": 237,
    "asked": 13,
@@ -1121,34 +1146,10 @@
    "split_calls": 0,
    "updated": 4,
    "waiting": 0
-  },
-  {
-   "articles": 219,
-   "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 16,
-   "continuing": 8,
-   "corroborated": 0,
-   "date": "2026-12-18",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 201,
-   "in_stories": 21,
-   "kept": 18,
-   "merged": 0,
-   "new": 8,
-   "rejected": 0,
-   "reported_by_2": 2,
-   "runs": 3,
-   "sent": 16,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 6,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2026-12-31T23:55:08+00:00"
+  "all": "2027-01-01T07:37:58+00:00"
  },
  "narratives": [
   {
@@ -1406,7 +1407,7 @@
      "url": "https://www.hipaajournal.com/orlando-health-cyber-incident/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "orlando-health-cyber-incident",
@@ -1414,7 +1415,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
     "Orlando Health Confirms Artex AI Cyberattack Behind Hospital IT Outage",
@@ -1506,9 +1507,9 @@
      "text": "[Cybersecurity Dive](https://www.cybersecuritydive.com/news/orlando-health-cyber-disrupting-phones-it/886731/) reported that Orlando Health operates across Florida, Alabama, and Puerto Rico, and has not disclosed how many locations were affected."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "ARTEX Cyberattack Disrupts IT Systems at 28 Orlando Health Hospitals",
    "title_from": {
     "date": "2026-12-31",
@@ -1792,95 +1793,6 @@
    "topic": "security"
   },
   {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-12-24",
-     "id": "f78a26453239a44d",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-24T16:03:50+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Hackers Target Trucking Firms With Android Spyware That Hijacks Calls and Security Codes",
-     "type": null,
-     "url": "https://cybersecuritynews.com/hackers-target-trucking-firms/"
-    },
-    {
-     "added": "2026-12-24",
-     "id": "430977048c5e72c8",
-     "lang": "en",
-     "outlet": "The Cyber Express",
-     "published": "2026-12-24T07:15:44+00:00",
-     "publisher": "The Cyber Express",
-     "region": null,
-     "section": "news",
-     "title": "European Logistics Firms Targeted in Multi-Stage Spyware and Phishing Campaign",
-     "type": null,
-     "url": "https://thecyberexpress.com/corpmdm-android-spyware-pavinloader/"
-    },
-    {
-     "added": "2026-12-25",
-     "id": "23405eda375a0e3b",
-     "lang": "en",
-     "outlet": "Cyble",
-     "published": "2026-12-23T04:10:19+00:00",
-     "publisher": "Cyble",
-     "region": null,
-     "section": "intel",
-     "title": "Cargo Hijack: Three-Pronged Attack on European Logistics",
-     "type": null,
-     "url": "https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-24",
-   "group": "all",
-   "id": "european-logistics-firms-spyware-campaign",
-   "label": "European logistics firms spyware campaign",
-   "label_fits": true,
-   "last_reported": "2026-12-24",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "430977048c5e72c8"
-     ],
-     "date": "2026-12-24",
-     "group": "all",
-     "outlets": [
-      "The Cyber Express"
-     ],
-     "published": "2026-12-24T07:15:44+00:00",
-     "text": "[The Cyber Express](https://thecyberexpress.com/corpmdm-android-spyware-pavinloader/) reported that European freight and logistics companies face a campaign combining CorpMDM Android spyware, a Windows payload consistent with PavinLoader, and GGOL, a live phishing console."
-    },
-    {
-     "articles": [
-      "f78a26453239a44d"
-     ],
-     "date": "2026-12-24",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-24T16:03:50+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/hackers-target-trucking-firms/) reported that hackers are targeting European trucking and logistics firms with Android spyware that can redirect incoming calls, including automated calls that read out one-time security codes."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Cargo Hijack: Three-Pronged Attack on European Logistics",
-   "title_from": {
-    "date": "2026-12-25",
-    "outlet": "Cyble",
-    "url": "https://cyble.com/blog/cargo-hijack-attack-on-european-logistics/"
-   },
-   "topic": "security"
-  },
-  {
    "article_count": 4,
    "articles": [
     {
@@ -1936,7 +1848,7 @@
      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-24",
    "group": "all",
    "id": "netherlands-meta-smart-glasses-sales-ban",
@@ -1944,7 +1856,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns"
    ],
@@ -1986,9 +1898,9 @@
      "text": "[Security Affairs](https://securityaffairs.com/206354/security/meta-ray-ban-glasses-face-sales-ban-in-the-netherlands.html) reported that a Dutch court banned Meta Ray-Ban glasses over privacy risks, citing the danger of people being recorded without their knowledge."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Dutch Court Bans Meta Smart Glasses",
    "title_from": {
     "date": "2026-12-31",
@@ -1996,151 +1908,6 @@
     "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
    },
    "topic": "technology-policy"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-25",
-     "dates": [
-      "2026-12-24"
-     ],
-     "id": "b4d3d21a71df67e5",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-25T06:09:38+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-    },
-    {
-     "added": "2026-12-25",
-     "id": "d078c3542a6f93bc",
-     "lang": "en",
-     "outlet": "StepSecurity",
-     "published": "2026-12-24T17:33:41+00:00",
-     "publisher": "StepSecurity",
-     "region": null,
-     "section": "intel",
-     "title": "Adoptium CI Incident: Two Bot Accounts Exposed Release Secrets, Reached Azure, and Re-Signed a Temurin Marketplace Listing",
-     "type": null,
-     "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-25",
-   "group": "all",
-   "id": "eclipse-adoptium-release-secrets-exposure",
-   "label": "Eclipse Adoptium release secrets exposure",
-   "label_fits": true,
-   "last_reported": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "d078c3542a6f93bc"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "StepSecurity"
-     ],
-     "published": "2026-12-24T17:33:41+00:00",
-     "text": "[StepSecurity](https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin) reported that two Adoptium bot accounts pushed workflows that exposed release secrets in public GitHub Actions logs, reached Azure, and re-signed a Temurin marketplace listing."
-    },
-    {
-     "articles": [
-      "b4d3d21a71df67e5"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-25T06:09:38+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html) reported that a leaked Eclipse Adoptium key was used to sign the Temurin 17 marketplace listing with an altered download URL."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Eclipse Adoptium release secrets exposure",
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-25",
-     "id": "d62c144011e0192f",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-25T01:45:20+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "Singapore Healthcare Breach: Attackers Accessed Data of 1.1 Million People",
-     "type": null,
-     "url": "https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html"
-    },
-    {
-     "added": "2026-12-25",
-     "id": "b1fd59aa425c9371",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-24T20:35:45+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Singapore healthcare data breach impacts 1.1 million people",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-25",
-   "group": "all",
-   "id": "singapore-healthcare-data-breach",
-   "label": "Singapore healthcare data breach",
-   "label_fits": true,
-   "last_reported": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "b1fd59aa425c9371"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-12-24T20:35:45+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/) reported that Singapore's NHG Health disclosed a data breach affecting approximately 1.1 million people, with the health minister indicating that threat actors may have used AI tools in the attack."
-    },
-    {
-     "articles": [
-      "d62c144011e0192f"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "Security Affairs"
-     ],
-     "published": "2026-12-25T01:45:20+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/206378/data-breach/singapore-healthcare-breach-attackers-accessed-data-of-1-1-million-people.html) reported that NHG Health confirmed unauthorized access to personal data of 1.1 million people but found no evidence of data exfiltration."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Singapore healthcare data breach",
-   "topic": "cyber"
   },
   {
    "article_count": 6,
@@ -2310,105 +2077,6 @@
     "url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html"
    },
    "topic": "cyber"
-  },
-  {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-12-25",
-     "id": "0de010253fae4e9d",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-25T13:45:20+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "PaperCut Warns of Exploit Chains Targeting Internet-Exposed Servers",
-     "type": null,
-     "url": "https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html"
-    },
-    {
-     "added": "2026-12-25",
-     "dates": [
-      "2026-12-24"
-     ],
-     "id": "0a3381def0a7a852",
-     "lang": "en",
-     "outlet": "SOCRadar",
-     "published": "2026-12-25T11:41:35+00:00",
-     "publisher": "SOCRadar",
-     "region": null,
-     "section": "intel",
-     "title": "PaperCut NG/MF Zero-Days Hit by AI-Generated Attacks",
-     "type": null,
-     "url": "https://socradar.io/blog/papercut-ng-mf-ai-generated-attacks-zero-day/"
-    },
-    {
-     "added": "2026-12-25",
-     "id": "615eda867afa84cf",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-24T16:02:30+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-25",
-   "group": "all",
-   "id": "papercut-ng-mf-server-attacks",
-   "label": "PaperCut NG/MF server attacks",
-   "label_fits": true,
-   "last_reported": "2026-12-25",
-   "last_updated": "2026-12-25",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "615eda867afa84cf"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-24T16:02:30+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html) reported that PaperCut issued an advance warning about threat actors using artificial intelligence tools to target internet-exposed PaperCut NG/MF servers."
-    },
-    {
-     "articles": [
-      "0a3381def0a7a852"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "SOCRadar"
-     ],
-     "published": "2026-12-25T11:41:35+00:00",
-     "text": "[SOCRadar](https://socradar.io/blog/papercut-ng-mf-ai-generated-attacks-zero-day/) said that PaperCut is warning about attackers exploiting internet-facing servers in targeted attacks while the fix remains days away."
-    },
-    {
-     "articles": [
-      "0de010253fae4e9d"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "Security Affairs"
-     ],
-     "published": "2026-12-25T13:45:20+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/206388/security/papercut-warns-of-exploit-chains-targeting-internet-exposed-servers.html) reported that PaperCut urged customers to disconnect internet-facing servers while preparing security fixes due on December 29."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "PaperCut NG/MF server attacks",
-   "topic": "security"
   },
   {
    "article_count": 2,
@@ -2843,7 +2511,7 @@
      "url": "https://www.huntress.com/blog/halo2shell-halopsa"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "halopsa-halo2shell-vulnerability",
@@ -2851,7 +2519,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers"
    ],
@@ -2917,9 +2585,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/halo2shell-zero-day-exploit/) reported that security researcher Sean Bales published a working proof of concept for the zero-day exploit Halo2Shell, which allows unauthenticated SYSTEM access to vulnerable HaloPSA servers."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
    "title_from": {
     "date": "2026-12-31",
@@ -2971,7 +2639,7 @@
      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-28",
    "group": "all",
    "id": "mistral-ai-security-breach",
@@ -2979,7 +2647,7 @@
    "label_fits": true,
    "last_reported": "2026-12-28",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -3006,9 +2674,9 @@
      "text": "[SecurityWeek](https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/) reported that Mistral AI disclosed a security breach affecting Vibe users where an intruder accessed sandboxes and potentially exposed customer source code, files, and session histories."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Intruder Breached Mistral AI’s Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
    "title_from": {
     "date": "2026-12-31",
@@ -4213,7 +3881,7 @@
      "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "google-gemini-model-code-breach",
@@ -4221,7 +3889,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
     "Hackers Breach Google Testing Environment and Steal Gemini Code",
@@ -4303,9 +3971,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html) reported that an unknown attacker exploited a flaw involving an employee credential to steal copies of Gemini 4 Hydrogen and Carbon code."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Google Confirms Hackers Stole Code From Two Gemini 4 AI Models",
    "title_from": {
     "date": "2026-12-31",
@@ -4389,7 +4057,7 @@
      "url": "https://cybersecuritynews.com/linux-firewalls-bypass-flaw/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-29",
    "group": "all",
    "id": "linux-bunkerbuster-vulnerability",
@@ -4397,7 +4065,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "previous_titles": [
     "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls"
    ],
@@ -4453,7 +4121,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "updated",
+   "status": "unchanged",
    "title": "Glib*hit, ConfusedTCP, BunkerBuster and RootRelic: Frequently asked questions about four Linux vulnerabilities",
    "title_from": {
     "date": "2026-12-31",
@@ -4902,7 +4570,7 @@
      "url": "https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-30",
    "group": "all",
    "id": "ubiquiti-unifi-os-vulnerabilities",
@@ -4910,7 +4578,7 @@
    "label_fits": true,
    "last_reported": "2026-12-30",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "previous_titles": [
     "Ubiquiti patches critical flaws in its UniFi routers, firewalls, and gateways"
    ],
@@ -4932,9 +4600,9 @@
      "text": "[Cybersecurity News](https://cybersecuritynews.com/ubiquiti-unifi-os-login-bypass/), [The Hacker News](https://thehackernews.com/2026/12/ubiquiti-patches-critical.html), [CSO Online](https://www.csoonline.com/article/4265761/ubiquiti-patches-critical-flaws-in-its-unifi-routers-firewalls-and-gateways.html) reported that Ubiquiti released security updates for 10 UniFi OS vulnerabilities, including a critical login bypass giving unauthorized access to devices."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Multiple Critical and High-Severity Vulnerabilities in Ubiquiti UniFi OS",
    "title_from": {
     "date": "2026-12-31",
@@ -4986,7 +4654,7 @@
      "url": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-30",
    "group": "all",
    "id": "apache-software-foundation-security-breach",
@@ -4994,7 +4662,7 @@
    "label_fits": true,
    "last_reported": "2026-12-30",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5011,9 +4679,9 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html), [BleepingComputer](https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/) reported that an intruder gained access to internal systems, backups, and credentials of the Apache Software Foundation via a public Syncope demo."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "covered",
+   "status": "unchanged",
    "title": "Apache Software Foundation data breach exposed backups and credentials",
    "title_from": {
     "date": "2026-12-31",
@@ -5113,7 +4781,7 @@
      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "rpg-stealer-macos-malware",
@@ -5121,7 +4789,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5150,7 +4818,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "RPG Stealer macOS malware",
    "topic": "security"
   },
@@ -5200,7 +4868,7 @@
      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "zoho-data-breach",
@@ -5208,7 +4876,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "also": [
@@ -5235,7 +4903,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
    "title_from": {
     "backing": 2,
@@ -5289,7 +4957,7 @@
      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTjYyUzhqQUUtTzV5NzEzM0tYR2pDaW5QLWNKTGFvVGxxaWNLMHQzSTBfc0JvZUhuQnhZbFFkSEJGWmZ3OU9lZXU4SzJRcXpOZE9Oc1hXV1pBQjllbmttQUpERGh0WlZ4YXhnRjV4bWwwSHM4em9lc0pjRko3a1ZRWk40aDRzR29rR1ZwUlhxVl9Ydi1tWWZ5MnVUSlF6dTNIQXJuZw?oc=5"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "auckland-airport-data-breach",
@@ -5297,7 +4965,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5328,7 +4996,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Auckland Airport data breach",
    "topic": "security"
   },
@@ -5349,7 +5017,7 @@
      "url": "https://asec.ahnlab.com/en/97468/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "ransom-dark-web-issues-week-5",
@@ -5357,7 +5025,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5372,9 +5040,9 @@
      "text": "[AhnLab ASEC](https://asec.ahnlab.com/en/97468/) reported that INC Ransom claimed data theft from a South Korean pharmaceutical company and OBSOFT claimed data theft from a South Korean educational entity."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Ransom & Dark Web Issues Week 5, December 2026",
    "topic": "security"
   },
@@ -5440,7 +5108,7 @@
      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "cisa-known-exploited-vulnerabilities-catalog",
@@ -5448,7 +5116,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 4,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5491,7 +5159,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "CISA Warns Hackers Are Actively Exploited 8 Flaws in VMware, PaperCut and Trellix",
    "title_from": {
     "backing": 3,
@@ -5584,7 +5252,7 @@
      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6cE5CN216Qkd0cDQxQWhITUNyanNPblo3TGpKbHVCMk9HbnFTNDV4eXpmal94TDlHYzZwODhobUxrU3hGZ05DOTA5WFh0OFpmRUx3THJR?oc=5"
     }
    ],
-   "articles_today": 6,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "ben-gurion-airport-security-incident",
@@ -5592,7 +5260,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 6,
+   "outlets_today": 0,
    "previous_titles": [
     "Driver shot after trying to breach Israel’s Ben Gurion Airport security"
    ],
@@ -5648,7 +5316,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Driver Shot and Injured After Attempting to Breach Israel Airport Security Checkpoint",
    "title_from": {
     "backing": 4,
@@ -5715,7 +5383,7 @@
      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNGJKTVRCMWRNZElpZUxZSEE2WGV0cVpPVENndmx2SGRzeTg2ZGVnUEg4SldsVHNlYVV1MElZT0pwY3k2U2ZFSDdOUDRGQU9lUWNTaHNaNFpSWUZzYmViTm1jUU9xYmhVNWpzSUZpYzkyWEoyUGdBdnRoeHZEaVFycGUzTF9MZTlKZUZnMjJfUQ?oc=5"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "tui-airways-data-breach",
@@ -5723,7 +5391,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5752,7 +5420,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Hackers Breach Airline Booking System As Passengers Warned Of Passport & Bank Details Exposure",
    "title_from": {
     "backing": 2,
@@ -5819,7 +5487,7 @@
      "url": "https://thecyberexpress.com/anthropic-cyberattack-after-google-gemini/"
     }
    ],
-   "articles_today": 4,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "anthropic-and-google-ai-cyberattacks",
@@ -5827,7 +5495,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 4,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5880,7 +5548,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Anthropic Cyberattack Fails Day After Google Gemini Breach, Says Dario Amodei",
    "title_from": {
     "backing": 2,
@@ -5921,7 +5589,7 @@
      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "github-actions-workflow-security-flaw",
@@ -5929,7 +5597,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5958,7 +5626,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "GitHub Actions workflow security flaw",
    "topic": "cyber"
   },
@@ -5979,7 +5647,7 @@
      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "etherhiding-blockchain-c2-smart-contracts",
@@ -5987,7 +5655,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6002,9 +5670,9 @@
      "text": "[Palo Alto Networks](https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/) reported on tracking, decompiling, and mapping EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "EtherHiding blockchain C2 smart contracts",
    "topic": "cyber"
   },
@@ -6025,7 +5693,7 @@
      "url": "https://www.reversinglabs.com/blog/cyberattacks-and-trends-that-defined-2026"
     }
    ],
-   "articles_today": 1,
+   "articles_today": 0,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "reversinglabs-2026-cyberattacks-review",
@@ -6033,7 +5701,7 @@
    "label_fits": true,
    "last_reported": "2026-12-31",
    "last_updated": "2026-12-31",
-   "outlets_today": 1,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6048,15 +5716,167 @@
      "text": "[ReversingLabs](https://www.reversinglabs.com/blog/cyberattacks-and-trends-that-defined-2026) reported that ReversingLabs looked back at the year’s defining threats and what security leaders should prepare for in 2027."
     }
    ],
-   "single_source_today": true,
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "unchanged",
+   "title": "ReversingLabs 2026 cyberattacks review",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2027-01-01",
+     "id": "a465742fc4fbf8e3",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2027-01-01T06:54:38+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+     "type": null,
+     "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+    },
+    {
+     "added": "2027-01-01",
+     "dates": [
+      "2026-12-31"
+     ],
+     "id": "fa07eb8b8fcfba85",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2027-01-01T03:29:05+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Zapier Confirms Data Breach Affecting Customer Records and Automation Configurations",
+     "type": null,
+     "url": "https://cybersecuritynews.com/zapier-data-breach/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2027-01-01",
+   "group": "all",
+   "id": "zapier-data-breach",
+   "label": "Zapier data breach",
+   "label_fits": true,
+   "last_reported": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "a465742fc4fbf8e3",
+      "fa07eb8b8fcfba85"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News",
+      "The Hacker News"
+     ],
+     "published": "2027-01-01T03:29:05+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/zapier-data-breach/), [The Hacker News](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html) reported that Zapier confirmed a data breach involving customer records and automated workflow settings."
+    },
+    {
+     "articles": [
+      "a465742fc4fbf8e3"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2027-01-01T06:54:38+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html) reported that the security incident may have compromised API keys and access tokens."
+    }
+   ],
+   "single_source_today": false,
    "state_media_only_today": false,
    "status": "new",
-   "title": "ReversingLabs 2026 cyberattacks review",
+   "title": "Zapier data breach",
+   "topic": "cyber"
+  },
+  {
+   "article_count": 2,
+   "articles": [
+    {
+     "added": "2027-01-01",
+     "id": "8a357a6dd0065630",
+     "lang": "en",
+     "outlet": "The Hacker News",
+     "published": "2027-01-01T07:02:29+00:00",
+     "publisher": "The Hacker News",
+     "region": null,
+     "section": "news",
+     "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+     "type": null,
+     "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+    },
+    {
+     "added": "2027-01-01",
+     "dates": [
+      "2026-12-31"
+     ],
+     "id": "fbe6976ef0a18f70",
+     "lang": "en",
+     "outlet": "Cybersecurity News",
+     "published": "2027-01-01T05:26:30+00:00",
+     "publisher": "Cybersecurity News",
+     "region": null,
+     "section": "news",
+     "title": "Hackers Breach Foxit and Use Stolen Credentials to Access Customer Microsoft Entra ID Apps",
+     "type": null,
+     "url": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/"
+    }
+   ],
+   "articles_today": 2,
+   "first_seen": "2027-01-01",
+   "group": "all",
+   "id": "foxit-security-breach",
+   "label": "Foxit security breach",
+   "label_fits": true,
+   "last_reported": "2027-01-01",
+   "last_updated": "2027-01-01",
+   "outlets_today": 2,
+   "reports": [
+    {
+     "articles": [
+      "8a357a6dd0065630",
+      "fbe6976ef0a18f70"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "Cybersecurity News",
+      "The Hacker News"
+     ],
+     "published": "2027-01-01T05:26:30+00:00",
+     "text": "[Cybersecurity News](https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/), [The Hacker News](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html) reported that hackers breached Foxit and accessed customer Microsoft Entra ID apps using stolen application secrets and credentials obtained from the Admin Console."
+    },
+    {
+     "articles": [
+      "8a357a6dd0065630"
+     ],
+     "date": "2027-01-01",
+     "group": "all",
+     "outlets": [
+      "The Hacker News"
+     ],
+     "published": "2027-01-01T07:02:29+00:00",
+     "text": "[The Hacker News](https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html) reported that Foxit urged Microsoft Entra users to revoke app secrets following reports of mass malicious sign-ins."
+    }
+   ],
+   "single_source_today": false,
+   "state_media_only_today": false,
+   "status": "new",
+   "title": "Foxit security breach",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2026-12-31T23:55:13+00:00",
+ "updated": "2027-01-01T07:38:02+00:00",
  "version": 2
 }
