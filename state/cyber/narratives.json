@@ -2,6 +2,30 @@
  "archived": [
   {
    "article_count": 3,
+   "first_seen": "2026-12-26",
+   "group": "all",
+   "id": "nexi-data-breach",
+   "last_updated": "2026-12-26",
+   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs"
+  },
+  {
+   "article_count": 2,
+   "first_seen": "2026-12-26",
+   "group": "all",
+   "id": "coinbase-software-flaw-exploit",
+   "last_updated": "2026-12-26",
+   "title": "Coinbase software flaw exploit"
+  },
+  {
+   "article_count": 6,
+   "first_seen": "2026-12-25",
+   "group": "all",
+   "id": "anacron-linux-utility-backdoor",
+   "last_updated": "2026-12-26",
+   "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron"
+  },
+  {
+   "article_count": 3,
    "first_seen": "2026-12-25",
    "group": "all",
    "id": "papercut-ng-mf-server-attacks",
@@ -775,33 +799,34 @@
    "id": "booba-project-healthcare-extortion-threat",
    "last_updated": "2026-12-15",
    "title": "Booba Project healthcare extortion threat"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-12-15",
-   "group": "all",
-   "id": "the-cloud-s-external-layer-how",
-   "last_updated": "2026-12-15",
-   "title": "The cloud’s External layer: how pentesters cross the first trust boundary"
-  },
-  {
-   "article_count": 1,
-   "first_seen": "2026-12-15",
-   "group": "all",
-   "id": "xiaoxin-spider-pool-seo-abuse-research",
-   "last_updated": "2026-12-15",
-   "title": "Xiaoxin Spider Pool SEO abuse research"
-  },
-  {
-   "article_count": 7,
-   "first_seen": "2026-12-15",
-   "group": "all",
-   "id": "akira-ransomware-international-takedown",
-   "last_updated": "2026-12-15",
-   "title": "International law enforcement maneuver takes down Akira ransomware gang"
   }
  ],
  "coverage": [
+  {
+   "articles": 62,
+   "asked": 3,
+   "attached_by_code": 0,
+   "calls": 1,
+   "candidates": 1,
+   "continuing": 1,
+   "corroborated": 0,
+   "date": "2027-01-02",
+   "dropped": 0,
+   "failed_calls": 0,
+   "groups": 53,
+   "in_stories": 1,
+   "kept": 1,
+   "merged": 0,
+   "new": 0,
+   "rejected": 0,
+   "reported_by_2": 0,
+   "runs": 1,
+   "sent": 1,
+   "skipped": 0,
+   "split_calls": 0,
+   "updated": 1,
+   "waiting": 0
+  },
   {
    "articles": 131,
    "asked": 8,
@@ -1122,34 +1147,10 @@
    "split_calls": 0,
    "updated": 1,
    "waiting": 0
-  },
-  {
-   "articles": 157,
-   "attached_by_code": 0,
-   "calls": 3,
-   "candidates": 6,
-   "continuing": 4,
-   "corroborated": 0,
-   "date": "2026-12-19",
-   "dropped": 0,
-   "failed_calls": 0,
-   "groups": 138,
-   "in_stories": 8,
-   "kept": 6,
-   "merged": 0,
-   "new": 2,
-   "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 4,
-   "sent": 6,
-   "skipped": 0,
-   "split_calls": 0,
-   "updated": 4,
-   "waiting": 0
   }
  ],
  "last_run": {
-  "all": "2027-01-01T17:43:59+00:00"
+  "all": "2027-01-02T00:07:09+00:00"
  },
  "narratives": [
   {
@@ -1910,246 +1911,6 @@
    "topic": "technology-policy"
   },
   {
-   "article_count": 6,
-   "articles": [
-    {
-     "added": "2026-12-26",
-     "id": "ad1e97d586cabe29",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-26T07:40:51+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
-     "type": null,
-     "url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html"
-    },
-    {
-     "added": "2026-12-25",
-     "id": "383498a788f0f4f3",
-     "lang": "en",
-     "outlet": "BleepingComputer",
-     "published": "2026-12-25T15:21:32+00:00",
-     "publisher": "BleepingComputer",
-     "region": null,
-     "section": "news",
-     "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-     "type": null,
-     "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
-    },
-    {
-     "added": "2026-12-25",
-     "id": "fed7a66a03952a43",
-     "lang": "de",
-     "outlet": "heise Security",
-     "published": "2026-12-25T13:38:00+00:00",
-     "publisher": "heise Security",
-     "region": null,
-     "section": "news",
-     "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
-     "type": null,
-     "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html"
-    },
-    {
-     "added": "2026-12-26",
-     "id": "1b951b676f505508",
-     "lang": "en",
-     "outlet": "Tenable",
-     "published": "2026-12-25T08:58:32+00:00",
-     "publisher": "Tenable",
-     "region": null,
-     "section": "intel",
-     "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
-     "type": null,
-     "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor"
-    },
-    {
-     "added": "2026-12-25",
-     "id": "1f840d2c713e7949",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-25T05:46:28+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-    },
-    {
-     "added": "2026-12-25",
-     "id": "73a0b43da681d651",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-25T02:41:25+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Google Uncovers Year-Old Backdoor in Debian’s Anacron That Executes Hidden Payloads as Root",
-     "type": null,
-     "url": "https://cybersecuritynews.com/debian-anacron-backdoor/"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-25",
-   "group": "all",
-   "id": "anacron-linux-utility-backdoor",
-   "label": "Anacron Linux utility backdoor",
-   "label_fits": true,
-   "last_reported": "2026-12-26",
-   "last_updated": "2026-12-26",
-   "outlets_today": 0,
-   "previous_titles": [
-    "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux"
-   ],
-   "reports": [
-    {
-     "articles": [
-      "1b951b676f505508",
-      "ad1e97d586cabe29"
-     ],
-     "date": "2026-12-26",
-     "group": "all",
-     "outlets": [
-      "Tenable",
-      "Security Affairs"
-     ],
-     "published": "2026-12-25T08:58:32+00:00",
-     "text": "[Tenable](https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor), [Security Affairs](https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html) reported that Google disclosed CVE-2026-159651 regarding a backdoor in the Linux job scheduler anacron affecting Debian, Ubuntu, and Kali Linux."
-    },
-    {
-     "articles": [
-      "383498a788f0f4f3"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "BleepingComputer"
-     ],
-     "published": "2026-12-25T15:21:32+00:00",
-     "text": "[BleepingComputer](https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/) reported that Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could allow threat actors to elevate privileges to root."
-    },
-    {
-     "articles": [
-      "fed7a66a03952a43"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "heise Security"
-     ],
-     "published": "2026-12-25T13:38:00+00:00",
-     "text": "[heise Security](https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html) reported that malicious code entered Debian testing and Ubuntu 26.10 via a manipulated patch, granting attackers full system rights, and that a fix is available."
-    },
-    {
-     "articles": [
-      "73a0b43da681d651"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "Cybersecurity News"
-     ],
-     "published": "2026-12-25T02:41:25+00:00",
-     "text": "[Cybersecurity News](https://cybersecuritynews.com/debian-anacron-backdoor/) reported that Google Security uncovered a backdoor in Anacron that executes hidden payloads as root."
-    },
-    {
-     "articles": [
-      "1f840d2c713e7949"
-     ],
-     "date": "2026-12-25",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-25T05:46:28+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html) reported that cybersecurity researchers disclosed details of a backdoor inserted into Debian's anacron capable of running a preselected payload with root privileges."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "CVE-2026-159651: Google Uncovers Hidden Root Backdoor in Linux Anacron",
-   "title_from": {
-    "date": "2026-12-26",
-    "outlet": "Security Affairs",
-    "url": "https://securityaffairs.com/206448/security/cve-2026-159651-google-uncovers-hidden-root-backdoor-in-linux-anacron.html"
-   },
-   "topic": "cyber"
-  },
-  {
-   "article_count": 2,
-   "articles": [
-    {
-     "added": "2026-12-26",
-     "id": "d69b187df8d18bc9",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-25T23:24:29+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "Attackers Exploit Coinbase Software Flaw to Steal $85 million",
-     "type": null,
-     "url": "https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html"
-    },
-    {
-     "added": "2026-12-26",
-     "id": "36d9d6fee08f2813",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-25T17:19:21+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-26",
-   "group": "all",
-   "id": "coinbase-software-flaw-exploit",
-   "label": "Coinbase software flaw exploit",
-   "label_fits": true,
-   "last_reported": "2026-12-26",
-   "last_updated": "2026-12-26",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "36d9d6fee08f2813"
-     ],
-     "date": "2026-12-26",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-25T17:19:21+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html) reported that attackers exploited a bug in Coinbase's deposit processing to steal corporate funds."
-    },
-    {
-     "articles": [
-      "d69b187df8d18bc9"
-     ],
-     "date": "2026-12-26",
-     "group": "all",
-     "outlets": [
-      "Security Affairs"
-     ],
-     "published": "2026-12-25T23:24:29+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/206468/cyber-crime/attackers-exploit-coinbase-software-flaw-to-steal-85-million.html) reported that Coinbase fixed the flaw and is trying to recover the lost funds."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Coinbase software flaw exploit",
-   "topic": "cyber"
-  },
-  {
    "article_count": 4,
    "articles": [
     {
@@ -2253,99 +2014,6 @@
     "date": "2026-12-27",
     "outlet": "FTN news",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQkZaanJFS1d0MEpvMnlmOEpCZ0JfWjdNelNVRWxVN1BPMEJOaFNEOVdxclZFS3F6UnVSVmREX2V1RHlkTloyY3VqSEZzSkVFZ0RHNXV3MHNYSE9ZRFVwWlRZUkVVaGt6U2Y0VHRxV2NyQmRWeUI5SzVoZmY5YW5fV1g5czY5S2dyLXJGVGZHWXAyb2VaOWdTXzZn?oc=5"
-   },
-   "topic": "cyber"
-  },
-  {
-   "article_count": 3,
-   "articles": [
-    {
-     "added": "2026-12-26",
-     "id": "64ab5dba75259a19",
-     "lang": "en",
-     "outlet": "Cybersecurity News",
-     "published": "2026-12-26T13:22:23+00:00",
-     "publisher": "Cybersecurity News",
-     "region": null,
-     "section": "news",
-     "title": "Nexi Confirms Hackers Stole Card Data and CVV Codes in Breach Affecting 42,000 Transactions",
-     "type": null,
-     "url": "https://cybersecuritynews.com/nexi-data-breach/"
-    },
-    {
-     "added": "2026-12-26",
-     "id": "7c7a702bafeb774b",
-     "lang": "en",
-     "outlet": "The Hacker News",
-     "published": "2026-12-26T08:47:44+00:00",
-     "publisher": "The Hacker News",
-     "region": null,
-     "section": "news",
-     "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-     "type": null,
-     "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-    },
-    {
-     "added": "2026-12-26",
-     "id": "79cb7f62ebf2c979",
-     "lang": "en",
-     "outlet": "Security Affairs",
-     "published": "2026-12-25T17:35:40+00:00",
-     "publisher": "Security Affairs",
-     "region": null,
-     "section": "news",
-     "title": "Nexi Confirms Data Breach Involving Payment Card Details and Some CVVs",
-     "type": null,
-     "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html"
-    }
-   ],
-   "articles_today": 0,
-   "first_seen": "2026-12-26",
-   "group": "all",
-   "id": "nexi-data-breach",
-   "label": "Nexi data breach",
-   "label_fits": true,
-   "last_reported": "2026-12-26",
-   "last_updated": "2026-12-26",
-   "outlets_today": 0,
-   "reports": [
-    {
-     "articles": [
-      "79cb7f62ebf2c979",
-      "7c7a702bafeb774b"
-     ],
-     "date": "2026-12-26",
-     "group": "all",
-     "outlets": [
-      "Security Affairs",
-      "The Hacker News"
-     ],
-     "published": "2026-12-25T17:35:40+00:00",
-     "text": "[Security Affairs](https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html), [The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) reported that Nexi confirmed a data breach involving payment card details and some CVVs after unauthorized access to its systems."
-    },
-    {
-     "articles": [
-      "7c7a702bafeb774b"
-     ],
-     "date": "2026-12-26",
-     "group": "all",
-     "outlets": [
-      "The Hacker News"
-     ],
-     "published": "2026-12-26T08:47:44+00:00",
-     "text": "[The Hacker News](https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html) reported that the Nexi breach exposed card data from about 42,000 transactions."
-    }
-   ],
-   "single_source_today": false,
-   "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "title_from": {
-    "backing": 2,
-    "date": "2026-12-26",
-    "of": 2,
-    "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
    },
    "topic": "cyber"
   },
@@ -4823,8 +4491,21 @@
    "topic": "security"
   },
   {
-   "article_count": 3,
+   "article_count": 4,
    "articles": [
+    {
+     "added": "2027-01-02",
+     "id": "bd4628393570c363",
+     "lang": "en",
+     "outlet": "Security Affairs",
+     "published": "2027-01-01T21:11:46+00:00",
+     "publisher": "Security Affairs",
+     "region": null,
+     "section": "news",
+     "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack",
+     "type": null,
+     "url": "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html"
+    },
     {
      "added": "2026-12-31",
      "id": "e1a7e4f7fe3dfdbd",
@@ -4868,16 +4549,31 @@
      "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 1,
    "first_seen": "2026-12-31",
    "group": "all",
    "id": "zoho-data-breach",
    "label": "Zoho data breach",
    "label_fits": true,
-   "last_reported": "2026-12-31",
-   "last_updated": "2026-12-31",
-   "outlets_today": 0,
+   "last_reported": "2027-01-02",
+   "last_updated": "2027-01-02",
+   "outlets_today": 1,
+   "previous_titles": [
+    "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts"
+   ],
    "reports": [
+    {
+     "articles": [
+      "bd4628393570c363"
+     ],
+     "date": "2027-01-02",
+     "group": "all",
+     "outlets": [
+      "Security Affairs"
+     ],
+     "published": "2027-01-01T21:11:46+00:00",
+     "text": "[Security Affairs](https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html) reported that Zoho said two employees were tricked into sharing credentials, exposing customer contact and business records but not application data or passwords."
+    },
     {
      "also": [
       {
@@ -4901,16 +4597,14 @@
      "text": "[The Hacker News](https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html), [Cybersecurity News](https://cybersecuritynews.com/zoho-data-breach/) reported that Zoho confirmed hackers stole customer data after compromising the work accounts of two employees through social engineering and using one to copy information from the customer records system."
     }
    ],
-   "single_source_today": false,
+   "single_source_today": true,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "status": "updated",
+   "title": "Zoho Confirms Employee Credentials Stolen in Social Engineering Attack",
    "title_from": {
-    "backing": 2,
-    "date": "2026-12-31",
-    "of": 2,
-    "outlet": "The Hacker News",
-    "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+    "date": "2027-01-02",
+    "outlet": "Security Affairs",
+    "url": "https://securityaffairs.com/207037/data-breach/zoho-confirms-employee-credentials-stolen-in-social-engineering-attack.html"
    },
    "topic": "security"
   },
@@ -5755,7 +5449,7 @@
      "url": "https://cybersecuritynews.com/zapier-data-breach/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2027-01-01",
    "group": "all",
    "id": "zapier-data-breach",
@@ -5763,7 +5457,7 @@
    "label_fits": true,
    "last_reported": "2027-01-01",
    "last_updated": "2027-01-01",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5794,7 +5488,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Zapier data breach",
    "topic": "cyber"
   },
@@ -5831,7 +5525,7 @@
      "url": "https://cybersecuritynews.com/foxit-microsoft-entra-id-breach/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2027-01-01",
    "group": "all",
    "id": "foxit-security-breach",
@@ -5839,7 +5533,7 @@
    "label_fits": true,
    "last_reported": "2027-01-01",
    "last_updated": "2027-01-01",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5870,7 +5564,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Foxit security breach",
    "topic": "cyber"
   },
@@ -5917,7 +5611,7 @@
      "url": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
     }
    ],
-   "articles_today": 3,
+   "articles_today": 0,
    "first_seen": "2027-01-01",
    "group": "all",
    "id": "anthropic-chat-titles-data-sharing",
@@ -5925,7 +5619,7 @@
    "label_fits": true,
    "last_reported": "2027-01-01",
    "last_updated": "2027-01-01",
-   "outlets_today": 3,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -5966,7 +5660,7 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
    "title_from": {
     "backing": 2,
@@ -6007,7 +5701,7 @@
      "url": "https://cybersecuritynews.com/d0wnp0ur-ios-27-exploit-kit/"
     }
    ],
-   "articles_today": 2,
+   "articles_today": 0,
    "first_seen": "2027-01-01",
    "group": "all",
    "id": "ios-safari-d0wnp0ur-exploit-kit-attacks",
@@ -6015,7 +5709,7 @@
    "label_fits": true,
    "last_reported": "2027-01-01",
    "last_updated": "2027-01-01",
-   "outlets_today": 2,
+   "outlets_today": 0,
    "reports": [
     {
      "articles": [
@@ -6044,13 +5738,13 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "new",
+   "status": "unchanged",
    "title": "iOS Safari d0wnp0ur exploit kit attacks",
    "topic": "cyber"
   }
  ],
  "retry": [],
  "site": "cyber",
- "updated": "2027-01-01T17:44:04+00:00",
+ "updated": "2027-01-02T00:07:14+00:00",
  "version": 2
 }
