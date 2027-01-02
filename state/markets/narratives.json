@@ -803,28 +803,28 @@
  ],
  "coverage": [
   {
-   "articles": 136,
-   "asked": 5,
+   "articles": 170,
+   "asked": 12,
    "attached_by_code": 0,
-   "calls": 1,
-   "candidates": 2,
-   "continuing": 1,
+   "calls": 2,
+   "candidates": 6,
+   "continuing": 3,
    "corroborated": 0,
    "date": "2027-01-02",
-   "dropped": 0,
+   "dropped": 1,
    "failed_calls": 0,
-   "groups": 117,
-   "in_stories": 3,
-   "kept": 3,
+   "groups": 143,
+   "in_stories": 7,
+   "kept": 4,
    "merged": 0,
    "new": 1,
-   "rejected": 0,
-   "reported_by_2": 1,
-   "runs": 1,
-   "sent": 2,
-   "skipped": 0,
+   "rejected": 2,
+   "reported_by_2": 4,
+   "runs": 2,
+   "sent": 6,
+   "skipped": 2,
    "split_calls": 0,
-   "updated": 1,
+   "updated": 2,
    "waiting": 0
   },
   {
@@ -1150,7 +1150,7 @@
   }
  ],
  "last_run": {
-  "all": "2027-01-02T00:08:19+00:00"
+  "all": "2027-01-02T07:04:27+00:00"
  },
  "narratives": [
   {
@@ -1864,8 +1864,60 @@
    "topic": "energy"
   },
   {
-   "article_count": 31,
+   "article_count": 35,
    "articles": [
+    {
+     "added": "2027-01-02",
+     "id": "5fcc5500e029aeb3",
+     "lang": "en",
+     "outlet": "ET Markets",
+     "published": "2027-01-02T06:30:06+00:00",
+     "publisher": "ET Markets",
+     "region": null,
+     "section": "news",
+     "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+     "type": "regional",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/articleshow/137241204.cms"
+    },
+    {
+     "added": "2027-01-02",
+     "id": "12c6caaa505e9eaf",
+     "lang": "en",
+     "outlet": "SCMP Business",
+     "published": "2027-01-02T06:17:02+00:00",
+     "publisher": "South China Morning Post",
+     "region": null,
+     "section": "news",
+     "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
+     "type": "regional",
+     "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran"
+    },
+    {
+     "added": "2027-01-02",
+     "id": "2ae3900187cc7aab",
+     "lang": "en",
+     "outlet": "Bloomberg Markets",
+     "published": "2027-01-02T05:25:12+00:00",
+     "publisher": "Bloomberg",
+     "region": null,
+     "section": "news",
+     "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+     "type": "international",
+     "url": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm"
+    },
+    {
+     "added": "2027-01-02",
+     "id": "7114029d8b4c9f0f",
+     "lang": "en",
+     "outlet": "MarketWatch Top Stories",
+     "published": "2027-01-02T02:26:00+00:00",
+     "publisher": "MarketWatch",
+     "region": null,
+     "section": "news",
+     "title": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+     "type": "international",
+     "url": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories"
+    },
     {
      "added": "2027-01-01",
      "id": "2c76c6aa7a77de81",
@@ -2270,18 +2322,18 @@
      "url": "https://www.cnbc.com/2026/12/23/us-israel-iran-war-trump-eisenkot.html"
     }
    ],
-   "articles_today": 0,
+   "articles_today": 4,
    "first_seen": "2026-12-23",
    "group": "all",
    "id": "crude-oil-prices-and-iran-strikes",
    "label": "Crude oil prices and Iran strikes",
    "label_fits": true,
-   "last_reported": "2027-01-01",
-   "last_updated": "2027-01-01",
+   "last_reported": "2027-01-02",
+   "last_updated": "2027-01-02",
    "merged": [
     "ftse-100-equals-its-best-annual"
    ],
-   "outlets_today": 0,
+   "outlets_today": 4,
    "previous_titles": [
     "Oil Prices Fall as Trump Signals No Immediate Strikes on Iran",
     "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
@@ -2290,9 +2342,22 @@
     "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
     "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
     "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes"
+    "Oil Prices Rise More Than 6% as Trump Weighs Iran Strikes",
+    "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions"
    ],
    "reports": [
+    {
+     "articles": [
+      "7114029d8b4c9f0f"
+     ],
+     "date": "2027-01-02",
+     "group": "all",
+     "outlets": [
+      "MarketWatch"
+     ],
+     "published": "2027-01-02T02:26:00+00:00",
+     "text": "[MarketWatch](https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories) reported that crude prices spiked in offshore trading and bitcoin slid as the U.S. and Israel launched new strikes on Iran while U.S. markets were closed for the New Year's Day holiday."
+    },
     {
      "articles": [
       "2c76c6aa7a77de81"
@@ -2594,12 +2659,12 @@
    ],
    "single_source_today": false,
    "state_media_only_today": false,
-   "status": "unchanged",
-   "title": "Rupee starts 2027 in the red, falls 44 paise to 93.90 as oil surges on Iran tensions",
+   "status": "updated",
+   "title": "Escalation ‘upended outlook’: oil surges, bitcoin tumbles after fresh US strikes on Iran",
    "title_from": {
-    "date": "2027-01-01",
-    "outlet": "ET Markets",
-    "url": "https://economictimes.indiatimes.com/markets/forex/forex-news/rupee-starts-2027-in-the-red-falls-44-paise-to-93-90-as-oil-surges-on-iran-tensions/articleshow/137215765.cms"
+    "date": "2027-01-02",
+    "outlet": "South China Morning Post",
+    "url": "https://www.scmp.com/economy/china-economy/article/3380113/escalation-upended-outlook-oil-surges-bitcoin-tumbles-after-fresh-us-strikes-iran"
    },
    "topic": "energy"
   },
@@ -8876,6 +8941,6 @@
  ],
  "retry": [],
  "site": "markets",
- "updated": "2027-01-02T00:08:25+00:00",
+ "updated": "2027-01-02T07:04:29+00:00",
  "version": 2
 }
